@@ -1,0 +1,382 @@
+{
+  "firmware": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s27\\EG1630SW.BIN",
+  "sha256": "beaedc250309d9e9c458a7ef8903bbe650baf12b4483e0b3d455208e72d230e5",
+  "offset_space": "decoded_eg",
+  "wrappers": [
+    {
+      "name": "tk_cre_tsk",
+      "address": "0x10035fdc",
+      "literal_address": "0x10035ffc",
+      "expected_code": "0x80010100",
+      "actual_code": "0x80010100",
+      "valid": true,
+      "disassembly": [
+        {
+          "address": "0x10035fdc",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10035fe0",
+          "mnemonic": "add",
+          "operands": "r4, sp, #4"
+        },
+        {
+          "address": "0x10035fe4",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10035fe8",
+          "mnemonic": "ldr",
+          "operands": "ip, [pc, #0xc]"
+        },
+        {
+          "address": "0x10035fec",
+          "mnemonic": "svc",
+          "operands": "#6"
+        },
+        {
+          "address": "0x10035ff0",
+          "mnemonic": "ldm",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10035ff4",
+          "mnemonic": "ldm",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10035ff8",
+          "mnemonic": "bx",
+          "operands": "lr"
+        }
+      ]
+    },
+    {
+      "name": "tk_del_tsk",
+      "address": "0x10036048",
+      "literal_address": "0x10036068",
+      "expected_code": "0x80020100",
+      "actual_code": "0x80020100",
+      "valid": true,
+      "disassembly": [
+        {
+          "address": "0x10036048",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x1003604c",
+          "mnemonic": "add",
+          "operands": "r4, sp, #4"
+        },
+        {
+          "address": "0x10036050",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10036054",
+          "mnemonic": "ldr",
+          "operands": "ip, [pc, #0xc]"
+        },
+        {
+          "address": "0x10036058",
+          "mnemonic": "svc",
+          "operands": "#6"
+        },
+        {
+          "address": "0x1003605c",
+          "mnemonic": "ldm",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10036060",
+          "mnemonic": "ldm",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10036064",
+          "mnemonic": "bx",
+          "operands": "lr"
+        }
+      ]
+    },
+    {
+      "name": "tk_sta_tsk",
+      "address": "0x10036444",
+      "literal_address": "0x10036464",
+      "expected_code": "0x80030200",
+      "actual_code": "0x80030200",
+      "valid": true,
+      "disassembly": [
+        {
+          "address": "0x10036444",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10036448",
+          "mnemonic": "add",
+          "operands": "r4, sp, #4"
+        },
+        {
+          "address": "0x1003644c",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10036450",
+          "mnemonic": "ldr",
+          "operands": "ip, [pc, #0xc]"
+        },
+        {
+          "address": "0x10036454",
+          "mnemonic": "svc",
+          "operands": "#6"
+        },
+        {
+          "address": "0x10036458",
+          "mnemonic": "ldm",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x1003645c",
+          "mnemonic": "ldm",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10036460",
+          "mnemonic": "bx",
+          "operands": "lr"
+        }
+      ]
+    },
+    {
+      "name": "tk_ext_tsk",
+      "address": "0x100360e4",
+      "literal_address": "0x10036104",
+      "expected_code": "0x80040000",
+      "actual_code": "0x80040000",
+      "valid": true,
+      "disassembly": [
+        {
+          "address": "0x100360e4",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x100360e8",
+          "mnemonic": "add",
+          "operands": "r4, sp, #4"
+        },
+        {
+          "address": "0x100360ec",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x100360f0",
+          "mnemonic": "ldr",
+          "operands": "ip, [pc, #0xc]"
+        },
+        {
+          "address": "0x100360f4",
+          "mnemonic": "svc",
+          "operands": "#6"
+        },
+        {
+          "address": "0x100360f8",
+          "mnemonic": "ldm",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x100360fc",
+          "mnemonic": "ldm",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10036100",
+          "mnemonic": "bx",
+          "operands": "lr"
+        }
+      ]
+    },
+    {
+      "name": "tk_exd_tsk",
+      "address": "0x1005223c",
+      "literal_address": "0x1005225c",
+      "expected_code": "0x80050000",
+      "actual_code": "0x80050000",
+      "valid": true,
+      "disassembly": [
+        {
+          "address": "0x1005223c",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10052240",
+          "mnemonic": "add",
+          "operands": "r4, sp, #4"
+        },
+        {
+          "address": "0x10052244",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10052248",
+          "mnemonic": "ldr",
+          "operands": "ip, [pc, #0xc]"
+        },
+        {
+          "address": "0x1005224c",
+          "mnemonic": "svc",
+          "operands": "#6"
+        },
+        {
+          "address": "0x10052250",
+          "mnemonic": "ldm",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10052254",
+          "mnemonic": "ldm",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10052258",
+          "mnemonic": "bx",
+          "operands": "lr"
+        }
+      ]
+    },
+    {
+      "name": "tk_chg_slt",
+      "address": "0x10035e70",
+      "literal_address": "0x10035e90",
+      "expected_code": "0x800a0200",
+      "actual_code": "0x800a0200",
+      "valid": true,
+      "disassembly": [
+        {
+          "address": "0x10035e70",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10035e74",
+          "mnemonic": "add",
+          "operands": "r4, sp, #4"
+        },
+        {
+          "address": "0x10035e78",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10035e7c",
+          "mnemonic": "ldr",
+          "operands": "ip, [pc, #0xc]"
+        },
+        {
+          "address": "0x10035e80",
+          "mnemonic": "svc",
+          "operands": "#6"
+        },
+        {
+          "address": "0x10035e84",
+          "mnemonic": "ldm",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x10035e88",
+          "mnemonic": "ldm",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10035e8c",
+          "mnemonic": "bx",
+          "operands": "lr"
+        }
+      ]
+    },
+    {
+      "name": "tk_dly_tsk",
+      "address": "0x10036094",
+      "literal_address": "0x100360b4",
+      "expected_code": "0x80520100",
+      "actual_code": "0x80520100",
+      "valid": true,
+      "disassembly": [
+        {
+          "address": "0x10036094",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x10036098",
+          "mnemonic": "add",
+          "operands": "r4, sp, #4"
+        },
+        {
+          "address": "0x1003609c",
+          "mnemonic": "stmdb",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x100360a0",
+          "mnemonic": "ldr",
+          "operands": "ip, [pc, #0xc]"
+        },
+        {
+          "address": "0x100360a4",
+          "mnemonic": "svc",
+          "operands": "#6"
+        },
+        {
+          "address": "0x100360a8",
+          "mnemonic": "ldm",
+          "operands": "sp!, {lr}"
+        },
+        {
+          "address": "0x100360ac",
+          "mnemonic": "ldm",
+          "operands": "sp!, {r4}"
+        },
+        {
+          "address": "0x100360b0",
+          "mnemonic": "bx",
+          "operands": "lr"
+        }
+      ]
+    }
+  ],
+  "stock_callers": [
+    {
+      "address": "0x10172c64",
+      "instructions": [
+        "0x10172c64 ldr r0, [r0]",
+        "0x10172c66 b.w #0x10035e6c"
+      ]
+    },
+    {
+      "address": "0x10172d14",
+      "instructions": [
+        "0x10172d14 ldr r0, [r0]",
+        "0x10172d16 b.w #0x10036440"
+      ]
+    },
+    {
+      "address": "0x10172d3e",
+      "instructions": [
+        "0x10172d3e b.w #0x10036090",
+        "0x10172d42 bx lr"
+      ]
+    }
+  ],
+  "valid": true,
+  "scope": "Static ABI check; use diag_task_probe.py for native scheduler and SD evidence"
+}

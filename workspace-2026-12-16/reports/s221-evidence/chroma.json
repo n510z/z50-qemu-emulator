@@ -1,0 +1,86 @@
+{
+  "fhd": {
+    "name": "DSC_0139.MOV",
+    "size": [
+      1920,
+      1080
+    ],
+    "rate": "30000/1001",
+    "profile_idc": 100,
+    "level_idc": 41,
+    "chroma_format_idc": 1,
+    "depth": [
+      8,
+      8
+    ],
+    "chroma_plane": [
+      960,
+      540
+    ],
+    "decoded": 72,
+    "min_row_contrast": null
+  },
+  "uhd": {
+    "name": "camera.mov",
+    "size": [
+      3840,
+      2160
+    ],
+    "rate": "30000/1001",
+    "profile_idc": 100,
+    "level_idc": 51,
+    "chroma_format_idc": 1,
+    "depth": [
+      8,
+      8
+    ],
+    "chroma_plane": [
+      1920,
+      1080
+    ],
+    "decoded": 285,
+    "min_row_contrast": null
+  },
+  "pc420": {
+    "name": "pc-yuv420p.mov",
+    "size": [
+      1920,
+      1080
+    ],
+    "rate": "30/1",
+    "profile_idc": 66,
+    "level_idc": 40,
+    "chroma_format_idc": 1,
+    "depth": [
+      8,
+      8
+    ],
+    "chroma_plane": [
+      960,
+      540
+    ],
+    "decoded": 30,
+    "min_row_contrast": 0.0
+  },
+  "pc422": {
+    "name": "pc-yuv422p.mov",
+    "size": [
+      1920,
+      1080
+    ],
+    "rate": "30/1",
+    "profile_idc": 122,
+    "level_idc": 40,
+    "chroma_format_idc": 2,
+    "depth": [
+      8,
+      8
+    ],
+    "chroma_plane": [
+      960,
+      1080
+    ],
+    "decoded": 30,
+    "min_row_contrast": 127.99166666666667
+  }
+}

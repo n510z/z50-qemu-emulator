@@ -1,0 +1,53 @@
+{
+  "source": "Z50 C2.60 USBW148, temporary Live View capacity only",
+  "sequence": {
+    "before": [
+      1120,
+      1124
+    ],
+    "expanded": [
+      75,
+      78
+    ],
+    "after": [
+      99,
+      102
+    ],
+    "reopened": [
+      366,
+      369
+    ]
+  },
+  "restored_ranges": 8,
+  "slot_2e": 23252992,
+  "added_per_slot_vs_s201": 5812224,
+  "margin_4176_pitch4176_full_uv": 1024,
+  "runtime_first_words": {
+    "27": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "45": [
+      536870917,
+      536870915,
+      536870915,
+      536870915
+    ],
+    "46": [
+      34,
+      35,
+      35,
+      35
+    ]
+  },
+  "hardware_rec_tested": false,
+  "ready_for_4176_rec": false,
+  "unverified": [
+    "temporary layout across REC and STOP",
+    "sensor timing and ISP geometry",
+    "AVC DMA, throughput and reference footprints",
+    "actual MOV and photo coverage"
+  ]
+}

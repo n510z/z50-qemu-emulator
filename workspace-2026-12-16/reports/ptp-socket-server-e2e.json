@@ -1,0 +1,27 @@
+{
+ "device_info": {
+  "model": "Z 50 (emulator bridge)",
+  "device_version": "C2.60-virtual",
+  "operations": [
+   4097,
+   4117,
+   37377,
+   38141,
+   38142,
+   38143
+  ],
+  "source": "emulator bridge; not a USB enumeration"
+ },
+ "FEE1_probe": {
+  "build": "S70R",
+  "magic": "0x53373052",
+  "gate": 0,
+  "gate_setting": "0x158e",
+  "gate_predicate_has_camera_evidence": true
+ },
+ "props": {
+  "0xd1a6": 0,
+  "0xd0a0": 0,
+  "0xd0a4": 0
+ }
+}

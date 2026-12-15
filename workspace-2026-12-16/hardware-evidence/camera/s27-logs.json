@@ -1,0 +1,214 @@
+{
+ "schema": 2,
+ "status": "logs_found",
+ "files": [
+  {
+   "file": "WKC.BIN",
+   "magic": "WLK2",
+   "stacd": 12,
+   "slot0": "0x0",
+   "slot_size": "0x0",
+   "bytes": 32,
+   "descriptors": [],
+   "windows": [],
+   "status": "task_checkpoint"
+  },
+  {
+   "file": "WKD.BIN",
+   "magic": "WLK2",
+   "stacd": 13,
+   "slot0": "0x0",
+   "slot_size": "0x0",
+   "bytes": 32,
+   "descriptors": [],
+   "windows": [],
+   "status": "task_checkpoint"
+  },
+  {
+   "file": "WTC.BIN",
+   "magic": "WLT2",
+   "stacd": 12,
+   "slot0": "0xefc2c000",
+   "slot_size": "0x1105800",
+   "bytes": 530800,
+   "descriptors": [],
+   "windows": [
+    {
+     "window": "slot0+0",
+     "mean": 38.7,
+     "std": 38.3,
+     "changed_bytes": 0,
+     "stride_candidates": [
+      {
+       "stride": 1392,
+       "corr": 0.955
+      },
+      {
+       "stride": 1388,
+       "corr": 0.631
+      },
+      {
+       "stride": 1396,
+       "corr": 0.629
+      }
+     ]
+    },
+    {
+     "window": "slot1+0",
+     "mean": 18.2,
+     "std": 19.7,
+     "changed_bytes": 0,
+     "stride_candidates": [
+      {
+       "stride": 1392,
+       "corr": 0.987
+      },
+      {
+       "stride": 1390,
+       "corr": 0.957
+      },
+      {
+       "stride": 1394,
+       "corr": 0.957
+      }
+     ]
+    },
+    {
+     "window": "slot0+0xa0000",
+     "mean": 176.5,
+     "std": 52.2,
+     "changed_bytes": 0,
+     "stride_candidates": [
+      {
+       "stride": 1392,
+       "corr": 0.947
+      },
+      {
+       "stride": 1390,
+       "corr": 0.355
+      },
+      {
+       "stride": 1394,
+       "corr": 0.347
+      }
+     ]
+    },
+    {
+     "window": "slot1+0xa0000",
+     "mean": 84.5,
+     "std": 51.8,
+     "changed_bytes": 0,
+     "stride_candidates": [
+      {
+       "stride": 1392,
+       "corr": 0.997
+      },
+      {
+       "stride": 1394,
+       "corr": 0.991
+      },
+      {
+       "stride": 1390,
+       "corr": 0.991
+      }
+     ]
+    }
+   ],
+   "status": "complete",
+   "interpretation": "Stride correlation is a candidate; repeated pixels do not prove which pipeline stage stalled"
+  },
+  {
+   "file": "WTD.BIN",
+   "magic": "WLT2",
+   "stacd": 13,
+   "slot0": "0xefc2c000",
+   "slot_size": "0x1105800",
+   "bytes": 530800,
+   "descriptors": [],
+   "windows": [
+    {
+     "window": "slot0+0",
+     "mean": 38.7,
+     "std": 38.3,
+     "changed_bytes": 0,
+     "stride_candidates": [
+      {
+       "stride": 1392,
+       "corr": 0.955
+      },
+      {
+       "stride": 1388,
+       "corr": 0.631
+      },
+      {
+       "stride": 1396,
+       "corr": 0.629
+      }
+     ]
+    },
+    {
+     "window": "slot1+0",
+     "mean": 18.2,
+     "std": 19.7,
+     "changed_bytes": 0,
+     "stride_candidates": [
+      {
+       "stride": 1392,
+       "corr": 0.987
+      },
+      {
+       "stride": 1390,
+       "corr": 0.957
+      },
+      {
+       "stride": 1394,
+       "corr": 0.957
+      }
+     ]
+    },
+    {
+     "window": "slot0+0xa0000",
+     "mean": 176.5,
+     "std": 52.2,
+     "changed_bytes": 0,
+     "stride_candidates": [
+      {
+       "stride": 1392,
+       "corr": 0.947
+      },
+      {
+       "stride": 1390,
+       "corr": 0.355
+      },
+      {
+       "stride": 1394,
+       "corr": 0.347
+      }
+     ]
+    },
+    {
+     "window": "slot1+0xa0000",
+     "mean": 84.5,
+     "std": 51.8,
+     "changed_bytes": 0,
+     "stride_candidates": [
+      {
+       "stride": 1392,
+       "corr": 0.997
+      },
+      {
+       "stride": 1394,
+       "corr": 0.991
+      },
+      {
+       "stride": 1390,
+       "corr": 0.991
+      }
+     ]
+    }
+   ],
+   "status": "complete",
+   "interpretation": "Stride correlation is a candidate; repeated pixels do not prove which pipeline stage stalled"
+  }
+ ]
+}

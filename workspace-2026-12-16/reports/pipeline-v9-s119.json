@@ -1,0 +1,3965 @@
+{
+  "schema": 1,
+  "acceptance_complete": false,
+  "recording_verified": false,
+  "qemu": {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "bytes": 9970143,
+    "sha256": "3cf3878b8d375781aa77b86367c722365abcb7738af13f3b963558fc73075ff0"
+  },
+  "model": {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\models\\nikon-z50-v6-models.h",
+    "bytes": 97221,
+    "sha256": "b95d6e1c56c09f5aa2fc812f26207c5eb3aee02e4173667f10f4917d9fecfeb7"
+  },
+  "resizer_b_predicted": false,
+  "cases": [
+    {
+      "outcome": "unknown",
+      "stage_errors": [],
+      "execution_backend": "unicorn",
+      "scope": "isolated firmware helpers with explicit host fixtures; not camera boot or recording",
+      "fixtures": [
+        "selector state",
+        "sensor packets from hardware-input table",
+        "TG configuration input",
+        "RAW writer input",
+        "buffer allocator holder",
+        "DMA output stride; native horizontal/vertical writers and ch8 FIFO filler"
+      ],
+      "live_view_verified": false,
+      "recording_verified": false,
+      "native_mmio_writes": [
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xc"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x21"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1a"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x90"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xe"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x3b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x58"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x83"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x87"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x56"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xa5"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x55"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x28"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x5d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x31"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x4d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x30"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xe0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x9d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1e"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1e"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x19"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x19"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x80"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x33"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x80"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xa"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061234",
+          "size": 4,
+          "value": "0x15e0"
+        },
+        {
+          "address": "0x20061238",
+          "size": 4,
+          "value": "0xbe0038"
+        },
+        {
+          "address": "0x2006123c",
+          "size": 4,
+          "value": "0xe90"
+        },
+        {
+          "address": "0x20061244",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006126c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061270",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061274",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061278",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006127c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061280",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061284",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061288",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006128c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20068508",
+          "size": 4,
+          "value": "0xbe0038"
+        },
+        {
+          "address": "0x2006850c",
+          "size": 4,
+          "value": "0xe9015e0"
+        },
+        {
+          "address": "0x20068810",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20068814",
+          "size": 4,
+          "value": "0xbe"
+        },
+        {
+          "address": "0x20068818",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006881c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069d00",
+          "size": 4,
+          "value": "0xe900000"
+        },
+        {
+          "address": "0x20069d04",
+          "size": 4,
+          "value": "0x15e00000"
+        },
+        {
+          "address": "0x20069d08",
+          "size": 4,
+          "value": "0x13f0"
+        },
+        {
+          "address": "0x20069d0c",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d10",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d14",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d18",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d1c",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d20",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d24",
+          "size": 4,
+          "value": "0x72202"
+        },
+        {
+          "address": "0x20069dd0",
+          "size": 4,
+          "value": "0xf"
+        },
+        {
+          "address": "0x20069dec",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x20069e20",
+          "size": 4,
+          "value": "0x7"
+        },
+        {
+          "address": "0x20069e3c",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x20069dd4",
+          "size": 4,
+          "value": "0x70"
+        },
+        {
+          "address": "0x20069df0",
+          "size": 4,
+          "value": "0x40"
+        },
+        {
+          "address": "0x20069e24",
+          "size": 4,
+          "value": "0x38"
+        },
+        {
+          "address": "0x20069e40",
+          "size": 4,
+          "value": "0x20"
+        },
+        {
+          "address": "0x20069dd8",
+          "size": 4,
+          "value": "0x380"
+        },
+        {
+          "address": "0x20069df4",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069e28",
+          "size": 4,
+          "value": "0x3c0"
+        },
+        {
+          "address": "0x20069e44",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069ddc",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069df8",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069e2c",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069e48",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069de0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dfc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e30",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e4c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e00",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e34",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e50",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e04",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e38",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e54",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e08",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069e58",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e0c",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069e5c",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e10",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069e60",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069e14",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069e64",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069e18",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e68",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e1c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e6c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e70",
+          "size": 4,
+          "value": "0xd7615e0"
+        },
+        {
+          "address": "0x20069e74",
+          "size": 4,
+          "value": "0xa080d"
+        },
+        {
+          "address": "0x20069e78",
+          "size": 4,
+          "value": "0xe900000"
+        },
+        {
+          "address": "0x20069e7c",
+          "size": 4,
+          "value": "0xfa00000"
+        },
+        {
+          "address": "0x20069e80",
+          "size": 4,
+          "value": "0x829"
+        },
+        {
+          "address": "0x20069e84",
+          "size": 4,
+          "value": "0x3030304"
+        },
+        {
+          "address": "0x20069e8c",
+          "size": 4,
+          "value": "0x3030304"
+        },
+        {
+          "address": "0x20069eac",
+          "size": 4,
+          "value": "0x3040303"
+        },
+        {
+          "address": "0x20069eb4",
+          "size": 4,
+          "value": "0x3040303"
+        },
+        {
+          "address": "0x20069e88",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e90",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069eb0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069eb8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e94",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069ebc",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e98",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069ec0",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e9c",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069ec4",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069ea0",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069ec8",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069ea4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ecc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ea8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ed0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ed4",
+          "size": 4,
+          "value": "0x8dc"
+        },
+        {
+          "address": "0x20069ed8",
+          "size": 4,
+          "value": "0x13f0"
+        },
+        {
+          "address": "0x20069edc",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee0",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee4",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee8",
+          "size": 4,
+          "value": "0x11000d"
+        },
+        {
+          "address": "0x20069eec",
+          "size": 4,
+          "value": "0x1ec0011"
+        },
+        {
+          "address": "0x20069ef0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ef4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ef8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069efc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dd0",
+          "size": 4,
+          "value": "0xf"
+        },
+        {
+          "address": "0x20069dec",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x20069e20",
+          "size": 4,
+          "value": "0x7"
+        },
+        {
+          "address": "0x20069e3c",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x20069dd4",
+          "size": 4,
+          "value": "0x70"
+        },
+        {
+          "address": "0x20069df0",
+          "size": 4,
+          "value": "0x40"
+        },
+        {
+          "address": "0x20069e24",
+          "size": 4,
+          "value": "0x38"
+        },
+        {
+          "address": "0x20069e40",
+          "size": 4,
+          "value": "0x20"
+        },
+        {
+          "address": "0x20069dd8",
+          "size": 4,
+          "value": "0x380"
+        },
+        {
+          "address": "0x20069df4",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069e28",
+          "size": 4,
+          "value": "0x3c0"
+        },
+        {
+          "address": "0x20069e44",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069ddc",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069df8",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069e2c",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069e48",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069de0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dfc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e30",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e4c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e00",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e34",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e50",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e04",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e38",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e54",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e08",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069e58",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e0c",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069e5c",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e10",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069e60",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069e14",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069e64",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069e18",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e68",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e1c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e6c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e70",
+          "size": 4,
+          "value": "0xd7615e0"
+        },
+        {
+          "address": "0x20069e74",
+          "size": 4,
+          "value": "0xa080d"
+        }
+      ],
+      "sha256": "7da099dfe74cce8334ae72b651890599074b187e58343ce0017c3f987f684dec",
+      "mode": "4k_record",
+      "readout_type": 8,
+      "full_size": [
+        5600,
+        3174
+      ],
+      "crop_offset": [
+        12,
+        16
+      ],
+      "image_size": [
+        3976,
+        2236
+      ],
+      "sensor_request": 5,
+      "sensor_column": 13,
+      "sensor_mode": 21,
+      "setting_block_offset": "0xc4540",
+      "sensor_window_y0": 26,
+      "sensor_window_rows": 3728,
+      "sensor_active_rows": 3728,
+      "tg_0x20061238": "0xbe0038",
+      "tg_rows_0x2006123c": 3728,
+      "raw_0x20068508": "0xbe0038",
+      "raw_0x2006850c": "0xe9015e0",
+      "raw_rows": 3728,
+      "raw_width": 5600,
+      "raw_0x20068814": "0xbe",
+      "isp_0x20069d00_readback": "0xe900000",
+      "isp_0x20069e70_readback": "0xd7615e0",
+      "isp_0x20069e78_readback": "0xe900000",
+      "isp_0x20069ed4_readback": "0x8dc",
+      "isp_0x20069ee8_readback": "0x11000d",
+      "isp_0x20069eec_readback": "0x1ec0011",
+      "isp_in_h": 3728,
+      "isp_out_h": 2268,
+      "step_num": 13,
+      "step_den": 8,
+      "filter_a": 17,
+      "filter_b": 492,
+      "isp_stalled": false,
+      "isp_failure": 0,
+      "isp_line_count_0x20069548": 2268,
+      "isp_out_bytes_0x20069a78": 13608000,
+      "status_0x20068210": "0x0",
+      "status_0x20068270": "0x0",
+      "status_0x200682f4": "0x0",
+      "active_out_rows": 2268,
+      "pink_band_start_row_2160": null,
+      "fov_scale_vs_1080p": null,
+      "geometry_estimate": {
+        "active_band_end_row": 2160,
+        "scale": 1.1612,
+        "hypothesis": true
+      },
+      "mov_created": null,
+      "frame_buffer_0x1b": {
+        "size": [
+          3980,
+          2240
+        ],
+        "stride": 3984
+      },
+      "resizer_buffer": {
+        "size": [
+          4000,
+          2268
+        ],
+        "stride": 6000,
+        "frame_bytes": 13608448,
+        "descriptor_function": "0x101244aa",
+        "allocation_function": "0x1012464a"
+      },
+      "quarter_buffer_0x22": [
+        861,
+        567
+      ],
+      "quarter_buffer_mismatch": true,
+      "even_frames_3_2": null,
+      "odd_frames_corrupted": null,
+      "capture_buffers_fps": null,
+      "unique_mov_fps": null,
+      "producer_size": [
+        3446,
+        2268
+      ],
+      "stage_producer_size": [
+        4000,
+        2268
+      ],
+      "imp_couplings": {
+        "stage_w": 4000,
+        "rect_x": 10,
+        "rect_rows": [
+          3980,
+          3980,
+          3980,
+          3980,
+          3980
+        ],
+        "unit_w": 4000,
+        "unit_scales": [
+          "0x2249",
+          "0x2249",
+          "0x2249"
+        ],
+        "hazards": []
+      },
+      "contracts": [],
+      "prediction": "no_stall_in_executed_stages",
+      "recording_outcome": "unknown",
+      "unexecuted_stages": [
+        "autonomous StartLV",
+        "calibrated final ISP scaler",
+        "encoder DMA and completion",
+        "MOVS_RM/MOVFS recording",
+        "CP15 cache and SD DMA coherence"
+      ],
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s119\\EG1630VQ.BIN"
+    },
+    {
+      "outcome": "unknown",
+      "stage_errors": [],
+      "execution_backend": "unicorn",
+      "scope": "isolated firmware helpers with explicit host fixtures; not camera boot or recording",
+      "fixtures": [
+        "selector state",
+        "sensor packets from hardware-input table",
+        "TG configuration input",
+        "RAW writer input",
+        "buffer allocator holder",
+        "DMA output stride; native horizontal/vertical writers and ch8 FIFO filler"
+      ],
+      "live_view_verified": false,
+      "recording_verified": false,
+      "native_mmio_writes": [
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xc"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x21"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1a"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x90"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xe"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x3b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x58"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x83"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x87"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x56"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xa5"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x55"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x28"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x5d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x31"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x4d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x30"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xe0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x9d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1e"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1e"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x19"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x19"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x80"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x33"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x80"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xa"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061234",
+          "size": 4,
+          "value": "0x15e0"
+        },
+        {
+          "address": "0x20061238",
+          "size": 4,
+          "value": "0xbe0038"
+        },
+        {
+          "address": "0x2006123c",
+          "size": 4,
+          "value": "0xe90"
+        },
+        {
+          "address": "0x20061244",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006126c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061270",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061274",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061278",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006127c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061280",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061284",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061288",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006128c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20068508",
+          "size": 4,
+          "value": "0xbe0038"
+        },
+        {
+          "address": "0x2006850c",
+          "size": 4,
+          "value": "0xe9015e0"
+        },
+        {
+          "address": "0x20068810",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20068814",
+          "size": 4,
+          "value": "0xbe"
+        },
+        {
+          "address": "0x20068818",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006881c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069d00",
+          "size": 4,
+          "value": "0xe900000"
+        },
+        {
+          "address": "0x20069d04",
+          "size": 4,
+          "value": "0x15e00000"
+        },
+        {
+          "address": "0x20069d08",
+          "size": 4,
+          "value": "0x13f0"
+        },
+        {
+          "address": "0x20069d0c",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d10",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d14",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d18",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d1c",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d20",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d24",
+          "size": 4,
+          "value": "0x72202"
+        },
+        {
+          "address": "0x20069dd0",
+          "size": 4,
+          "value": "0xf"
+        },
+        {
+          "address": "0x20069dec",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x20069e20",
+          "size": 4,
+          "value": "0x7"
+        },
+        {
+          "address": "0x20069e3c",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x20069dd4",
+          "size": 4,
+          "value": "0x70"
+        },
+        {
+          "address": "0x20069df0",
+          "size": 4,
+          "value": "0x40"
+        },
+        {
+          "address": "0x20069e24",
+          "size": 4,
+          "value": "0x38"
+        },
+        {
+          "address": "0x20069e40",
+          "size": 4,
+          "value": "0x20"
+        },
+        {
+          "address": "0x20069dd8",
+          "size": 4,
+          "value": "0x380"
+        },
+        {
+          "address": "0x20069df4",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069e28",
+          "size": 4,
+          "value": "0x3c0"
+        },
+        {
+          "address": "0x20069e44",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069ddc",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069df8",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069e2c",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069e48",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069de0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dfc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e30",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e4c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e00",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e34",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e50",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e04",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e38",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e54",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e08",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069e58",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e0c",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069e5c",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e10",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069e60",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069e14",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069e64",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069e18",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e68",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e1c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e6c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e70",
+          "size": 4,
+          "value": "0xcb0149e"
+        },
+        {
+          "address": "0x20069e74",
+          "size": 4,
+          "value": "0xa080d"
+        },
+        {
+          "address": "0x20069e78",
+          "size": 4,
+          "value": "0xe900000"
+        },
+        {
+          "address": "0x20069e7c",
+          "size": 4,
+          "value": "0xcb00000"
+        },
+        {
+          "address": "0x20069e80",
+          "size": 4,
+          "value": "0x829"
+        },
+        {
+          "address": "0x20069e84",
+          "size": 4,
+          "value": "0x3030304"
+        },
+        {
+          "address": "0x20069e8c",
+          "size": 4,
+          "value": "0x3030304"
+        },
+        {
+          "address": "0x20069eac",
+          "size": 4,
+          "value": "0x3040303"
+        },
+        {
+          "address": "0x20069eb4",
+          "size": 4,
+          "value": "0x3040303"
+        },
+        {
+          "address": "0x20069e88",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e90",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069eb0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069eb8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e94",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069ebc",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e98",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069ec0",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e9c",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069ec4",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069ea0",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069ec8",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069ea4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ecc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ea8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ed0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ed4",
+          "size": 4,
+          "value": "0x8dc"
+        },
+        {
+          "address": "0x20069ed8",
+          "size": 4,
+          "value": "0x13f0"
+        },
+        {
+          "address": "0x20069edc",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee0",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee4",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee8",
+          "size": 4,
+          "value": "0x11000d"
+        },
+        {
+          "address": "0x20069eec",
+          "size": 4,
+          "value": "0x33a0011"
+        },
+        {
+          "address": "0x20069ef0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ef4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ef8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069efc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dd0",
+          "size": 4,
+          "value": "0xf"
+        },
+        {
+          "address": "0x20069dec",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x20069e20",
+          "size": 4,
+          "value": "0x7"
+        },
+        {
+          "address": "0x20069e3c",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x20069dd4",
+          "size": 4,
+          "value": "0x70"
+        },
+        {
+          "address": "0x20069df0",
+          "size": 4,
+          "value": "0x40"
+        },
+        {
+          "address": "0x20069e24",
+          "size": 4,
+          "value": "0x38"
+        },
+        {
+          "address": "0x20069e40",
+          "size": 4,
+          "value": "0x20"
+        },
+        {
+          "address": "0x20069dd8",
+          "size": 4,
+          "value": "0x380"
+        },
+        {
+          "address": "0x20069df4",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069e28",
+          "size": 4,
+          "value": "0x3c0"
+        },
+        {
+          "address": "0x20069e44",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069ddc",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069df8",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069e2c",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069e48",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069de0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dfc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e30",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e4c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e00",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e34",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e50",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e04",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e38",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e54",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e08",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069e58",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e0c",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069e5c",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e10",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069e60",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069e14",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069e64",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069e18",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e68",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e1c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e6c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e70",
+          "size": 4,
+          "value": "0xcb0149e"
+        },
+        {
+          "address": "0x20069e74",
+          "size": 4,
+          "value": "0xa080d"
+        }
+      ],
+      "sha256": "25bf3d175ebaec183c0bb4e8f09414d50be0e6e3d5ee77fe88c99479d43fae8c",
+      "mode": "4k_record",
+      "readout_type": 8,
+      "full_size": [
+        5600,
+        3174
+      ],
+      "crop_offset": [
+        12,
+        16
+      ],
+      "image_size": [
+        3976,
+        2236
+      ],
+      "sensor_request": 5,
+      "sensor_column": 13,
+      "sensor_mode": 21,
+      "setting_block_offset": "0xc4540",
+      "sensor_window_y0": 26,
+      "sensor_window_rows": 3728,
+      "sensor_active_rows": 3728,
+      "tg_0x20061238": "0xbe0038",
+      "tg_rows_0x2006123c": 3728,
+      "raw_0x20068508": "0xbe0038",
+      "raw_0x2006850c": "0xe9015e0",
+      "raw_rows": 3728,
+      "raw_width": 5600,
+      "raw_0x20068814": "0xbe",
+      "isp_0x20069d00_readback": "0xe900000",
+      "isp_0x20069e70_readback": "0xcb0149e",
+      "isp_0x20069e78_readback": "0xe900000",
+      "isp_0x20069ed4_readback": "0x8dc",
+      "isp_0x20069ee8_readback": "0x11000d",
+      "isp_0x20069eec_readback": "0x33a0011",
+      "isp_in_h": 3728,
+      "isp_out_h": 2268,
+      "step_num": 13,
+      "step_den": 8,
+      "filter_a": 17,
+      "filter_b": 826,
+      "isp_stalled": false,
+      "isp_failure": 0,
+      "isp_line_count_0x20069548": 2268,
+      "isp_out_bytes_0x20069a78": 11049696,
+      "status_0x20068210": "0x0",
+      "status_0x20068270": "0x0",
+      "status_0x200682f4": "0x0",
+      "active_out_rows": 2268,
+      "pink_band_start_row_2160": null,
+      "fov_scale_vs_1080p": null,
+      "geometry_estimate": {
+        "active_band_end_row": 2160,
+        "scale": 1.1612,
+        "hypothesis": true
+      },
+      "mov_created": null,
+      "frame_buffer_0x1b": {
+        "size": [
+          3228,
+          2240
+        ],
+        "stride": 3232
+      },
+      "resizer_buffer": {
+        "size": [
+          3248,
+          2268
+        ],
+        "stride": 4880,
+        "frame_bytes": 11067904,
+        "descriptor_function": "0x101244aa",
+        "allocation_function": "0x1012464a"
+      },
+      "quarter_buffer_0x22": [
+        812,
+        567
+      ],
+      "quarter_buffer_mismatch": false,
+      "even_frames_3_2": null,
+      "odd_frames_corrupted": null,
+      "capture_buffers_fps": null,
+      "unique_mov_fps": null,
+      "producer_size": [
+        3248,
+        2268
+      ],
+      "stage_producer_size": [
+        3248,
+        2268
+      ],
+      "imp_couplings": {
+        "stage_w": 3248,
+        "rect_x": 10,
+        "rect_rows": [
+          3228,
+          3228,
+          3228,
+          3228,
+          3228
+        ],
+        "unit_w": 3248,
+        "unit_scales": [
+          "0x1bd7",
+          "0x1bd7",
+          "0x1bd7"
+        ],
+        "hazards": []
+      },
+      "contracts": [
+        {
+          "code": "isp_bit6_lost_finalize_hang",
+          "stage": "isp_status",
+          "t2_out_w": 3248,
+          "required": 4000,
+          "severity": "stall_risk",
+          "hypothesis": false,
+          "evidence": "S89..S93, S93 split-t2 (3968), S115..S118 (3248): 0x20069e7c != 0x0fa00000 suppresses ISP frame-end bit 6 (0x40), unbounded frames_in_flight, record/stop hang"
+        },
+        {
+          "code": "crop_exceeds_producer",
+          "stage": "post_resizer",
+          "axis": "x",
+          "produced": 3248,
+          "start": 12,
+          "extent": 3976,
+          "severity": "stall_risk",
+          "hypothesis": true
+        }
+      ],
+      "prediction": "stall_risk",
+      "recording_outcome": "unknown",
+      "unexecuted_stages": [
+        "autonomous StartLV",
+        "calibrated final ISP scaler",
+        "encoder DMA and completion",
+        "MOVS_RM/MOVFS recording",
+        "CP15 cache and SD DMA coherence"
+      ],
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s118\\EG1630VP.BIN"
+    },
+    {
+      "outcome": "unknown",
+      "stage_errors": [],
+      "execution_backend": "unicorn",
+      "scope": "isolated firmware helpers with explicit host fixtures; not camera boot or recording",
+      "fixtures": [
+        "selector state",
+        "sensor packets from hardware-input table",
+        "TG configuration input",
+        "RAW writer input",
+        "buffer allocator holder",
+        "DMA output stride; native horizontal/vertical writers and ch8 FIFO filler"
+      ],
+      "live_view_verified": false,
+      "recording_verified": false,
+      "native_mmio_writes": [
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xc"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x21"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1a"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x90"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xe"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x3b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x58"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x83"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x87"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x56"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xa5"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x55"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x28"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x5d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x31"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x4d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x30"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xe0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x9d"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1e"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x1e"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x19"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x19"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x80"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x33"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x80"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x81"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0xa"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x2b"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x18"
+        },
+        {
+          "address": "0x2c0a0800",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061234",
+          "size": 4,
+          "value": "0x15e0"
+        },
+        {
+          "address": "0x20061238",
+          "size": 4,
+          "value": "0xbe0038"
+        },
+        {
+          "address": "0x2006123c",
+          "size": 4,
+          "value": "0xe90"
+        },
+        {
+          "address": "0x20061244",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006126c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061270",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061274",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061278",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006127c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061280",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061284",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20061288",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006128c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20068508",
+          "size": 4,
+          "value": "0xbe0038"
+        },
+        {
+          "address": "0x2006850c",
+          "size": 4,
+          "value": "0xe9015e0"
+        },
+        {
+          "address": "0x20068810",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20068814",
+          "size": 4,
+          "value": "0xbe"
+        },
+        {
+          "address": "0x20068818",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2006881c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069d00",
+          "size": 4,
+          "value": "0xe900000"
+        },
+        {
+          "address": "0x20069d04",
+          "size": 4,
+          "value": "0x15e00000"
+        },
+        {
+          "address": "0x20069d08",
+          "size": 4,
+          "value": "0x13f0"
+        },
+        {
+          "address": "0x20069d0c",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d10",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d14",
+          "size": 4,
+          "value": "0x100"
+        },
+        {
+          "address": "0x20069d18",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d1c",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d20",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069d24",
+          "size": 4,
+          "value": "0x72202"
+        },
+        {
+          "address": "0x20069dd0",
+          "size": 4,
+          "value": "0xf"
+        },
+        {
+          "address": "0x20069dec",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x20069e20",
+          "size": 4,
+          "value": "0x7"
+        },
+        {
+          "address": "0x20069e3c",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x20069dd4",
+          "size": 4,
+          "value": "0x70"
+        },
+        {
+          "address": "0x20069df0",
+          "size": 4,
+          "value": "0x40"
+        },
+        {
+          "address": "0x20069e24",
+          "size": 4,
+          "value": "0x38"
+        },
+        {
+          "address": "0x20069e40",
+          "size": 4,
+          "value": "0x20"
+        },
+        {
+          "address": "0x20069dd8",
+          "size": 4,
+          "value": "0x380"
+        },
+        {
+          "address": "0x20069df4",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069e28",
+          "size": 4,
+          "value": "0x3c0"
+        },
+        {
+          "address": "0x20069e44",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069ddc",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069df8",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069e2c",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069e48",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069de0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dfc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e30",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e4c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e00",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e34",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e50",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e04",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e38",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e54",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e08",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069e58",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e0c",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069e5c",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e10",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069e60",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069e14",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069e64",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069e18",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e68",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e1c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e6c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e70",
+          "size": 4,
+          "value": "0xcb0149e"
+        },
+        {
+          "address": "0x20069e74",
+          "size": 4,
+          "value": "0xa080d"
+        },
+        {
+          "address": "0x20069e78",
+          "size": 4,
+          "value": "0xe900000"
+        },
+        {
+          "address": "0x20069e7c",
+          "size": 4,
+          "value": "0xcb00000"
+        },
+        {
+          "address": "0x20069e80",
+          "size": 4,
+          "value": "0x829"
+        },
+        {
+          "address": "0x20069e84",
+          "size": 4,
+          "value": "0x3030304"
+        },
+        {
+          "address": "0x20069e8c",
+          "size": 4,
+          "value": "0x3030304"
+        },
+        {
+          "address": "0x20069eac",
+          "size": 4,
+          "value": "0x3040303"
+        },
+        {
+          "address": "0x20069eb4",
+          "size": 4,
+          "value": "0x3040303"
+        },
+        {
+          "address": "0x20069e88",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e90",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069eb0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069eb8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e94",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069ebc",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e98",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069ec0",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e9c",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069ec4",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069ea0",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069ec8",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069ea4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ecc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ea8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ed0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ed4",
+          "size": 4,
+          "value": "0x8dc"
+        },
+        {
+          "address": "0x20069ed8",
+          "size": 4,
+          "value": "0x13f0"
+        },
+        {
+          "address": "0x20069edc",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee0",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee4",
+          "size": 4,
+          "value": "0x4000"
+        },
+        {
+          "address": "0x20069ee8",
+          "size": 4,
+          "value": "0x11000d"
+        },
+        {
+          "address": "0x20069eec",
+          "size": 4,
+          "value": "0x33a0011"
+        },
+        {
+          "address": "0x20069ef0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ef4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069ef8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069efc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dd0",
+          "size": 4,
+          "value": "0xf"
+        },
+        {
+          "address": "0x20069dec",
+          "size": 4,
+          "value": "0x8"
+        },
+        {
+          "address": "0x20069e20",
+          "size": 4,
+          "value": "0x7"
+        },
+        {
+          "address": "0x20069e3c",
+          "size": 4,
+          "value": "0x4"
+        },
+        {
+          "address": "0x20069dd4",
+          "size": 4,
+          "value": "0x70"
+        },
+        {
+          "address": "0x20069df0",
+          "size": 4,
+          "value": "0x40"
+        },
+        {
+          "address": "0x20069e24",
+          "size": 4,
+          "value": "0x38"
+        },
+        {
+          "address": "0x20069e40",
+          "size": 4,
+          "value": "0x20"
+        },
+        {
+          "address": "0x20069dd8",
+          "size": 4,
+          "value": "0x380"
+        },
+        {
+          "address": "0x20069df4",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069e28",
+          "size": 4,
+          "value": "0x3c0"
+        },
+        {
+          "address": "0x20069e44",
+          "size": 4,
+          "value": "0x200"
+        },
+        {
+          "address": "0x20069ddc",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069df8",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069e2c",
+          "size": 4,
+          "value": "0x1c00"
+        },
+        {
+          "address": "0x20069e48",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "address": "0x20069de0",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069dfc",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e30",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e4c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de4",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e00",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e34",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e50",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069de8",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e04",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e38",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e54",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e08",
+          "size": 4,
+          "value": "0x1343f0c"
+        },
+        {
+          "address": "0x20069e58",
+          "size": 4,
+          "value": "0x121c491b"
+        },
+        {
+          "address": "0x20069e0c",
+          "size": 4,
+          "value": "0x220d4132"
+        },
+        {
+          "address": "0x20069e5c",
+          "size": 4,
+          "value": "0x39062b43"
+        },
+        {
+          "address": "0x20069e10",
+          "size": 4,
+          "value": "0x45171846"
+        },
+        {
+          "address": "0x20069e60",
+          "size": 4,
+          "value": "0x432a073a"
+        },
+        {
+          "address": "0x20069e14",
+          "size": 4,
+          "value": "0x24"
+        },
+        {
+          "address": "0x20069e64",
+          "size": 4,
+          "value": "0x13"
+        },
+        {
+          "address": "0x20069e18",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e68",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e1c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e6c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20069e70",
+          "size": 4,
+          "value": "0xcb0149e"
+        },
+        {
+          "address": "0x20069e74",
+          "size": 4,
+          "value": "0xa080d"
+        }
+      ],
+      "sha256": "a82f29840746b4911cc37463fcaacb985e3dd22bd9c02d1f927e98fc58a094d0",
+      "mode": "4k_record",
+      "readout_type": 8,
+      "full_size": [
+        5600,
+        3174
+      ],
+      "crop_offset": [
+        12,
+        16
+      ],
+      "image_size": [
+        3976,
+        2236
+      ],
+      "sensor_request": 5,
+      "sensor_column": 13,
+      "sensor_mode": 21,
+      "setting_block_offset": "0xc4540",
+      "sensor_window_y0": 26,
+      "sensor_window_rows": 3728,
+      "sensor_active_rows": 3728,
+      "tg_0x20061238": "0xbe0038",
+      "tg_rows_0x2006123c": 3728,
+      "raw_0x20068508": "0xbe0038",
+      "raw_0x2006850c": "0xe9015e0",
+      "raw_rows": 3728,
+      "raw_width": 5600,
+      "raw_0x20068814": "0xbe",
+      "isp_0x20069d00_readback": "0xe900000",
+      "isp_0x20069e70_readback": "0xcb0149e",
+      "isp_0x20069e78_readback": "0xe900000",
+      "isp_0x20069ed4_readback": "0x8dc",
+      "isp_0x20069ee8_readback": "0x11000d",
+      "isp_0x20069eec_readback": "0x33a0011",
+      "isp_in_h": 3728,
+      "isp_out_h": 2268,
+      "step_num": 13,
+      "step_den": 8,
+      "filter_a": 17,
+      "filter_b": 826,
+      "isp_stalled": false,
+      "isp_failure": 0,
+      "isp_line_count_0x20069548": 2268,
+      "isp_out_bytes_0x20069a78": 11049696,
+      "status_0x20068210": "0x0",
+      "status_0x20068270": "0x0",
+      "status_0x200682f4": "0x0",
+      "active_out_rows": 2268,
+      "pink_band_start_row_2160": null,
+      "fov_scale_vs_1080p": null,
+      "geometry_estimate": {
+        "active_band_end_row": 2160,
+        "scale": 1.1612,
+        "hypothesis": true
+      },
+      "mov_created": null,
+      "frame_buffer_0x1b": {
+        "size": [
+          3980,
+          2240
+        ],
+        "stride": 3984
+      },
+      "resizer_buffer": {
+        "size": [
+          3248,
+          2268
+        ],
+        "stride": 4880,
+        "frame_bytes": 11067904,
+        "descriptor_function": "0x101244aa",
+        "allocation_function": "0x1012464a"
+      },
+      "quarter_buffer_0x22": [
+        812,
+        567
+      ],
+      "quarter_buffer_mismatch": true,
+      "even_frames_3_2": null,
+      "odd_frames_corrupted": null,
+      "capture_buffers_fps": null,
+      "unique_mov_fps": null,
+      "producer_size": [
+        3248,
+        2268
+      ],
+      "stage_producer_size": [
+        3248,
+        2268
+      ],
+      "imp_couplings": {
+        "stage_w": 3248,
+        "rect_x": 10,
+        "rect_rows": [
+          3980,
+          3980,
+          3980,
+          3980,
+          3980
+        ],
+        "unit_w": 4000,
+        "unit_scales": [
+          "0x2249",
+          "0x2249",
+          "0x2249"
+        ],
+        "hazards": [
+          {
+            "code": "imp_rect_exceeds_frame",
+            "stage": "imp_couplings",
+            "rect_row": "0x11369494",
+            "x": 10,
+            "rect_w": 3980,
+            "stage_w": 3248,
+            "severity": "stall_risk",
+            "hypothesis": false,
+            "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+          },
+          {
+            "code": "imp_rect_exceeds_frame",
+            "stage": "imp_couplings",
+            "rect_row": "0x11369498",
+            "x": 10,
+            "rect_w": 3980,
+            "stage_w": 3248,
+            "severity": "stall_risk",
+            "hypothesis": false,
+            "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+          },
+          {
+            "code": "imp_rect_exceeds_frame",
+            "stage": "imp_couplings",
+            "rect_row": "0x1136949c",
+            "x": 10,
+            "rect_w": 3980,
+            "stage_w": 3248,
+            "severity": "stall_risk",
+            "hypothesis": false,
+            "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+          },
+          {
+            "code": "imp_rect_exceeds_frame",
+            "stage": "imp_couplings",
+            "rect_row": "0x113694a0",
+            "x": 10,
+            "rect_w": 3980,
+            "stage_w": 3248,
+            "severity": "stall_risk",
+            "hypothesis": false,
+            "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+          },
+          {
+            "code": "imp_rect_exceeds_frame",
+            "stage": "imp_couplings",
+            "rect_row": "0x113694a4",
+            "x": 10,
+            "rect_w": 3980,
+            "stage_w": 3248,
+            "severity": "stall_risk",
+            "hypothesis": false,
+            "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+          },
+          {
+            "code": "unit_width_mismatch",
+            "stage": "imp_couplings",
+            "unit_w": 4000,
+            "stage_w": 3248,
+            "severity": "stall_risk",
+            "hypothesis": false,
+            "evidence": "S86 live: unit 0x2020 width reg stays stock"
+          },
+          {
+            "code": "unit_scale_off_line",
+            "stage": "imp_couplings",
+            "scales": [
+              "0x2249",
+              "0x2249",
+              "0x2249"
+            ],
+            "expected": 7127,
+            "severity": "unknown",
+            "hypothesis": true
+          }
+        ]
+      },
+      "contracts": [
+        {
+          "code": "imp_rect_exceeds_frame",
+          "stage": "imp_couplings",
+          "rect_row": "0x11369494",
+          "x": 10,
+          "rect_w": 3980,
+          "stage_w": 3248,
+          "severity": "stall_risk",
+          "hypothesis": false,
+          "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+        },
+        {
+          "code": "imp_rect_exceeds_frame",
+          "stage": "imp_couplings",
+          "rect_row": "0x11369498",
+          "x": 10,
+          "rect_w": 3980,
+          "stage_w": 3248,
+          "severity": "stall_risk",
+          "hypothesis": false,
+          "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+        },
+        {
+          "code": "imp_rect_exceeds_frame",
+          "stage": "imp_couplings",
+          "rect_row": "0x1136949c",
+          "x": 10,
+          "rect_w": 3980,
+          "stage_w": 3248,
+          "severity": "stall_risk",
+          "hypothesis": false,
+          "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+        },
+        {
+          "code": "imp_rect_exceeds_frame",
+          "stage": "imp_couplings",
+          "rect_row": "0x113694a0",
+          "x": 10,
+          "rect_w": 3980,
+          "stage_w": 3248,
+          "severity": "stall_risk",
+          "hypothesis": false,
+          "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+        },
+        {
+          "code": "imp_rect_exceeds_frame",
+          "stage": "imp_couplings",
+          "rect_row": "0x113694a4",
+          "x": 10,
+          "rect_w": 3980,
+          "stage_w": 3248,
+          "severity": "stall_risk",
+          "hypothesis": false,
+          "evidence": "S75/S117 live: IMP1 never configured, descriptor builder retries ~1.6 Hz"
+        },
+        {
+          "code": "unit_width_mismatch",
+          "stage": "imp_couplings",
+          "unit_w": 4000,
+          "stage_w": 3248,
+          "severity": "stall_risk",
+          "hypothesis": false,
+          "evidence": "S86 live: unit 0x2020 width reg stays stock"
+        },
+        {
+          "code": "unit_scale_off_line",
+          "stage": "imp_couplings",
+          "scales": [
+            "0x2249",
+            "0x2249",
+            "0x2249"
+          ],
+          "expected": 7127,
+          "severity": "unknown",
+          "hypothesis": true
+        },
+        {
+          "code": "isp_bit6_lost_finalize_hang",
+          "stage": "isp_status",
+          "t2_out_w": 3248,
+          "required": 4000,
+          "severity": "stall_risk",
+          "hypothesis": false,
+          "evidence": "S89..S93, S93 split-t2 (3968), S115..S118 (3248): 0x20069e7c != 0x0fa00000 suppresses ISP frame-end bit 6 (0x40), unbounded frames_in_flight, record/stop hang"
+        },
+        {
+          "code": "consumer_exceeds_producer",
+          "stage": "post_resizer",
+          "axis": "x",
+          "produced": 3248,
+          "required": 3980,
+          "severity": "stall_risk",
+          "hypothesis": true
+        },
+        {
+          "code": "crop_exceeds_producer",
+          "stage": "post_resizer",
+          "axis": "x",
+          "produced": 3248,
+          "start": 12,
+          "extent": 3976,
+          "severity": "stall_risk",
+          "hypothesis": true
+        }
+      ],
+      "prediction": "stall_risk",
+      "recording_outcome": "unknown",
+      "unexecuted_stages": [
+        "autonomous StartLV",
+        "calibrated final ISP scaler",
+        "encoder DMA and completion",
+        "MOVS_RM/MOVFS recording",
+        "CP15 cache and SD DMA coherence"
+      ],
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s117\\EG1630VO.BIN"
+    }
+  ],
+  "execution_errors": false
+}

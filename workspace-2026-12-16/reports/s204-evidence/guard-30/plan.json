@@ -1,0 +1,87 @@
+{
+  "profile": "lab-guard-30",
+  "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "menu": [
+    2,
+    4
+  ],
+  "video_clock": [
+    30000,
+    1001
+  ],
+  "imp_x": 4,
+  "experimental": true,
+  "photo_alignment_verified": false,
+  "isp_row": [
+    4000,
+    2688,
+    3,
+    8,
+    3988,
+    2656,
+    3988,
+    2656
+  ],
+  "pyramid": [
+    670,
+    335
+  ],
+  "imp_y": 2,
+  "pool34": {
+    "base": 2999181312,
+    "slot": 3528704,
+    "bytes": 14114816
+  },
+  "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+  "prm_sha256": "2436c98c98d8928a38abd40b85baca1d9872c0260e5ba27583e31a4d4eeb3ea1",
+  "lab_sha256": "6b1e3baf4b7af550cc445766788350a2babbaa7ded84032b9286125153b49c4a",
+  "imp": {
+    "rect": [
+      4,
+      2,
+      3992,
+      2660
+    ],
+    "pitch": 4000,
+    "slot": 21417984,
+    "free": 137984,
+    "quarter": [
+      1000,
+      670,
+      4512
+    ],
+    "eighth": [
+      500,
+      335,
+      1504
+    ]
+  },
+  "region": {
+    "base": 2330984448,
+    "total": 616734720,
+    "capacity": 625360896,
+    "slot": 15418368,
+    "count": 40,
+    "free": 8626176
+  },
+  "output": [
+    3840,
+    2560
+  ],
+  "descriptor": {
+    "pitch": 3984,
+    "row_tail": 16,
+    "plane_rows": 2576,
+    "chroma_delta": 10278912,
+    "active_tail_bytes": [
+      79888,
+      39952
+    ]
+  },
+  "slots_checked": 40,
+  "secondary": {
+    "start": 3112685568,
+    "total": 33177600,
+    "slot": 16588800
+  }
+}

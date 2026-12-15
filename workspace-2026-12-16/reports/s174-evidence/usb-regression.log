@@ -1,0 +1,19 @@
+test_native_mmio (test_s174_devices.DeviceTests.test_native_mmio) ... ok
+test_lrsz_bank_geometry (test_s174_jdsdisp.JdsDisplay.test_lrsz_bank_geometry) ... ok
+test_nv12_nv16_edges (test_s174_jdsdisp.JdsDisplay.test_nv12_nv16_edges) ... ok
+test_overlay_alpha_q14 (test_s174_jdsdisp.JdsDisplay.test_overlay_alpha_q14) ... ok
+test_vsync (test_s174_jdsdisp.JdsDisplay.test_vsync) ... ok
+test_console_dial_retains_idle_profile (test_s174_selector.SelectorTest.test_console_dial_retains_idle_profile) ... ok
+test_invalid_dial_never_submits (test_s174_selector.SelectorTest.test_invalid_dial_never_submits) ... ok
+test_invalid_input_rejected (test_s174_selector.SelectorTest.test_invalid_input_rejected) ... ok
+test_live_dials_preserve_selector_and_held_keys (test_s174_selector.SelectorTest.test_live_dials_preserve_selector_and_held_keys) ... ok
+test_observe_separate_key_setting_and_capture_mode (test_s174_selector.SelectorTest.test_observe_separate_key_setting_and_capture_mode) ... ok
+test_original_boot_profile (test_s174_selector.SelectorTest.test_original_boot_profile) ... ok
+test_selector_edges_only_change_channel_two (test_s174_selector.SelectorTest.test_selector_edges_only_change_channel_two) ... ok
+test_cube_fit_and_c_python_parity (test_s170_mipu_lut.S170MipuLutTests.test_cube_fit_and_c_python_parity) ... ok
+test_session_mipu_lut_defaults_off_and_manifest_matches (test_s170_mipu_lut.S170MipuLutTests.test_session_mipu_lut_defaults_off_and_manifest_matches) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 6.594s
+
+OK

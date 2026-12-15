@@ -1,0 +1,81 @@
+{
+  "ages": {
+    "6": 29,
+    "7": 375,
+    "8": 376,
+    "9": 375,
+    "10": 350,
+    "11": 1
+  },
+  "frames": 1506,
+  "anomalies": [],
+  "unused_preloads": [],
+  "wi_inputs": {
+    "matched": 1506,
+    "unused_after_stop": 6,
+    "duplicates": []
+  },
+  "guest_reads": {
+    "max_phase_ns": 763016,
+    "end_phase_ns": -18360,
+    "outliers": [
+      {
+        "frame": 335,
+        "error_ns": 782720
+      },
+      {
+        "frame": 336,
+        "error_ns": -773896
+      },
+      {
+        "frame": 940,
+        "error_ns": 746784
+      },
+      {
+        "frame": 941,
+        "error_ns": -736976
+      },
+      {
+        "frame": 1222,
+        "error_ns": 603568
+      },
+      {
+        "frame": 1223,
+        "error_ns": -559856
+      },
+      {
+        "frame": 1311,
+        "error_ns": 493328
+      },
+      {
+        "frame": 1312,
+        "error_ns": -485864
+      }
+    ]
+  },
+  "stop": {
+    "rec_pending": 3,
+    "reset_pending": 1,
+    "first_encoder_gap": 0,
+    "drain_pending": 2,
+    "drain_jobs": 2,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 72.687
+  },
+  "released": true,
+  "attempts": 1,
+  "fps": 25,
+  "seconds": 60.24,
+  "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+  "guest": "0f605934a656d105aeaf8951376c8c711805df2af07432c7471fa116cbc42e88",
+  "mov": "72a981e62878af034f1a207d09da6757e1225a367c645a37ae4374a125548969",
+  "preview_ns": "66666668",
+  "cpu_shift": "3",
+  "movie_and_input_verified": true,
+  "failures": [
+    "virtual_interval",
+    "pending_at_start_reset"
+  ],
+  "passed": false
+}

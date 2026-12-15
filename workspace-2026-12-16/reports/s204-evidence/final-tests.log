@@ -1,0 +1,29 @@
+test_drain_group (test_s204_guard.GuardTest.test_drain_group) ... ok
+test_separate_modes (test_s204_guard.GuardTest.test_separate_modes) ... ok
+test_shadow (test_s204_guard.GuardTest.test_shadow) ... ok
+test_sps (test_s204_guard.GuardTest.test_sps) ... ok
+test_timeline (test_s204_guard.GuardTest.test_timeline) ... ok
+test_bad_index (test_s204_duration.ClockPath.test_bad_index) ... ok
+test_not_controlled_by_recorder_row (test_s204_duration.ClockPath.test_not_controlled_by_recorder_row) ... ok
+test_unchanged_25p (test_s204_duration.ClockPath.test_unchanged_25p) ... ok
+test_join (test_s204_transition.Transition.test_join) ... ok
+test_restore_before_avc_drain (test_s204_transition.Transition.test_restore_before_avc_drain) ... ok
+test_unmodified_step (test_s204_transition.Transition.test_unmodified_step) ... ok
+test_calibration (test_s204_40.TimingTest.test_calibration) ... ok
+test_exact_rate (test_s204_40.TimingTest.test_exact_rate) ... ok
+test_inventory (test_s204_40.TimingTest.test_inventory) ... ok
+test_counter_copies (test_s202_ring.RingTest.test_counter_copies) ... ok
+test_extended_trace_and_stop (test_s202_ring.RingTest.test_extended_trace_and_stop) ... ok
+test_native_sequence (test_s202_ring.RingTest.test_native_sequence) ... ok
+test_reject_repeated_or_invalid_dma (test_s202_ring.RingTest.test_reject_repeated_or_invalid_dma) ... ok
+test_secondary (test_s202_ring.RingTest.test_secondary) ... ok
+test_overlap (test_s203_refs.ReserveTest.test_overlap) ... ok
+test_profiles (test_s203_refs.ReserveTest.test_profiles) ... ok
+test_registers (test_s203_refs.ReserveTest.test_registers) ... ok
+test_rollback (test_s203_refs.ReserveTest.test_rollback) ... ok
+test_stop_drain (test_s203_refs.ReserveTest.test_stop_drain) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 17.194s
+
+OK

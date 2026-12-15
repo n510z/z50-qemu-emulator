@@ -1,0 +1,42 @@
+{
+  "keys": [
+    55.64,
+    138.406
+  ],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": "CAPSVC",
+  "fault_pc": "100AE7B0",
+  "stop_irq": 12,
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      16,
+      16,
+      47,
+      0,
+      100
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "drained_from": [
+    59
+  ],
+  "encoder_stops": [
+    60
+  ],
+  "fat_error": null,
+  "movies": [],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. No timing, audio, sensor or Open Gate validation."
+}

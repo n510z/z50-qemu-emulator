@@ -1,0 +1,485 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML
+><HEAD
+><TITLE
+>Subsystem and Device Driver Starting</TITLE
+><META
+NAME="GENERATOR"
+CONTENT="Modular DocBook HTML Stylesheet Version 1.79"><LINK
+REL="HOME"
+TITLE="T-Kernel 2.0 Specification"
+HREF="TEF020-S001-02.00.03_en.html"><LINK
+REL="UP"
+TITLE="T-Kernel/SM Functions"
+HREF="tkernel_sm_functions.html"><LINK
+REL="PREVIOUS"
+TITLE="Utility Functions"
+HREF="utility_functions.html"><LINK
+REL="NEXT"
+TITLE="T-Kernel/DS Functions"
+HREF="tkernel_ds_functions.html"></HEAD
+><BODY
+CLASS="section"
+BGCOLOR="#FFFFFF"
+TEXT="#000000"
+LINK="#0000FF"
+VLINK="#840084"
+ALINK="#0000FF"
+><DIV
+CLASS="NAVHEADER"
+><TABLE
+SUMMARY="Header navigation table"
+WIDTH="100%"
+BORDER="0"
+CELLPADDING="0"
+CELLSPACING="0"
+><TR
+><TH
+COLSPAN="3"
+ALIGN="center"
+>T-Kernel 2.0 Specification</TH
+></TR
+><TR
+><TD
+WIDTH="10%"
+ALIGN="left"
+VALIGN="bottom"
+><A
+HREF="utility_functions.html"
+ACCESSKEY="P"
+>Prev</A
+></TD
+><TD
+WIDTH="80%"
+ALIGN="center"
+VALIGN="bottom"
+>T-Kernel/SM Functions</TD
+><TD
+WIDTH="10%"
+ALIGN="right"
+VALIGN="bottom"
+><A
+HREF="tkernel_ds_functions.html"
+ACCESSKEY="N"
+>Next</A
+></TD
+></TR
+></TABLE
+><HR
+ALIGN="LEFT"
+WIDTH="100%"></DIV
+><DIV
+CLASS="section"
+><H1
+CLASS="section"
+><A
+NAME="subsystem_and_device_driver_starting"
+>Subsystem and Device Driver Starting</A
+></H1
+><P
+>Entry routines like the following are defined for subsystems and device drivers.<PRE
+CLASS="programlisting"
+>ER main( INT ac, UB *av[] )
+{
+        if ( ac &#62;= 0 ) {
+                /* Subsystem/device driver start processing */
+        } else {
+                /* Subsystem/device driver termination processing */
+        }
+
+        return ercd;
+}</PRE
+>
+      </P
+><P
+>This entry routine simply performs startup processing or termination processing for a subsystem or device driver and does not provide any actual service. It must return to its caller as soon as the startup processing or termination processing is performed. An entry routine must perform its processing as quickly as possible and return to its caller.</P
+><P
+>An entry routine is called by the task which belongs to the system resource group at the time of normal system startup or shutdown, and runs in the context of the system start processing task or termination processing task (protection level 0). In some implementations, it may run as a quasi-task portion. In a system that supports dynamic loading of subsystems and device drivers, it may be called at other times besides system startup and shutdown.</P
+><P
+>When there are multiple subsystems and device drivers, entry routines are called one at a time for each at system startup and shutdown. In no case, are multiple entry routines called by different tasks at the same time. Accordingly, if subsystem or device driver initialization needs to be performed in a certain order, this order can be maintained by completing all necessary initializing processing before returning from an entry routine.</P
+><P
+>The entry routine function name is normally <CODE
+CLASS="function"
+>main</CODE
+>, but any other name may be used if, for example, <CODE
+CLASS="function"
+>main</CODE
+> cannot be used because of linking with the OS.</P
+><P
+>The methods of registering entry routines with the T-Kernel, specifying parameters, and specifying the order in which entry routines are called are all dependent on the T-Kernel implementation.</P
+><DIV
+CLASS="section"
+><H2
+CLASS="section"
+><A
+NAME="startup_processing"
+>Startup Processing</A
+></H2
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="AEN31643"
+>Parameter</A
+></H3
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN31645"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"><COL
+WIDTH="17%"><COL
+WIDTH="33%"><COL
+WIDTH="42%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                    <CODE
+CLASS="varname"
+>ac</CODE
+>
+                  </TD
+><TD
+>&nbsp;</TD
+><TD
+>Number of parameters (≧ 0)</TD
+></TR
+><TR
+><TD
+>UB*</TD
+><TD
+>&#13;                    <CODE
+CLASS="varname"
+>av</CODE
+>
+                  </TD
+><TD
+>&nbsp;</TD
+><TD
+>Parameters (string)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="AEN31664"
+>Return Parameter</A
+></H3
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN31666"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"
+TITLE="c1"><COL
+WIDTH="17%"
+TITLE="c2"><COL
+WIDTH="33%"
+TITLE="c3"><COL
+WIDTH="42%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+COLSPAN="2"
+ALIGN="left"
+>Return Codes</TD
+><TD
+>&nbsp;</TD
+><TD
+>Error Code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="AEN31677"
+>Description</A
+></H3
+><P
+>&#13;            A value of <CODE
+CLASS="varname"
+>ac</CODE
+> ≧ 0 indicates startup processing. After performing the subsystem or device driver initialization, it registers the subsystem or device driver.</P
+><P
+>Passing of a negative value (error) as the return code means the startup processing failed. Depending on the T-Kernel implementation, the subsystem or device driver may be deleted from memory, so error must not be returned while the subsystem or device driver is in registered state. The registration must first be erased before returning an error. Allocated resources must also be released. They are not released automatically.</P
+><P
+>&#13;            The parameters <CODE
+CLASS="varname"
+>ac</CODE
+> and <CODE
+CLASS="varname"
+>av</CODE
+> are the same as the parameters passed to the standard C language <CODE
+CLASS="function"
+>main()</CODE
+> function, with <CODE
+CLASS="varname"
+>ac</CODE
+> indicating the number of parameters and <CODE
+CLASS="varname"
+>av</CODE
+> indicating a parameter string as an array of <CODE
+CLASS="varname"
+>ac</CODE
+> + 1 pointers. The last element of the array (<CODE
+CLASS="varname"
+>av</CODE
+>[<CODE
+CLASS="varname"
+>ac</CODE
+>]) is <TT
+CLASS="literal"
+>NULL</TT
+>.</P
+><P
+>&#13;            <CODE
+CLASS="varname"
+>av[0]</CODE
+> is the name of the subsystem or device driver. Generally this is the file name of the subsystem or device driver, but what name is stored is implementation-dependent. It is also possible to have no name (blank string "").</P
+><P
+>&#13;            Parameters at and after <CODE
+CLASS="varname"
+>av[1]</CODE
+> are defined for each subsystem and device driver.</P
+><P
+>&#13;            After exit from the entry routine, the character string space specified by <CODE
+CLASS="varname"
+>av</CODE
+> is deleted, so parameters must be saved to a different location if necessary.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H2
+CLASS="section"
+><A
+NAME="termination_processin"
+>Termination Processing</A
+></H2
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="AEN31700"
+>Parameter</A
+></H3
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN31702"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"><COL
+WIDTH="17%"><COL
+WIDTH="33%"><COL
+WIDTH="42%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                    <CODE
+CLASS="varname"
+>ac</CODE
+>
+                  </TD
+><TD
+>&nbsp;</TD
+><TD
+>-1</TD
+></TR
+><TR
+><TD
+>UB*</TD
+><TD
+>&#13;                    <CODE
+CLASS="varname"
+>av</CODE
+>
+                  </TD
+><TD
+>&nbsp;</TD
+><TD
+>NULL</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="AEN31721"
+>Return Parameter</A
+></H3
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN31723"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"
+TITLE="c1"><COL
+WIDTH="17%"
+TITLE="c2"><COL
+WIDTH="33%"
+TITLE="c3"><COL
+WIDTH="42%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+COLSPAN="2"
+ALIGN="left"
+>Return Codes</TD
+><TD
+>&nbsp;</TD
+><TD
+>Error Code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="AEN31734"
+>Description</A
+></H3
+><P
+>&#13;            A value of <CODE
+CLASS="varname"
+>ac</CODE
+> &#60; 0 indicates termination processing. After deleting the subsystem or device driver registration, the entry routine releases allocated resources. If an error occurs during termination processing, the processing must not be aborted but must be completed as much as possible. If some of the processing could not be completed normally, error is passed in the return code.</P
+><P
+>The behavior if termination processing is called while requests to the subsystem or device driver are being processed is dependent on the subsystem or device driver implementation. Generally termination processing is called at system shutdown and requests are not issued during processing. For this reason, ordinarily behavior is not guaranteed in the case of requests issued during termination processing.</P
+></DIV
+></DIV
+></DIV
+><DIV
+CLASS="NAVFOOTER"
+><HR
+ALIGN="LEFT"
+WIDTH="100%"><TABLE
+SUMMARY="Footer navigation table"
+WIDTH="100%"
+BORDER="0"
+CELLPADDING="0"
+CELLSPACING="0"
+><TR
+><TD
+WIDTH="33%"
+ALIGN="left"
+VALIGN="top"
+><A
+HREF="utility_functions.html"
+ACCESSKEY="P"
+>Prev</A
+></TD
+><TD
+WIDTH="34%"
+ALIGN="center"
+VALIGN="top"
+><A
+HREF="TEF020-S001-02.00.03_en.html"
+ACCESSKEY="H"
+>Home</A
+></TD
+><TD
+WIDTH="33%"
+ALIGN="right"
+VALIGN="top"
+><A
+HREF="tkernel_ds_functions.html"
+ACCESSKEY="N"
+>Next</A
+></TD
+></TR
+><TR
+><TD
+WIDTH="33%"
+ALIGN="left"
+VALIGN="top"
+>Utility Functions</TD
+><TD
+WIDTH="34%"
+ALIGN="center"
+VALIGN="top"
+><A
+HREF="tkernel_sm_functions.html"
+ACCESSKEY="U"
+>Up</A
+></TD
+><TD
+WIDTH="33%"
+ALIGN="right"
+VALIGN="top"
+>T-Kernel/DS Functions</TD
+></TR
+></TABLE
+></DIV
+></BODY
+></HTML
+>

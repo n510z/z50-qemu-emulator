@@ -1,0 +1,196 @@
+{
+  "clock_hz": 48000000,
+  "irq": [
+    {
+      "log": "20261115-021403-d0a0-0.json",
+      "width": 3840,
+      "height": 2160,
+      "pairs": 31,
+      "median_ms": 25.239645833333334,
+      "range_ms": [
+        25.156479166666667,
+        25.371958333333332
+      ],
+      "completion_spacing_ms": 33.36735416666667,
+      "overload_flags": 0
+    },
+    {
+      "log": "20261115-022055-calib-4k25.json",
+      "width": 3840,
+      "height": 2160,
+      "pairs": 18,
+      "median_ms": 24.653104166666665,
+      "range_ms": [
+        24.595041666666667,
+        24.92575
+      ],
+      "completion_spacing_ms": 40.01560416666666,
+      "overload_flags": 0
+    },
+    {
+      "log": "20261115-022420-h2560-4k25.json",
+      "width": 3840,
+      "height": 2560,
+      "pairs": 26,
+      "median_ms": 29.19863541666667,
+      "range_ms": [
+        29.1096875,
+        29.280729166666667
+      ],
+      "completion_spacing_ms": 40.00080208333333,
+      "overload_flags": 0
+    },
+    {
+      "log": "20261115-031217-h3200-og25.json",
+      "width": 3840,
+      "height": 3200,
+      "pairs": 26,
+      "median_ms": 36.65469791666666,
+      "range_ms": [
+        36.569208333333336,
+        36.826145833333335
+      ],
+      "completion_spacing_ms": 39.99642708333333,
+      "overload_flags": 0
+    },
+    {
+      "log": "20261115-031235-h3520-og25.json",
+      "width": 3840,
+      "height": 3520,
+      "pairs": 0,
+      "median_ms": null,
+      "range_ms": null,
+      "completion_spacing_ms": 40.47389583333333,
+      "overload_flags": 5
+    },
+    {
+      "log": "20261115-031328-h3776-og25.json",
+      "width": 3840,
+      "height": 3776,
+      "pairs": 0,
+      "median_ms": null,
+      "range_ms": null,
+      "completion_spacing_ms": 43.512541666666664,
+      "overload_flags": 5
+    }
+  ],
+  "clips": [
+    {
+      "name": "DSC_0223.MOV",
+      "width": 3840,
+      "height": 2160,
+      "decoded": 78,
+      "time_base": "1/25000",
+      "pts_steps": [
+        1000
+      ]
+    },
+    {
+      "name": "DSC_0224.MOV",
+      "width": 3840,
+      "height": 2560,
+      "decoded": 102,
+      "time_base": "1/25000",
+      "pts_steps": [
+        1000
+      ]
+    },
+    {
+      "name": "DSC_0232.MOV",
+      "width": 3840,
+      "height": 3200,
+      "decoded": 102,
+      "time_base": "1/25000",
+      "pts_steps": [
+        1000
+      ]
+    },
+    {
+      "name": "DSC_0233.MOV",
+      "width": 3840,
+      "height": 3520,
+      "decoded": 72,
+      "time_base": "1/25000",
+      "pts_steps": [
+        1000
+      ]
+    }
+  ],
+  "rate_estimates": [
+    1314236.1213809282,
+    1315129.952205957,
+    1309518.3626700877
+  ],
+  "projections": [
+    {
+      "mode": "3840×2160  32p",
+      "blocks": 32400,
+      "blocks_s": 1036800,
+      "period_ms": 31.25,
+      "projected_ms": [
+        24.636348632812503,
+        24.741921093749994
+      ]
+    },
+    {
+      "mode": "4176×2784  24p",
+      "blocks": 45414,
+      "blocks_s": 1089936,
+      "period_ms": 41.666666666666664,
+      "projected_ms": [
+        34.53194866699219,
+        34.679926066406246
+      ]
+    },
+    {
+      "mode": "4176×2784  25p",
+      "blocks": 45414,
+      "blocks_s": 1135350,
+      "period_ms": 40.0,
+      "projected_ms": [
+        34.53194866699219,
+        34.679926066406246
+      ]
+    },
+    {
+      "mode": "3840×2560  30p",
+      "blocks": 38400,
+      "blocks_s": 1152000,
+      "period_ms": 33.333333333333336,
+      "projected_ms": [
+        29.198635416666672,
+        29.323758333333327
+      ]
+    },
+    {
+      "mode": "3840×2160  35p",
+      "blocks": 32400,
+      "blocks_s": 1134000,
+      "period_ms": 28.571428571428573,
+      "projected_ms": [
+        24.636348632812503,
+        24.741921093749994
+      ]
+    },
+    {
+      "mode": "3840×2160  40p",
+      "blocks": 32400,
+      "blocks_s": 1296000,
+      "period_ms": 25.0,
+      "projected_ms": [
+        24.636348632812503,
+        24.741921093749994
+      ]
+    },
+    {
+      "mode": "4176×2784  30p",
+      "blocks": 45414,
+      "blocks_s": 1362420,
+      "period_ms": 33.333333333333336,
+      "projected_ms": [
+        34.53194866699219,
+        34.679926066406246
+      ]
+    }
+  ]
+}

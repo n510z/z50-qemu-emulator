@@ -1,0 +1,174 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "stock_verified": 17,
+  "stock": {
+    "rate": [
+      30000,
+      1001
+    ],
+    "duration_operands_32_frames": [
+      32032000,
+      30000,
+      1067.7333333333333
+    ],
+    "fps_code": 29,
+    "timer_ticks": [
+      1668333,
+      null,
+      1668333
+    ]
+  },
+  "pcm_synthetic": {
+    "group_bytes": 96000,
+    "picture_count_and_pairs": [
+      [
+        1,
+        1500
+      ],
+      [
+        15,
+        22500
+      ],
+      [
+        16,
+        24000
+      ],
+      [
+        17,
+        25500
+      ],
+      [
+        32,
+        48000
+      ],
+      [
+        1920,
+        2880000
+      ]
+    ]
+  },
+  "literal_S226_with_55_sentinel": {
+    "rate": [
+      1431655765,
+      1431655765
+    ],
+    "duration_operands_32_frames": [
+      32000000,
+      32000,
+      1000.0
+    ],
+    "fps_code": 32,
+    "timer_ticks": [
+      1562500,
+      null,
+      1562500
+    ]
+  },
+  "private_shadow_56": {
+    "rate": [
+      32000,
+      1000
+    ],
+    "duration_operands_32_frames": [
+      32000000,
+      32000,
+      1000.0
+    ],
+    "fps_code": 32,
+    "timer_ticks": [
+      1562500,
+      null,
+      1562500
+    ]
+  },
+  "table": [
+    [
+      60000,
+      1001
+    ],
+    [
+      50000,
+      1000
+    ],
+    [
+      32000,
+      1000
+    ],
+    [
+      25000,
+      1000
+    ],
+    [
+      24000,
+      1001
+    ],
+    [
+      120000,
+      1001
+    ],
+    [
+      100000,
+      1000
+    ]
+  ],
+  "shadow_40a_bytes": 56,
+  "touched_10120838_in_40a": "0x202781a0",
+  "not_in_40a": [
+    "0x10293638",
+    "0x102aa906",
+    "0x1048cfc0",
+    "0x1011f752"
+  ],
+  "timer_flags_64_65": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "callback_mask": "0x10",
+  "gate": [
+    {
+      "context_24f9": 0,
+      "reached_10275d68": true
+    },
+    {
+      "context_24f9": 1,
+      "reached_10275d68": false
+    },
+    {
+      "context_24f9": 2,
+      "reached_10275d68": true
+    }
+  ],
+  "synthetic_event_dispatch": [
+    {
+      "mask": 16,
+      "state": 0,
+      "reached_10276902": false
+    },
+    {
+      "mask": 16,
+      "state": 1,
+      "reached_10276902": true
+    },
+    {
+      "mask": 16,
+      "state": 2,
+      "reached_10276902": true
+    },
+    {
+      "mask": 0,
+      "state": 1,
+      "reached_10276902": false
+    }
+  ],
+  "limits": "Isolated WI branches only. RTOS event delivery, timer clock, real flags, MMIO, DDR bursts, PCM delivery, exposure rate and recording not verified. 0x55 is synthetic initialized memory. No device access."
+}

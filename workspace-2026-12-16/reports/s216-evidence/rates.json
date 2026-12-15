@@ -1,0 +1,62 @@
+{
+  "scope": "Hardware logs only. Counter rates are not frame rates. No clock setting is inferred.",
+  "uhd_capture_proxy": [
+    {
+      "input_per_s": 31.9944,
+      "retired_proxy_per_s": 32.0076,
+      "required_throughput_gain_percent_to_40": 24.97031954910711
+    },
+    {
+      "input_per_s": 35.1311,
+      "retired_proxy_per_s": 30.1638,
+      "required_throughput_gain_percent_to_40": 32.609286628342595
+    },
+    {
+      "input_per_s": 34.999,
+      "retired_proxy_per_s": 30.2498,
+      "required_throughput_gain_percent_to_40": 32.23227922168079
+    }
+  ],
+  "failed_s214_after_stop": {
+    "seconds": 10.031000000002678,
+    "iip_depth": [
+      59,
+      98
+    ],
+    "pending": [
+      77,
+      126
+    ],
+    "attempt_counter_per_s": 4.685475027413763,
+    "output_counter_per_s": 24.723357591459855
+  },
+  "isolated_uhd_encoder": {
+    "budget_ms_40": 25,
+    "measurements": [
+      {
+        "file": "20261115-021116-d0a0-1.json",
+        "median_ms": 24.65773,
+        "peak_ms": 24.79356,
+        "gain_percent_to_22_5ms": 10.193600000000004
+      },
+      {
+        "file": "20261115-021203-d0a0-1-r2.json",
+        "median_ms": 24.65301,
+        "peak_ms": 24.80785,
+        "gain_percent_to_22_5ms": 10.257111111111094
+      },
+      {
+        "file": "20261115-021403-d0a0-0.json",
+        "median_ms": 25.23965,
+        "peak_ms": 25.37196,
+        "gain_percent_to_22_5ms": 12.764266666666678
+      },
+      {
+        "file": "20261115-022055-calib-4k25.json",
+        "median_ms": 24.6531,
+        "peak_ms": 24.92575,
+        "gain_percent_to_22_5ms": 10.781111111111109
+      }
+    ]
+  }
+}

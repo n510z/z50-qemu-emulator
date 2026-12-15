@@ -1,0 +1,572 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "stock": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+  "prm_sha256": "ab14ece9889ce2ea30397df5a7bdf142851ff658119a2c1b1c8aca07966e2465",
+  "stock_profiles": [
+    {
+      "type": 0,
+      "sub": 0,
+      "T1": [
+        5600,
+        1400
+      ],
+      "T2": [
+        3728,
+        1400,
+        932
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 1195
+    },
+    {
+      "type": 0,
+      "sub": 1,
+      "T1": [
+        3760,
+        940
+      ],
+      "T2": [
+        3728,
+        940,
+        932
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 3019
+    },
+    {
+      "type": 0,
+      "sub": 2,
+      "T1": [
+        5600,
+        1400
+      ],
+      "T2": [
+        3176,
+        1400,
+        794
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 1195
+    },
+    {
+      "type": 3,
+      "sub": 0,
+      "T1": [
+        1864,
+        1398
+      ],
+      "T2": [
+        1242,
+        1398,
+        932
+      ],
+      "ratio": [
+        4,
+        3
+      ],
+      "control": 18,
+      "b": 1638,
+      "serialized": {
+        "horizontal": [
+          "0x5760748",
+          "0x90810",
+          "0x4da0000",
+          "0x5760000"
+        ],
+        "vertical": [
+          "0x0",
+          "0x3a4",
+          "0x13f0",
+          "0x4000",
+          "0x4000",
+          "0x4000",
+          "0x120004",
+          "0x6660007"
+        ]
+      }
+    },
+    {
+      "type": 3,
+      "sub": 1,
+      "T1": [
+        1864,
+        1398
+      ],
+      "T2": [
+        1242,
+        1398,
+        932
+      ],
+      "ratio": [
+        4,
+        3
+      ],
+      "control": 18,
+      "b": 1638
+    },
+    {
+      "type": 3,
+      "sub": 2,
+      "T1": [
+        1864,
+        1398
+      ],
+      "T2": [
+        1242,
+        1398,
+        932
+      ],
+      "ratio": [
+        4,
+        3
+      ],
+      "control": 18,
+      "b": 1638
+    },
+    {
+      "type": 4,
+      "sub": 0,
+      "T1": [
+        5600,
+        1400
+      ],
+      "T2": [
+        3174,
+        1400,
+        794
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 1195,
+      "serialized": {
+        "horizontal": [
+          "0x57815e0",
+          "0xc0810",
+          "0xc660000",
+          "0x5780000"
+        ],
+        "vertical": [
+          "0x0",
+          "0x31a",
+          "0x13f0",
+          "0x4000",
+          "0x4000",
+          "0x4000",
+          "0x20004",
+          "0x4ab0003"
+        ]
+      }
+    },
+    {
+      "type": 5,
+      "sub": 0,
+      "T1": [
+        5600,
+        1400
+      ],
+      "T2": [
+        1058,
+        1400,
+        794
+      ],
+      "ratio": [
+        4,
+        3
+      ],
+      "control": 6,
+      "b": 394
+    },
+    {
+      "type": 7,
+      "sub": 0,
+      "T1": [
+        5600,
+        1866
+      ],
+      "T2": [
+        1058,
+        1866,
+        0
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "control": 11,
+      "b": 333
+    },
+    {
+      "type": 8,
+      "sub": 0,
+      "T1": [
+        5600,
+        4000
+      ],
+      "T2": [
+        3174,
+        4000,
+        2268
+      ],
+      "ratio": [
+        7,
+        5
+      ],
+      "control": 17,
+      "b": 492,
+      "serialized": {
+        "horizontal": [
+          "0xfa015e0",
+          "0xa080e",
+          "0xc660000",
+          "0xfa00000"
+        ],
+        "vertical": [
+          "0x0",
+          "0x8dc",
+          "0x13f0",
+          "0x4000",
+          "0x4000",
+          "0x4000",
+          "0x110007",
+          "0x1ec000b"
+        ]
+      }
+    },
+    {
+      "type": 9,
+      "sub": 0,
+      "T1": [
+        5600,
+        1866
+      ],
+      "T2": [
+        1058,
+        1866,
+        0
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "control": 11,
+      "b": 333
+    },
+    {
+      "type": 11,
+      "sub": 0,
+      "T1": [
+        5600,
+        1866
+      ],
+      "T2": [
+        1058,
+        1866,
+        0
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "control": 11,
+      "b": 333
+    },
+    {
+      "type": 12,
+      "sub": 0,
+      "T1": [
+        5600,
+        1400
+      ],
+      "T2": [
+        3176,
+        1400,
+        794
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 1195
+    },
+    {
+      "type": 13,
+      "sub": 0,
+      "T1": [
+        0,
+        0
+      ],
+      "T2": [
+        124,
+        1864,
+        0
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "control": 32,
+      "b": 1125
+    },
+    {
+      "type": 14,
+      "sub": 0,
+      "T1": [
+        5600,
+        1400
+      ],
+      "T2": [
+        3728,
+        1400,
+        932
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 1195
+    },
+    {
+      "type": 15,
+      "sub": 0,
+      "T1": [
+        5600,
+        1400
+      ],
+      "T2": [
+        3728,
+        1400,
+        932
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 1195
+    },
+    {
+      "type": 15,
+      "sub": 1,
+      "T1": [
+        3760,
+        940
+      ],
+      "T2": [
+        3728,
+        940,
+        932
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 3019
+    },
+    {
+      "type": 15,
+      "sub": 2,
+      "T1": [
+        5600,
+        1400
+      ],
+      "T2": [
+        3176,
+        1400,
+        794
+      ],
+      "ratio": [
+        4,
+        1
+      ],
+      "control": 2,
+      "b": 1195
+    },
+    {
+      "type": 16,
+      "sub": 0,
+      "T1": [
+        0,
+        0
+      ],
+      "T2": [
+        124,
+        1864,
+        0
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "control": 32,
+      "b": 819
+    }
+  ],
+  "baseline": {
+    "horizontal": [
+      "0xfa015e0",
+      "0xa080e",
+      "0xec40000",
+      "0xfa00000"
+    ],
+    "vertical": [
+      "0x0",
+      "0xa80",
+      "0x13f0",
+      "0x4000",
+      "0x4000",
+      "0x4000",
+      "0x110007",
+      "0x1ec000b"
+    ]
+  },
+  "expanded": {
+    "horizontal": [
+      "0x106815e0",
+      "0x90810",
+      "0xec40000",
+      "0x10680000"
+    ],
+    "vertical": [
+      "0x0",
+      "0xb00",
+      "0x13f0",
+      "0x4000",
+      "0x4000",
+      "0x4000",
+      "0x120004",
+      "0x6660007"
+    ]
+  },
+  "camera": {
+    "s197-evidence/minute/w2": {
+      "source": "20261213-092327-c2b-2688-2656-3840x2560-s26-i2-p668-x5.json",
+      "tg": 3780,
+      "dynamic_words": {
+        "rec_0.5s": {
+          "0x20069edc": "0x2552",
+          "0x20069ee4": "0x2526"
+        },
+        "rec_1.5s": {
+          "0x20069edc": "0x2552",
+          "0x20069ee4": "0x2526"
+        }
+      },
+      "vertical_b": 492
+    },
+    "s199-evidence/minute/guard": {
+      "source": "20261213-111049-c2b-2688-2656-3840x2560-s26-i2-p670-x3.json",
+      "tg": 3780,
+      "dynamic_words": {
+        "rec_0.5s": {
+          "0x20069edc": "0x2402",
+          "0x20069ee4": "0x265e"
+        },
+        "rec_1.5s": {
+          "0x20069edc": "0x2402",
+          "0x20069ee4": "0x265e"
+        }
+      },
+      "vertical_b": 492
+    }
+  },
+  "register_20069eec_sweep": {
+    "0": "0x7",
+    "492": "0x1ec0007",
+    "1195": "0x4ab0007",
+    "1638": "0x6660007",
+    "65535": "0xffff0007"
+  },
+  "wire_budget": {
+    "guard": {
+      "input_pixel_rate_min": 529200000,
+      "output_pixel_rate": 268800000,
+      "period_ns": 40000000.0,
+      "line_ns_upper_bound_without_blanking": 10582.010582010582,
+      "excess_wire_rows": 16.8,
+      "excess_output_rows": 12
+    },
+    "wide": {
+      "input_pixel_rate_min": 529200000,
+      "output_pixel_rate": 295680000,
+      "period_ns": 40000000.0,
+      "line_ns_upper_bound_without_blanking": 10582.010582010582,
+      "excess_wire_rows": 25.333333333333332,
+      "excess_output_rows": 19
+    }
+  },
+  "qemu": {
+    "s200-evidence/exact-4176/qemu": {
+      "profile": "lab-exact-4176",
+      "qemu": "fd758b63bff99041e2c3ef15735e9c8e80ce1de6afd56359d179edc0c22595dc",
+      "crop_valid": 4,
+      "crop_invalid": 6,
+      "configured_ppc_ns": 66666668,
+      "configured_encoder_fps": 15,
+      "coded_fps": 25,
+      "completion": {
+        "events": 27,
+        "min_ns": 66355368,
+        "median_ns": 66678696.0,
+        "max_ns": 66968688,
+        "cadence_25p_within_1pct": false
+      }
+    },
+    "s203-evidence/counter-run": {
+      "profile": "lab-reserve-4176",
+      "qemu": "fd758b63bff99041e2c3ef15735e9c8e80ce1de6afd56359d179edc0c22595dc",
+      "crop_valid": 4,
+      "crop_invalid": 6,
+      "configured_ppc_ns": 66666668,
+      "configured_encoder_fps": 15,
+      "coded_fps": 25,
+      "completion": {
+        "events": 171,
+        "min_ns": 66429480,
+        "median_ns": 66674964.0,
+        "max_ns": 66896800,
+        "cadence_25p_within_1pct": false
+      }
+    },
+    "s204-evidence/transition/counter-run": {
+      "profile": "lab-shadow-4176",
+      "qemu": "2d3315745115d8358ae0c735b6d3eae2d1aafca321c9d4f23f5647f798803b40",
+      "crop_valid": 4,
+      "crop_invalid": 6,
+      "configured_ppc_ns": 66666668,
+      "configured_encoder_fps": 15,
+      "coded_fps": 25,
+      "completion": {
+        "events": 75,
+        "min_ns": 66534288,
+        "median_ns": 66678120.0,
+        "max_ns": 66792168,
+        "cadence_25p_within_1pct": false
+      }
+    }
+  },
+  "sensor_timing_verified": false,
+  "limits": [
+    "No physical TG line clock or vertical blanking measured.",
+    "The WI serializer places T2+0x7c in 0x20069eec bits 31:16. No proof of temporal units.",
+    "AVC completion timestamps are guest virtual time, not sensor measurements.",
+    "S93 lost frame-end bit 6 with non-4000 T2 width. Hardware 4200 remains unverified."
+  ]
+}

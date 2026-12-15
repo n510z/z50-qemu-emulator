@@ -1,0 +1,16 @@
+{
+ "clip": "DSC wide 3248x2160, wall shot, S114-r1, 4K (12 s)",
+ "frames": "wall0/wall1 decoded from grid-mdat2.bin (mdat @0x2a0000, length-prefixed NALs + avcC SPS/PPS from clip head)",
+ "vision_finding": "dominant vertical comb, horizontal period ~15 px (region y 780-980 + fainter upper wall); weak horizontal pattern ~22-25 px; edge-aliasing ~10-12 px at the seam",
+ "fft": {
+  "B_upper_across_X": "fundamental 12.9-15.6 px + 2x harmonic 31.3 px (comb confirmed)",
+  "across_Y": "weak 26.2-28.9 px (could be 2236->2160 beat or illumination; K hypothesis only)",
+  "A_band_across_X": "31-47 px peaks dominated by illumination/wall texture"
+ },
+ "predictions": {
+  "T1_3446_to_encoder_3248_horizontal_beat": 16.404040404040405,
+  "IMP_2268_to_2160_vertical_beat": 20.0,
+  "old_2236_to_2160": 28.42105263157895
+ },
+ "conclusion": "Dominant grid = HORIZONTAL beat from T1 output width 3446 vs encoder width 3248 (measured ~13-16 px vs predicted 16.4 px; harmonic ~31 px). Vertical weak component unresolved (20.0 predicted vs ~27-29 measured - needs a cleaner test). Fix direction: make the horizontal chain width-consistent (T1 out = encoder width class) with a recomputed filter+b (S73 class); S63-S67 width-change failure modes must be respected."
+}

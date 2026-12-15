@@ -1,0 +1,839 @@
+{
+  "command": [
+    "%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "run_tests.py"
+  ],
+  "passed": false,
+  "skipped": 0,
+  "scope": "unit/native-helper tests; does not establish T1-T7 integration acceptance",
+  "live_view_verified": false,
+  "recording_verified": false,
+  "libraries": {
+    "capstone": {
+      "version": "5.0.7",
+      "file": "%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\capstone\\__init__.py"
+    },
+    "keystone": {
+      "version": "0.9.2",
+      "file": "%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\keystone\\__init__.py"
+    },
+    "unicorn": {
+      "version": "2.1.4",
+      "file": "%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\unicorn\\__init__.py"
+    }
+  },
+  "qemu": {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "bytes": 9962853,
+    "sha256": "85ddd5eae3d6521e0ea2d6abf849a12fa6e4e44e3bd21ef8b5eb6efc589712f9"
+  },
+  "firmware_inputs": [
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\firmware\\extracted\\_tpt01_0091.bin",
+      "bytes": 43700,
+      "sha256": "3e5636be910e3659884fcf145880d068ad2d74817490698e4460880bb81be9b6"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\firmware\\extracted\\z30-eg-stock.bin",
+      "bytes": 33939514,
+      "sha256": "8a99ced2d8220729ba067587b0624bf30c81757abc5d728768134b1c7fd457fa"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\firmware\\extracted\\z50-eg-stock.bin",
+      "bytes": 31404090,
+      "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s26\\EG1630SV.BIN",
+      "bytes": 31407318,
+      "sha256": "72553e2aae6fad394838982f196c5b9b3ba219dfb9eb76b62efa37c2d2980cae"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s27\\EG1630SW.BIN",
+      "bytes": 31408298,
+      "sha256": "beaedc250309d9e9c458a7ef8903bbe650baf12b4483e0b3d455208e72d230e5"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s28\\EG1630SX.BIN",
+      "bytes": 31408666,
+      "sha256": "942e36032cbda8cdd05a7f440bcb14e765f530b9eecebc1bdf28e5a7b212c0f6"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s29\\EG1630SY.BIN",
+      "bytes": 31408362,
+      "sha256": "bb2d1082712fe615f88af34e7bf52a88c18c3130f500de975293758d81fc0609"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s30\\EG1630SZ.BIN",
+      "bytes": 31407550,
+      "sha256": "b9ee2b1cefb5b809c54640040dbcb1ac822bee937c93b071274f749eeaad067e"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s31\\EG1630T0.BIN",
+      "bytes": 31407642,
+      "sha256": "13ac684ba62a57b59f81327ab3dae8fea656f689b688c92df9d073e026fc5ce1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s32\\EG1630T1.BIN",
+      "bytes": 31411142,
+      "sha256": "2267273c402b631d0beeecd2cac52680b697fbff1b7339b9f20da7eaa0882f29"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s33\\EG1630T3.BIN",
+      "bytes": 31406714,
+      "sha256": "59d1a67d595b51848e15f150ee0f787db672295c80014f8534836be8046bfaeb"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s34\\EG1630T5.BIN",
+      "bytes": 31406722,
+      "sha256": "1b863a7d903d6d94d67a47c780e33de8f5835b4651ba7335cfa3a7fee8ea20fe"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s35\\EG1630T7.BIN",
+      "bytes": 31406722,
+      "sha256": "3d3cd86e12db1ff67537e09be5766503550780cf564188f73c783e84ef16f3b5"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s36\\EG1630T8.BIN",
+      "bytes": 31406606,
+      "sha256": "d8126be2df157b0b7c2e73ec76b0ea17d5b0de80f7bdd1e5d6770705ceec2ce1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s37\\EG1630TA.BIN",
+      "bytes": 31406942,
+      "sha256": "76f4a5f92590870ad439e346d2d4e24fecd0ae90b6289ad90c34ab681f22a464"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s39\\EG1630TC.BIN",
+      "bytes": 31406870,
+      "sha256": "2f96d6549952ea84d76e908b5c61ede387f1c7615a6309f3717f06c4f817fb61"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s41\\EG1630TE.BIN",
+      "bytes": 31406870,
+      "sha256": "4eb4e882f42907404bebaece0efa87c494913d6acc45817610d1e83a43905b45"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s43\\EG1630TG.BIN",
+      "bytes": 31406870,
+      "sha256": "93a1f787e86e11896abe63af2980a4743f775a708571896d73e4ba8a118223ba"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s46\\EG1630TJ.BIN",
+      "bytes": 31406986,
+      "sha256": "926b897440663822b9a825676a6f6bca2adf44c1cd1ee3a78db8f1dd70561a56"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s47\\EG1630TK.BIN",
+      "bytes": 31406810,
+      "sha256": "e6a410767bb68a94767e5110fa5abbcfd8c9f3d3ce8210f8d266a723a4c734f9"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s48\\EG1630TL.BIN",
+      "bytes": 31406866,
+      "sha256": "5c77e703ab6c1f81a0a74a32dcce3839ae9e2004e976a12f8f337cde2ae8b63f"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s56\\EG1630TT.BIN",
+      "bytes": 31406626,
+      "sha256": "d796e6d337f0c11274b0bae10f343ebbaa3cbc7bbce56ddda1eae2010f47e259"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s58-r1\\EG1630TV.BIN",
+      "bytes": 31407694,
+      "sha256": "ecfe5fc0a9f707992c00f53be22d8a9fe902de49d8e297dafae45d3308467ddf"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s64\\EG1630U2.BIN",
+      "bytes": 31406870,
+      "sha256": "4dcd2e6fcf52df4b9ecb0e4ed3841d5ede0b2caf87509a5d17d311701b0ba649"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s64-ctl\\EG1630U1.BIN",
+      "bytes": 31406870,
+      "sha256": "ef445f5e759179771431fe895ba225341c90d2c43ebd41426f8b193928f200fd"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s66\\EG1630U6.BIN",
+      "bytes": 31406870,
+      "sha256": "f4c007c5f71e69c5108a484ff75bedad39489095eb010ffb2bca5fdb37dfff59"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s67\\EG1630U8.BIN",
+      "bytes": 31406870,
+      "sha256": "769d4e71be57d029d875df9402b7c48469f907f487afab06798ce2737e618357"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s68\\EG1630UA.BIN",
+      "bytes": 31406870,
+      "sha256": "e4f3acc326f79df2c1503a90e76a5b6dd61473a9d8946ddfe6d77aecadb4fdba"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630D1.BIN",
+      "bytes": 31404090,
+      "sha256": "99e725077d7f59306ac2d510aa6454b2952ab30acd803083b91de09596f6a20b"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630D2.BIN",
+      "bytes": 31404090,
+      "sha256": "fe81498c5e6d98a786a98d542dfa434ee35bfa3c15710c57c7e5a096dfe10c59"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S0.BIN",
+      "bytes": 31404090,
+      "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S1.BIN",
+      "bytes": 31404090,
+      "sha256": "090b109b2527d980c5418057b0252a12e4f3c54d76373f6edc93c91965fa7e35"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S2.BIN",
+      "bytes": 31404090,
+      "sha256": "544d9c3d9f11a46b5314277baa275c62c3f2821d39e0466ab8fb1e0bd0fefdac"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S3.BIN",
+      "bytes": 31404090,
+      "sha256": "68866510e66212b33c3034e49c025a6d4460c3436dd193046237931ac43a942a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S4.BIN",
+      "bytes": 31404090,
+      "sha256": "2ec80041a5d50c38f3196692240443335e56b113229a2f937e2e2ff495d26bef"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S5.BIN",
+      "bytes": 31404090,
+      "sha256": "9af714b8e4f54e0d3945e041496cdde468fd24cf235579d38c3b1ce263bc6186"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S6.BIN",
+      "bytes": 31404090,
+      "sha256": "16b9f237ffc5f8634e3854c38334b90caaa815ae244c8efe5209fda968823cfc"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S7.BIN",
+      "bytes": 31404090,
+      "sha256": "709e933808c2bb3ee7ae4d72cbc60c4a3b94d7d3cd1fb754d1ab5452965f0203"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S8.BIN",
+      "bytes": 31404346,
+      "sha256": "a5c5a819251ee87a4427c56e6a377af76925f1909c3abf307485beb158d10a5a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630S9.BIN",
+      "bytes": 31404090,
+      "sha256": "22e7a9820c05fe6efc6f4c5065eccc88b66ca79002ae4ff355ced287c3f16058"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SA.BIN",
+      "bytes": 31404090,
+      "sha256": "03eef9b5f69ebf8f0d903a7af3345bb6f62f0da664adba0116a9be8a24b80820"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SB.BIN",
+      "bytes": 31404346,
+      "sha256": "b32b747f8a386ae4276c472e62bc75a660b0840ad227295ed58d1003bd56daea"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SC.BIN",
+      "bytes": 31406138,
+      "sha256": "135a489c8d53010021073f883cd10e09e3a5ea7ed476e305506bb9d3c32bd30d"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SD.BIN",
+      "bytes": 31406138,
+      "sha256": "b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SE.BIN",
+      "bytes": 31406138,
+      "sha256": "44bd4e23fac39e980e281879df765864cfab117859cdd880b45b98d78d2834a0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s100\\EG1630V8.BIN",
+      "bytes": 31414606,
+      "sha256": "3a53b1740d9bd4af4620f3584ee97a6783a49ac03b7c01ec0eb0275f9c41dc86"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s101\\EG1630V9.BIN",
+      "bytes": 31414858,
+      "sha256": "c6446924aafb3d1868affee475a2c4c976360b7b3fb00d7788e608f63768eeff"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s102\\EG1630VA.BIN",
+      "bytes": 31407562,
+      "sha256": "6f5b028e0893ce0b2851212242267331ce20c266cedba0ddebe9726227eb8a0c"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s103\\EG1630VB.BIN",
+      "bytes": 31415050,
+      "sha256": "b1ef82ba76feec04842819f5bddfb6b53db4297ff10a2a2c6399ec4cc0f00135"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s104\\EG1630VC.BIN",
+      "bytes": 31415050,
+      "sha256": "b1a008d2d57710ddf590243e8c4473f8cb36400f28cde34bccfeffd748c7343a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s105\\EG1630VD.BIN",
+      "bytes": 31416086,
+      "sha256": "1d855cfc98c3a11d5b6f56e0a14e580357c2fcb4639f5ea2ff4bd8c09b74b009"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s106\\EG1630VE.BIN",
+      "bytes": 31416274,
+      "sha256": "fbddf660f8886c71d60cd1a4f2899b4a101f7dddca839c884573c5c57ae5e67f"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s107\\EG1630VF.BIN",
+      "bytes": 31416274,
+      "sha256": "a5d15d2284abd2b63240ef28465d37a381d003f520107d797ac8b7c777bda30d"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s108\\EG1630VG.BIN",
+      "bytes": 31416274,
+      "sha256": "0fc91f465025823809eb4c6cedd45a439875ee636ca94555356ef8e455db06e2"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s114\\EG1630VK.BIN",
+      "bytes": 31416274,
+      "sha256": "1ecddc7c1649dffaaeb65d3d488a0702e9f0ae6d39311176c6d182c222408433"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s114\\EG1630VL.BIN",
+      "bytes": 31416274,
+      "sha256": "c115d7f62ce1f8da241f4739eb78bce6db8eb269ff59727b0f780f4b4458d899"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s15\\EG1630SF.BIN",
+      "bytes": 31406138,
+      "sha256": "d4cff55b4d5f0dc6c8034e42eca3df5673cda9d949306fb555f5d58886e45450"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s16-r1\\EG1630SG.BIN",
+      "bytes": 31406138,
+      "sha256": "aeb9739c8e54e5fe7f90cfbc412ac7b9e0a5d221d336edf72193f9dd8cb9e70a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s17\\EG1630SJ.BIN",
+      "bytes": 31406138,
+      "sha256": "81fb83ba23fe2e7aad71a7431ab96f77498763ed3a0dacb5652abc3caa0acce0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s18\\EG1630SK.BIN",
+      "bytes": 31406138,
+      "sha256": "5272590ccb7f0f64c5c5b158181136d6641875fb56738f5ff0e2e1fae6629a9c"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s19\\EG1630SL.BIN",
+      "bytes": 31406138,
+      "sha256": "ebdf01ff797d2480915675286e90ab24d4b18b58aebc517aa5111c3afd050519"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s23\\EG1630SQ.BIN",
+      "bytes": 31406138,
+      "sha256": "5f993000e945f2a2a178345360b5ac141975653928648899521eae097fd2cb9e"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s24\\EG1630SS.BIN",
+      "bytes": 31406138,
+      "sha256": "568bd592ed03e9cded386dc5e8fc4756fd88190cc6577d961016b10a6515dbfa"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s25\\EG1630ST.BIN",
+      "bytes": 31406338,
+      "sha256": "fbbb7f7ba20e281c0883f095035f768f4322b11488a3f31baa59eda78842cbd3"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s33\\EG1630T2.BIN",
+      "bytes": 31406138,
+      "sha256": "b527ffac4864eb75c05e1057655d3cb3590ccb28bea3750a09c96cec60c6c0ac"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s34\\EG1630T4.BIN",
+      "bytes": 31406138,
+      "sha256": "acb5e8588186c3de36bef98d8d46fd949c9ef635a6450a3e9ae9ac4ab8b5d9c3"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s35\\EG1630T6.BIN",
+      "bytes": 31406138,
+      "sha256": "f0938ac8e516563e21d4f55f0f9d11c26ad1afd05dc50b39a8f1991556577e5f"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s37\\EG1630T9.BIN",
+      "bytes": 31406358,
+      "sha256": "037afd4dbe73d099a898d8a6297a069cc60dcfdef259fe2d87eafcb6b1ebda52"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s38\\EG1630TB.BIN",
+      "bytes": 31406358,
+      "sha256": "bb590de7cc01b328903d3f6d45c4bc0a3cb6a2b64290e7269c5b3a61913af5d8"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s40\\EG1630TD.BIN",
+      "bytes": 31406358,
+      "sha256": "cc7833b205a81122aa8d9f5f1f006f03c43d4af6eb4682aa897918a6a97d660c"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s42\\EG1630TF.BIN",
+      "bytes": 31406358,
+      "sha256": "d4a5ae998c1686051e85725c5bd8fc50fe0739f13a8dc108eff7661c118edcbd"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s44\\EG1630TH.BIN",
+      "bytes": 31406358,
+      "sha256": "f30261b82fd390e7c383444fd6e909a0369dd87641cbc06001595ea9ca0017a8"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s45\\EG1630TI.BIN",
+      "bytes": 31406358,
+      "sha256": "76feed2f046f26cb1f7045fe9387a1dfcc14136c1b350e8ccad73a06ddbc4aa2"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s49\\EG1630TM.BIN",
+      "bytes": 31406586,
+      "sha256": "7cbecc82b8760a3253e5f911fdb0f00f366b1d764cd723b001096b7a7d38042e"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s50\\EG1630TN.BIN",
+      "bytes": 31406586,
+      "sha256": "812a440a4d707627b4a46feb4e894fc56d8ad391eb7db41c1c1692d810128b01"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s51\\EG1630TO.BIN",
+      "bytes": 31406586,
+      "sha256": "c9da9a74a19531ffff35fa491cba0c33d09b95f4e5521732c9979c420da8d0e8"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s52\\EG1630TP.BIN",
+      "bytes": 31406586,
+      "sha256": "65d8cc712e2ce4e5f4ea2de67335b32e0cc827d182f14889f5e33f67384bb708"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s53\\EG1630TQ.BIN",
+      "bytes": 31406586,
+      "sha256": "89025282f92de869883f7661948028e8cac97e88d27c7e57a94ac48ce324f78f"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s54\\EG1630TR.BIN",
+      "bytes": 31406586,
+      "sha256": "94465eae2da600b552236786bc3db934721fe7b702d6d0752af9c71df04631cc"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s55\\EG1630TS.BIN",
+      "bytes": 31406586,
+      "sha256": "cabf5b728024caee0e136a7658854d464f71ff0a8deb2af1c02a1c65e5cfead4"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s57\\EG1630TU.BIN",
+      "bytes": 31406642,
+      "sha256": "98505d8465cf78e479a5ad98d382062da2cd7c75fb98fed565e0b27a9a6223f7"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s59\\EG1630TW.BIN",
+      "bytes": 31406586,
+      "sha256": "95506922d76e65b3f2ff11628dc0c61c900ef1fa6fc3850e7dff4d3121ad2944"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s60\\EG1630TX.BIN",
+      "bytes": 31406586,
+      "sha256": "bd435a049b432c22e8e4739c18497dd7edc6fc6dad55aaa3bb97717e180f25a1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s61\\EG1630TY.BIN",
+      "bytes": 31406586,
+      "sha256": "ab38843ba29393cd97759e606f2829718aeb54c5617bfafe8d307e6ac48bd71e"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s62\\EG1630TZ.BIN",
+      "bytes": 31406586,
+      "sha256": "e42736006d984d8e2264c3857b0a0c31ad9d11976f355ee1e664efcc5405206d"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s63\\EG1630U0.BIN",
+      "bytes": 31406586,
+      "sha256": "7d925627717bbf7d5ff25142caadbcba4683c9cc2e2e0466bd9493ca22c5610c"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s65a\\EG1630U3.BIN",
+      "bytes": 31406586,
+      "sha256": "722cb9fba59749040cd01ff09647c257e36e327b7142da3619d926e8a1561645"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s65b\\EG1630U4.BIN",
+      "bytes": 31406586,
+      "sha256": "98a6922b3bc713b731026806f558e05096fec5121a22236ffe62ff2e1ea71f4f"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s66\\EG1630U5.BIN",
+      "bytes": 31406586,
+      "sha256": "0c987a9da3aec5464112e1df828cfc81f918177bc0d2949998efed7f1ddc9f7f"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s67\\EG1630U7.BIN",
+      "bytes": 31406586,
+      "sha256": "33f7be83534452b5f1db1dc6cccbaf09bc734562b2fe723c21aa2d4148975698"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s68\\EG1630U9.BIN",
+      "bytes": 31406586,
+      "sha256": "425769389803ff96f6300265b230d7252487f702d1a7e56357eb0df486394883"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s71\\EG1630UD.BIN",
+      "bytes": 31407562,
+      "sha256": "8b299ff2caf5729fc374ef9e4c94afe242a8322adc7fe2470722ea51a901ad62"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s72\\EG1630UE.BIN",
+      "bytes": 31407562,
+      "sha256": "3b349a0c45edf6d869aad83b95c1296f8bd73c24aac2be0b860aa96de5333964"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s73\\EG1630UF.BIN",
+      "bytes": 31407910,
+      "sha256": "8b9d273f796f855cf858162ea91d281047a5f0779267fe904d5dc737c598c5b0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s74\\EG1630UG.BIN",
+      "bytes": 31407910,
+      "sha256": "4d0244bb3404f6b343d2f2bb09a6685b93f46ea373c12ed8aef5eeafd402e1f2"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s75\\EG1630UH.BIN",
+      "bytes": 31407910,
+      "sha256": "84ec8ea0ec260d49e72a5c476e42dcf4d654c6b14f682cfd50dae41a9cbdc1de"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s76\\EG1630UI.BIN",
+      "bytes": 31408166,
+      "sha256": "2004daaf0957be375753898e630272c26477ad6bd7d01f0cd6ce8405b149cb2a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s77\\EG1630UJ.BIN",
+      "bytes": 31408478,
+      "sha256": "03c1867f7050fa9feea3f7ea65d7cea8379b573b850041ca56657b3e2270e442"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s78\\EG1630UK.BIN",
+      "bytes": 31408850,
+      "sha256": "83c15f23eb842340c3c55a8aa9ba4b08f29f0dd3f5f0fd717b6db847e24e03b1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s79\\EG1630UL.BIN",
+      "bytes": 31409050,
+      "sha256": "ef0446e1198bedafa087f8ec4043c904719f88dbf6d108e254eb24e9ba32ec28"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s80\\EG1630UM.BIN",
+      "bytes": 31409050,
+      "sha256": "c40ae267794c1915593145983636dcafafdf95e73c04cde21753931df54722bd"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s81\\EG1630UN.BIN",
+      "bytes": 31409518,
+      "sha256": "edea37af1e1efd0c7409cb32c0706c7c13225f7751d5be283a03ce54b3c1f862"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s82\\EG1630UO.BIN",
+      "bytes": 31410166,
+      "sha256": "570566eaee26a4e86bfefd6bb2dfdefb6e44704b17863ef34b02f4f01d25ee9d"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s82c\\EG1630UP.BIN",
+      "bytes": 31409698,
+      "sha256": "43a443a0935f0ee18bff1243807b41256ac0a2ad99a8ead4cdac5677ac977bdb"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s83\\EG1630UQ.BIN",
+      "bytes": 31410166,
+      "sha256": "51e3f3b4cc039007a790ea53a1b3bde73ae971479a383c1e22cea65f4e3afcff"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s84\\EG1630UR.BIN",
+      "bytes": 31410426,
+      "sha256": "1e0517af28b19eb8be76aec1551fabe317fab191f1a052d58b46ebaca6bf35ab"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s85\\EG1630US.BIN",
+      "bytes": 31410634,
+      "sha256": "d36de78bf9d7f2df1414e5413174b08bacaebdc98b1f55794afb0273be1503c6"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s86\\EG1630UT.BIN",
+      "bytes": 31410890,
+      "sha256": "e4644e7ddcb05be9d1f9d3f9f8dc0b4276ed05ba845aff5dac644eb5339c9918"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s87\\EG1630UU.BIN",
+      "bytes": 31410982,
+      "sha256": "bfc9cb0943f24f74bd5e8514a538f49223b3a9ffeff2a553fdfc14c0e69c71f0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s88\\EG1630UV.BIN",
+      "bytes": 31411058,
+      "sha256": "ac528ea409740648b3a8b2862d16f103dece866c8b21202c06f5f1fc4cabab93"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s89\\EG1630UW.BIN",
+      "bytes": 31411218,
+      "sha256": "e46d90ff833b9226aba6cd9af32b786717185b9662d1bbae2d090c43e188a5be"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s90\\EG1630UX.BIN",
+      "bytes": 31412774,
+      "sha256": "d7d895e9e4fc642ec70cea79befacbf4c8d488749d3f6bfefdae76ebbd1adceb"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s90-r1\\EG1630UX.BIN",
+      "bytes": 31413494,
+      "sha256": "a40f546c0258a5649296289f8b0ac392c06564f905d5fb4bc161c3b81dc9b058"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s91\\EG1630UY.BIN",
+      "bytes": 31413886,
+      "sha256": "c9faa152a6b0f6ee30b0ee6662c6c83c718b8fa2ccd00512772d755221322e94"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s91-r1\\EG1630UZ.BIN",
+      "bytes": 31413870,
+      "sha256": "e56286d5ebd7a271d01a79bcad1fbef084f068a5cd4b5f613f4fbeed310bfbf8"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s92\\EG1630V0.BIN",
+      "bytes": 31414026,
+      "sha256": "1db43517ac13ebdb7ff3af218277ce1cd944e9e3b36b3a517a998fb62cbd1a86"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s93\\EG1630V1.BIN",
+      "bytes": 31414138,
+      "sha256": "5922db68068bbbfba2067301a83c9143a133ddb94363dd83cde9f3cf00cb97e9"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s94\\EG1630V2.BIN",
+      "bytes": 31407562,
+      "sha256": "23d2a7c5b22c7e4cecd2453eefbb1fdb7bf1b32b458d839d810dc549acdc3cf0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s95\\EG1630V3.BIN",
+      "bytes": 31407562,
+      "sha256": "2ce272b2af9977d0f9dcbcd448646d7a845c365a1920ebabbb96ef2faae765a1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s96\\EG1630V4.BIN",
+      "bytes": 31414402,
+      "sha256": "77f613c78ad6868a4add633f4d8709d945729e4571ce663797d35a8ff9b47df5"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s97\\EG1630V5.BIN",
+      "bytes": 31407562,
+      "sha256": "df1d7233e446ac999512ae1cf8dfb5343f4d3de0b2f170b4bb535e91115775ec"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s98\\EG1630V6.BIN",
+      "bytes": 31407562,
+      "sha256": "6a03bc2662ca8e30c468803ab4ab12cb46c644f60f45ad0ee0427737ff4103cb"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s99\\EG1630V7.BIN",
+      "bytes": 31414402,
+      "sha256": "22a175763722da8e2a94410e22275e52a4766ba84d8d6a0013a60e8f2558f2ca"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\s14-split\\S14A\\EG1630SH.BIN",
+      "bytes": 31406138,
+      "sha256": "f7c774c0722e944079bd438af8c95c46d77f2b046d85808f327ea9323877a824"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\s14-split\\S14B\\EG1630SI.BIN",
+      "bytes": 31406138,
+      "sha256": "f3b0380c2dd1b5e413b602067f9157e368b72142541e920ecbf55a552ab8a718"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\usb-debug-s69\\EG1630UB.BIN",
+      "bytes": 31411926,
+      "sha256": "a72b1f4a3e4d6e27b073a057ccef3e6db315a40ccabb48b0afa21d243f82e1ae"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+      "bytes": 31407562,
+      "sha256": "1c3f76fbbc65246ccae8aebc7fbdbeaa65b1385f985e51ede5394838c0fc70db"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\video-v2\\quality-unlock-60min.experimental.eg.BIN",
+      "bytes": 31404090,
+      "sha256": "9be6e673828e72798abcd56236d81b11694882253dbe509f8c57ed5ad947babe"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\video-v3\\z50-c260-video-v3.experimental.eg.BIN",
+      "bytes": 31405114,
+      "sha256": "73d9175f681bb95a0fe30c8c32989b262dfa9d34a88fc14937635ffb30db155a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\video-v4\\z50-c260-video-v4.experimental.eg.BIN",
+      "bytes": 31405114,
+      "sha256": "491aaf539cfda6eee9f966dc9e127373dd90f35eabcfff92edfa3bb35476c909"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\video-v5\\z50-c260-video-v5.experimental.eg.BIN",
+      "bytes": 31406138,
+      "sha256": "76ae9d2d0f3b83cb1e8d0b3677093b59167a9f926019fc057b2caccba8a36880"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\video-v6\\z50-c260-video-v6.experimental.eg.BIN",
+      "bytes": 31406138,
+      "sha256": "58a4b0da28cd4ee9a7e3952f486df2b915095d3a0e722c5f2bba1b3d179f0609"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\video-v7\\z50-c260-video-v7.experimental.eg.BIN",
+      "bytes": 31406138,
+      "sha256": "2942a033af40b8667abf67c07e50f53a80a65705b62be4c1447140e6cdf15cb0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\video-v8\\z50-c260-video-v8.experimental.eg.BIN",
+      "bytes": 31406138,
+      "sha256": "8c462cca32ab05a9fe1b3443ca0c7eeb173979b446ea57e1a22c3477f1bffd6d"
+    }
+  ],
+  "tests_run": 515,
+  "skipped_tests": [],
+  "failures": [
+    [
+      "test_probe_passed (test_ptp_virtual_session.PtpVirtualSession.test_probe_passed)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_ptp_virtual_session.py\", line 40, in test_probe_passed\n    self.assertTrue(self.report['passed'], json.dumps(\nAssertionError: False is not true : {\"outcome\": \"completed\", \"error\": null}\n"
+    ],
+    [
+      "test_calibration_resolves_only_documented_pointers (test_usb_debug_host.DebugHostTests.test_calibration_resolves_only_documented_pointers)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_usb_debug_host.py\", line 96, in test_calibration_resolves_only_documented_pointers\n    self.assertEqual([p[1] for op,p in c.calls if op==0x94ff],\nAssertionError: Lists differ: [3247[19 chars] 3226133440, 3226156064, 3226178688, 322620131[45 chars]1808] != [3247[19 chars] 3226201312, 3226223936, 3226246560]\n\nFirst differing element 2:\n3226133440\n3226201312\n\nFirst list contains 5 additional elements.\nFirst extra element 5:\n3226201312\n\n+ [3247419208, 3224373456, 3226201312, 3226223936, 3226246560]\n- [3247419208,\n-  3224373456,\n-  3226133440,\n-  3226156064,\n-  3226178688,\n-  3226201312,\n-  3226223936,\n-  3226246560,\n-  3226269184,\n-  3226291808]\n"
+    ]
+  ],
+  "errors": [
+    [
+      "setUpClass (test_2016_model.T2016AckRegSibling)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 226, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016Banks)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 110, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016DelayedInputs)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 81, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016DoneByte)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 170, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016DoneByteDelayed)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 184, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016DriverContract)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 143, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016HypothesisPower)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 57, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016HypothesisTransfer)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 95, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016IrqDelivery)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 259, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016ModelOff)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 41, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_2016_model.T2016SiblingCtl)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_2016_model.py\", line 206, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_diag_s20.DiagS20)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_diag_s20.py\", line 83, in setUpClass\n    cls.s19, cls.s20 = load_image(S19), load_image(S20)\n                                        ^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\recording_lab.py\", line 50, in load_image\n    data = Path(path).read_bytes()\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py\", line 1019, in read_bytes\n    with self.open(mode='rb') as f:\n         ^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '%USERPROFILE%\\\\Desktop\\\\emulator\\\\output\\\\diag-s20\\\\EG1630SM.BIN'\n"
+    ],
+    [
+      "test_3440_all_consumers_read_actual_override (test_downstream_contract_lab.NativeDownstream.test_3440_all_consumers_read_actual_override)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_downstream_contract_lab.py\", line 17, in test_3440_all_consumers_read_actual_override\n    r=inspect((ROOT/'output/open-gate-s89/EG1630UW.BIN').read_bytes(),ps)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\downstream_contract_lab.py\", line 47, in inspect\n    lib=load_c_models_lib();m=lib.z50_v6_alloc()\n        ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "test_s87_s88_s89_separate_the_two_geometry_faults (test_downstream_contract_lab.NativeDownstream.test_s87_s88_s89_separate_the_two_geometry_faults)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_downstream_contract_lab.py\", line 10, in test_s87_s88_s89_separate_the_two_geometry_faults\n    result=inspect((ROOT/f'output/open-gate-s{build}/EG1630{suffix}.BIN').read_bytes(),ps)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\downstream_contract_lab.py\", line 47, in inspect\n    lib=load_c_models_lib();m=lib.z50_v6_alloc()\n        ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "test_unarmed_and_bisect_are_distinct (test_downstream_contract_lab.NativeDownstream.test_unarmed_and_bisect_are_distinct)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_downstream_contract_lab.py\", line 24, in test_unarmed_and_bisect_are_distinct\n    self.assertEqual(inspect(image)['hazards'],[])\n                     ^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\downstream_contract_lab.py\", line 47, in inspect\n    lib=load_c_models_lib();m=lib.z50_v6_alloc()\n        ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_finish_chain_lab.FinishChainTests)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_finish_chain_lab.py\", line 28, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "test_bounded_dma_ring_interrupts_and_failures (test_frame_device.FrameDeviceTests.test_bounded_dma_ring_interrupts_and_failures)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_frame_device.py\", line 122, in test_bounded_dma_ring_interrupts_and_failures\n    built = subprocess.run(cmd, capture_output=True, text=True)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_open_gate_v10.EncoderGeometryBridge)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_open_gate_v10.py\", line 315, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_open_gate_v10.ImpDeviceModel)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_open_gate_v10.py\", line 204, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_open_gate_v10.ResizerBPairs)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_open_gate_v10.py\", line 114, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_period_mechanism_s111.TResiduePeriodMechanism)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_period_mechanism_s111.py\", line 84, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "test_native_new_buffer_geometry_is_independent_of_filter_cycle (test_pipeline_v9.PipelineV9Tests.test_native_new_buffer_geometry_is_independent_of_filter_cycle)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_pipeline_v9.py\", line 51, in test_native_new_buffer_geometry_is_independent_of_filter_cycle\n    r70r = inspect_firmware((ROOT/'output/usb-debug-s70r/EG1630UC.BIN').read_bytes())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\pipeline_v9.py\", line 34, in inspect_firmware\n    result = evaluate_firmware(image, mode)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 757, in evaluate_firmware\n    lib = load_c_models_lib()\n          ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "test_native_sensor_hook_and_horizontal_consumer_contract (test_pipeline_v9.PipelineV9Tests.test_native_sensor_hook_and_horizontal_consumer_contract)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_pipeline_v9.py\", line 19, in test_native_sensor_hook_and_horizontal_consumer_contract\n    base, changed = inspect_firmware(a), inspect_firmware(b)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\pipeline_v9.py\", line 34, in inspect_firmware\n    result = evaluate_firmware(image, mode)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 757, in evaluate_firmware\n    lib = load_c_models_lib()\n          ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "test_native_window_override_is_not_a_name_lookup (test_pipeline_v9.PipelineV9Tests.test_native_window_override_is_not_a_name_lookup)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_pipeline_v9.py\", line 66, in test_native_window_override_is_not_a_name_lookup\n    r = inspect_firmware(paths[0].read_bytes())\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\pipeline_v9.py\", line 34, in inspect_firmware\n    result = evaluate_firmware(image, mode)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 757, in evaluate_firmware\n    lib = load_c_models_lib()\n          ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "test_unmodeled_fhd_path_is_unknown_not_a_success (test_pipeline_v9.PipelineV9Tests.test_unmodeled_fhd_path_is_unknown_not_a_success)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_pipeline_v9.py\", line 71, in test_unmodeled_fhd_path_is_unknown_not_a_success\n    r = inspect_firmware((ROOT/'output/install-safe/EG1630SD.BIN').read_bytes(), 'fhd_record')\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\pipeline_v9.py\", line 34, in inspect_firmware\n    result = evaluate_firmware(image, mode)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 757, in evaluate_firmware\n    lib = load_c_models_lib()\n          ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_pixel_fidelity_s110.CameraFilterFidelity)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_pixel_fidelity_s110.py\", line 54, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_pixel_fidelity_s110.CameraStateReplay)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_pixel_fidelity_s110.py\", line 140, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_resizer_rules_lab.ResizerRuleTests)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_resizer_rules_lab.py\", line 24, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "setUpClass (test_z50_c_models.Z50CModelsTest)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_z50_c_models.py\", line 273, in setUpClass\n    cls.lib = load_c_models_lib()\n              ^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\blind_check_lab.py\", line 464, in load_c_models_lib\n    result = subprocess.run(cmd, capture_output=True, text=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ],
+    [
+      "test_real_fill_dma_and_single_spi_packet_dispatch (test_z50_device_dispatch.GeneratedDeviceDispatchTests.test_real_fill_dma_and_single_spi_packet_dispatch)",
+      "Traceback (most recent call last):\n  File \"%USERPROFILE%\\Desktop\\emulator\\emulator\\test_z50_device_dispatch.py\", line 185, in test_real_fill_dma_and_single_spi_packet_dispatch\n    built = subprocess.run(cmd, capture_output=True, text=True)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u041d\u0435 \u0443\u0434\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u0439\u0442\u0438 \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b\n"
+    ]
+  ],
+  "expected_failures": [],
+  "unexpected_successes": [],
+  "elapsed_seconds": 1144.344
+}

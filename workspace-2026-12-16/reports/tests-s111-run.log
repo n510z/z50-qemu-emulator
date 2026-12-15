@@ -1,0 +1,1337 @@
+test_command_then_nonzero (test_2016_model.T2016AckRegSibling.test_command_then_nonzero) ... ok
+test_non_ack_register_not_armed (test_2016_model.T2016AckRegSibling.test_non_ack_register_not_armed) ... ok
+test_channel_bank_roundtrip (test_2016_model.T2016Banks.test_channel_bank_roundtrip) ... ok
+test_irq_group_word_access (test_2016_model.T2016Banks.test_irq_group_word_access) ... ok
+test_sibling_data_bank (test_2016_model.T2016Banks.test_sibling_data_bank) ... ok
+test_unclaimed_outside_banks (test_2016_model.T2016Banks.test_unclaimed_outside_banks) ... ok
+test_ready_on_third_read_and_input_lines (test_2016_model.T2016DelayedInputs.test_ready_on_third_read_and_input_lines) ... ok
+test_clear_then_nonzero (test_2016_model.T2016DoneByte.test_clear_then_nonzero) ... ok
+test_done_on_third_poll (test_2016_model.T2016DoneByteDelayed.test_done_on_third_poll) ... ok
+test_no_clear_no_done (test_2016_model.T2016DoneByteDelayed.test_no_clear_no_done) ... ok
+test_poll_isr_release_cycle (test_2016_model.T2016DriverContract.test_poll_isr_release_cycle) ... ok
+test_01_first_read_ready (test_2016_model.T2016HypothesisPower.test_01_first_read_ready) ... ok
+test_02_ack_write_back_clears_bit1 (test_2016_model.T2016HypothesisPower.test_02_ack_write_back_clears_bit1) ... Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2017f824 size=1 value=0x0000005a
+Z50_2016_ACCESS R addr=0x2017f824 size=1 value=0x00000000
+Z50_2016_HYPOTHESIS event=ack_reg_done addr=0x2017f824 n=1 note=command_done_semantics_unverified
+Z50_2016_ACCESS R addr=0x2017f820 size=1 value=0x00000000
+Z50_2016_ACCESS W addr=0x2017f828 size=1 value=0x00000033
+Z50_2016_ACCESS R addr=0x2017f828 size=1 value=0x00000000
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2016c000 size=1 value=0x00000055
+Z50_2016_ACCESS R addr=0x2016c000 size=1 value=0x00000000
+Z50_2016_ACCESS W addr=0x2016c400 size=1 value=0x0000000f
+Z50_2016_ACCESS R addr=0x2016c400 size=1 value=0x00000000
+Z50_2016_ACCESS W addr=0x20160400 size=4 value=0xaabbccdd
+Z50_2016_ACCESS R addr=0x20160400 size=4 value=0x00000000
+Z50_2016_ACCESS W addr=0x2017f880 size=1 value=0x00000042
+Z50_2016_ACCESS R addr=0x2017f880 size=1 value=0x00000000
+Z50_2016_MODEL armed hypothesis=p ready_reads=3 inputs=0x5 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_HYPOTHESIS event=ready_after_reads n=3 note=bit1_semantics_unverified one_shot=1
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2016c0a8 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x2016c0a8 size=1 value=0x00000000
+Z50_2016_HYPOTHESIS event=ack_reg_done addr=0x2016c0a8 n=1 note=command_done_semantics_unverified
+Z50_2016_ACCESS R addr=0x2016c0a8 size=1 value=0x00000000
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=3 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2016c0a8 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x2016c0a8 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x2016c0a8 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x2016c0a8 size=1 value=0x00000000
+Z50_2016_HYPOTHESIS event=ack_reg_done addr=0x2016c0a8 n=3 note=command_done_semantics_unverified
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=3 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS R addr=0x2016c0a8 size=1 value=0x00000000
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_HYPOTHESIS event=ready_after_reads n=1 note=bit1_semantics_unverified one_shot=1
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_ACCESS W addr=0x2016c010 size=1 value=0x00000002
+Z50_2016_HYPOTHESIS event=ack_clears_bit1 note=data_source_unmodeled_bit_will_stay_low
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_HYPOTHESIS event=ready_after_reads n=1 note=bit1_semantics_unverified one_shot=1
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_ok
+test_transfer_trigger_raises_bit1 (test_2016_model.T2016HypothesisTransfer.test_transfer_trigger_raises_bit1) ... ok
+test_01_command_arms_cause_sub_line_and_response (test_2016_model.T2016IrqDelivery.test_01_command_arms_cause_sub_line_and_response) ... ok
+test_02_dispatcher_read_sees_bit2_then_guard_clears (test_2016_model.T2016IrqDelivery.test_02_dispatcher_read_sees_bit2_then_guard_clears) ... ok
+test_03_isr_sub_read_then_guard (test_2016_model.T2016IrqDelivery.test_03_isr_sub_read_then_guard) ... ok
+test_04_ack_write_clears_latch (test_2016_model.T2016IrqDelivery.test_04_ack_write_clears_latch) ... ok
+test_05_no_irq_knobs_no_delivery (test_2016_model.T2016IrqDelivery.test_05_no_irq_knobs_no_delivery) ... ok
+test_06_dispatcher_bit3_registers_retained (test_2016_model.T2016IrqDelivery.test_06_dispatcher_bit3_registers_retained)
+0x20160420 and 0x201605c0 bank extension: dispatcher bit-3 path ... 2016_HYPOTHESIS event=ready_after_reads n=1 note=bit1_semantics_unverified one_shot=1
+Z50_2016_ACCESS W addr=0x2016c010 size=1 value=0x00000002
+Z50_2016_HYPOTHESIS event=ack_clears_bit1 note=data_source_unmodeled_bit_will_stay_low
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_MODEL armed hypothesis=t ready_reads=1000 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_ACCESS W addr=0x2016c098 size=1 value=0x00000010
+Z50_2016_HYPOTHESIS event=ready_after_trigger addr=0x2016c098 value=0x00000010 note=unverified
+Z50_2016_ACCESS R addr=0x2016c010 size=1 value=0x00000000
+Z50_2016_MODEL irq_delivery=1 intid=132 resp=0x12,0x34 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2017f850 size=1 value=0x00000011
+Z50_2016_HYPOTHESIS event=irq_assert intid=132 cause_bit=2 sub_bit=2 resp=0x12,0x34 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_ACCESS R addr=0x2017f8c0 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x2017f8c4 size=1 value=0x00000000
+Z50_2016_MODEL irq_delivery=1 intid=132 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2017f850 size=1 value=0x00000011
+Z50_2016_HYPOTHESIS event=irq_assert intid=132 cause_bit=2 sub_bit=2 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_ACCESS R addr=0x201605c0 size=4 value=0x00000000
+Z50_2016_ACCESS R addr=0x201605c0 size=4 value=0x00000000
+Z50_2016_HYPOTHESIS event=irq_guard_mcause_reads intid=132 level=0 cause=0x00 sub=0x04 note=latch_semantics_unverified
+Z50_2016_MODEL irq_delivery=1 intid=132 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2017f850 size=1 value=0x00000011
+Z50_2016_HYPOTHESIS event=irq_assert intid=132 cause_bit=2 sub_bit=2 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_ACCESS R addr=0x20160414 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x20160414 size=1 value=0x00000000
+Z50_2016_MODEL irq_delivery=1 intid=132 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2017f850 size=1 value=0x00000011
+Z50_2016_HYPOTHESIS event=irq_assert intid=132 cause_bit=2 sub_bit=2 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_ACCESS W addr=0x201605c0 size=1 value=0x00000004
+Z50_2016_HYPOTHESIS event=irq_ack_write intid=132 level=0 cause=0x00 sub=0x04 note=latch_semantics_unverified
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2017f850 size=1 value=0x00000011
+Z50_2016_MODEL irq_delivery=1 intid=132 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x20160420 size=1 value=0x00000003
+Z50_2016_ACCESS R addr=0x20160420 size=1 value=0x00000000
+Z50_2016_ACCESS W addr=0x201605c8 size=2 value=0x00001234
+Z50_2016_ACCESS R addr=0x201605c8 size=ok
+test_07_live_go_trigger_sets_sub_bit1 (test_2016_model.T2016IrqDelivery.test_07_live_go_trigger_sets_sub_bit1)
+LIVE path (lv-step42 runs): FUN_10269708 f810 |= 0x20 waits event ... ok
+test_08_go_write_without_cmd_bit_inert (test_2016_model.T2016IrqDelivery.test_08_go_write_without_cmd_bit_inert) ... ok
+test_off_claims_nothing (test_2016_model.T2016ModelOff.test_off_claims_nothing) ... ok
+test_retention_and_bic_writeback (test_2016_model.T2016SiblingCtl.test_retention_and_bic_writeback) ... ok
+test_camera_verified_flags_are_explicit (test_build_registry.BuildRegistryTests.test_camera_verified_flags_are_explicit) ... ok
+test_firmware_builds_ship_exact_copies (test_build_registry.BuildRegistryTests.test_firmware_builds_ship_exact_copies) ... ok
+test_output_images_match_their_manifests (test_build_registry.BuildRegistryTests.test_output_images_match_their_manifests) ... ok
+test_required_builds_present_with_manifests (test_build_registry.BuildRegistryTests.test_required_builds_present_with_manifests) ... ok
+test_console_passed (test_camera_console.CameraConsole.test_console_passed) ... ok
+test_dial_submit_accepted (test_camera_console.CameraConsole.test_dial_submit_accepted) ... ok
+test_manager_flags_readable (test_camera_console.CameraConsole.test_manager_flags_readable) ... ok
+test_setting_read_native (test_camera_console.CameraConsole.test_setting_read_native) ... ok
+setUpClass (test_diag_s20.DiagS20) ... ERROR
+test_hook_only_spawns_task (test_diag_s26.DiagS26.test_hook_only_spawns_task) ... ok
+test_task_body (test_diag_s26.DiagS26.test_task_body) ... ok
+test_correct_svc_codes_and_historical_negative (test_diag_s27.DiagS27.test_correct_svc_codes_and_historical_negative) ... ok
+test_creation_and_start_failure_cleanup (test_diag_s27.DiagS27.test_creation_and_start_failure_cleanup) ... ok
+test_decoder_handles_checkpoint_metadata_and_truncation (test_diag_s27.DiagS27.test_decoder_handles_checkpoint_metadata_and_truncation) ... ok
+test_invalid_pool_still_closes_real_metadata_layout (test_diag_s27.DiagS27.test_invalid_pool_still_closes_real_metadata_layout) ... ok
+test_native_buffer_hook_gate_preserves_descriptor (test_diag_s27.DiagS27.test_native_buffer_hook_gate_preserves_descriptor) ... ok
+test_open_short_write_and_delay_errors (test_diag_s27.DiagS27.test_open_short_write_and_delay_errors) ... ok
+test_pixel_windows_and_snapshot_timing (test_diag_s27.DiagS27.test_pixel_windows_and_snapshot_timing) ... ok
+test_call_targets_and_modes (test_diag_s28.DiagS28.test_call_targets_and_modes) ... ok
+test_decoder_failure_and_truncation (test_diag_s28.DiagS28.test_decoder_failure_and_truncation) ... ok
+test_decoder_on_synthetic_series (test_diag_s28.DiagS28.test_decoder_on_synthetic_series) ... ok
+test_fixed_task_name (test_diag_s28.DiagS28.test_fixed_task_name) ... ok
+test_prefix_equals_s27 (test_diag_s28.DiagS28.test_prefix_equals_s27) ... ok
+test_rebuild_matches_saved (test_diag_s28.DiagS28.test_rebuild_matches_saved) ... ok
+test_rejects_other_source (test_diag_s28.DiagS28.test_rejects_other_source) ... ok
+test_call_targets (test_diag_s29.DiagS29.test_call_targets) ... ok
+test_layout (test_diag_s29.DiagS29.test_layout) ... ok
+test_only_gate_wrapper_changed_inside_s24 (test_diag_s29.DiagS29.test_only_gate_wrapper_changed_inside_s24) ... ok
+test_rebuild_matches_saved (test_diag_s29.DiagS29.test_rebuild_matches_saved) ... ok
+test_decoder (test_diag_s30.DiagS30.test_decoder) ... ok
+test_layout_fits_native_clean (test_diag_s30.DiagS30.test_layout_fits_native_clean) ... ok
+test_only_gate_wrapper_changed_inside_s24 (test_diag_s30.DiagS30.test_only_gate_wrapper_changed_inside_s24) ... ok
+test_rebuild_matches_saved (test_diag_s30.DiagS30.test_rebuild_matches_saved) ... ok
+test_spawner_matches_s29 (test_diag_s30.DiagS30.test_spawner_matches_s29) ... ok
+test_cache_contract (test_diag_s31.DiagS31.test_cache_contract) ... ok
+test_decoder (test_diag_s31.DiagS31.test_decoder) ... ok
+test_layout (test_diag_s31.DiagS31.test_layout) ... ok
+test_mmio_summary (test_diag_s31.DiagS31.test_mmio_summary) ... ok
+test_photo_static_gate (test_diag_s31.DiagS31.test_photo_static_gate) ... ok
+test_rebuild_matches_saved (test_diag_s31.DiagS31.test_rebuild_matches_saved) ... ok
+test_wrapper_and_spawner_equal_hardware_run_s30 (test_diag_s31.DiagS31.test_wrapper_and_spawner_equal_hardware_run_s30) ... ok
+test_layout_fits_native_clean (test_diag_s32.DiagS32.test_layout_fits_native_clean) ... ok
+test_photo_static_gate (test_diag_s32.DiagS32.test_photo_static_gate) ... ok
+test_rate_decoder (test_diag_s32.DiagS32.test_rate_decoder) ... ok
+test_rebuild_matches_saved (test_diag_s32.DiagS32.test_rebuild_matches_saved) ... ok
+test_wrapper_and_spawner_equal_hardware_run_s31 (test_diag_s32.DiagS32.test_wrapper_and_spawner_equal_hardware_run_s31) ... ok
+test_hook_site (test_diag_s36.DiagS36.test_hook_site) ... ok
+test_rebuild_matches_saved (test_diag_s36.DiagS36.test_rebuild_matches_saved) ... ok
+test_scratch_outside_eg_image (test_diag_s36.DiagS36.test_scratch_outside_eg_image) ... ok
+test_trampoline_tail_replays_prologue (test_diag_s36.DiagS36.test_trampoline_tail_replays_prologue) ... ok
+test_bad_resource_pointer_and_size_are_rejected (test_diag_s58.DiagnosticS58.test_bad_resource_pointer_and_size_are_rejected) ... ok
+test_cleanup_failures_and_no_forged_footer (test_diag_s58.DiagnosticS58.test_cleanup_failures_and_no_forged_footer) ... ok
+test_encoder_parameter_snapshot_has_native_pointer_provenance (test_diag_s58.DiagnosticS58.test_encoder_parameter_snapshot_has_native_pointer_provenance) ... ok
+test_full_resource_exact_chunks_and_immutable_state (test_diag_s58.DiagnosticS58.test_full_resource_exact_chunks_and_immutable_state) ... ok
+test_native_photo_builder_matches_source (test_diag_s58.DiagnosticS58.test_native_photo_builder_matches_source) ... ok
+test_photo_and_other_modes_cannot_spawn (test_diag_s58.DiagnosticS58.test_photo_and_other_modes_cannot_spawn) ... ok
+test_3440_all_consumers_read_actual_override (test_downstream_contract_lab.NativeDownstream.test_3440_all_consumers_read_actual_override) ... ok
+test_s87_s88_s89_separate_the_two_geometry_faults (test_downstream_contract_lab.NativeDownstream.test_s87_s88_s89_separate_the_two_geometry_faults) ... ok
+test_unarmed_and_bisect_are_distinct (test_downstream_contract_lab.NativeDownstream.test_unarmed_and_bisect_are_distinct) ... ok
+test_native_height_dependency_without_encoding_claim (test_encoder_geometry_lab.EncoderGeometry.test_native_height_dependency_without_encoding_claim) ... ok
+test_control_4000_closes_with_thumbnails_and_event_40 (test_finish_chain_lab.FinishChainTests.test_control_4000_closes_with_thumbnails_and_event_40) ... ok
+test_e2_bit6_requires_t2_width_4000 (test_finish_chain_lab.FinishChainTests.test_e2_bit6_requires_t2_width_4000) ... ok
+test_e2_t1_width_does_not_matter (test_finish_chain_lab.FinishChainTests.test_e2_t1_width_does_not_matter) ... ok
+test_frames_outside_recording_are_ignored (test_finish_chain_lab.FinishChainTests.test_frames_outside_recording_are_ignored) ... ok
+test_s89_s91_3968_hangs_with_open_file (test_finish_chain_lab.FinishChainTests.test_s89_s91_3968_hangs_with_open_file) ... ok
+test_t1_3446_t2_4000_closes (test_finish_chain_lab.FinishChainTests.test_t1_3446_t2_4000_closes) ... ok
+test_zero_frames_does_not_close (test_finish_chain_lab.FinishChainTests.test_zero_frames_does_not_close) ... ok
+test_boundary_is_observed_without_claiming_file_saved (test_finish_trace_decode.FinishTraceDecode.test_boundary_is_observed_without_claiming_file_saved) ... ok
+test_invalid_or_stale_records_do_not_establish_return (test_finish_trace_decode.FinishTraceDecode.test_invalid_or_stale_records_do_not_establish_return) ... ok
+test_bounded_dma_ring_interrupts_and_failures (test_frame_device.FrameDeviceTests.test_bounded_dma_ring_interrupts_and_failures) ... ok
+test_camera_periods_reproduced_per_step (test_grid_beat_lab.GridBeatTests.test_camera_periods_reproduced_per_step) ... ok
+test_horizontal_28_table (test_grid_beat_lab.GridBeatTests.test_horizontal_28_table) ... ok
+test_model_does_not_claim_the_cause (test_grid_beat_lab.GridBeatTests.test_model_does_not_claim_the_cause) ... ok
+test_monotonic_in_step (test_grid_beat_lab.GridBeatTests.test_monotonic_in_step) ... ok
+test_report_error_within_tolerance (test_grid_beat_lab.GridBeatTests.test_report_error_within_tolerance) ... ok
+test_dedicated_uart_and_historical_fallback (test_guest_evidence.GuestEvidenceTests.test_dedicated_uart_and_historical_fallback) ... ok
+test_interleaved_character_trace (test_guest_evidence.GuestEvidenceTests.test_interleaved_character_trace) ... ok
+test_native_exception_identifies_failure (test_guest_evidence.GuestEvidenceTests.test_native_exception_identifies_failure) ... ok
+test_partial_header_remains_failure (test_guest_evidence.GuestEvidenceTests.test_partial_header_remains_failure) ... ok
+test_both_native_isrs_read_and_ack_captured_status (test_irq_callback_lab.NativeIrqTests.test_both_native_isrs_read_and_ack_captured_status) ... ok
+test_captured_imp0_status_sets_error_event (test_irq_callback_lab.NativeIrqTests.test_captured_imp0_status_sets_error_event) ... ok
+test_driver_flag_overrides_group_classification (test_irq_callback_lab.NativeIrqTests.test_driver_flag_overrides_group_classification) ... ok
+test_dual_imp1_does_not_independently_set_error_event (test_irq_callback_lab.NativeIrqTests.test_dual_imp1_does_not_independently_set_error_event) ... ok
+test_group_zero_does_not_take_group_one_error_branch (test_irq_callback_lab.NativeIrqTests.test_group_zero_does_not_take_group_one_error_branch) ... ok
+test_nonmatching_status_is_group_zero (test_irq_callback_lab.NativeIrqTests.test_nonmatching_status_is_group_zero) ... ok
+test_partial_done_bit_does_not_take_error_branch (test_irq_callback_lab.NativeIrqTests.test_partial_done_bit_does_not_take_error_branch) ... ok
+test_corrupted_log_is_rejected (test_irq_capture_decode.IrqCaptureTests.test_corrupted_log_is_rejected) ... ok
+test_s79_prestart_is_verified_and_decoded (test_irq_capture_decode.IrqCaptureTests.test_s79_prestart_is_verified_and_decoded) ... ok
+test_stop_failure_does_not_discard_completed_irq_evidence (test_irq_capture_decode.IrqCaptureTests.test_stop_failure_does_not_discard_completed_irq_evidence) ... ok
+test_uninitialized_override_is_not_an_irq_log (test_irq_capture_decode.IrqCaptureTests.test_uninitialized_override_is_not_an_irq_log) ... ok
+test_initial_packet_status_selects_ready_or_failure (test_kept_data_lab.KeptDataContracts.test_initial_packet_status_selects_ready_or_failure) ... ok
+test_oversized_body_never_reaches_client (test_kept_data_lab.KeptDataContracts.test_oversized_body_never_reaches_client) ... ok
+test_ready_requests_property_write_failure_only_sets_flag (test_kept_data_lab.KeptDataContracts.test_ready_requests_property_write_failure_only_sets_flag) ... ok
+test_scratch_offset (test_kept_data_lab.KeptDataContracts.test_scratch_offset) ... ok
+test_unrelated_notification_does_not_mark_ready (test_kept_data_lab.KeptDataContracts.test_unrelated_notification_does_not_mark_ready) ... ok
+test_exact_build (test_open_gate_s100.S100.test_exact_build) ... ok
+test_fee5_still_dispatched (test_open_gate_s100.S100.test_fee5_still_dispatched) ... ok
+test_refusals (test_open_gate_s100.S100.test_refusals) ... ok
+test_writes_block_words (test_open_gate_s100.S100.test_writes_block_words) ... ok
+test_exact_build (test_open_gate_s101.S101.test_exact_build) ... ok
+test_mode_stub_bytes (test_open_gate_s101.S101.test_mode_stub_bytes) ... ok
+test_override_changes_only_named_registers (test_open_gate_s101.S101.test_override_changes_only_named_registers) ... ok
+test_source_struct_untouched (test_open_gate_s101.S101.test_source_struct_untouched) ... ok
+test_unarmed_equals_s100 (test_open_gate_s101.S101.test_unarmed_equals_s100) ... ok
+test_exact_build (test_open_gate_s102.S102.test_exact_build) ... ok
+test_only_listed_bytes_differ_from_s98 (test_open_gate_s102.S102.test_only_listed_bytes_differ_from_s98) ... ok
+test_reverted_equal_s13 (test_open_gate_s102.S102.test_reverted_equal_s13) ... ok
+test_window_stays_26 (test_open_gate_s102.S102.test_window_stays_26) ... ok
+test_armed_journal_no_change (test_open_gate_s103.S103.test_armed_journal_no_change) ... ok
+test_exact_build (test_open_gate_s103.S103.test_exact_build) ... ok
+test_override_only_on_match (test_open_gate_s103.S103.test_override_only_on_match) ... ok
+test_picture_bytes (test_open_gate_s103.S103.test_picture_bytes) ... ok
+test_unarmed_tail_equals_stock (test_open_gate_s103.S103.test_unarmed_tail_equals_stock) ... ok
+test_exact_build (test_open_gate_s104.S104.test_exact_build) ... ok
+test_pasp_off (test_open_gate_s104.S104.test_pasp_off) ... ok
+test_s103_debug_and_window_kept (test_open_gate_s104.S104.test_s103_debug_and_window_kept) ... ok
+test_widths (test_open_gate_s104.S104.test_widths) ... ok
+test_every_site_stock_and_live (test_open_gate_s105.S105.test_every_site_stock_and_live) ... ok
+test_exact_build (test_open_gate_s105.S105.test_exact_build) ... ok
+test_island_inside_dead_body (test_open_gate_s105.S105.test_island_inside_dead_body) ... ok
+test_site_equals_stock_movw_when_unarmed (test_open_gate_s105.S105.test_site_equals_stock_movw_when_unarmed) ... ok
+test_exact_build (test_open_gate_s106.S106.test_exact_build) ... ok
+test_full_screen_only_for_movie_4k (test_open_gate_s106.S106.test_full_screen_only_for_movie_4k) ... ok
+test_journal_capped (test_open_gate_s106.S106.test_journal_capped) ... ok
+test_preview_record_fits (test_open_gate_s106.S106.test_preview_record_fits) ... ok
+test_t2_lookup (test_open_gate_s106.S106.test_t2_lookup) ... ok
+test_default_frame (test_open_gate_s107.S107.test_default_frame) ... ok
+test_exact_builds (test_open_gate_s107.S107.test_exact_builds) ... ok
+test_preview_record (test_open_gate_s107.S107.test_preview_record) ... ok
+test_s108_pasp_and_t1 (test_open_gate_s107.S107.test_s108_pasp_and_t1) ... ok
+test_window_stub_kept (test_open_gate_s107.S107.test_window_stub_kept) ... ok
+test_all_optional_packet_combinations_and_switching (test_open_gate_s15.OpenGateS15Tests.test_all_optional_packet_combinations_and_switching) ... ok
+test_connected_recording_contracts_all_three_qualities (test_open_gate_s15.OpenGateS15Tests.test_connected_recording_contracts_all_three_qualities) ... ok
+test_entire_native_builder_changes_only_six_area_bytes (test_open_gate_s15.OpenGateS15Tests.test_entire_native_builder_changes_only_six_area_bytes) ... ok
+test_guard_requires_movie_fhd_ordinary_selected_type3 (test_open_gate_s15.OpenGateS15Tests.test_guard_requires_movie_fhd_ordinary_selected_type3) ... ok
+test_reproducible_selected_image_and_guards (test_open_gate_s15.OpenGateS15Tests.test_reproducible_selected_image_and_guards) ... ok
+test_exact_saved_build (test_open_gate_s16.OpenGateS16Tests.test_exact_saved_build) ... ok
+test_native_isp_selection_isolation_all_channels (test_open_gate_s16.OpenGateS16Tests.test_native_isp_selection_isolation_all_channels) ... ok
+test_packet_and_isp_geometry_agree_for_fhd_full_area (test_open_gate_s16.OpenGateS16Tests.test_packet_and_isp_geometry_agree_for_fhd_full_area) ... ok
+test_recording_contract_and_negative_controls (test_open_gate_s16.OpenGateS16Tests.test_recording_contract_and_negative_controls) ... ok
+test_guarded_case_equals_native_photo (test_open_gate_s19.OpenGateS19.test_guarded_case_equals_native_photo) ... ok
+test_other_states_unchanged (test_open_gate_s19.OpenGateS19.test_other_states_unchanged) ... ok
+test_photo_geometry (test_open_gate_s19.OpenGateS19.test_photo_geometry) ... ok
+test_guarded_states_get_photo_geometry (test_open_gate_s25.OpenGateS25.test_guarded_states_get_photo_geometry) ... ok
+test_quarter_size (test_open_gate_s25.OpenGateS25.test_quarter_size) ... ok
+test_correction_groups (test_open_gate_s33.OpenGateS33.test_correction_groups) ... ok
+test_mode_21_is_4k_timing_full_height (test_open_gate_s33.OpenGateS33.test_mode_21_is_4k_timing_full_height) ... ok
+test_only_4k_columns_changed (test_open_gate_s33.OpenGateS33.test_only_4k_columns_changed) ... ok
+test_rebuild_matches_saved (test_open_gate_s33.OpenGateS33.test_rebuild_matches_saved) ... ok
+test_native_geometry_only_4k_types_change (test_open_gate_s34.OpenGateS34.test_native_geometry_only_4k_types_change) ... ok
+test_only_one_instruction_changed (test_open_gate_s34.OpenGateS34.test_only_one_instruction_changed) ... ok
+test_rebuild_matches_saved (test_open_gate_s34.OpenGateS34.test_rebuild_matches_saved) ... ok
+test_only_request_5_block_changes (test_open_gate_s35.OpenGateS35.test_only_request_5_block_changes) ... ok
+test_rebuild_matches_saved (test_open_gate_s35.OpenGateS35.test_rebuild_matches_saved) ... ok
+test_single_byte_diff (test_open_gate_s35.OpenGateS35.test_single_byte_diff) ... ok
+test_gate_is_exact_mode13_window (test_open_gate_s37.OpenGateS37.test_gate_is_exact_mode13_window) ... ok
+test_only_hook_site_changed_inside_s35 (test_open_gate_s37.OpenGateS37.test_only_hook_site_changed_inside_s35) ... ok
+test_rebuild_matches_saved (test_open_gate_s37.OpenGateS37.test_rebuild_matches_saved) ... ok
+test_buffer_descriptors (test_open_gate_s59.S59S60Blocks.test_buffer_descriptors) ... ok
+test_isp_4k_descriptor (test_open_gate_s59.S59S60Blocks.test_isp_4k_descriptor) ... ok
+test_isp_final_size (test_open_gate_s59.S59S60Blocks.test_isp_final_size) ... ok
+test_movie_chain_only_in_s60 (test_open_gate_s59.S59S60Blocks.test_movie_chain_only_in_s60) ... ok
+test_lookup_returns_new_width (test_open_gate_s59.S61SizeTable.test_lookup_returns_new_width) ... ok
+test_s62_13_8 (test_open_gate_s59.S62HorizontalResizer.test_s62_13_8) ... ok
+test_stock_7_5 (test_open_gate_s59.S62HorizontalResizer.test_stock_7_5) ... ok
+test_tail (test_open_gate_s59.S66TailCycle.test_tail) ... ok
+test_stock_and_s67 (test_open_gate_s59.S67ResizerBuffer.test_stock_and_s67) ... ok
+test_s68 (test_open_gate_s59.S68FullChain.test_s68) ... ok
+test_s67_chain (test_open_gate_s59.S71OnUsbDebugger.test_s67_chain) ... ok
+test_s70r_and_s57_words_kept (test_open_gate_s59.S71OnUsbDebugger.test_s70r_and_s57_words_kept) ... ok
+test_tiles (test_open_gate_s59.S72DualImpTiles.test_tiles) ... ok
+test_armed_patches_b_only (test_open_gate_s73.S73Hook.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s73.S73Hook.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s73.S73Hook.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s73.S73Hook.test_wrong_identity_or_magic_is_stock) ... ok
+test_other_codes_fall_back (test_open_gate_s73.S73Write.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s73.S73Write.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s73.S73Write.test_write_in_movie) ... ok
+test_same_state_as_s75 (test_open_gate_s76.S76Snapshot.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s76.S76Snapshot.test_snapshot_only_when_armed_dual_first) ... ok
+test_log_entry (test_open_gate_s77.S77Wrappers.test_log_entry) ... ok
+test_only_literals_changed (test_open_gate_s77.S77Wrappers.test_only_literals_changed) ... ok
+test_reaches_original_with_same_state (test_open_gate_s77.S77Wrappers.test_reaches_original_with_same_state) ... ok
+test_other_codes_fall_back (test_open_gate_s78.S78Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s78.S78Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s78.S78Commands.test_write_in_movie) ... ok
+test_armed_patches_b_only (test_open_gate_s78.S78Filter.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s78.S78Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s78.S78Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s78.S78Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_same_state_as_s75 (test_open_gate_s78.S78Snapshot.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s78.S78Snapshot.test_snapshot_only_when_armed_dual_first) ... ok
+test_gate_preserves_callback_state (test_open_gate_s78.S78Tests.test_gate_preserves_callback_state) ... ok
+test_saved_build_is_reproducible_and_only_three_literals_change (test_open_gate_s78.S78Tests.test_saved_build_is_reproducible_and_only_three_literals_change) ... ok
+test_other_codes_fall_back (test_open_gate_s79.S79Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s79.S79Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s79.S79Commands.test_write_in_movie) ... ok
+test_armed_patches_b_only (test_open_gate_s79.S79Filter.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s79.S79Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s79.S79Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s79.S79Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s79.S79PrestartTests.test_capture_and_activation_preserve_native_state) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s79.S79PrestartTests.test_exact_rebuild_and_bounded_changes) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s79.S79PrestartTests.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s79.S79ReleaseSnapshot.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s79.S79ReleaseSnapshot.test_snapshot_only_when_armed_dual_first) ... ok
+test_exact_rebuild (test_open_gate_s80.S80Bytes.test_exact_rebuild) ... ok
+test_only_hook_sites_differ_from_s70r (test_open_gate_s80.S80Bytes.test_only_hook_sites_differ_from_s70r) ... ok
+test_other_codes_fall_back (test_open_gate_s80.S80Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s80.S80Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s80.S80Commands.test_write_in_movie) ... ok
+test_armed_patches_b_only (test_open_gate_s80.S80Filter.test_armed_patches_b_only) ... ok
+test_noop_arm_keeps_stock_registers_and_counts_hit (test_open_gate_s80.S80Filter.test_noop_arm_keeps_stock_registers_and_counts_hit) ... ok
+test_too_many_patches_is_stock (test_open_gate_s80.S80Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s80.S80Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s80.S80Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_record_b_is_stock_492 (test_open_gate_s80.S80NativeB.test_record_b_is_stock_492) ... ok
+test_width_4000_chain (test_open_gate_s80.S80NativeWidth.test_width_4000_chain) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s80.S80Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s80.S80Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s80.S80ReleaseSnapshot.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s80.S80ReleaseSnapshot.test_snapshot_only_when_armed_dual_first) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s81.S81Bytes.test_exact_rebuild_and_bounded_changes) ... ok
+test_other_codes_fall_back (test_open_gate_s81.S81Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s81.S81Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s81.S81Commands.test_write_in_movie) ... ok
+test_armed_single_forces_zero (test_open_gate_s81.S81Decision.test_armed_single_forces_zero) ... ok
+test_unarmed_and_wrong_flag_equal_s79 (test_open_gate_s81.S81Decision.test_unarmed_and_wrong_flag_equal_s79) ... ok
+test_armed_patches_b_only (test_open_gate_s81.S81Filter.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s81.S81Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s81.S81Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s81.S81Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s81.S81Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s81.S81Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s81.S81ReleaseSnapshot.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s81.S81ReleaseSnapshot.test_snapshot_only_when_armed_dual_first) ... ok
+test_group0_unarmed_and_full_log_untouched (test_open_gate_s81.S81Wrappers.test_group0_unarmed_and_full_log_untouched) ... ok
+test_logs_dual_or_forced_single_and_reaches_original (test_open_gate_s81.S81Wrappers.test_logs_dual_or_forced_single_and_reaches_original) ... ok
+test_other_codes_fall_back (test_open_gate_s82.S82Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s82.S82Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s82.S82Commands.test_write_in_movie) ... ok
+test_armed_single_forces_zero (test_open_gate_s82.S82Decision.test_armed_single_forces_zero) ... ok
+test_unarmed_and_wrong_flag_equal_s79 (test_open_gate_s82.S82Decision.test_unarmed_and_wrong_flag_equal_s79) ... ok
+test_decodes_entries_and_marks_partial (test_open_gate_s82.S82Decoder.test_decodes_entries_and_marks_partial) ... ok
+test_armed_patches_b_only (test_open_gate_s82.S82Filter.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s82.S82Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s82.S82Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s82.S82Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_every_group_logged_with_state_registers (test_open_gate_s82.S82Journal.test_every_group_logged_with_state_registers) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s82.S82Journal.test_exact_rebuild_and_bounded_changes) ... ok
+test_unarmed_and_full_do_not_write (test_open_gate_s82.S82Journal.test_unarmed_and_full_do_not_write) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s82.S82Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s82.S82Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s82.S82Release.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s82.S82Release.test_snapshot_only_when_armed_dual_first) ... ok
+test_armed_patches_b_only (test_open_gate_s82.S82cFilter.test_armed_patches_b_only) ... ok
+test_noop_arm_keeps_stock_registers_and_counts_hit (test_open_gate_s82.S82cFilter.test_noop_arm_keeps_stock_registers_and_counts_hit) ... ok
+test_too_many_patches_is_stock (test_open_gate_s82.S82cFilter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s82.S82cFilter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s82.S82cFilter.test_wrong_identity_or_magic_is_stock) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s82.S82cPrestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s82.S82cPrestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_width_4000_chain (test_open_gate_s82.S82cWidth.test_width_4000_chain) ... ok
+test_exact_rebuild_and_only_width_sites (test_open_gate_s83.S83Bytes.test_exact_rebuild_and_only_width_sites) ... ok
+test_other_codes_fall_back (test_open_gate_s83.S83Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s83.S83Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s83.S83Commands.test_write_in_movie) ... ok
+test_armed_single_forces_zero (test_open_gate_s83.S83Decision.test_armed_single_forces_zero) ... ok
+test_unarmed_and_wrong_flag_equal_s79 (test_open_gate_s83.S83Decision.test_unarmed_and_wrong_flag_equal_s79) ... ok
+test_every_group_logged_with_state_registers (test_open_gate_s83.S83Journal.test_every_group_logged_with_state_registers) ... ok
+test_unarmed_and_full_do_not_write (test_open_gate_s83.S83Journal.test_unarmed_and_full_do_not_write) ... ok
+test_buffer_and_horizontal_resizer (test_open_gate_s83.S83NativeChain.test_buffer_and_horizontal_resizer) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s83.S83Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s83.S83Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s83.S83Release.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s83.S83Release.test_snapshot_only_when_armed_dual_first) ... ok
+test_tiles (test_open_gate_s83.S83Tiles.test_tiles) ... ok
+test_live_b_changes_only_filter_word (test_open_gate_s83.S83VerticalHook.test_live_b_changes_only_filter_word) ... ok
+test_unarmed_differs_from_s82_only_in_width (test_open_gate_s83.S83VerticalHook.test_unarmed_differs_from_s82_only_in_width) ... ok
+test_stock_and_override (test_open_gate_s84.S84Buffer.test_stock_and_override) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s84.S84Bytes.test_exact_rebuild_and_bounded_changes) ... ok
+test_armed_single_forces_zero (test_open_gate_s84.S84Decision.test_armed_single_forces_zero) ... ok
+test_unarmed_and_wrong_flag_equal_s79 (test_open_gate_s84.S84Decision.test_unarmed_and_wrong_flag_equal_s79) ... ok
+test_armed_patches_b_only (test_open_gate_s84.S84Filter.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s84.S84Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s84.S84Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s84.S84Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_every_group_logged_with_state_registers (test_open_gate_s84.S84Journal.test_every_group_logged_with_state_registers) ... ok
+test_unarmed_and_full_do_not_write (test_open_gate_s84.S84Journal.test_unarmed_and_full_do_not_write) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s84.S84Lookups.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s84.S84Lookups.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s84.S84Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s84.S84Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s84.S84Release.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s84.S84Release.test_snapshot_only_when_armed_dual_first) ... ok
+test_accessors (test_open_gate_s84.S84SizeTable.test_accessors) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s84.S84Write.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s84.S84Write.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s84.S84Write.test_writes_p_and_isp_rows) ... ok
+test_stock_and_override (test_open_gate_s85.on_s85.<locals>.Wrapped.test_stock_and_override) ... ok
+test_exact_rebuild_and_only_split_entry (test_open_gate_s85.S85Bytes.test_exact_rebuild_and_only_split_entry) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s85.on_s85.<locals>.Wrapped.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s85.on_s85.<locals>.Wrapped.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_accessors (test_open_gate_s85.on_s85.<locals>.Wrapped.test_accessors) ... ok
+test_armed_six_tiles_match_s72 (test_open_gate_s85.S85Split.test_armed_six_tiles_match_s72) ... ok
+test_unarmed_equals_original (test_open_gate_s85.S85Split.test_unarmed_equals_original) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s85.on_s85.<locals>.Wrapped.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s85.on_s85.<locals>.Wrapped.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s85.on_s85.<locals>.Wrapped.test_writes_p_and_isp_rows) ... ok
+test_stock_and_override (test_open_gate_s86.on_s86.<locals>.Wrapped.test_stock_and_override) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s86.on_s86.<locals>.Wrapped.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s86.on_s86.<locals>.Wrapped.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_armed_six_tiles_match_s72 (test_open_gate_s86.on_s86.<locals>.Wrapped.test_armed_six_tiles_match_s72) ... ok
+test_unarmed_equals_original (test_open_gate_s86.on_s86.<locals>.Wrapped.test_unarmed_equals_original) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s86.S86Whitelist.test_exact_rebuild_and_bounded_changes) ... ok
+test_new_blocks_read (test_open_gate_s86.S86Whitelist.test_new_blocks_read) ... ok
+test_old_ranges_and_exclusions (test_open_gate_s86.S86Whitelist.test_old_ranges_and_exclusions) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s86.on_s86.<locals>.Wrapped.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s86.on_s86.<locals>.Wrapped.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s86.on_s86.<locals>.Wrapped.test_writes_p_and_isp_rows) ... ok
+test_stock_and_override (test_open_gate_s87.on_s87.<locals>.Wrapped.test_stock_and_override) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s87.on_s87.<locals>.Wrapped.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s87.on_s87.<locals>.Wrapped.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_armed_substitutes_only_4k_record (test_open_gate_s87.S87Record.test_armed_substitutes_only_4k_record) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s87.S87Record.test_exact_rebuild_and_bounded_changes) ... ok
+test_selector_and_record_2_matches_camera (test_open_gate_s87.S87Record.test_selector_and_record_2_matches_camera) ... ok
+test_unarmed_equals_s86 (test_open_gate_s87.S87Record.test_unarmed_equals_s86) ... ok
+test_armed_six_tiles_match_s72 (test_open_gate_s87.on_s87.<locals>.Wrapped.test_armed_six_tiles_match_s72) ... ok
+test_unarmed_equals_original (test_open_gate_s87.on_s87.<locals>.Wrapped.test_unarmed_equals_original) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s87.on_s87.<locals>.Wrapped.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s87.on_s87.<locals>.Wrapped.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s87.on_s87.<locals>.Wrapped.test_writes_p_and_isp_rows) ... ok
+test_stock_and_override (test_open_gate_s88.on_s88.<locals>.Wrapped.test_stock_and_override) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s88.on_s88.<locals>.Wrapped.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s88.on_s88.<locals>.Wrapped.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_armed_replaces_only_4k_rect (test_open_gate_s88.S88Rect.test_armed_replaces_only_4k_rect) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s88.S88Rect.test_exact_rebuild_and_bounded_changes) ... ok
+test_s87_matches_camera_registers (test_open_gate_s88.S88Rect.test_s87_matches_camera_registers) ... ok
+test_unarmed_equals_s87 (test_open_gate_s88.S88Rect.test_unarmed_equals_s87) ... ok
+test_armed_six_tiles_match_s72 (test_open_gate_s88.on_s88.<locals>.Wrapped.test_armed_six_tiles_match_s72) ... ok
+test_unarmed_equals_original (test_open_gate_s88.on_s88.<locals>.Wrapped.test_unarmed_equals_original) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s88.on_s88.<locals>.Wrapped.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s88.on_s88.<locals>.Wrapped.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s88.on_s88.<locals>.Wrapped.test_writes_p_and_isp_rows) ... ok
+test_armed_replaces_only_4k (test_open_gate_s89.S89Buffers.test_armed_replaces_only_4k) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s89.S89Buffers.test_exact_rebuild_and_bounded_changes) ... ok
+test_s88_4k_values (test_open_gate_s89.S89Buffers.test_s88_4k_values) ... ok
+test_unarmed_equals_s88 (test_open_gate_s89.S89Buffers.test_unarmed_equals_s88) ... ok
+test_equivalent_service_sequence_and_arguments (test_open_gate_s90.FinishTrace.test_equivalent_service_sequence_and_arguments) ... ok
+test_exact_saved_build (test_open_gate_s90.FinishTrace.test_exact_saved_build) ... ok
+test_metadata_lock_and_builder_boundaries_preserve_arguments (test_open_gate_s90.FinishTrace.test_metadata_lock_and_builder_boundaries_preserve_arguments) ... ok
+test_stalled_service_is_logged_without_fake_completion (test_open_gate_s90.FinishTrace.test_stalled_service_is_logged_without_fake_completion) ... ok
+test_equivalent_native_calls_and_wait_arguments (test_open_gate_s90r1.DrainTrace.test_equivalent_native_calls_and_wait_arguments) ... ok
+test_every_blocked_boundary_remains_blocked (test_open_gate_s90r1.DrainTrace.test_every_blocked_boundary_remains_blocked) ... ok
+test_exact_build_and_inherited_finish (test_open_gate_s90r1.DrainTrace.test_exact_build_and_inherited_finish) ... ok
+test_callback_prologue_equal_and_rec_decoded (test_open_gate_s91.Journal.test_callback_prologue_equal_and_rec_decoded) ... ok
+test_decrement_equal (test_open_gate_s91.Journal.test_decrement_equal) ... ok
+test_exact_build (test_open_gate_s91.Journal.test_exact_build) ... ok
+test_journal_only_when_armed_and_below_cap (test_open_gate_s91.Journal.test_journal_only_when_armed_and_below_cap) ... ok
+test_mask_functions_equal_source_armed_or_not (test_open_gate_s91.Journal.test_mask_functions_equal_source_armed_or_not) ... ok
+test_revision_has_no_exclusive_access (test_open_gate_s91.Journal.test_revision_has_no_exclusive_access) ... ok
+test_armed_without_trigger_only_journals (test_open_gate_s92.IspHook.test_armed_without_trigger_only_journals) ... ok
+test_exact_build (test_open_gate_s92.IspHook.test_exact_build) ... ok
+test_substitute_needs_trigger_and_backlog (test_open_gate_s92.IspHook.test_substitute_needs_trigger_and_backlog) ... ok
+test_unarmed_equals_source (test_open_gate_s92.IspHook.test_unarmed_equals_source) ... ok
+test_armed_stop_message_dispatches_status (test_open_gate_s93.StopSubstitute.test_armed_stop_message_dispatches_status) ... ok
+test_exact_build (test_open_gate_s93.StopSubstitute.test_exact_build) ... ok
+test_no_dispatch_otherwise (test_open_gate_s93.StopSubstitute.test_no_dispatch_otherwise) ... ok
+test_resume_state_equals_s92 (test_open_gate_s93.StopSubstitute.test_resume_state_equals_s92) ... ok
+test_encoder_table_width_and_size_table_stock (test_open_gate_s94.S94.test_encoder_table_width_and_size_table_stock) ... ok
+test_exact_build (test_open_gate_s94.S94.test_exact_build) ... ok
+test_native_buffer_width_only_for_4k_record (test_open_gate_s94.S94.test_native_buffer_width_only_for_4k_record) ... ok
+test_pasp_runs_equal_s54 (test_open_gate_s94.S94.test_pasp_runs_equal_s54) ... ok
+test_t1_and_t2_widths (test_open_gate_s94.S94.test_t1_and_t2_widths) ... ok
+test_exact_build (test_open_gate_s95.S95.test_exact_build) ... ok
+test_t1_filter_matches_t2_and_sums (test_open_gate_s95.S95.test_t1_filter_matches_t2_and_sums) ... ok
+test_t1_output_consumes_whole_line (test_open_gate_s95.S95.test_t1_output_consumes_whole_line) ... ok
+test_widths (test_open_gate_s95.S95.test_widths) ... ok
+test_empty_table_keeps_s50_rewrite (test_open_gate_s96.SensorPatch.test_empty_table_keeps_s50_rewrite) ... ok
+test_exact_build (test_open_gate_s96.SensorPatch.test_exact_build) ... ok
+test_other_register_untouched_and_other_patch (test_open_gate_s96.SensorPatch.test_other_register_untouched_and_other_patch) ... ok
+test_stock_window_can_be_kept (test_open_gate_s96.SensorPatch.test_stock_window_can_be_kept) ... ok
+test_unarmed_ignores_table (test_open_gate_s96.SensorPatch.test_unarmed_ignores_table) ... ok
+test_window_patch_is_exact_and_buffer_untouched (test_open_gate_s96.SensorPatch.test_window_patch_is_exact_and_buffer_untouched) ... ok
+test_4k_window_rewritten_to_26 (test_open_gate_s97.S97.test_4k_window_rewritten_to_26) ... ok
+test_exact_build_one_byte (test_open_gate_s97.S97.test_exact_build_one_byte) ... ok
+test_other_windows_and_registers_untouched (test_open_gate_s97.S97.test_other_windows_and_registers_untouched) ... ok
+test_4k_window_rewritten_to_26 (test_open_gate_s98.S98.test_4k_window_rewritten_to_26) ... ok
+test_exact_build_one_byte (test_open_gate_s98.S98.test_exact_build_one_byte) ... ok
+test_movie_widths_stay_stock (test_open_gate_s98.S98.test_movie_widths_stay_stock) ... ok
+test_other_windows_untouched (test_open_gate_s98.S98.test_other_windows_untouched) ... ok
+test_4k_window_stays_stock (test_open_gate_s99.S99.test_4k_window_stays_stock) ... ok
+test_chain_bytes_equal_s13 (test_open_gate_s99.S99.test_chain_bytes_equal_s13) ... ok
+test_exact_build (test_open_gate_s99.S99.test_exact_build) ... ok
+test_bridge_writes_encoder_registers (test_open_gate_v10.EncoderGeometryBridge.test_bridge_writes_encoder_registers) ... ok
+test_native_size_table (test_open_gate_v10.EncoderGeometryBridge.test_native_size_table) ... ok
+test_unaligned_geometry_is_refused (test_open_gate_v10.EncoderGeometryBridge.test_unaligned_geometry_is_refused) ... ok
+test_frame_updates_progress_and_returns_done_bits (test_open_gate_v10.ImpDeviceModel.test_frame_updates_progress_and_returns_done_bits) ... ok
+test_rectangle_overflow_replaces_exact_configuration_replay (test_open_gate_v10.ImpDeviceModel.test_rectangle_overflow_replaces_exact_configuration_replay) ... ok
+test_register_file_readback_and_dual_word (test_open_gate_v10.ImpDeviceModel.test_register_file_readback_and_dual_word) ... ok
+test_register_model_does_not_imply_pixel_completion (test_open_gate_v10.ImpDeviceModel.test_register_model_does_not_imply_pixel_completion) ... ok
+test_unconfigured_imp1_reports_nothing (test_open_gate_v10.ImpDeviceModel.test_unconfigured_imp1_reports_nothing) ... ok
+test_unknown_rectangle_does_not_complete_and_vertical_overflow_blocks (test_open_gate_v10.ImpDeviceModel.test_unknown_rectangle_does_not_complete_and_vertical_overflow_blocks) ... ok
+test_size_writer_packs_width_height (test_open_gate_v10.ImpNativeWriters.test_size_writer_packs_width_height) ... ok
+test_tile_split_matches_camera_dumps (test_open_gate_v10.ImpNativeWriters.test_tile_split_matches_camera_dumps) ... ok
+test_tile_writer_matches_camera_registers (test_open_gate_v10.ImpNativeWriters.test_tile_writer_matches_camera_registers) ... ok
+test_fhd_record_paths_stay_accepted (test_open_gate_v10.ResizerBPairs.test_fhd_record_paths_stay_accepted) ... 2 value=0x00000000
+Z50_2016_MODEL irq_delivery=1 intid=132 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2017f810 size=1 value=0x00000020
+Z50_2016_HYPOTHESIS event=irq_assert intid=132 cause_bit=2 sub_bit=1 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_ACCESS R addr=0x20160414 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x20160414 size=1 value=0x00000000
+Z50_2016_ACCESS R addr=0x201605c0 size=4 value=0x00000000
+Z50_2016_ACCESS R addr=0x201605c0 size=4 value=0x00000000
+Z50_2016_HYPOTHESIS event=irq_guard_mcause_reads intid=132 level=0 cause=0x00 sub=0x00 note=latch_semantics_unverified
+Z50_2016_MODEL irq_delivery=1 intid=132 resp=0x00,0x00 note=line_and_response_synthetic [SYNTHETIC]
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x2017f810 size=1 value=0x00000010
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_MODEL armed hypothesis=p ready_reads=1 inputs=0x0 done_reads=1 note=bit1_semantics_unverified
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_2016_ACCESS W addr=0x20170004 size=1 value=0x0000003f
+Z50_2016_ACCESS R addr=0x20170004 size=1 value=0x00000000
+Z50_2016_ACCESS W addr=0x20170004 size=1 value=0x00000020
+Z50_2016_ACCESS R addr=0x20170004 size=1 value=0x00000000
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_ENCODER_GEOMETRY coded=3840x2160 reg_e00=0x00008f00 mb=32400 source=caller_descriptor bitstream_encoded=0
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_ENCODER_GEOMETRY coded=3328x2160 reg_e00=0x00008d00 mb=28080 source=caller_descriptor bitstream_encoded=0
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_IMP_FRAME unit=0 size=0x0fa008dc tiles=6 overlap=40 stride=6000 frames=1 progress=0x08dc02d0 pixels_transformed=0 evidence=C
+Z50_IMP_FRAME unit=0 size=0x0fa008dc tiles=6 overlap=40 stride=6000 frames=2 progress=0x08dc02d0 pixels_transformed=0 evidence=C
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_IMP_FRAME unit=0 size=0x074a0422 tiles=2 overlap=40 stride=2799 frames=1 progress=0x042203ba pixels_transformed=0 evidence=C
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rook
+test_s77_width_3446_with_b_492_refuses_like_camera (test_open_gate_v10.ResizerBPairs.test_s77_width_3446_with_b_492_refuses_like_camera) ... ws=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rowsok
+test_s77_with_camera_b_738_override_transfers_frames (test_open_gate_v10.ResizerBPairs.test_s77_with_camera_b_738_override_transfers_frames) ... ok
+test_stock_and_verified_builds_transfer_frames (test_open_gate_v10.ResizerBPairs.test_stock_and_verified_builds_transfer_frames) ... =3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_B_REFUSED_CAMERA_STALL out_w=3446 b=492 step=13/8 lines=8 bytes=41344 status_8210=0x100 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=3446x2268 step=13/8 a=17 b=738 active_in=3728 active_out=2268/2268 bytes=11723292 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=3/2 a=15 b=280 active_in=3174 active_out=2116/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x8ok
+test_one_pattern_two_periods (test_period_mechanism_s111.TResiduePeriodMechanism.test_one_pattern_two_periods) ... ok
+test_4k_and_photo_untouched (test_pipeline_consistency.PipelineConsistency.test_4k_and_photo_untouched) ... ok
+test_matches_hardware_reports (test_pipeline_consistency.PipelineConsistency.test_matches_hardware_reports) ... ok
+test_no_emulation_errors (test_pipeline_consistency.PipelineConsistency.test_no_emulation_errors) ... ok
+test_s18_record_uses_photo_lv_statistics (test_pipeline_consistency.PipelineConsistency.test_s18_record_uses_photo_lv_statistics) ... ok
+test_sensor_chain_matches_camera_registers (test_pipeline_consistency.PipelineConsistency.test_sensor_chain_matches_camera_registers) ... ok
+test_extent_contracts_have_no_mode_or_build_heuristics (test_pipeline_v9.PipelineV9Tests.test_extent_contracts_have_no_mode_or_build_heuristics) ... ok
+test_native_new_buffer_geometry_is_independent_of_filter_cycle (test_pipeline_v9.PipelineV9Tests.test_native_new_buffer_geometry_is_independent_of_filter_cycle) ... 1 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=13/8 a=17 b=492 active_in=3728 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=window_3224 win_y0=0 win_rows=3224 active_rows=3224 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=4000x3192 out=4000x2268 step=7/5 a=17 b=492 active_in=3192 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=0 win_rows=3734 active_rows=3734 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=3446x3702 out=3446x2268 step=13/8 a=17 b=738 active_in=3702 active_out=2268/2268 bytes=11723292 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=13/8 a=17 b=492 active_in=3728 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_B_REFUSED_CAMERA_STALL out_w=3446 b=492 step=13/8 lines=8 bytes=41344 status_8210=0x100 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypok
+test_native_sensor_hook_and_horizontal_consumer_contract (test_pipeline_v9.PipelineV9Tests.test_native_sensor_hook_and_horizontal_consumer_contract) ... othesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_B_REFUSED_CAMERA_STALL out_w=3446 b=492 step=13/8 lines=8 bytes=41344 status_8210=0x100 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_B_REFUSED_CAMERA_STALL out_w=3446 b=492 step=13/8 lines=8 bytes=41344 status_8210=0x100 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=13/8 a=17 b=492 active_in=3728 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_STALL in=5600x3728 out=3446x2268 step=13/8 a=17 b=492 lines=10 bytes=51584 status_8210=0x100 status_8270=0x10 status_82f4=0x200 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0ok
+test_native_window_override_is_not_a_name_lookup (test_pipeline_v9.PipelineV9Tests.test_native_window_override_is_not_a_name_lookup) ... ok
+test_unmodeled_fhd_path_is_unknown_not_a_success (test_pipeline_v9.PipelineV9Tests.test_unmodeled_fhd_path_is_unknown_not_a_success) ... ok
+test_constant_preserved_by_camera_coefficients (test_pixel_fidelity_s110.CameraFilterFidelity.test_constant_preserved_by_camera_coefficients) ... x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_B_REFUSED_CAMERA_STALL out_w=3446 b=492 step=13/8 lines=8 bytes=41344 status_8210=0x100 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=13/8 a=17 b=492 active_in=3728 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=31 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=31 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=31 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=31 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=31 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=31 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=3/2 a=15 b=280 active_in=3728 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gatok
+test_z50_records_present (test_pixel_fidelity_s110.CameraFilterFidelity.test_z50_records_present) ... ok
+test_all_states_retained_and_accepted (test_pixel_fidelity_s110.CameraStateReplay.test_all_states_retained_and_accepted) ... ok
+test_device_info_shape (test_ptp_socket_server.TBridgeProtocol.test_device_info_shape) ... ok
+test_fee1_maps_to_debugclient_shape (test_ptp_socket_server.TBridgeProtocol.test_fee1_maps_to_debugclient_shape) ... ok
+test_property_read_packs_u32 (test_ptp_socket_server.TBridgeProtocol.test_property_read_packs_u32) ... ok
+test_service_race_maps_to_general_error (test_ptp_socket_server.TBridgeProtocol.test_service_race_maps_to_general_error) ... ok
+test_shutdown_sent_on_exit (test_ptp_socket_server.TBridgeProtocol.test_shutdown_sent_on_exit) ... ok
+test_unsupported_is_honest (test_ptp_socket_server.TBridgeProtocol.test_unsupported_is_honest) ... ok
+test_fee1_wire_params_captured (test_ptp_virtual_session.PtpVirtualSession.test_fee1_wire_params_captured) ... ok
+test_gate_value_photo_at_boot (test_ptp_virtual_session.PtpVirtualSession.test_gate_value_photo_at_boot) ... ok
+test_gated_commands_honest_status (test_ptp_virtual_session.PtpVirtualSession.test_gated_commands_honest_status) ... ok
+test_lookup (test_ptp_virtual_session.PtpVirtualSession.test_lookup) ... ok
+test_probe_passed (test_ptp_virtual_session.PtpVirtualSession.test_probe_passed) ... FAIL
+test_range_checker (test_ptp_virtual_session.PtpVirtualSession.test_range_checker) ... ok
+test_full_frame_offsets (test_readout_geometry_lab.ReadoutGeometryTest.test_full_frame_offsets) ... ok
+test_movie_selector (test_readout_geometry_lab.ReadoutGeometryTest.test_movie_selector) ... ok
+test_no_emulation_errors (test_readout_geometry_lab.ReadoutGeometryTest.test_no_emulation_errors) ... ok
+test_video_geometry (test_readout_geometry_lab.ReadoutGeometryTest.test_video_geometry) ... ok
+test_actual_start_boundaries (test_recording_lab.NativeRecordingTests.test_actual_start_boundaries) ... ok
+test_historical_failure_and_small_card_exception (test_recording_lab.NativeRecordingTests.test_historical_failure_and_small_card_exception) ... ok
+test_image_guards (test_recording_lab.NativeRecordingTests.test_image_guards) ... ok
+test_no_card_and_full_card (test_recording_lab.NativeRecordingTests.test_no_card_and_full_card) ... ok
+test_other_start_flags_not_bypassed (test_recording_lab.NativeRecordingTests.test_other_start_flags_not_bypassed) ... ok
+test_qemu_catalog_supports_ladder_and_custom (test_recording_lab.NativeRecordingTests.test_qemu_catalog_supports_ladder_and_custom) ... ok
+test_quality_chain_distinguishes_s7_s8_s9 (test_recording_lab.NativeRecordingTests.test_quality_chain_distinguishes_s7_s8_s9) ... ok
+test_quality_contract_4k_vs_1080p (test_recording_lab.NativeRecordingTests.test_quality_contract_4k_vs_1080p) ... ok
+test_s11_keeps_native_4k_quality_property (test_recording_lab.NativeRecordingTests.test_s11_keeps_native_4k_quality_property) ... ok
+test_s12_low_value_never_reaches_0x151c (test_recording_lab.NativeRecordingTests.test_s12_low_value_never_reaches_0x151c) ... ok
+test_s13_early_labels_once (test_recording_lab.NativeRecordingTests.test_s13_early_labels_once) ... ok
+test_s8_selection_does_not_leak (test_recording_lab.NativeRecordingTests.test_s8_selection_does_not_leak) ... ok
+test_unmodeled_memory_is_error (test_recording_lab.NativeRecordingTests.test_unmodeled_memory_is_error) ... ok
+test_fat32_geometry_backup_and_no_overwrite (test_recording_lab.SdImageTests.test_fat32_geometry_backup_and_no_overwrite) ... ok
+test_loaded_source_is_not_a_delivered_frame (test_recording_lab.SensorSourceTests.test_loaded_source_is_not_a_delivered_frame) ... ok
+test_raw_contract_does_not_invent_completion (test_recording_lab.SensorSourceTests.test_raw_contract_does_not_invent_completion) ... ok
+test_e3_height_margin_applies_too (test_resizer_rules_lab.ResizerRuleTests.test_e3_height_margin_applies_too) ... ok
+test_e3_mode_b_reproduces_0x2000 (test_resizer_rules_lab.ResizerRuleTests.test_e3_mode_b_reproduces_0x2000) ... ok
+test_e3_s88_shrunk_rectangle_clears_0x2000 (test_resizer_rules_lab.ResizerRuleTests.test_e3_s88_shrunk_rectangle_clears_0x2000) ... ok
+test_e3_stock_4k_working_word (test_resizer_rules_lab.ResizerRuleTests.test_e3_stock_4k_working_word) ... ok
+test_e3_unconfigured_unit_reports_no_word (test_resizer_rules_lab.ResizerRuleTests.test_e3_unconfigured_unit_reports_no_word) ... ok
+test_e4_b_window_3446 (test_resizer_rules_lab.ResizerRuleTests.test_e4_b_window_3446) ... ok
+test_e4_b_window_4000_and_interior_is_hypothesis (test_resizer_rules_lab.ResizerRuleTests.test_e4_b_window_4000_and_interior_is_hypothesis) ... ok
+test_e4_extent_s54_passes_s52_s53_s55_fail (test_resizer_rules_lab.ResizerRuleTests.test_e4_extent_s54_passes_s52_s53_s55_fail) ... ok
+test_e4_phase_limit (test_resizer_rules_lab.ResizerRuleTests.test_e4_phase_limit) ... ok
+test_e4_unknown_width_is_refused_not_accepted (test_resizer_rules_lab.ResizerRuleTests.test_e4_unknown_width_is_refused_not_accepted) ... ok
+test_native_82_header_and_three_word_turnaround (test_sensor_read_contract.SensorReadContractTests.test_native_82_header_and_three_word_turnaround) ... ok
+test_all_known_images_are_distinguished (test_sequence_capture.FirmwareIdentityTest.test_all_known_images_are_distinguished) ... ok
+test_modified_sample_does_not_match (test_sequence_capture.FirmwareIdentityTest.test_modified_sample_does_not_match) ... ok
+test_descendant_magic_is_not_baseline_identity (test_sequence_capture.SequenceTest.test_descendant_magic_is_not_baseline_identity) ... ok
+test_experiment_captures_irq_and_disarms_before_stop (test_sequence_capture.SequenceTest.test_experiment_captures_irq_and_disarms_before_stop) ... Prepared experimental Z50 QEMU overlay
+preflight {}
+application_mode {"started": 3.2660000000032596, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 3.2810000000026776, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 3.2810000000026776, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s77_b738 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+StartMovieRecord {"started": 4.328000000001339, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 5.813000000001921, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 6.688000000001921, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 6.703000000001339, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 6.719000000004598, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_experiment_failed_arm_disarms_without_starting_movie (test_sequence_capture.SequenceTest.test_experiment_failed_arm_disarms_without_starting_movie) ... preflight {}
+application_mode {"started": 0.4850000000005821, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.4850000000005821, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.5, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+stop_live_view {"started": 3.0159999999959837, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 3.0159999999959837, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 3.0319999999992433, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_experiment_failed_irq_read_disarms_and_stops (test_sequence_capture.SequenceTest.test_experiment_failed_irq_read_disarms_and_stops) ... preflight {}
+application_mode {"started": 0.3430000000007567, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.35899999999674037, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.35899999999674037, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s77_b738 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+StartMovieRecord {"started": 0.9369999999980791, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+stop_movie {"started": 1.264999999999418, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+stop_live_view {"started": 1.2809999999954016, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 1.2969999999986612, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 1.2969999999986612, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_experiment_rejects_wrong_movie_mode_without_changes (test_sequence_capture.SequenceTest.test_experiment_rejects_wrong_movie_mode_without_changes) ... ok
+test_failed_frame_read_stops_owned_recording (test_sequence_capture.SequenceTest.test_failed_frame_read_stops_owned_recording) ... preflight {}
+application_mode {"started": 0.3600000000005821, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.375, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.375, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+StartMovieRecord {"started": 0.9380000000019209, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+stop_movie {"started": 1.5319999999992433, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+stop_live_view {"started": 1.5319999999992433, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 1.5469999999986612, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 1.5630000000019209, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_failed_initial_read_never_starts_movie (test_sequence_capture.SequenceTest.test_failed_initial_read_never_starts_movie) ... preflight {}
+ok
+test_filter_retention_is_only_until_stop_snapshot (test_sequence_capture.SequenceTest.test_filter_retention_is_only_until_stop_snapshot) ... preflight {}
+application_mode {"started": 0.5, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.5, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.5, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s77_b738 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+StartMovieRecord {"started": 0.9530000000013388, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+keep_filter_through_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.7810000000026776, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.3439999999973224, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.3439999999973224, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.360000000000582, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_photo_never_sends_state_changes (test_sequence_capture.SequenceTest.test_photo_never_sends_state_changes) ... ok
+test_rejected_start_is_error_and_cleanup_runs (test_sequence_capture.SequenceTest.test_rejected_start_is_error_and_cleanup_runs) ... preflight {}
+application_mode {"started": 0.2970000000059372, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.3120000000053551, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.3120000000053551, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+StartMovieRecord {"started": 0.7340000000040163, "opcode": "0x920a", "params": [], "response": "0x2019", "response_params": []}
+stop_movie {"started": 0.7340000000040163, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+stop_live_view {"started": 0.75, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 0.75, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 0.7660000000032596, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_rejected_stop_never_claims_capture (test_sequence_capture.SequenceTest.test_rejected_stop_never_claims_capture) ... preflight {}
+application_mode {"started": 0.4219999999986612, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.43699999999807915, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.43699999999807915, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+StartMovieRecord {"started": 0.8430000000007567, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+EndMovieRecord {"started": 1.4680000000007567, "opcode": "0x920b", "params": [], "response": "0x2019", "response_params": []}
+stop_movie {"started": 1.4680000000007567, "opcode": "0x920b", "params": [], "response": "0x2019", "response_params": []}
+stop_live_view {"started": 1.4839999999967404, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 1.4839999999967404, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 1.514999999999418, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s78_experiment_is_explicit_and_identified (test_sequence_capture.SequenceTest.test_s78_experiment_is_explicit_and_identified) ... preflight {}
+application_mode {"started": 0.3289999999979045, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.34399999999732245, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.34399999999732245, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s78_b738 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+StartMovieRecord {"started": 0.8600000000005821, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.735000000000582, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.5319999999992433, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.5319999999992433, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.5469999999986612, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s79_resets_prestart_flag_and_collects_block (test_sequence_capture.SequenceTest.test_s79_resets_prestart_flag_and_collects_block) ... preflight {}
+application_mode {"started": 0.375, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.375, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.39100000000325963, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s79_b738 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+StartMovieRecord {"started": 1.0310000000026776, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.812000000005355, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.3910000000032596, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.4060000000026776, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.422000000005937, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s80_control_arms_native_b_and_reads_early (test_sequence_capture.SequenceTest.test_s80_control_arms_native_b_and_reads_early) ... preflight {}
+application_mode {"started": 0.35899999999674037, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.35899999999674037, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.375, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s80_b492 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+StartMovieRecord {"started": 1.0939999999973224, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 2.061999999998079, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.5939999999973224, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.6089999999967404, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.625, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s80_imp_full_reads_both_blocks_after_prestart (test_sequence_capture.SequenceTest.test_s80_imp_full_reads_both_blocks_after_prestart) ... preflight {}
+application_mode {"started": 0.3430000000007567, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.35899999999674037, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.35899999999674037, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s80_b492 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+StartMovieRecord {"started": 0.7810000000026776, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.514999999999418, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.139999999999418, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.1560000000026776, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.1560000000026776, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s81_sets_single_flag_after_arm_and_before_start (test_sequence_capture.SequenceTest.test_s81_sets_single_flag_after_arm_and_before_start) ... preflight {}
+application_mode {"started": 0.39099999999598367, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.39099999999598367, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.4069999999992433, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s81_b738 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+StartMovieRecord {"started": 0.8289999999979045, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.610000000000582, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.3289999999979045, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.3439999999973224, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.360000000000582, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s82_clears_count_reads_journal_first (test_sequence_capture.SequenceTest.test_s82_clears_count_reads_journal_first) ... preflight {}
+application_mode {"started": 0.3280000000013388, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.34399999999732245, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.34399999999732245, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s82_b738 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+release_log2_before_start {"volatile_ram_only": true}
+StartMovieRecord {"started": 0.7660000000032596, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.7810000000026776, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.485000000000582, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.485000000000582, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.5160000000032596, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+preflight {}
+application_mode {"started": 0.31300000000192085, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.3280000000013388, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.3280000000013388, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s82_b738 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+release_log2_before_start {"volatile_ram_only": true}
+StartMovieRecord {"started": 0.7969999999986612, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.5160000000032596, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.188000000001921, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.188000000001921, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.2030000000013388, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+preflight {}
+application_mode {"started": 0.31199999999807915, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.31199999999807915, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.3280000000013388, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s82c_b492 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+release_log2_before_start {"volatile_ram_only": true}
+StartMovieRecord {"started": 0.7180000000007567, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.375, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.2180000000007567, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.2180000000007567, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.2339999999967404, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s83_uses_live_b_and_wide_journal (test_sequence_capture.SequenceTest.test_s83_uses_live_b_and_wide_journal) ... preflight {}
+application_mode {"started": 0.35899999999674037, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.35899999999674037, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.375, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s83_b741 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+release_log2_before_start {"volatile_ram_only": true}
+StartMovieRecord {"started": 0.8899999999994179, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.9369999999980791, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.5469999999986612, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.561999999998079, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.561999999998079, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s84_parameter_plan (test_sequence_capture.SequenceTest.test_s84_parameter_plan) ... ok
+test_s84_pushes_params_before_b_and_disarms (test_sequence_capture.SequenceTest.test_s84_pushes_params_before_b_and_disarms) ... preflight {}
+application_mode {"started": 0.3440000000045984, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.3440000000045984, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.3440000000045984, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s84_params {"width": 3440}
+arm_s84_b741 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+release_log2_before_start {"volatile_ram_only": true}
+StartMovieRecord {"started": 0.7660000000032596, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.625, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.2810000000026776, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.2810000000026776, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.297000000005937, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s85_tiles_in_plan (test_sequence_capture.SequenceTest.test_s85_tiles_in_plan) ... ok
+test_s86_mmio_scan_after_journal (test_sequence_capture.SequenceTest.test_s86_mmio_scan_after_journal) ... preflight {}
+application_mode {"started": 0.3279999999940628, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.34399999999732245, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.34399999999732245, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s84_params {}
+arm_s86_b492 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+release_log2_before_start {"volatile_ram_only": true}
+StartMovieRecord {"started": 1.0309999999954016, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 10.5, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 11.280999999995402, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 11.296999999998661, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 11.327999999994063, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_s87_unit_record_follows_width (test_sequence_capture.SequenceTest.test_s87_unit_record_follows_width) ... ok
+test_s88_imp_rect_follows_buffer_width (test_sequence_capture.SequenceTest.test_s88_imp_rect_follows_buffer_width) ... ok
+test_s89_quarter_widths_follow_resizer (test_sequence_capture.SequenceTest.test_s89_quarter_widths_follow_resizer) ... ok
+test_s90_invalidates_old_trace_and_reads_finish_first (test_sequence_capture.SequenceTest.test_s90_invalidates_old_trace_and_reads_finish_first) ... preflight {}
+application_mode {"started": 0.34399999999732245, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.3600000000005821, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.3600000000005821, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s84_params {}
+arm_s90_b492 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+release_log2_before_start {"volatile_ram_only": true}
+StartMovieRecord {"started": 0.7969999999986612, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 1.5939999999973224, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.688000000001921, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.7030000000013388, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.7189999999973224, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+preflight {}
+application_mode {"started": 0.46899999999732245, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.4850000000005821, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.4850000000005821, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+arm_s84_params {}
+arm_s90-r1_b492 {"override": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "volatile_ram_only": true}
+release_log2_before_start {"volatile_ram_only": true}
+StartMovieRecord {"started": 0.9219999999986612, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+disarm_before_stop {"volatile_ram_only": true}
+EndMovieRecord {"started": 2.4530000000013388, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 4.2810000000026776, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 4.296999999998661, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 4.313000000001921, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_success_restores_original_video_properties (test_sequence_capture.SequenceTest.test_success_restores_original_video_properties) ... preflight {}
+application_mode {"started": 0.34399999999732245, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+movie_size {"started": 0.34399999999732245, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+StartLiveView {"started": 0.375, "opcode": "0x9201", "params": [], "response": "0x2001", "response_params": []}
+StartMovieRecord {"started": 0.8439999999973224, "opcode": "0x920a", "params": [], "response": "0x2001", "response_params": []}
+live_view_frame {"bytes_or_error": 100}
+EndMovieRecord {"started": 1.4059999999954016, "opcode": "0x920b", "params": [], "response": "0x2001", "response_params": []}
+events_after {"events": []}
+stop_live_view {"started": 2.0939999999973224, "opcode": "0x9202", "params": [], "response": "0x2001", "response_params": []}
+restore_movie_size {"started": 2.0939999999973224, "opcode": "0x1016", "params": [53408], "response": "0x2001", "response_params": []}
+restore_application_mode {"started": 2.1089999999967404, "opcode": "0x1016", "params": [53744], "response": "0x2001", "response_params": []}
+ok
+test_actual_read_change_is_not_hidden_by_equal_write_counts (test_trace_evidence.TraceEvidence.test_actual_read_change_is_not_hidden_by_equal_write_counts) ... ok
+test_debug_rejection_remains_visible (test_trace_evidence.TraceEvidence.test_debug_rejection_remains_visible) ... ok
+test_missing_truncated_or_reordered_stream_is_not_a_pass (test_trace_evidence.TraceEvidence.test_missing_truncated_or_reordered_stream_is_not_a_pass) ... ok
+test_stage_slots_contain_the_native_thumb_receiver (test_trace_evidence.TraceEvidence.test_stage_slots_contain_the_native_thumb_receiver) ... ok
+test_timestamp_differences_do_not_change_transaction_semantics (test_trace_evidence.TraceEvidence.test_timestamp_differences_do_not_change_transaction_semantics) ... ok
+test_calibration_resolves_only_documented_pointers (test_usb_debug_host.DebugHostTests.test_calibration_resolves_only_documented_pointers) ... ok
+test_exact_protocol_and_nested_response (test_usb_debug_host.DebugHostTests.test_exact_protocol_and_nested_response) ... ok
+test_gate_failure_is_not_outer_ptp_success (test_usb_debug_host.DebugHostTests.test_gate_failure_is_not_outer_ptp_success) ... ok
+test_invalid_ranges_never_reach_transport (test_usb_debug_host.DebugHostTests.test_invalid_ranges_never_reach_transport) ... ok
+test_mode_rechecked_between_transactions (test_usb_debug_host.DebugHostTests.test_mode_rechecked_between_transactions) ... ok
+test_photo_mode_never_issues_memory_request (test_usb_debug_host.DebugHostTests.test_photo_mode_never_issues_memory_request) ... ok
+test_unknown_identity_and_short_transfer_stop_without_retry (test_usb_debug_host.DebugHostTests.test_unknown_identity_and_short_transfer_stop_without_retry) ... ok
+test_chk_ranges (test_usb_debug_s69.S69Native.test_chk_ranges) ... ok
+test_lookup_finds_stock_and_new_codes (test_usb_debug_s69.S69Native.test_lookup_finds_stock_and_new_codes) ... ok
+test_new_records_point_at_handlers (test_usb_debug_s69.S69Native.test_new_records_point_at_handlers) ... ok
+test_probe_reports_identity_and_gate_without_gating (test_usb_debug_s69.S69Native.test_probe_reports_identity_and_gate_without_gating) ... ok
+test_read_begin_accepts_ram_without_answering (test_usb_debug_s69.S69Native.test_read_begin_accepts_ram_without_answering) ... ok
+test_read_begin_refusals (test_usb_debug_s69.S69Native.test_read_begin_refusals) ... ok
+test_read_data_sends_and_answers (test_usb_debug_s69.S69Native.test_read_data_sends_and_answers) ... ok
+test_stock_getter_returns_relocated_table (test_usb_debug_s69.S69Native.test_stock_getter_returns_relocated_table) ... ok
+test_words_ram_and_mmio_when_gate_open (test_usb_debug_s69.S69Native.test_words_ram_and_mmio_when_gate_open) ... ok
+test_words_refused_when_gate_closed (test_usb_debug_s69.S69Native.test_words_refused_when_gate_closed) ... ok
+test_words_refuses_unaligned_and_outside (test_usb_debug_s69.S69Native.test_words_refuses_unaligned_and_outside) ... ok
+test_only_table_pointer_changes_in_s57_body (test_usb_debug_s69.S69Static.test_only_table_pointer_changes_in_s57_body) ... ok
+test_rebuild_is_identical (test_usb_debug_s69.S69Static.test_rebuild_is_identical) ... ok
+test_relocated_table_reproduces_stock_records (test_usb_debug_s69.S69Static.test_relocated_table_reproduces_stock_records) ... ok
+test_body_and_stock_service_records_preserved (test_usb_debug_s70r.S70ReadOnlyTests.test_body_and_stock_service_records_preserved) ... ok
+test_custom_routes_do_not_use_stock_service_precondition (test_usb_debug_s70r.S70ReadOnlyTests.test_custom_routes_do_not_use_stock_service_precondition) ... ok
+test_data_phase_revalidates_address_length_and_mode (test_usb_debug_s70r.S70ReadOnlyTests.test_data_phase_revalidates_address_length_and_mode) ... ok
+test_malformed_containers_keep_native_validation (test_usb_debug_s70r.S70ReadOnlyTests.test_malformed_containers_keep_native_validation) ... ok
+test_new_identity_queries_measured_setting (test_usb_debug_s70r.S70ReadOnlyTests.test_new_identity_queries_measured_setting) ... ok
+test_operation_table_routes_exact_commands_and_preserves_stock_args (test_usb_debug_s70r.S70ReadOnlyTests.test_operation_table_routes_exact_commands_and_preserves_stock_args) ... ok
+test_photo_rejects_words_begin_and_data_before_source_access (test_usb_debug_s70r.S70ReadOnlyTests.test_photo_rejects_words_begin_and_data_before_source_access) ... ok
+test_video_data_send_and_failure (test_usb_debug_s70r.S70ReadOnlyTests.test_video_data_send_and_failure) ... ok
+test_fee0_bulk_read_wire_format (test_usb_fee_bench.FeeBenchTests.test_fee0_bulk_read_wire_format) ... ok
+test_fee0_too_long_refused_locally (test_usb_fee_bench.FeeBenchTests.test_fee0_too_long_refused_locally) ... ok
+test_fee1_probe_wire_format (test_usb_fee_bench.FeeBenchTests.test_fee1_probe_wire_format) ... ok
+test_fee2_words_wire_format (test_usb_fee_bench.FeeBenchTests.test_fee2_words_wire_format) ... ok
+test_fee3_override_wire_format_and_bounds (test_usb_fee_bench.FeeBenchTests.test_fee3_override_wire_format_and_bounds) ... ok
+test_fee4_absent_everywhere (test_usb_fee_bench.FeeBenchTests.test_fee4_absent_everywhere) ... ok
+test_fee5_mismatched_readback_raises (test_usb_fee_bench.FeeBenchTests.test_fee5_mismatched_readback_raises) ... ok
+test_fee5_param_write_wire_format (test_usb_fee_bench.FeeBenchTests.test_fee5_param_write_wire_format) ... ok
+test_fee6_wire_format_from_sequence_capture (test_usb_fee_bench.FeeBenchTests.test_fee6_wire_format_from_sequence_capture) ... ok
+test_firmware_dispatch_answers_fee1 (test_usb_fee_bench.FeeBenchTests.test_firmware_dispatch_answers_fee1) ... ok
+test_photo_mode_blocks_every_acquisition_before_sending (test_usb_fee_bench.FeeBenchTests.test_photo_mode_blocks_every_acquisition_before_sending) ... ok
+test_irq_decoder_preserves_publication_and_capacity_uncertainty (test_v10_import_audit.ImportedEvidenceTests.test_irq_decoder_preserves_publication_and_capacity_uncertainty) ... ok
+test_ram_via_words_avoids_bulk_and_checks_photo_gate (test_v10_import_audit.ImportedEvidenceTests.test_ram_via_words_avoids_bulk_and_checks_photo_gate) ... ok
+test_svd_has_correct_native_filter_addresses_and_no_invented_cpu_reset (test_v10_import_audit.ImportedEvidenceTests.test_svd_has_correct_native_filter_addresses_and_no_invented_cpu_reset) ... ok
+test_all_camera_anchors_match (test_window_rule_lab.WindowRuleTests.test_all_camera_anchors_match) ... ok
+test_rule_is_not_a_movie (test_window_rule_lab.WindowRuleTests.test_rule_is_not_a_movie) ... ok
+test_s96_image_emits_flagged_s50_window (test_window_rule_lab.WindowRuleTests.test_s96_image_emits_flagged_s50_window) ... ok
+test_s97_image_emits_clean_window (test_window_rule_lab.WindowRuleTests.test_s97_image_emits_clean_window) ... ok
+test_tz_acceptance_marks_32_and_passes_26_and_308 (test_window_rule_lab.WindowRuleTests.test_tz_acceptance_marks_32_and_passes_26_and_308) ... ok
+test_cache_middle_clean_and_slot_reuse (test_z50_c_models.Z50CModelsTest.test_cache_middle_clean_and_slot_reuse) ... ok
+test_cache_top_address_and_zero_length_clean (test_z50_c_models.Z50CModelsTest.test_cache_top_address_and_zero_length_clean) ... ok
+test_execution_requires_unicorn_and_valid_mode (test_z50_c_models.Z50CModelsTest.test_execution_requires_unicorn_and_valid_mode) ... ok
+test_identity_filter_packs_every_pixel_and_guards_output (test_z50_c_models.Z50CModelsTest.test_identity_filter_packs_every_pixel_and_guards_output) ... ok
+test_missing_images_cannot_be_replaced_by_synthetic_firmware (test_z50_c_models.Z50CModelsTest.test_missing_images_cannot_be_replaced_by_synthetic_firmware) ... ok
+test_native_stages_do_not_claim_recording (test_z50_c_models.Z50CModelsTest.test_native_stages_do_not_claim_recording) ... e_3728 win_y0=0 win_rows=3728 active_rows=3728 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=4000x3178 out=4000x2268 step=7/5 a=17 b=492 active_in=3178 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=test addr=0xc2900000 len=64 count=1 overflow=0 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=test addr=0xc2900080 len=64 count=1 overflow=0 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=test addr=0xc2900000 len=64 count=1 overflow=0 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=test addr=0xfffffffc len=4 count=1 overflow=0 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=window_5 win_y0=0 win_rows=5 active_rows=5 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=1866x2 out=1866x2 step=1/1 a=0 b=333 active_in=2 active_out=2/2 bytes=5598 hypothesis=1
+Z50_ISP_RESIZER_B_UNKNOWN_PAIR out_w=1866 b=600 evidence=D
+Z50_ISP_RESIZER_STALL in=1866x2 out=1866x2 step=1/1 a=0 b=333 lines=2 bytes=5504 status_8210=0x100 status_8270=0x10 status_82f4=0x200 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=window_1132 win_y0=106 win_rows=1132 active_rows=1132 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=1864x1242 out=1398x932 step=4/3 a=18 b=1638 active_in=1132 active_out=849/932 bytes=1954404 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_STALL in=5600x3728 out=4000x2268 step=8/5 a=17 b=492 lines=10 bytes=59904 status_8210=0x100 status_8270=0x10 status_82f4=0x200 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_STALL in=5600x3728 out=4000x2268 stok
+test_no_sensor_window_or_codec_completion_at_reset (test_z50_c_models.Z50CModelsTest.test_no_sensor_window_or_codec_completion_at_reset) ... ok
+test_prepare_z50_and_gcc_compile_nikon_z50_display_c (test_z50_c_models.Z50CModelsTest.test_prepare_z50_and_gcc_compile_nikon_z50_display_c)
+prepare_z50.py generates nikon-z50-display.c and nikon-z50-isp.h that compile cleanly with gcc -Werror. ... ok
+test_t1_z6_isp_dummy_drain_ported (test_z50_c_models.Z50CModelsTest.test_t1_z6_isp_dummy_drain_ported)
+nikon-z50-isp.h implements the 448-byte format-2 dummy drain from upstream/z6-qemu. ... ok
+test_t2_sensor_channel8_wire_order_and_reg_0000_window (test_z50_c_models.Z50CModelsTest.test_t2_sensor_channel8_wire_order_and_reg_0000_window)
+Channel 8 parses 0x81,reg_hi,reg_lo,data... and extracts window from register 0x0000 (+10, +12). ... ep=3/2 a=15 b=492 lines=10 bytes=59904 status_8210=0x100 status_8270=0x10 status_82f4=0x200 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=3/2 a=15 b=280 active_in=3174 active_out=2116/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0800 payload_bytes=2 mode=unconfigured win_y0=0 win_rows=0 active_rows=0 dec=1 hypothesis=1
+Z50_H264_UNMODELED addr=0x24070000 value=0x00000001 encoded=0 hypothesis=1
+Z50_H264_UNMODELED addr=0x24070004 value=0x00000001 encoded=0 hypothesis=1
+Z50_H264_UNMODELED addr=0x24070010 value=0x00000001 encoded=0 hypothesis=1
+Z50_H264_UNMODELED addr=0x24070100 value=0x00000001 encoded=0 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesisok
+test_t7_cache_coherency_s28_violation_vs_s29_clean (test_z50_c_models.Z50CModelsTest.test_t7_cache_coherency_s28_violation_vs_s29_clean)
+Isolated cache contract detects dirty DMA; this does not test CP15 integration. ... ok
+test_real_fill_dma_and_single_spi_packet_dispatch (test_z50_device_dispatch.GeneratedDeviceDispatchTests.test_real_fill_dma_and_single_spi_packet_dispatch) ... ok
+
+======================================================================
+ERROR: setUpClass (test_diag_s20.DiagS20)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\Desktop\emulator\emulator\test_diag_s20.py", line 83, in setUpClass
+    cls.s19, cls.s20 = load_image(S19), load_image(S20)
+                                        ^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\Desktop\emulator\emulator\recording_lab.py", line 50, in load_image
+    data = Path(path).read_bytes()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '%USERPROFILE%\\Desktop\\emulator\\output\\diag-s20\\EG1630SM.BIN'
+
+======================================================================
+FAIL: test_probe_passed (test_ptp_virtual_session.PtpVirtualSession.test_probe_passed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\Desktop\emulator\emulator\test_ptp_virtual_session.py", line 40, in test_probe_passed
+    self.assertTrue(self.report['passed'], json.dumps(
+AssertionError: False is not true : {"outcome": "completed", "error": null}
+
+----------------------------------------------------------------------
+Ran 584 tests in 1324.234s
+
+FAILED (failures=1, errors=1)
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+{"passed": false, "tests_run": 584, "skipped": 0, "setup_error": null}
+=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=7 cmd=0x81 reg=0x0000 payload_bytes=21 mode=window_1132 win_y0=106 win_rows=1132 active_rows=1132 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=8 cmd=0x81 reg=0x0800 payload_bytes=7 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=9 cmd=0x81 reg=0x0883 payload_bytes=1 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=10 cmd=0x81 reg=0x0887 payload_bytes=12 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=11 cmd=0x81 reg=0x089d payload_bytes=8 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=12 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=sdhci_adma2 addr=0xc2900000 len=64 count=1 overflow=0 hypothesis=1

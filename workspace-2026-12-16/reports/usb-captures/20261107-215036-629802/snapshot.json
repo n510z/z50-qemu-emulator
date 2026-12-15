@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "hardware_input_capture",
+  "profile": "quick",
+  "label": "unspecified",
+  "outcome": "error",
+  "read_only": true,
+  "model_validation": false,
+  "transactions": [],
+  "error": "RuntimeError('Pick one device with --device. Found Nikon: []\\nAll: []')"
+}

@@ -1,0 +1,171 @@
+{
+  "provenance": {
+    "firmware": {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s77\\EG1630UJ.BIN",
+      "bytes": 31408478,
+      "sha256": "03c1867f7050fa9feea3f7ea65d7cea8379b573b850041ca56657b3e2270e442"
+    },
+    "qemu": {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 9962283,
+      "sha256": "10e34d514ff61cccc2aa2c14afed3be4d34ab233d817666e8203660a1d87e071"
+    },
+    "generator": {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\prepare_z50.py",
+      "bytes": 67893,
+      "sha256": "b782dcf2d17a7ef74e195d71189550ff30c599c52f0ed5b5a36955d4c68749de"
+    },
+    "overlay": {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 206169,
+      "sha256": "330878bd449eebfa45c82f4c25e278e5f7cf930191ed2351a7e96c9281373ba1"
+    },
+    "python": "3.12.10",
+    "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+    "overlays": [
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+        "bytes": 206169,
+        "sha256": "330878bd449eebfa45c82f4c25e278e5f7cf930191ed2351a7e96c9281373ba1"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+        "bytes": 10785,
+        "sha256": "027a4065662c1c46425dd33cc3487bdf71fce3d8e13b52796d6214fd2923cdca"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+        "bytes": 28417,
+        "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+        "bytes": 4246,
+        "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+        "bytes": 8104,
+        "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+        "bytes": 91799,
+        "sha256": "5acd3b8f761ceeb30d6efe18f2fa03b0afaa6cd226f2c1938ba9c63abf0a7a15"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\z50-display-map.h",
+        "bytes": 1708,
+        "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+      }
+    ],
+    "build_manifest": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\z50-build.json",
+    "binary_matches_build_manifest": true,
+    "source_matches_build_manifest": true,
+    "command": [
+      "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\s111-native-pipeline-s77-b1392-20261106-131416-301316\\uart.log",
+      "-bios",
+      "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s77\\EG1630UJ.BIN",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:49636",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors"
+    ],
+    "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\s111-native-pipeline-s77-b1392-20261106-131416-301316\\graphics",
+      "Z50_RESEARCH_SHA256": "03c1867f7050fa9feea3f7ea65d7cea8379b573b850041ca56657b3e2270e442",
+      "Z50_RESEARCH_LENGTH": "31408478",
+      "Z50_SENSOR_MODEL": "1",
+      "Z50_FRAME_MODEL": "1",
+      "Z50_RESIZER_MODEL": "1",
+      "Z50_FRAME_PERIOD_NS": "100000000",
+      "Z50_CAPTURE_TRACE": "1"
+    }
+  },
+  "directory": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\s111-native-pipeline-s77-b1392-20261106-131416-301316",
+  "passed": true,
+  "fixtures": [
+    "4K request type 5 / readout type 8",
+    "saved-stack native calls",
+    "S22/S48 hardware-input records",
+    "DMA buffers/IRQ masks",
+    "explicit 100ms cadence (not a measured camera rate)",
+    "explicit S73 volatile RAM override in QEMU only"
+  ],
+  "live_view_verified": false,
+  "recording_verified": false,
+  "sensor_mode": 21,
+  "filter_override": {
+    "requested_b": 1392,
+    "actual_b": 1392,
+    "hook_count": 1
+  },
+  "raw_size": [
+    5600,
+    3728
+  ],
+  "resizer_size": [
+    3446,
+    2268
+  ],
+  "line_count": 2268,
+  "status": {
+    "0x20068210": "0x0",
+    "0x20068270": "0x80000000",
+    "0x200682f4": "0x0"
+  },
+  "samples": [
+    {
+      "slot": 0,
+      "nonzero": true,
+      "sha256": "d0c2bc23df41e306186567a840e96bb58ef04cb91cea5b4919ae80d6c79ef98d"
+    },
+    {
+      "slot": 1,
+      "nonzero": true,
+      "sha256": "99651f31e76f7d2067ed3dd954340f761582c1f38c887c049a40eb9a4dd781f8"
+    }
+  ],
+  "outcome": "completed",
+  "sensor_packets": [
+    "Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1"
+  ],
+  "dma_frames": [
+    "Z50_FRAME_DMA seq=1 slot=0 raw=0x82800000 bytes=31315200 size=5600x3728 raw_origin=56,190 origin_units_verified=0 packing=RAW12 resized=1 output=0x8a800000 hypothesis=1",
+    "Z50_FRAME_DMA seq=2 slot=1 raw=0x84800000 bytes=31315200 size=5600x3728 raw_origin=56,190 origin_units_verified=0 packing=RAW12 resized=1 output=0x8b800000 hypothesis=1"
+  ],
+  "blocked": [],
+  "guest_faults": {
+    "source": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\s111-native-pipeline-s77-b1392-20261106-131416-301316\\uart.log",
+    "exceptions": [],
+    "scope": "native UART exception markers only; absence is not proof of successful execution"
+  },
+  "device_outcome": "frames_transferred"
+}

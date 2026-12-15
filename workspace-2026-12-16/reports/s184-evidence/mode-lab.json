@@ -1,0 +1,670 @@
+{
+  "sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "property_table": "0x11dcc374",
+  "cache_start": "0xc2377024",
+  "properties": [
+    "0x151f",
+    "0x1521",
+    "0x1573",
+    "0x151c",
+    "0x158e",
+    "0x1525"
+  ],
+  "limits": [
+    "Synthetic descriptor. No execution of property backend or recording pipeline.",
+    "Size and rate are tentative labels. No mapping from numeric codes to pixels or fps assumed.",
+    "S177 measured service state, not the descriptor or cache.",
+    "USB replay uses the six measured property words and prep. Other inputs assumed zero except movie=1.",
+    "Controls change size or prep offline. No REC or transitions executed."
+  ],
+  "usb": [
+    {
+      "source": "s184-fhd.json",
+      "rows": [
+        {
+          "sequence": 779,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 815,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 852,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 886,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 925,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 956,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 986,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1019,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1049,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1073,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1095,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1117,
+          "observed": 24,
+          "output_live": 24,
+          "selected": 24,
+          "match": true,
+          "descriptor_490": "020102020000",
+          "params": {
+            "size": 1,
+            "rate": 2,
+            "aux": 2,
+            "profile": 0,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        }
+      ],
+      "controls_from_first_sample": [
+        {
+          "size": 1,
+          "prep": 0,
+          "selected": 24
+        },
+        {
+          "size": 1,
+          "prep": 3,
+          "selected": 6
+        },
+        {
+          "size": 2,
+          "prep": 0,
+          "selected": 25
+        },
+        {
+          "size": 2,
+          "prep": 3,
+          "selected": 16
+        }
+      ]
+    },
+    {
+      "source": "s184-movie.json",
+      "rows": [
+        {
+          "sequence": 1122,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1130,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1138,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1146,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1153,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1162,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1169,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1177,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1185,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1193,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1200,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        },
+        {
+          "sequence": 1207,
+          "observed": 25,
+          "output_live": 25,
+          "selected": 25,
+          "match": true,
+          "descriptor_490": "020204040100",
+          "params": {
+            "size": 2,
+            "rate": 4,
+            "aux": 4,
+            "profile": 1,
+            "setting_1525": 2,
+            "prep": 0
+          }
+        }
+      ],
+      "controls_from_first_sample": [
+        {
+          "size": 1,
+          "prep": 0,
+          "selected": 24
+        },
+        {
+          "size": 1,
+          "prep": 3,
+          "selected": 10
+        },
+        {
+          "size": 2,
+          "prep": 0,
+          "selected": 25
+        },
+        {
+          "size": 2,
+          "prep": 3,
+          "selected": 16
+        }
+      ]
+    }
+  ],
+  "hardware": {
+    "source": "emulator/hardware-evidence/camera/s177-usb/rec-061525",
+    "samples": [
+      {
+        "stage": "before",
+        "time": 0.5,
+        "mode": 25,
+        "prep": 0,
+        "op": 0
+      },
+      {
+        "stage": "remote",
+        "time": 1.891,
+        "mode": 25,
+        "prep": 0,
+        "op": 0
+      },
+      {
+        "stage": "starting",
+        "time": 4.187,
+        "mode": 16,
+        "prep": 3,
+        "op": 0
+      },
+      {
+        "stage": "record",
+        "time": 5.0,
+        "mode": 16,
+        "prep": 3,
+        "op": 0
+      },
+      {
+        "stage": "running",
+        "time": 6.5,
+        "mode": 16,
+        "prep": 3,
+        "op": 0
+      },
+      {
+        "stage": "last",
+        "time": 7.703,
+        "mode": 16,
+        "prep": 3,
+        "op": 0
+      },
+      {
+        "stage": "stopped",
+        "time": 11.234,
+        "mode": 25,
+        "prep": 0,
+        "op": 0
+      },
+      {
+        "stage": "final",
+        "time": 12.687,
+        "mode": 25,
+        "prep": 0,
+        "op": 0
+      }
+    ],
+    "video": {
+      "seconds": 4.5045,
+      "timescale": 30000,
+      "type": "vide",
+      "codec": "avc1",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "first_run": [
+        135,
+        1001
+      ],
+      "samples": 135
+    }
+  },
+  "cases": [
+    {
+      "size": 0,
+      "prep": 0,
+      "rate": 2,
+      "profile": 0,
+      "flags": 0,
+      "op": 0,
+      "aux": 0,
+      "crop": 0,
+      "alt": 0,
+      "subtype": 0,
+      "extra": 0,
+      "pending": 0,
+      "busy": 0,
+      "mode": 24,
+      "descriptor_490": "020002000000",
+      "return_path": [
+        "0x1013f35c",
+        "0x1013f35e",
+        "0x1013f338"
+      ]
+    },
+    {
+      "size": 0,
+      "prep": 3,
+      "rate": 2,
+      "profile": 0,
+      "flags": 0,
+      "op": 0,
+      "aux": 0,
+      "crop": 0,
+      "alt": 0,
+      "subtype": 0,
+      "extra": 0,
+      "pending": 0,
+      "busy": 0,
+      "mode": 6,
+      "descriptor_490": "020002000000",
+      "return_path": [
+        "0x1013f340",
+        "0x1013f342",
+        "0x1013f338"
+      ]
+    },
+    {
+      "size": 1,
+      "prep": 0,
+      "rate": 2,
+      "profile": 0,
+      "flags": 0,
+      "op": 0,
+      "aux": 0,
+      "crop": 0,
+      "alt": 0,
+      "subtype": 0,
+      "extra": 0,
+      "pending": 0,
+      "busy": 0,
+      "mode": 24,
+      "descriptor_490": "020102000000",
+      "return_path": [
+        "0x1013f35c",
+        "0x1013f35e",
+        "0x1013f338"
+      ]
+    },
+    {
+      "size": 1,
+      "prep": 3,
+      "rate": 2,
+      "profile": 0,
+      "flags": 0,
+      "op": 0,
+      "aux": 0,
+      "crop": 0,
+      "alt": 0,
+      "subtype": 0,
+      "extra": 0,
+      "pending": 0,
+      "busy": 0,
+      "mode": 6,
+      "descriptor_490": "020102000000",
+      "return_path": [
+        "0x1013f340",
+        "0x1013f342",
+        "0x1013f338"
+      ]
+    },
+    {
+      "size": 2,
+      "prep": 0,
+      "rate": 2,
+      "profile": 0,
+      "flags": 0,
+      "op": 0,
+      "aux": 0,
+      "crop": 0,
+      "alt": 0,
+      "subtype": 0,
+      "extra": 0,
+      "pending": 0,
+      "busy": 0,
+      "mode": 25,
+      "descriptor_490": "020202000000",
+      "return_path": [
+        "0x1013f29a",
+        "0x1013f2b6",
+        "0x1013f2b8"
+      ]
+    },
+    {
+      "size": 2,
+      "prep": 3,
+      "rate": 2,
+      "profile": 0,
+      "flags": 0,
+      "op": 0,
+      "aux": 0,
+      "crop": 0,
+      "alt": 0,
+      "subtype": 0,
+      "extra": 0,
+      "pending": 0,
+      "busy": 0,
+      "mode": 16,
+      "descriptor_490": "020202000000",
+      "return_path": [
+        "0x1013f266",
+        "0x1013f26c",
+        "0x1013f26e"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "source_W2": {
+    "start": [
+      14.0,
+      -0.3999999999999986
+    ],
+    "end": [
+      5586.0,
+      3717.9999999999995
+    ],
+    "margin_lrtb": [
+      2.0,
+      2.0,
+      8.399999999999999,
+      -2.0000000000004547
+    ],
+    "inside_scene": true,
+    "includes_centred_still": false
+  },
+  "candidate": {
+    "start": [
+      13.333333333333332,
+      2.0
+    ],
+    "end": [
+      5586.666666666666,
+      3724.6666666666665
+    ],
+    "margin_lrtb": [
+      2.666666666666668,
+      2.6666666666660603,
+      6.0,
+      4.666666666666515
+    ],
+    "inside_scene": true,
+    "includes_centred_still": true
+  },
+  "cases": [
+    {
+      "output": [
+        3840,
+        2560
+      ],
+      "serialized": [
+        3840,
+        2560
+      ],
+      "exact_3_2": true,
+      "scaler": {
+        "origin": [
+          5.69970703125,
+          6.049224853515625
+        ],
+        "step": [
+          1.0908050537109375,
+          1.0906219482421875
+        ],
+        "end_exclusive": [
+          4194.39111328125,
+          2798.0414123535156
+        ]
+      },
+      "window_valid": true,
+      "enlarges": false,
+      "restart": {
+        "model_d08": "0x9fef",
+        "needed_mb": [
+          240,
+          160
+        ],
+        "read_mb": [
+          240,
+          160
+        ],
+        "bytes": 14745600,
+        "representable": true
+      },
+      "budget": {
+        "blocks": 38400,
+        "per_second": 960000,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": false,
+        "exceeds_52_frame": true
+      },
+      "nominal_footprint": {
+        "start": [
+          7.599609375,
+          2.0656331380208286
+        ],
+        "end": [
+          5592.521484375,
+          3724.7218831380205
+        ],
+        "margin_lrtb": [
+          8.400390625,
+          8.521484375,
+          5.934366861979171,
+          4.72188313802053
+        ],
+        "inside_scene": true,
+        "includes_centred_still": true
+      }
+    },
+    {
+      "output": [
+        4080,
+        2720
+      ],
+      "serialized": [
+        4080,
+        2720
+      ],
+      "exact_3_2": true,
+      "scaler": {
+        "origin": [
+          5.9129180908203125,
+          6.0293426513671875
+        ],
+        "step": [
+          1.026519775390625,
+          1.026458740234375
+        ],
+        "end_exclusive": [
+          4194.11360168457,
+          2797.997116088867
+        ]
+      },
+      "window_valid": true,
+      "enlarges": false,
+      "restart": {
+        "model_d08": "0xa9fe",
+        "needed_mb": [
+          255,
+          170
+        ],
+        "read_mb": [
+          255,
+          170
+        ],
+        "bytes": 16646400,
+        "representable": true
+      },
+      "budget": {
+        "blocks": 43350,
+        "per_second": 1083750,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "nominal_footprint": {
+        "start": [
+          7.883890787760416,
+          2.03912353515625
+        ],
+        "end": [
+          5592.15146891276,
+          3724.6628214518228
+        ],
+        "margin_lrtb": [
+          8.116109212239584,
+          8.15146891275981,
+          5.96087646484375,
+          4.662821451822765
+        ],
+        "inside_scene": true,
+        "includes_centred_still": true
+      }
+    },
+    {
+      "output": [
+        4096,
+        2736
+      ],
+      "serialized": [
+        4096,
+        2736
+      ],
+      "exact_3_2": false,
+      "scaler": {
+        "origin": [
+          10.01025390625,
+          6.0277862548828125
+        ],
+        "step": [
+          1.0205078125,
+          1.0208282470703125
+        ],
+        "end_exclusive": [
+          4190.01025390625,
+          2799.013870239258
+        ]
+      },
+      "window_valid": true,
+      "enlarges": false,
+      "restart": {
+        "model_d08": "0xaaff",
+        "needed_mb": [
+          256,
+          171
+        ],
+        "read_mb": [
+          256,
+          171
+        ],
+        "bytes": 16809984,
+        "representable": true
+      },
+      "budget": {
+        "blocks": 43776,
+        "per_second": 1094400,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "nominal_footprint": {
+        "start": [
+          13.347005208333332,
+          2.03704833984375
+        ],
+        "end": [
+          5586.680338541666,
+          3726.0184936523438
+        ],
+        "margin_lrtb": [
+          2.652994791666668,
+          2.6803385416660603,
+          5.96295166015625,
+          6.01849365234375
+        ],
+        "inside_scene": true,
+        "includes_centred_still": true
+      }
+    },
+    {
+      "output": [
+        4180,
+        2792
+      ],
+      "serialized": [
+        4180,
+        2792
+      ],
+      "exact_3_2": false,
+      "scaler": {
+        "origin": [
+          10.0,
+          6.0
+        ],
+        "step": [
+          1.0,
+          1.0
+        ],
+        "end_exclusive": [
+          4190.0,
+          2798.0
+        ]
+      },
+      "window_valid": true,
+      "enlarges": false,
+      "restart": {
+        "model_d08": "0xae05",
+        "needed_mb": [
+          262,
+          175
+        ],
+        "read_mb": [
+          6,
+          175
+        ],
+        "bytes": 403200,
+        "representable": false
+      },
+      "budget": {
+        "blocks": 45850,
+        "per_second": 1146250,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "nominal_footprint": {
+        "start": [
+          13.333333333333332,
+          2.0
+        ],
+        "end": [
+          5586.666666666666,
+          3724.6666666666665
+        ],
+        "margin_lrtb": [
+          2.666666666666668,
+          2.6666666666660603,
+          6.0,
+          4.666666666666515
+        ],
+        "inside_scene": true,
+        "includes_centred_still": true
+      }
+    },
+    {
+      "output": [
+        4200,
+        2800
+      ],
+      "serialized": [
+        4200,
+        2800
+      ],
+      "exact_3_2": true,
+      "scaler": {
+        "origin": [
+          6.0408782958984375,
+          6.014678955078125
+        ],
+        "step": [
+          0.9973602294921875,
+          0.99713134765625
+        ],
+        "end_exclusive": [
+          4194.953842163086,
+          2797.982452392578
+        ]
+      },
+      "window_valid": true,
+      "enlarges": true,
+      "restart": {
+        "model_d08": "0xae06",
+        "needed_mb": [
+          263,
+          175
+        ],
+        "read_mb": [
+          7,
+          175
+        ],
+        "bytes": 470400,
+        "representable": false
+      },
+      "budget": {
+        "blocks": 46025,
+        "per_second": 1150625,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "nominal_footprint": {
+        "start": [
+          8.05450439453125,
+          2.0195719401041643
+        ],
+        "end": [
+          5593.271789550781,
+          3724.6432698567705
+        ],
+        "margin_lrtb": [
+          7.94549560546875,
+          9.27178955078125,
+          5.980428059895836,
+          4.64326985677053
+        ],
+        "inside_scene": true,
+        "includes_centred_still": true
+      }
+    },
+    {
+      "output": [
+        4200,
+        2816
+      ],
+      "serialized": [
+        4200,
+        2816
+      ],
+      "exact_3_2": false,
+      "scaler": {
+        "origin": [
+          10.0272216796875,
+          1.026611328125
+        ],
+        "step": [
+          0.9952239990234375,
+          0.995361328125
+        ],
+        "end_exclusive": [
+          4189.968017578125,
+          2803.964111328125
+        ]
+      },
+      "window_valid": true,
+      "enlarges": true,
+      "restart": {
+        "model_d08": "0xaf06",
+        "needed_mb": [
+          263,
+          176
+        ],
+        "read_mb": [
+          7,
+          176
+        ],
+        "bytes": 473088,
+        "representable": false
+      },
+      "budget": {
+        "blocks": 46288,
+        "per_second": 1157200,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "nominal_footprint": {
+        "start": [
+          13.36962890625,
+          -4.631184895833332
+        ],
+        "end": [
+          5586.6240234375,
+          3732.6188151041665
+        ],
+        "margin_lrtb": [
+          2.63037109375,
+          2.6240234375,
+          12.631184895833332,
+          12.618815104166515
+        ],
+        "inside_scene": false,
+        "includes_centred_still": true
+      }
+    }
+  ],
+  "limits": [
+    "Centred still is hypothetical. No optics, phase or hardware proof.",
+    "D08 supplied as in QEMU. WI consumer only. Actual restart usage unknown.",
+    "No frame completion, rate or end-to-end sensor verification."
+  ]
+}

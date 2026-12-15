@@ -1,0 +1,597 @@
+{
+  "usb_transport_modeled": false,
+  "passed": true,
+  "requests": [
+    {
+      "address": "0xc18c0650",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x132",
+            "0x0",
+            "0x3",
+            "0x1"
+          ],
+          "read_error": null,
+          "rsp": "32010000000000000300000001000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18908c0",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0xe5",
+            "0xed",
+            "0x102",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "e5000000ed0000000201000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18908d0",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x303",
+            "0x0",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "00000000030300000000000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc1890980",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x129",
+            "0x1",
+            "0x0",
+            "0x124"
+          ],
+          "read_error": null,
+          "rsp": "29010000010000000000000024010000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc1890930",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x180201",
+            "0x0",
+            "0xc2aa73f0",
+            "0xc2aa7160"
+          ],
+          "read_error": null,
+          "rsp": "0102180000000000f073aac26071aac2",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18c0640",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x1",
+            "0x24d",
+            "0x295"
+          ],
+          "read_error": null,
+          "rsp": "00000000010000004d02000095020000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18c06f0",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "00000000000000000000000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18c05f0",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0xbb8",
+            "0x1900",
+            "0x18050900",
+            "0x2018"
+          ],
+          "read_error": null,
+          "rsp": "b80b0000001900000009051818200000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc182c570",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x81",
+            "0x0",
+            "0x0",
+            "0x102f12ab"
+          ],
+          "read_error": null,
+          "rsp": "810000000000000000000000ab122f10",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc1823300",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x6",
+            "0x101",
+            "0x0",
+            "0xe4c"
+          ],
+          "read_error": null,
+          "rsp": "0600000001010000000000004c0e0000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc20210e0",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x140000",
+            "0x0",
+            "0x3000001"
+          ],
+          "read_error": null,
+          "rsp": "00000000000014000000000001000003",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc2021240",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x1",
+            "0x115"
+          ],
+          "read_error": null,
+          "rsp": "00000000000000000100000015010000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc1824f40",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x102f1637",
+            "0x102f17d1",
+            "0x102f18f7",
+            "0x102f1911"
+          ],
+          "read_error": null,
+          "rsp": "37162f10d1172f10f7182f1011192f10",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18e70c0",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x800",
+            "0x0",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "00000000000800000000000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18c0600",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x21404",
+            "0x2020200",
+            "0x23",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "04140200000202022300000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18db250",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x18",
+            "0x10202"
+          ],
+          "read_error": null,
+          "rsp": "00000000000000001800000002020100",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc237f730",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x1",
+            "0x1000161",
+            "0x53706143"
+          ],
+          "read_error": null,
+          "rsp": "00000000010000006101000143617053",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc182c8d0",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "00000000000000000000000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc24dfb00",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "00000000000000000000000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18bea70",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x1000002",
+            "0x3",
+            "0x2"
+          ],
+          "read_error": null,
+          "rsp": "00000000020000010300000002000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc23649b0",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x1",
+            "0x1",
+            "0x0",
+            "0x2d00002"
+          ],
+          "read_error": null,
+          "rsp": "0100000001000000000000000200d002",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc181d820",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "00000000000000000000000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc1823380",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0xd2efd600",
+            "0x0",
+            "0x0",
+            "0x1"
+          ],
+          "read_error": null,
+          "rsp": "00d6efd2000000000000000001000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc2364960",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x1e002d0",
+            "0x260000"
+          ],
+          "read_error": null,
+          "rsp": "0000000000000000d002e00100002600",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc2364980",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x1",
+            "0x1e002d0",
+            "0x260000",
+            "0x1ba02d0"
+          ],
+          "read_error": null,
+          "rsp": "01000000d002e00100002600d002ba01",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc1f1c620",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x1",
+            "0x1",
+            "0x1"
+          ],
+          "read_error": null,
+          "rsp": "00000000010000000100000001000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc1890970",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x129"
+          ],
+          "read_error": null,
+          "rsp": "00000000000000000000000029010000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc261dd50",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x2",
+            "0x0",
+            "0x1"
+          ],
+          "read_error": null,
+          "rsp": "00000000020000000000000001000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc18db290",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x1",
+            "0x2eb",
+            "0x2ef",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "01000000eb020000ef02000000000000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "address": "0xc2388550",
+      "matches": true,
+      "responses": [
+        {
+          "params": [
+            "0x2001",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ],
+          "read_error": null,
+          "rsp": "00000000000000000000000000000000",
+          "matches": true
+        }
+      ]
+    }
+  ],
+  "method": "WI 94FD dispatch, guest SEND_RESP stub in disposable QEMU, no USB device",
+  "scope": "Only pre_call is autonomous. Success requires every FEE2 block to match at SEND_RESP.",
+  "entry": "0x11e18609",
+  "pre_call": {
+    "input_balance": 257,
+    "output_balance": 768,
+    "output_live": 24,
+    "allocated": 589,
+    "submitted": 661,
+    "retained": 0,
+    "mode": 24,
+    "app_submode": 0,
+    "app_filter": 0,
+    "rec_mode": 1,
+    "rec_control": 0,
+    "app_key": 271521745,
+    "previous": 1,
+    "stop_count": 306,
+    "stop_acks": 0,
+    "card_allowed": 0,
+    "card_state": 2048,
+    "prep": 0,
+    "frame_sequence": 297,
+    "svc15": 9,
+    "cap_sm": 2,
+    "ready": 3,
+    "queue": 0,
+    "lock": 0,
+    "error_mask": 0,
+    "output_mode": 2,
+    "output_request": 1,
+    "display_block": 0,
+    "display_mask": 1,
+    "display_width": 720,
+    "display_height": 480,
+    "display_video": 1,
+    "display_active": 1,
+    "controller": 2,
+    "frame_counter": 297,
+    "fe_flags": 2,
+    "fe_drain": 0,
+    "wait_mask": 747,
+    "display_queue": 0
+  },
+  "last_queues": [
+    0,
+    0,
+    0
+  ],
+  "stub": "00207047",
+  "status": "all_blocks_matched"
+}

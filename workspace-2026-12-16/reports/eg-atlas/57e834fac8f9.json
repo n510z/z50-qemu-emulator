@@ -1,0 +1,29 @@
+{
+  "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+  "size": 31404090,
+  "base": "0x10020000",
+  "code_regions": [
+    [
+      "0x10020000",
+      "0x10560000"
+    ],
+    [
+      "0x119e0000",
+      "0x11c00000"
+    ],
+    [
+      "0x11e00000",
+      "0x11e10000"
+    ]
+  ],
+  "functions": 41394,
+  "calls": 253582,
+  "literals": 127038,
+  "adr": 19729,
+  "imm": 40754,
+  "strings": 14345,
+  "seconds": 22.2,
+  "scope": "static linear-sweep Thumb-2 index; candidates, not proofs; indirect calls not resolved",
+  "firmware": "firmware\\extracted\\z50-eg-stock.bin",
+  "database": "reports\\eg-atlas\\57e834fac8f9.sqlite"
+}

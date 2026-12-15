@@ -1,0 +1,12 @@
+﻿{'t': 1.0, 'name': 'appctl_dispatch', 'lr': '0x104d4d67', 'r0': '0xc181bb64', 'r1': '0xc1f9968c', 'r2': '0x1006b9c5', 'state': 0, 'prev': 255, 'obj': '0xc181bb64', 'msg': '00000000080000000000000001000000'}
+{'t': 1.0, 'name': 'post_event', 'lr': '0x1006ba4d', 'r0': '0xc181b090', 'r1': '0x00000003', 'r2': '0xc51587a8', 'state': 0, 'prev': 255, 'obj': '0xc181bb64'}
+{'t': 2.4, 'name': 'appctl_dispatch', 'lr': '0x1005c8bf', 'r0': '0xc181bb64', 'r1': '0x00000000', 'r2': '0x1006ba4f', 'state': 0, 'prev': 255, 'obj': '0xc181bb64', 'msg': "ValueError('RSP memory 0x0: E14')"}
+{'t': 16.9, 'name': 'post_event', 'lr': '0x1006bb0b', 'r0': '0xc181b090', 'r1': '0x00000001', 'r2': '0x00000000', 'state': 0, 'prev': 255, 'obj': '0xc181bb64'}
+{'t': 25.5, 'name': 'appctl_dispatch', 'lr': '0x1005c9f5', 'r0': '0xc181b884', 'r1': '0x00000000', 'r2': '0x1006acb1', 'state': 1, 'prev': 0, 'obj': '0xc181b884', 'msg': "ValueError('RSP memory 0x0: E14')"}
+{'t': 25.8, 'name': 'post_event', 'lr': '0x1005ca23', 'r0': '0xc181b090', 'r1': '0x00000001', 'r2': '0x00000000', 'state': 1, 'prev': 0, 'obj': '0xc181b884'}
+{'t': 26.0, 'name': 'post_event', 'lr': '0x1006ae05', 'r0': '0xc181b090', 'r1': '0x00000008', 'r2': '0x00000001', 'state': 1, 'prev': 0, 'obj': '0xc181b884'}
+{'t': 41.8, 'name': 'appctl_dispatch', 'lr': '0x1005c8bf', 'r0': '0xc181bc78', 'r1': '0xc1f99ca4', 'r2': '0x1006bcbd', 'state': 2, 'prev': 1, 'obj': '0xc181bc78', 'msg': '01000000000000000000000000000000'}
+{'t': 41.8, 'name': 'post_event', 'lr': '0x1006bce5', 'r0': '0xc181b090', 'r1': '0x00000002', 'r2': '0x00000000', 'state': 2, 'prev': 1, 'obj': '0xc181bc78'}
+{'t': 66.2, 'name': 'appctl_dispatch', 'lr': '0x1005c8bf', 'r0': '0xc181b6b0', 'r1': '0xc1f99db4', 'r2': '0x1006aa29', 'state': 3, 'prev': 2, 'obj': '0xc181b6b0', 'msg': '00000000000000000000000000000000'}
+{'t': 66.2, 'name': 'post_event', 'lr': '0x1006aa7b', 'r0': '0xc181b090', 'r1': '0x00000001', 'r2': '0x00000005', 'state': 3, 'prev': 2, 'obj': '0xc181b6b0'}
+{'t': 66.2, 'name': 'post_event', 'lr': '0x1006aa7b', 'r0': '0xc181b090', 'r1': '0x00000001', 'r2': '0x00000005', 'state': 1, 'prev': 3, 'obj': '0xc181b884'}

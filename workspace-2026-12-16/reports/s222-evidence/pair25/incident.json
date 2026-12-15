@@ -1,0 +1,147 @@
+{
+  "pair_verified": false,
+  "failures": [
+    "Two LV returns required",
+    "diagnostic_fault_injection",
+    "photo_memory_not_restored"
+  ],
+  "first": {
+    "sha256": "b99d55c5a15c3c601b6b427f1cf37f8fb05e4587113aa83b52f4c94240343b3b",
+    "frames": 207,
+    "clock": {
+      "frames": 207,
+      "min_ns": 40000000,
+      "max_ns": 40000000,
+      "max_read_delay_ns": 229008,
+      "outside_1pct": 0,
+      "draining": [
+        206,
+        207
+      ]
+    },
+    "pcm_pairs": 397440,
+    "dma": {
+      "ages": {
+        "6": 1,
+        "7": 50,
+        "8": 51,
+        "9": 51,
+        "10": 53,
+        "11": 1
+      },
+      "frames": 207,
+      "anomalies": [],
+      "unused_preloads": []
+    },
+    "windows": [
+      {
+        "first_tick": 15,
+        "late": true,
+        "uses": 30,
+        "distinct_fe": 30,
+        "iip_depth": [
+          2,
+          3
+        ],
+        "pending_minus_iip": [
+          0,
+          1
+        ]
+      },
+      {
+        "first_tick": 45,
+        "late": false,
+        "uses": 30,
+        "distinct_fe": 30,
+        "iip_depth": [
+          2,
+          2
+        ],
+        "pending_minus_iip": [
+          0,
+          0
+        ]
+      },
+      {
+        "first_tick": 75,
+        "late": true,
+        "uses": 30,
+        "distinct_fe": 30,
+        "iip_depth": [
+          2,
+          2
+        ],
+        "pending_minus_iip": [
+          0,
+          1
+        ]
+      },
+      {
+        "first_tick": 105,
+        "late": false,
+        "uses": 30,
+        "distinct_fe": 30,
+        "iip_depth": [
+          2,
+          2
+        ],
+        "pending_minus_iip": [
+          0,
+          0
+        ]
+      },
+      {
+        "first_tick": 135,
+        "late": true,
+        "uses": 30,
+        "distinct_fe": 30,
+        "iip_depth": [
+          2,
+          3
+        ],
+        "pending_minus_iip": [
+          0,
+          1
+        ]
+      },
+      {
+        "first_tick": 165,
+        "late": false,
+        "uses": 30,
+        "distinct_fe": 30,
+        "iip_depth": [
+          2,
+          2
+        ],
+        "pending_minus_iip": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "second": {
+    "frames": 0,
+    "miss": {
+      "n": "1",
+      "candidates": "8",
+      "y": "8e2fcc80",
+      "uv": "8ee8a280",
+      "size": "4176x2784",
+      "pitch": "4320"
+    },
+    "slot": {
+      "seq": "448",
+      "row": "3",
+      "slot": "1",
+      "mask": "2",
+      "y": "8e2fcc00",
+      "delta": "00b8d600"
+    },
+    "scan_seq": [
+      451,
+      459
+    ],
+    "slot_before_first_imp_control": true
+  }
+}

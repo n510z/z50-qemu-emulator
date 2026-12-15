@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "hardware_input_capture",
+  "profile": "quick",
+  "label": "s138-chip-research",
+  "outcome": "error",
+  "read_only": true,
+  "model_validation": false,
+  "transactions": [],
+  "error": "ModuleNotFoundError(\"No module named 'comtypes'\")"
+}

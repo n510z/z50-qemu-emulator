@@ -1,0 +1,126 @@
+{
+  "keys": [
+    80.39
+  ],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": null,
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      14,
+      55,
+      59,
+      0,
+      999
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "drained_from": [],
+  "encoder_stops": [
+    3
+  ],
+  "encoder_timing": {
+    "frame_irqs": 3,
+    "stop_ms": 4820.578,
+    "bank_refills": [
+      {
+        "irq": 3,
+        "bank": 0,
+        "delay_us": 25343.968
+      }
+    ]
+  },
+  "fat_error": null,
+  "movies": [],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. No timing, audio, sensor or Open Gate validation.",
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": {
+      "completed": true,
+      "events": 0,
+      "signalled": false,
+      "frames": 297,
+      "wall_s": 143.188
+    },
+    "startup_last": {
+      "t": 80.39,
+      "mode": 24,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 72,
+      "sequence": 61
+    },
+    "startup_peak_queue": 14,
+    "observed_start_s": 229.89,
+    "rec_to_start_s": 149.5,
+    "last": {
+      "t": 256.953,
+      "mode": 6,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 5,
+      "prep": 6,
+      "rec_state": 2,
+      "input_balance": 0,
+      "output_balance": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "0e",
+      "workers": [
+        2,
+        0,
+        3,
+        3,
+        2,
+        1
+      ],
+      "allocated": 0,
+      "sequence": 61
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "scope": "Offline conditional bounds for S206 virtual timer callbacks. No direct callback timestamps. No inference about physical AVC, TG, media or input integrity. Original S206 failures retained.",
+  "assumptions": "Monotonic virtual ns. Post-dispatch MMIO. No early timer expiry. Callback re-arms from now plus the same period. Single uninterrupted continuous stream.",
+  "sources": [
+    "emulator/emulator/models/nikon-z50-h264.h z50_h264_sync_tick and z50_h264_mmio_access",
+    "emulator/emulator/prepare_z50.py z50_capture_observe",
+    "https://github.com/qemu/qemu/blob/v10.2.4/util/qemu-timer.c#L92-L95",
+    "https://github.com/abaeyens/qemu-expeed/blob/2a29e303ead1888c52a3b2e3fcb9c70c4cb2e209/qemu/expeed6_h264.c#L354-L375"
+  ],
+  "runs": {
+    "25-minute": {
+      "arm_range_ns": [
+        32333168328,
+        32333168392
+      ],
+      "period_ns": 40000000,
+      "frames": 1506,
+      "max_total_callback_slip_ns": 11256,
+      "callback_interval_bounds_ns": [
+        40000000,
+        40011256
+      ],
+      "callback_intervals_proven_within_1pct": true,
+      "read_intervals_within_1pct": false,
+      "read_outliers": [
+        {
+          "frame": 335,
+          "read_interval_error_ns": 782720,
+          "callback_to_read_min_ns": 791008,
+          "callback_to_read_max_ns": 792632
+        },
+        {
+          "frame": 336,
+          "read_interval_error_ns": -773896,
+          "callback_to_read_min_ns": 17112,
+          "callback_to_read_max_ns": 18736
+        },
+        {
+          "frame": 940,
+          "read_interval_error_ns": 746784,
+          "callback_to_read_min_ns": 749504,
+          "callback_to_read_max_ns": 751616
+        },
+        {
+          "frame": 941,
+          "read_interval_error_ns": -736976,
+          "callback_to_read_min_ns": 12528,
+          "callback_to_read_max_ns": 14640
+        },
+        {
+          "frame": 1222,
+          "read_interval_error_ns": 603568,
+          "callback_to_read_min_ns": 633984,
+          "callback_to_read_max_ns": 636264
+        },
+        {
+          "frame": 1223,
+          "read_interval_error_ns": -559856,
+          "callback_to_read_min_ns": 74128,
+          "callback_to_read_max_ns": 76408
+        },
+        {
+          "frame": 1311,
+          "read_interval_error_ns": 493328,
+          "callback_to_read_min_ns": 516688,
+          "callback_to_read_max_ns": 518968
+        },
+        {
+          "frame": 1312,
+          "read_interval_error_ns": -485864,
+          "callback_to_read_min_ns": 30824,
+          "callback_to_read_max_ns": 33104
+        }
+      ],
+      "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+      "devices_sha256": "2230698a5d60c11ea9315fe04ecdac13cedcd14f99677b28bd65024f876d881b",
+      "original_failures": [
+        "virtual_interval",
+        "pending_at_start_reset"
+      ],
+      "original_input_verified": true
+    },
+    "25-native": {
+      "arm_range_ns": [
+        29392365304,
+        29392365368
+      ],
+      "period_ns": 40000000,
+      "frames": 132,
+      "max_total_callback_slip_ns": 11144,
+      "callback_interval_bounds_ns": [
+        40000000,
+        40011144
+      ],
+      "callback_intervals_proven_within_1pct": true,
+      "read_intervals_within_1pct": true,
+      "read_outliers": [],
+      "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+      "devices_sha256": "019d2a9993b567d696cc8107e89ce0965e2b23374cf12f6e13c03c60ffbd1e16",
+      "original_failures": [],
+      "original_input_verified": true
+    },
+    "25-again": {
+      "arm_range_ns": [
+        29490899228,
+        29490899292
+      ],
+      "period_ns": 40000000,
+      "frames": 54,
+      "max_total_callback_slip_ns": 15624,
+      "callback_interval_bounds_ns": [
+        40000000,
+        40015624
+      ],
+      "callback_intervals_proven_within_1pct": true,
+      "read_intervals_within_1pct": true,
+      "read_outliers": [],
+      "qemu": "ea068aadcc8f0dbafb63b9ed026f07d6a2e973df82edf6c3bf12aaed201e2214",
+      "devices_sha256": "238d89b7f88bc63602ab0a068d3f4a102725f68c98d74587faca83650673c2c7",
+      "original_failures": [],
+      "original_input_verified": true
+    },
+    "40-long": {
+      "arm_range_ns": [
+        18875347400,
+        18875347464
+      ],
+      "period_ns": 25000000,
+      "frames": 606,
+      "max_total_callback_slip_ns": 5312,
+      "callback_interval_bounds_ns": [
+        25000000,
+        25005312
+      ],
+      "callback_intervals_proven_within_1pct": true,
+      "read_intervals_within_1pct": true,
+      "read_outliers": [],
+      "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+      "devices_sha256": "c800a6ec24d7c283d00d6e04d91acc33a99adc2112c719d0937202f0726277c6",
+      "original_failures": [
+        "repeated_iip_buffers",
+        "wi_input_order_not_confirmed",
+        "input_sequence",
+        "dma_discontinuity",
+        "duplicate_wi_inputs"
+      ],
+      "original_input_verified": false
+    },
+    "40-fast": {
+      "arm_range_ns": [
+        21950857796,
+        21950857828
+      ],
+      "period_ns": 25000000,
+      "frames": 606,
+      "max_total_callback_slip_ns": 1884,
+      "callback_interval_bounds_ns": [
+        25000000,
+        25001884
+      ],
+      "callback_intervals_proven_within_1pct": true,
+      "read_intervals_within_1pct": false,
+      "read_outliers": [
+        {
+          "frame": 22,
+          "read_interval_error_ns": 340568,
+          "callback_to_read_min_ns": 357860,
+          "callback_to_read_max_ns": 358548
+        },
+        {
+          "frame": 23,
+          "read_interval_error_ns": -354508,
+          "callback_to_read_min_ns": 3352,
+          "callback_to_read_max_ns": 4040
+        }
+      ],
+      "qemu": "ea068aadcc8f0dbafb63b9ed026f07d6a2e973df82edf6c3bf12aaed201e2214",
+      "devices_sha256": "2907cf740b5a04f75ea1ea02e3990353d7d4ddbc5c8f82317a24d63eb4729f61",
+      "original_failures": [
+        "virtual_interval"
+      ],
+      "original_input_verified": true
+    }
+  }
+}

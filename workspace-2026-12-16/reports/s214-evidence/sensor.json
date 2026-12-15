@@ -1,0 +1,473 @@
+{
+  "sources": {
+    "rec": "s208-evidence/tg1",
+    "lv": "s208-evidence/lv40a",
+    "windows": "s206-evidence/measurements.json",
+    "irq": "s211-evidence/budget.json",
+    "layout": "s208-evidence/budget.json",
+    "level": "s213-evidence/codec.json",
+    "bursts": "s213-evidence/analysis.json"
+  },
+  "external_model": "https://github.com/abaeyens/qemu-expeed/blob/2a29e303ead1888c52a3b2e3fcb9c70c4cb2e209/qemu/expeed6_sif.c#L381-L395",
+  "cross_camera_caution": "https://github.com/ijigen/fpSup/blob/f3b6b5fed9dbb0ec17a3352290b9d4485e644f72/projects/imx410-lab/notes/VMAX_SOURCE.md",
+  "observed": {
+    "stock": [
+      {
+        "clip": "DSC_0030.MOV",
+        "rate": "30000/1001",
+        "window": 3174,
+        "tg0_totals": [
+          4902,
+          4904
+        ]
+      },
+      {
+        "clip": "DSC_0031.MOV",
+        "rate": "25",
+        "window": 3174,
+        "tg0_totals": [
+          5876,
+          5878
+        ]
+      }
+    ],
+    "horizontal_ticks": 490,
+    "live_view_only": {
+      "tg0_totals": [
+        3672,
+        3674
+      ],
+      "sequence_hz": 39.962328,
+      "recorded": false,
+      "polls": 69,
+      "sequential_tg_ram_differences": 17
+    },
+    "open_gate_25p": [
+      {
+        "name": "DSC_0313.MOV",
+        "coded": [
+          3840,
+          2560
+        ],
+        "tg_rows": 3780,
+        "frames": 1503,
+        "seconds": 60.12
+      },
+      {
+        "name": "DSC_0026.MOV",
+        "coded": [
+          3840,
+          2560
+        ],
+        "tg_rows": 3780,
+        "frames": 1503,
+        "seconds": 60.12
+      }
+    ],
+    "bursts_input_only": {
+      "32": {
+        "n": 90,
+        "allocated_hz": 31.9944,
+        "retired_proxy_hz": 32.0076,
+        "growth_hz": -0.0132,
+        "pending": [
+          5,
+          6
+        ],
+        "seconds": 4.9733,
+        "depth": [
+          5,
+          6
+        ]
+      },
+      "35": {
+        "n": 22,
+        "allocated_hz": 34.9556,
+        "retired_proxy_hz": 31.4217,
+        "growth_hz": 3.5339,
+        "pending": [
+          6,
+          11
+        ],
+        "seconds": 1.5191,
+        "onset_s": 0.6867,
+        "tail": [
+          {
+            "n": 13,
+            "allocated_hz": 35.1311,
+            "retired_proxy_hz": 30.1638,
+            "growth_hz": 4.9673,
+            "pending": [
+              6,
+              11
+            ],
+            "seconds": 0.9203
+          },
+          {
+            "n": 12,
+            "allocated_hz": 34.999,
+            "retired_proxy_hz": 30.2498,
+            "growth_hz": 4.7492,
+            "pending": [
+              7,
+              11
+            ],
+            "seconds": 0.8526
+          }
+        ]
+      },
+      "40": {
+        "n": 4,
+        "pending": [
+          6,
+          7,
+          7,
+          18
+        ],
+        "depth": [
+          6,
+          7,
+          7,
+          17
+        ],
+        "max_gap_s": 0.576,
+        "rate": null
+      }
+    }
+  },
+  "archived_irq": [
+    {
+      "log": "20261115-021403-d0a0-0.json",
+      "width": 3840,
+      "height": 2160,
+      "pairs": 31,
+      "median_ms": 25.239645833333334,
+      "range_ms": [
+        25.156479166666667,
+        25.371958333333332
+      ],
+      "completion_spacing_ms": 33.36735416666667,
+      "overload_flags": 0
+    },
+    {
+      "log": "20261115-022055-calib-4k25.json",
+      "width": 3840,
+      "height": 2160,
+      "pairs": 18,
+      "median_ms": 24.653104166666665,
+      "range_ms": [
+        24.595041666666667,
+        24.92575
+      ],
+      "completion_spacing_ms": 40.01560416666666,
+      "overload_flags": 0
+    },
+    {
+      "log": "20261115-022420-h2560-4k25.json",
+      "width": 3840,
+      "height": 2560,
+      "pairs": 26,
+      "median_ms": 29.19863541666667,
+      "range_ms": [
+        29.1096875,
+        29.280729166666667
+      ],
+      "completion_spacing_ms": 40.00080208333333,
+      "overload_flags": 0
+    },
+    {
+      "log": "20261115-031217-h3200-og25.json",
+      "width": 3840,
+      "height": 3200,
+      "pairs": 26,
+      "median_ms": 36.65469791666666,
+      "range_ms": [
+        36.569208333333336,
+        36.826145833333335
+      ],
+      "completion_spacing_ms": 39.99642708333333,
+      "overload_flags": 0
+    },
+    {
+      "log": "20261115-031235-h3520-og25.json",
+      "width": 3840,
+      "height": 3520,
+      "pairs": 0,
+      "median_ms": null,
+      "range_ms": null,
+      "completion_spacing_ms": 40.47389583333333,
+      "overload_flags": 5
+    },
+    {
+      "log": "20261115-031328-h3776-og25.json",
+      "width": 3840,
+      "height": 3776,
+      "pairs": 0,
+      "median_ms": null,
+      "range_ms": null,
+      "completion_spacing_ms": 43.512541666666664,
+      "overload_flags": 5
+    }
+  ],
+  "assumed_tg_hz": 72000000,
+  "assumed_line_us": 6.805555555555555,
+  "cases": [
+    {
+      "size": [
+        4176,
+        2784
+      ],
+      "rate": "25",
+      "tg_model": {
+        "period_ms": 40.0,
+        "mean_total_lines": "288000/49",
+        "even_total_lines": [
+          5876,
+          5878
+        ],
+        "long_frames_per_cycle": 38,
+        "cycle_frames": 49,
+        "assumed_window_lines": 3780,
+        "short_frame_margin_lines": 2096,
+        "short_frame_margin_ms": 14.264444444444445,
+        "zero_blank_line_ceiling_us": 10.582010582010582,
+        "window_fits_before_blanking": true
+      },
+      "output_megapixels_s": 290.6496,
+      "visible_yuv420_one_pass_MB_s": 435.9744,
+      "s208_pitch_one_pass_MB_s": 451.008,
+      "blocks": 45414,
+      "blocks_s": 1135350.0,
+      "s211_proxy_ms": [
+        34.53194866699219,
+        34.679926066406246
+      ],
+      "speedup_to_fit_proxy_pct": [
+        0,
+        0
+      ],
+      "s213_within_rate_and_frame_bounds": {
+        "51": false,
+        "52": false
+      }
+    },
+    {
+      "size": [
+        4176,
+        2784
+      ],
+      "rate": "30000/1001",
+      "tg_model": {
+        "period_ms": 33.36666666666667,
+        "mean_total_lines": "34320/7",
+        "even_total_lines": [
+          4902,
+          4904
+        ],
+        "long_frames_per_cycle": 3,
+        "cycle_frames": 7,
+        "assumed_window_lines": 3780,
+        "short_frame_margin_lines": 1122,
+        "short_frame_margin_ms": 7.635833333333333,
+        "zero_blank_line_ceiling_us": 8.82716049382716,
+        "window_fits_before_blanking": true
+      },
+      "output_megapixels_s": 348.43108891108886,
+      "visible_yuv420_one_pass_MB_s": 522.6466333666334,
+      "s208_pitch_one_pass_MB_s": 540.6689310689311,
+      "blocks": 45414,
+      "blocks_s": 1361058.941058941,
+      "s211_proxy_ms": [
+        34.53194866699219,
+        34.679926066406246
+      ],
+      "speedup_to_fit_proxy_pct": [
+        3.4923536473292494,
+        3.935842356861863
+      ],
+      "s213_within_rate_and_frame_bounds": {
+        "51": false,
+        "52": false
+      }
+    },
+    {
+      "size": [
+        3840,
+        2560
+      ],
+      "rate": "30000/1001",
+      "tg_model": {
+        "period_ms": 33.36666666666667,
+        "mean_total_lines": "34320/7",
+        "even_total_lines": [
+          4902,
+          4904
+        ],
+        "long_frames_per_cycle": 3,
+        "cycle_frames": 7,
+        "assumed_window_lines": 3780,
+        "short_frame_margin_lines": 1122,
+        "short_frame_margin_ms": 7.635833333333333,
+        "zero_blank_line_ceiling_us": 8.82716049382716,
+        "window_fits_before_blanking": true
+      },
+      "output_megapixels_s": 294.6173826173826,
+      "visible_yuv420_one_pass_MB_s": 441.9260739260739,
+      "s208_pitch_one_pass_MB_s": 458.49830169830165,
+      "blocks": 38400,
+      "blocks_s": 1150849.1508491507,
+      "s211_proxy_ms": [
+        29.198635416666672,
+        29.323758333333327
+      ],
+      "speedup_to_fit_proxy_pct": [
+        0,
+        0
+      ],
+      "s213_within_rate_and_frame_bounds": {
+        "51": false,
+        "52": false
+      }
+    },
+    {
+      "size": [
+        3744,
+        2496
+      ],
+      "rate": "30000/1001",
+      "tg_model": {
+        "period_ms": 33.36666666666667,
+        "mean_total_lines": "34320/7",
+        "even_total_lines": [
+          4902,
+          4904
+        ],
+        "long_frames_per_cycle": 3,
+        "cycle_frames": 7,
+        "assumed_window_lines": 3780,
+        "short_frame_margin_lines": 1122,
+        "short_frame_margin_ms": 7.635833333333333,
+        "zero_blank_line_ceiling_us": 8.82716049382716,
+        "window_fits_before_blanking": true
+      },
+      "output_megapixels_s": 280.0706493506494,
+      "visible_yuv420_one_pass_MB_s": 420.10597402597404,
+      "s208_pitch_one_pass_MB_s": null,
+      "blocks": 36504,
+      "blocks_s": 1094025.974025974,
+      "s211_proxy_ms": [
+        27.756952792968754,
+        27.875897765624995
+      ],
+      "speedup_to_fit_proxy_pct": [
+        0,
+        0
+      ],
+      "s213_within_rate_and_frame_bounds": {
+        "51": false,
+        "52": true
+      }
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "rate": "40",
+      "tg_model": {
+        "period_ms": 25.0,
+        "mean_total_lines": "180000/49",
+        "even_total_lines": [
+          3672,
+          3674
+        ],
+        "long_frames_per_cycle": 36,
+        "cycle_frames": 49,
+        "assumed_window_lines": 3174,
+        "short_frame_margin_lines": 498,
+        "short_frame_margin_ms": 3.3891666666666667,
+        "zero_blank_line_ceiling_us": 7.876496534341525,
+        "window_fits_before_blanking": true
+      },
+      "output_megapixels_s": 331.776,
+      "visible_yuv420_one_pass_MB_s": 497.664,
+      "s208_pitch_one_pass_MB_s": null,
+      "blocks": 32400,
+      "blocks_s": 1296000.0,
+      "s211_proxy_ms": [
+        24.636348632812503,
+        24.741921093749994
+      ],
+      "speedup_to_fit_proxy_pct": [
+        0,
+        0
+      ],
+      "s213_within_rate_and_frame_bounds": {
+        "51": false,
+        "52": true
+      }
+    },
+    {
+      "size": [
+        4080,
+        2720
+      ],
+      "rate": "30000/1001",
+      "tg_model": {
+        "period_ms": 33.36666666666667,
+        "mean_total_lines": "34320/7",
+        "even_total_lines": [
+          4902,
+          4904
+        ],
+        "long_frames_per_cycle": 3,
+        "cycle_frames": 7,
+        "assumed_window_lines": 3780,
+        "short_frame_margin_lines": 1122,
+        "short_frame_margin_ms": 7.635833333333333,
+        "zero_blank_line_ceiling_us": 8.82716049382716,
+        "window_fits_before_blanking": true
+      },
+      "output_megapixels_s": 332.59540459540455,
+      "visible_yuv420_one_pass_MB_s": 498.8931068931069,
+      "s208_pitch_one_pass_MB_s": 516.5010989010989,
+      "blocks": 43350,
+      "blocks_s": 1299200.799200799,
+      "s211_proxy_ms": [
+        32.96252201334636,
+        33.103774055989575
+      ],
+      "speedup_to_fit_proxy_pct": [
+        0,
+        0
+      ],
+      "s213_within_rate_and_frame_bounds": {
+        "51": false,
+        "52": false
+      }
+    }
+  ],
+  "counterexample_full_height_at_40": {
+    "period_ms": 25.0,
+    "mean_total_lines": "180000/49",
+    "even_total_lines": [
+      3672,
+      3674
+    ],
+    "long_frames_per_cycle": 36,
+    "cycle_frames": 49,
+    "assumed_window_lines": 3780,
+    "short_frame_margin_lines": -108,
+    "short_frame_margin_ms": -0.735,
+    "zero_blank_line_ceiling_us": 6.613756613756614,
+    "window_fits_before_blanking": false
+  },
+  "limits": [
+    "Model assumes TG line periods and the same S206 window rows. No physical sensor blanking or ADC minimum was measured.",
+    "Even-total mixtures match archived extrema. Frame order and actual dither period are unknown.",
+    "S211 IRQ proxy scales three 3840-wide 25p event-to-completion medians by block count. It is not throughput or confidence.",
+    "For UHD40 compare also the observed 29.97p source in archived_irq, whose median exceeds 25 ms. The 25p proxy alone is optimistic here.",
+    "Single-pass YUV payload excludes other consumers and memory overhead. No PLL or DDR settings inferred.",
+    "S213 bounds concern level frame size and rate only. No physical recording of a new mode is certified."
+  ]
+}

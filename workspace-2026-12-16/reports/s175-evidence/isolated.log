@@ -1,0 +1,28 @@
+test_bounded_dma_ring_interrupts_and_failures (test_frame_device.FrameDeviceTests.test_bounded_dma_ring_interrupts_and_failures) ... ok
+test_real_fill_dma_and_single_spi_packet_dispatch (test_z50_device_dispatch.GeneratedDeviceDispatchTests.test_real_fill_dma_and_single_spi_packet_dispatch) ... ok
+test_prepare_z50_and_gcc_compile_nikon_z50_display_c (test_z50_c_models.Z50CModelsTest.test_prepare_z50_and_gcc_compile_nikon_z50_display_c)
+prepare_z50.py generates nikon-z50-display.c and nikon-z50-isp.h that compile cleanly with gcc -Werror. ... ok
+test_bad_shift_is_rejected_before_boot (test_s175_channels.ChannelTests.test_bad_shift_is_rejected_before_boot) ... ok
+test_route (test_s175_channels.ChannelTests.test_route) ... ok
+test_replay_disclosed_and_restricted (test_s175_stats.StatsReplay.test_replay_disclosed_and_restricted) ... ok
+test_replay_matches_camera_words (test_s175_stats.StatsReplay.test_replay_matches_camera_words) ... ok
+test_console_dial_retains_idle_profile (test_s174_selector.SelectorTest.test_console_dial_retains_idle_profile) ... ok
+test_dial_and_lever_change_independently (test_s174_selector.SelectorTest.test_dial_and_lever_change_independently) ... ok
+test_invalid_dial_never_submits (test_s174_selector.SelectorTest.test_invalid_dial_never_submits) ... ok
+test_invalid_input_rejected (test_s174_selector.SelectorTest.test_invalid_input_rejected) ... ok
+test_live_dials_preserve_selector_and_held_keys (test_s174_selector.SelectorTest.test_live_dials_preserve_selector_and_held_keys) ... ok
+test_mode_dial_changes_only_exposure_byte (test_s174_selector.SelectorTest.test_mode_dial_changes_only_exposure_byte) ... ok
+test_mode_dial_matches_stock_control_tables (test_s174_selector.SelectorTest.test_mode_dial_matches_stock_control_tables) ... ok
+test_observe_separate_key_setting_and_capture_mode (test_s174_selector.SelectorTest.test_observe_separate_key_setting_and_capture_mode) ... ok
+test_original_boot_profile (test_s174_selector.SelectorTest.test_original_boot_profile) ... ok
+test_selector_edges_only_change_channel_two (test_s174_selector.SelectorTest.test_selector_edges_only_change_channel_two) ... ok
+test_native_mmio (test_s174_devices.DeviceTests.test_native_mmio) ... ok
+test_lrsz_bank_geometry (test_s174_jdsdisp.JdsDisplay.test_lrsz_bank_geometry) ... ok
+test_nv12_nv16_edges (test_s174_jdsdisp.JdsDisplay.test_nv12_nv16_edges) ... ok
+test_overlay_alpha_q14 (test_s174_jdsdisp.JdsDisplay.test_overlay_alpha_q14) ... ok
+test_vsync (test_s174_jdsdisp.JdsDisplay.test_vsync) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 21.197s
+
+OK

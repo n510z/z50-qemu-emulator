@@ -1,0 +1,250 @@
+{
+  "scope": "Isolated IIP to x264, injected mode descriptors, three frames each. No WI boot or MOV.",
+  "measurements": {
+    "1920x1080": {
+      "chart": "OG1",
+      "seed": 0,
+      "source_size": [
+        1400,
+        932
+      ],
+      "output_size": [
+        1920,
+        1080
+      ],
+      "content_box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "x": {
+        "source_edges_px": [
+          0.0,
+          1400.0
+        ],
+        "edge_tolerance_px": 1.451,
+        "transitions": 67,
+        "rms_output_px": 0.245,
+        "visible_percent": 100.0,
+        "uncropped_consistent": true
+      },
+      "y": {
+        "source_edges_px": [
+          68.932,
+          862.495
+        ],
+        "edge_tolerance_px": 1.463,
+        "transitions": 39,
+        "rms_output_px": 0.2455,
+        "visible_percent": 85.1462,
+        "uncropped_consistent": false
+      },
+      "visible_area_percent": 85.1462,
+      "area_range_percent": [
+        84.6564,
+        85.4601
+      ],
+      "uncropped_consistent": false,
+      "scope": "Synthetic chart geometry in one image. A host preview can also match.",
+      "recording_verified": false,
+      "physical_sensor_verified": false
+    },
+    "3248x2160": {
+      "chart": "OG1",
+      "seed": 0,
+      "source_size": [
+        1400,
+        932
+      ],
+      "output_size": [
+        3248,
+        2160
+      ],
+      "content_box": [
+        0,
+        0,
+        3248,
+        2160
+      ],
+      "x": {
+        "source_edges_px": [
+          0.0,
+          1400.0
+        ],
+        "edge_tolerance_px": 0.997,
+        "transitions": 67,
+        "rms_output_px": 0.4066,
+        "visible_percent": 100.0,
+        "uncropped_consistent": true
+      },
+      "y": {
+        "source_edges_px": [
+          0.0,
+          931.997
+        ],
+        "edge_tolerance_px": 1.009,
+        "transitions": 43,
+        "rms_output_px": 0.4196,
+        "visible_percent": 99.9997,
+        "uncropped_consistent": true
+      },
+      "visible_area_percent": 99.9997,
+      "area_range_percent": [
+        99.6409,
+        100.0
+      ],
+      "uncropped_consistent": true,
+      "scope": "Synthetic chart geometry in one image. A host preview can also match.",
+      "recording_verified": false,
+      "physical_sensor_verified": false
+    },
+    "3840x2560": {
+      "chart": "OG1",
+      "seed": 0,
+      "source_size": [
+        1400,
+        932
+      ],
+      "output_size": [
+        3840,
+        2560
+      ],
+      "content_box": [
+        0,
+        0,
+        3840,
+        2560
+      ],
+      "x": {
+        "source_edges_px": [
+          0.0,
+          1400.0
+        ],
+        "edge_tolerance_px": 0.899,
+        "transitions": 67,
+        "rms_output_px": 0.4826,
+        "visible_percent": 100.0,
+        "uncropped_consistent": true
+      },
+      "y": {
+        "source_edges_px": [
+          0.0,
+          931.996
+        ],
+        "edge_tolerance_px": 0.912,
+        "transitions": 43,
+        "rms_output_px": 0.503,
+        "visible_percent": 99.9996,
+        "uncropped_consistent": true
+      },
+      "visible_area_percent": 99.9996,
+      "area_range_percent": [
+        99.6757,
+        100.0
+      ],
+      "uncropped_consistent": true,
+      "scope": "Synthetic chart geometry in one image. A host preview can also match.",
+      "recording_verified": false,
+      "physical_sensor_verified": false
+    },
+    "control": {
+      "chart": "OG1",
+      "seed": 0,
+      "source_size": [
+        1400,
+        932
+      ],
+      "output_size": [
+        3840,
+        2160
+      ],
+      "content_box": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "x": {
+        "source_edges_px": [
+          4.195,
+          1395.828
+        ],
+        "edge_tolerance_px": 0.897,
+        "transitions": 67,
+        "rms_output_px": 0.488,
+        "visible_percent": 99.4024,
+        "uncropped_consistent": false
+      },
+      "y": {
+        "source_edges_px": [
+          74.436,
+          857.215
+        ],
+        "edge_tolerance_px": 0.902,
+        "transitions": 37,
+        "rms_output_px": 0.4945,
+        "visible_percent": 83.9892,
+        "uncropped_consistent": false
+      },
+      "visible_area_percent": 83.4872,
+      "area_range_percent": [
+        83.1874,
+        83.7875
+      ],
+      "uncropped_consistent": false,
+      "scope": "Synthetic chart geometry in one image. A host preview can also match.",
+      "recording_verified": false,
+      "physical_sensor_verified": false
+    },
+    "c2": {
+      "chart": "OG1",
+      "seed": 0,
+      "source_size": [
+        1400,
+        932
+      ],
+      "output_size": [
+        3840,
+        2560
+      ],
+      "content_box": [
+        0,
+        0,
+        3840,
+        2560
+      ],
+      "x": {
+        "source_edges_px": [
+          4.196,
+          1395.828
+        ],
+        "edge_tolerance_px": 0.895,
+        "transitions": 67,
+        "rms_output_px": 0.4844,
+        "visible_percent": 99.4023,
+        "uncropped_consistent": false
+      },
+      "y": {
+        "source_edges_px": [
+          3.952,
+          927.996
+        ],
+        "edge_tolerance_px": 0.905,
+        "transitions": 43,
+        "rms_output_px": 0.5029,
+        "visible_percent": 99.1463,
+        "uncropped_consistent": false
+      },
+      "visible_area_percent": 98.5537,
+      "area_range_percent": [
+        98.2342,
+        98.8736
+      ],
+      "uncropped_consistent": false,
+      "scope": "Synthetic chart geometry in one image. A host preview can also match.",
+      "recording_verified": false,
+      "physical_sensor_verified": false
+    }
+  }
+}

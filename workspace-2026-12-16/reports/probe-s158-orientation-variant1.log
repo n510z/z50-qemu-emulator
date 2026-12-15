@@ -1,0 +1,6 @@
+{'t': 1.8, 'name': 'orientation_subscribe', 'pc': '0x101b055c', 'lr': '0x102038eb', 'r0': '0x101fbc43', 'r1': '0x00000000', 'packet': 'T05thread:02;', 'r2': '0x60000013', 'bus': None, 'ctx28': '0000000f'}
+{'t': 3.7, 'name': 'bus_transfer', 'pc': '0x10118a60', 'lr': '0x101187cd', 'r0': '0x00020010', 'r1': '0xc507e7d0', 'packet': 'T05thread:02;', 'r2': '0x00000049', 'bus': '01004900f8e707c500000000030000000000000001000000', 'ctx28': '0000000f'}
+{'t': 4.2, 'name': 'bus_transfer', 'pc': '0x10118a60', 'lr': '0x1021aa0d', 'r0': '0x00020004', 'r1': '0xc5065bb0', 'packet': 'T05thread:01;', 'r2': '0x00000002', 'bus': '01003800c45b06c500000000020000000000000040000310', 'ctx28': '0000000f'}
+{'t': 6.8, 'name': 'orientation_init', 'pc': '0x101b0a42', 'lr': '0x101b011f', 'r0': '0x00000001', 'r1': '0x00000000', 'packet': 'T05thread:02;', 'r2': '0x000003e8', 'bus': None, 'ctx28': '0000000f'}
+{'t': 6.8, 'name': 'orientation_reg', 'pc': '0x101afb8c', 'lr': '0x101b0a5f', 'r0': '0x0000002a', 'r1': '0xc507b7d0', 'packet': 'T05thread:02;', 'r2': '0x00000001', 'bus': None, 'ctx28': '0000000f'}
+{'t': 6.9, 'name': 'bus_transfer', 'pc': '0x10118a60', 'lr': '0x101afbef', 'r0': '0x00020020', 'r1': '0xc507b798', 'packet': 'T05thread:02;', 'r2': '0x00000001', 'bus': '01001d0098b607c50000000002000000000000003080ffff', 'ctx28': '0000000f'}

@@ -1,0 +1,19 @@
+prm 0x100 376 bytes flag t1 c40e0000e0150000
+prm 0x300 148 bytes flag t2 0100000001050002
+prm 0x8 6 bytes flag buffer 7017a00f800a
+lit 0x101247ac resizer frame bytes 0x101247AC 0xf61800
+ram 0xc18fa854 ISP row 5 input H 0xa80
+ram 0xc18fa864 ISP row 5 crop H 0xa50
+ram 0xc18fa86c ISP row 5 out H 0xa50
+lit 0x10123098 geometry table literal 0x10123098 0xd038e43c
+lit 0x10125408 geometry table literal 0x10125408 0xd038e43c
+lit 0x101264e4 geometry table literal 0x101264e4 0xd038e43c
+prm 0x400 4 bytes flag size 000f000a
+prm 0x404 4 bytes flag size 000f000a
+prm 0xbe0 8 bytes flag None 000f0000000a0000
+lit 0x10293954 encoder ref step 0x10293954 0xfce17c00
+prm 0x904 32 bytes flag None 00000d001a000000
+prm 0x900 4 bytes flag None 04000000
+lit 0x10125c4c pyramid table literal 0x10125c4c 0xd038e800
+lit 0x10126068 pyramid table literal 0x10126068 0xd038e800
+plan {'plane': '0xa10', 'word': '0x84222210', 'slot': '0xeb4400', 'c_off': '0x9cd800'}

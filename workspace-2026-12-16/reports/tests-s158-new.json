@@ -1,0 +1,14 @@
+{
+  "command": [
+    "%USERPROFILE%\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "unittest",
+    "test_boot_battery",
+    "test_boot_health"
+  ],
+  "tests_run": 5,
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "scope": "Native battery decoder plus boot milestone classification; not full boot acceptance"
+}

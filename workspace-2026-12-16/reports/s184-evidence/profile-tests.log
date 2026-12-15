@@ -1,0 +1,41 @@
+test_console_dial_retains_idle_profile (test_s174_selector.SelectorTest.test_console_dial_retains_idle_profile) ... ok
+test_custom_attach_time (test_s174_selector.SelectorTest.test_custom_attach_time) ... ok
+test_diagnostic_interrupts_require_explicit_profile (test_s174_selector.SelectorTest.test_diagnostic_interrupts_require_explicit_profile) ... ok
+test_dial_and_lever_change_independently (test_s174_selector.SelectorTest.test_dial_and_lever_change_independently) ... ok
+test_early_switch_frame_preserves_power_and_lens_timing (test_s174_selector.SelectorTest.test_early_switch_frame_preserves_power_and_lens_timing) ... Z50_EXMCU_SELECTOR scheduled=1 relative_ms=200 selector=movie key_word8=3 hypothesis=1
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=750 selector=photo key_word8=3 hypothesis=1
+ok
+test_invalid_dial_never_submits (test_s174_selector.SelectorTest.test_invalid_dial_never_submits) ... ok
+test_invalid_input_rejected (test_s174_selector.SelectorTest.test_invalid_input_rejected) ... ok
+test_live_dials_preserve_selector_and_held_keys (test_s174_selector.SelectorTest.test_live_dials_preserve_selector_and_held_keys) ... ok
+test_mode_dial_changes_only_exposure_byte (test_s174_selector.SelectorTest.test_mode_dial_changes_only_exposure_byte) ... ok
+test_mode_dial_matches_stock_control_tables (test_s174_selector.SelectorTest.test_mode_dial_matches_stock_control_tables) ... ok
+test_observe_separate_key_setting_and_capture_mode (test_s174_selector.SelectorTest.test_observe_separate_key_setting_and_capture_mode) ... ok
+test_original_boot_profile (test_s174_selector.SelectorTest.test_original_boot_profile) ... ok
+test_selector_edges_only_change_channel_two (test_s174_selector.SelectorTest.test_selector_edges_only_change_channel_two) ... ok
+test_stock_lens_notice_waits_for_service (test_s174_selector.SelectorTest.test_stock_lens_notice_waits_for_service) ... ok
+test_virtual_lens_notice_preserves_boot_timeline (test_s174_selector.SelectorTest.test_virtual_lens_notice_preserves_boot_timeline) ... Z50_EXMCU_SELECTOR scheduled=1 relative_ms=1300 selector=movie key_word8=3 hypothesis=1
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=500 selector=photo key_word8=3 hypothesis=1
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=14000 selector=movie key_word8=3 hypothesis=1
+ok
+Experimental IIP row timing. MENU can stall capture. REC is unverified.
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+%USERPROFILE%\AppData\Local\Temp\tmpxkgcgbvx
+test_disposable (test_s183_live.IipLaunchTests.test_disposable) ... ok
+Experimental IIP row timing. MENU can stall capture. REC is unverified.
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+test_failure_cleanup (test_s183_live.IipLaunchTests.test_failure_cleanup) ... ok
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+%USERPROFILE%\AppData\Local\Temp\tmpxnxt6bz8
+test_previous_profile (test_s183_live.IipLaunchTests.test_previous_profile) ... ok
+Experimental WI stream timing. REC is unverified.
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+%USERPROFILE%\AppData\Local\Temp\tmpgg97mzhw
+Experimental WI stream timing. REC is unverified.
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+test_stream (test_s183_live.IipLaunchTests.test_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.319s
+
+OK

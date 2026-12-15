@@ -1,0 +1,126 @@
+{
+  "input": "reports\\s125-research\\clip-analysis\\DSC_0139-mean-gray.npy",
+  "size": [
+    1920,
+    1080
+  ],
+  "limitations": [
+    "Decoded gamma-encoded grayscale, not linear sensor response.",
+    "Clips show woven fabric and camera movement. Scene aliasing is a confound.",
+    "Same normalized ROI is not proven to cover the same physical scene in FHD and open gate.",
+    "Period fit precision is not hardware accuracy or confidence interval."
+  ],
+  "rois": [
+    {
+      "xyxy": [
+        192,
+        108,
+        1280,
+        972
+      ],
+      "mean_gray": 97.86040820950775,
+      "peak20_40": {
+        "period_rows": 38.32212372878577,
+        "amplitude_percent_of_mean_gray": 0.008846822115864897,
+        "phase_rad": -1.1742176142749114,
+        "search_step_rows": 0.01,
+        "peak_at_search_boundary": false
+      },
+      "peak6_10": {
+        "period_rows": 7.9325974962999535,
+        "amplitude_percent_of_mean_gray": 0.016300067832130723,
+        "phase_rad": 2.4431499328669517,
+        "search_step_rows": 0.01,
+        "peak_at_search_boundary": false
+      },
+      "four_strip_repeatability": [
+        {
+          "period_rows": 28.362975903919533,
+          "amplitude_percent_of_mean_gray": 0.02416875892971666,
+          "phase_rad": 0.08192890327723114,
+          "search_step_rows": 0.01,
+          "peak_at_search_boundary": false
+        },
+        {
+          "period_rows": 26.000005343101282,
+          "amplitude_percent_of_mean_gray": 0.011230140531607993,
+          "phase_rad": 3.107688991336082,
+          "search_step_rows": 0.01,
+          "peak_at_search_boundary": true
+        },
+        {
+          "period_rows": 29.32057703156685,
+          "amplitude_percent_of_mean_gray": 0.009293892878301147,
+          "phase_rad": -0.716191858536677,
+          "search_step_rows": 0.01,
+          "peak_at_search_boundary": false
+        },
+        {
+          "period_rows": 27.201567041162303,
+          "amplitude_percent_of_mean_gray": 0.01888112694915352,
+          "phase_rad": -0.8859256136996103,
+          "search_step_rows": 0.01,
+          "peak_at_search_boundary": false
+        }
+      ]
+    },
+    {
+      "xyxy": [
+        1440,
+        108,
+        1728,
+        972
+      ],
+      "mean_gray": 75.97606969762731,
+      "peak20_40": {
+        "period_rows": 38.186100755085256,
+        "amplitude_percent_of_mean_gray": 0.021737547344975152,
+        "phase_rad": -0.19604574901278118,
+        "search_step_rows": 0.01,
+        "peak_at_search_boundary": false
+      },
+      "peak6_10": {
+        "period_rows": 7.983345209117974,
+        "amplitude_percent_of_mean_gray": 0.015610729256442846,
+        "phase_rad": -2.331869266020183,
+        "search_step_rows": 0.01,
+        "peak_at_search_boundary": false
+      },
+      "four_strip_repeatability": [
+        {
+          "period_rows": 26.20965771594608,
+          "amplitude_percent_of_mean_gray": 0.03254682954693426,
+          "phase_rad": 2.8790886322090077,
+          "search_step_rows": 0.01,
+          "peak_at_search_boundary": false
+        },
+        {
+          "period_rows": 29.99686895949624,
+          "amplitude_percent_of_mean_gray": 0.02766018526819117,
+          "phase_rad": -1.0521958792667074,
+          "search_step_rows": 0.01,
+          "peak_at_search_boundary": true
+        },
+        {
+          "period_rows": 26.000005343101282,
+          "amplitude_percent_of_mean_gray": 0.01538542536255808,
+          "phase_rad": -0.5832075192125604,
+          "search_step_rows": 0.01,
+          "peak_at_search_boundary": true
+        },
+        {
+          "period_rows": 26.91660896696612,
+          "amplitude_percent_of_mean_gray": 0.025034437926840413,
+          "phase_rad": 1.10177907877023,
+          "search_step_rows": 0.01,
+          "peak_at_search_boundary": false
+        }
+      ]
+    }
+  ],
+  "low_horizontal_frequency_2d_peak": {
+    "fx_cycles_per_pixel": 0.0026041666666666665,
+    "fy_cycles_per_row": -0.02546296296296296,
+    "period_rows": 39.27272727272727
+  }
+}

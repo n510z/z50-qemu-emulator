@@ -1,0 +1,90 @@
+{
+  "kind": "hardware_input_table",
+  "schema": 2,
+  "description": "Nikon Z50 (EXPEED 6, C2.60) channel-8 sensor register window layout (S47/S48 camera logs) and EXPEED 6 ISP T2 polyphase vertical resizer step table (Z50 C2.60 0x1136e564, Z6 C3.80 0x1152e100).",
+  "provenance": {
+    "sensor_channel8_wire_protocol": "tools/build_diag_s47.py (0x1005a7d0/0x1005ab18, channel 8 0x2c0a0800) and tools/read_diag_s48.py (0x81, reg_hi, reg_lo, data...)",
+    "sensor_window_reg_0x0000": "TZ-EMULATOR-RU.md section 4 T2 and docs/research/DIAG-S28-RU.md lines 760-784: register 0x0000 (24-byte packet), data+10 = first_row (u16 LE), data+12 = row_count (u16 LE)",
+    "isp_resizer_t1_t2": "Extracted by emulator/extract_resizer_inputs.py from the real S13 and S45 EG images, at 0x1136e0c8. S45 contains the transplanted Z6 filter. The v8 fixture had incorrect phase/tap bytes and is superseded."
+  },
+  "sensor_channel8": {
+    "mmio_base": "0x2c0a0800",
+    "frame_header_byte": 129,
+    "register_byte_order": "big_endian_u16_after_0x81",
+    "window_register": {
+      "reg": "0x0000",
+      "packet_bytes": 24,
+      "data_bytes": 21,
+      "first_row_data_offset": 10,
+      "row_count_data_offset": 12,
+      "field_endianness": "little_endian_u16"
+    },
+    "camera_modes": {
+      "photo_lv": {
+        "reg_0000_first_row": 106,
+        "reg_0000_row_count": 1132,
+        "reg_0800_hex": "03013b01580008",
+        "reg_0883_hex": "06",
+        "reg_0887_hex": "54a5002b58286031500030e0",
+        "reg_089d_hex": "13131a1a80330050",
+        "reg_0a2b_hex": "3000300030003000",
+        "readout_kind": "full_frame_decimated_3x3",
+        "active_sensor_height": 3728,
+        "decimated_output": [
+          1864,
+          1242
+        ]
+      },
+      "uhd_4k": {
+        "reg_0000_first_row": 308,
+        "reg_0000_row_count": 3174,
+        "reg_0000_prefix_hex": "0c2100000000000200003401660c",
+        "reg_0800_hex": "02003b01580008",
+        "reg_0883_hex": "04",
+        "reg_0887_hex": "56a5002b55285d314d0030e0",
+        "reg_089d_hex": "1e1e191980330080",
+        "reg_0a2b_hex": "1800180018001800",
+        "readout_kind": "window_band_16_9",
+        "active_sensor_height": 3174,
+        "decimated_output": [
+          5600,
+          3174
+        ]
+      }
+    }
+  },
+  "isp_vertical_resizer": {
+    "mmio_range": [
+      "0x20069d00",
+      "0x20069efc"
+    ],
+    "writers": {
+      "t1_selector": "0x10100efa",
+      "t1_table": "0x1136e4dc",
+      "t1_record_bytes": 376,
+      "t1_writer": "0x10115636",
+      "t2_selector": "0x10100f24",
+      "t2_table": "0x1136e564",
+      "t2_record_bytes": 148,
+      "t2_writer": "0x10115704"
+    },
+    "z50_type8_7_5_record": {
+      "address": "0x1136e0c8",
+      "firmware": "output/install-safe/EG1630SD.BIN",
+      "firmware_sha256": "b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894",
+      "phase_setup_04_08_hex": "01050002",
+      "filter_1c_6c_hex": "03030303020000000303030302000000084533174425254417334508404000000000000000000000030203030300000003020303030000002f440d3c4400443c0d442f18442400000000000000000000",
+      "step_78_80_hex": "11000700ec010500",
+      "scope": "exact input bytes; not evidence of camera or QEMU recording"
+    },
+    "z6_4k_fx_3_2_record": {
+      "address": "0x1136e0c8",
+      "firmware": "output/open-gate-s45/EG1630TI.BIN",
+      "firmware_sha256": "76feed2f046f26cb1f7045fe9387a1dfcc14136c1b350e8ccad73a06ddbc4aa2",
+      "phase_setup_04_08_hex": "01010001",
+      "filter_1c_6c_hex": "030000000000000003000000000000002e440e000000000000000000000000000000000000000000030000000000000003000000000000000e442e000000000000000000000000000000000000000000",
+      "step_78_80_hex": "0f00030018010200",
+      "scope": "exact input bytes; not evidence of camera or QEMU recording"
+    }
+  }
+}

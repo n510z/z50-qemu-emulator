@@ -1,0 +1,85 @@
+{
+  "reference": "DSC_0305.JPG",
+  "video": "DSC_0306.MOV",
+  "frames": 105,
+  "measurements": [
+    {
+      "frame": 0,
+      "matches": 96,
+      "inliers": 96,
+      "rms_px": 0.118,
+      "sampling": [
+        1536,
+        1024
+      ],
+      "physical_sensor_verified": false,
+      "extrapolated_edges": [],
+      "matched_centres_xy": [
+        [
+          80.0,
+          80.0
+        ],
+        [
+          1456.0,
+          944.0
+        ]
+      ],
+      "x": {
+        "relative_span_percent": 99.9081,
+        "edge_loss_percent": [
+          0.0641,
+          0.0278
+        ]
+      },
+      "y": {
+        "relative_span_percent": 99.5283,
+        "edge_loss_percent": [
+          0.4368,
+          0.0349
+        ]
+      },
+      "rectangular_overlap_percent": 99.4368
+    },
+    {
+      "frame": 52,
+      "matches": 95,
+      "inliers": 95,
+      "rms_px": 0.131,
+      "sampling": [
+        1536,
+        1024
+      ],
+      "physical_sensor_verified": false,
+      "extrapolated_edges": [],
+      "matched_centres_xy": [
+        [
+          80.0,
+          80.0
+        ],
+        [
+          1456.0,
+          944.0
+        ]
+      ],
+      "x": {
+        "relative_span_percent": 99.8895,
+        "edge_loss_percent": [
+          0.0785,
+          0.032
+        ]
+      },
+      "y": {
+        "relative_span_percent": 99.5059,
+        "edge_loss_percent": [
+          0.4513,
+          0.0428
+        ]
+      },
+      "rectangular_overlap_percent": 99.3959
+    },
+    {
+      "frame": 104,
+      "error": "Only 4 unambiguous matches"
+    }
+  ]
+}

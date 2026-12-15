@@ -1,0 +1,68 @@
+{
+  "handle": "0x59190004",
+  "name": "DSC_0004.MOV",
+  "size": 81652882,
+  "atoms": [
+    [
+      "ftyp",
+      24
+    ],
+    [
+      "moov",
+      2680689
+    ],
+    [
+      "free",
+      71799
+    ],
+    [
+      "mdat",
+      78900370
+    ]
+  ],
+  "seconds": 4.5045,
+  "timescale": 30000,
+  "tracks": [
+    {
+      "seconds": 4.5045,
+      "timescale": 30000,
+      "type": "vide",
+      "codec": "avc1",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "first_run": [
+        135,
+        1001
+      ],
+      "samples": 135
+    },
+    {
+      "seconds": 4.5045,
+      "timescale": 48000,
+      "type": "soun",
+      "codec": "sowt",
+      "first_run": [
+        216216,
+        1
+      ],
+      "samples": 216216
+    }
+  ],
+  "NCTG": {
+    "0x110829a": [
+      10,
+      300
+    ],
+    "0x110829d": [
+      200,
+      100
+    ],
+    "0x110920a": [
+      180,
+      10
+    ],
+    "lens_model": ""
+  }
+}

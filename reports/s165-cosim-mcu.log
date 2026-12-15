@@ -1,0 +1,16 @@
+15:42:07 S164_BRIDGE listening 47150
+15:42:24 S164_BRIDGE connected
+15:44:03 S164_SHORTCUT wake PowMg post 0x10 r0=0 mcu_ms=200
+15:45:15 S164_BRIDGE mcu_ms=1000 qemu_vms=1001 frames_in=0 frames_out=0 queued_in=0 rx_armed=1 powmg=0000 pc=080200f4
+15:45:43 SOC_FRAME ch=1 route=1 len=24 cmd=0x01 mcu_ms=1220
+15:45:43 MCU_FRAME ch=1 route=1 len=24 body=0201000030322e31302e303000000000 mcu_ms=1225
+15:45:45 MCU_FRAME ch=15 route=2 len=16 body=13000000000000000000000000000000 mcu_ms=1238
+15:46:37 MCU_FRAME ch=1 route=2 len=106 body=03000000010000000000000000000001 mcu_ms=1847
+15:46:39 MCU_FRAME ch=16 route=2 len=240 body=01000000000000000000000034000000 mcu_ms=1853
+15:46:39 MCU_FRAME ch=13 route=2 len=16 body=91000000010000000001000000000000 mcu_ms=1859
+15:46:45 SOC_FRAME ch=16 route=2 len=240 cmd=0x02 mcu_ms=1880
+15:46:46 MCU_FRAME ch=16 route=2 len=240 body=03000000000000000000000000000000 mcu_ms=1884
+15:46:47 SOC_FRAME ch=1 route=2 len=5 cmd=0x08 mcu_ms=1890
+15:46:49 SOC_FRAME ch=1 route=3 len=8 cmd=0x0a mcu_ms=1910
+15:46:51 S164_BRIDGE mcu_ms=2000 qemu_vms=2001 frames_in=4 frames_out=6 queued_in=1 rx_armed=0 powmg=0000 pc=08020106
+15:46:53 S164_BRIDGE mcu_ms=3000 qemu_vms=3001 frames_in=4 frames_out=6 queued_in=1 rx_armed=0 powmg=0000 pc=08020106

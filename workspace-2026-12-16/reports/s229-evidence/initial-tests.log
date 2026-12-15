@@ -1,0 +1,25 @@
+test_bounds (test_s229.S229.test_bounds) ... ok
+test_guard_and_control (test_s229.S229.test_guard_and_control) ... ok
+test_guest_and_ram (test_s229.S229.test_guest_and_ram) ... ok
+test_missing_outsize_not_zero (test_s229.S229.test_missing_outsize_not_zero) ... ok
+test_original_mov (test_s229.S229.test_original_mov) ... ok
+test_retired (test_s229.S229.test_retired) ... ERROR
+test_telemetry (test_s229.S229.test_telemetry) ... ok
+test_wi_math (test_s229.S229.test_wi_math) ... ok
+
+======================================================================
+ERROR: test_retired (test_s229.S229.test_retired)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\s174-tools\test_s229.py", line 71, in test_retired
+    capture(None,name,2)
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 316, in capture
+    require(step in ("guard","4224g"), "retired hardware profile, use --dry only")
+  File "Z:\proshivka\open+lut\s174-tools\s206_camera.py", line 15, in require
+    raise RuntimeError(why)
+RuntimeError: retired hardware profile, use --dry only
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.240s
+
+FAILED (errors=1)

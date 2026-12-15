@@ -1,0 +1,67 @@
+{
+ "firmware_sha256": "b9ee2b1cefb5b809c54640040dbcb1ac822bee937c93b071274f749eeaad067e",
+ "outcome": "completed",
+ "method": "gdbstub virtual read",
+ "rows": [
+  {
+   "address": "0x100531bc",
+   "mapped": true,
+   "first16": "20461ff1befdfbe714682b11bcc408c2"
+  },
+  {
+   "address": "0x0",
+   "mapped": false,
+   "error": "RSP memory 0x0: E14"
+  },
+  {
+   "address": "0x20000000",
+   "mapped": false,
+   "error": "RSP memory 0x20000000: E14"
+  },
+  {
+   "address": "0x30000000",
+   "mapped": true,
+   "first16": "00000000000000000000000000000000"
+  },
+  {
+   "address": "0x50000000",
+   "mapped": false,
+   "error": "RSP memory 0x50000000: E14"
+  },
+  {
+   "address": "0x60000000",
+   "mapped": false,
+   "error": "RSP memory 0x60000000: E14"
+  },
+  {
+   "address": "0x70000000",
+   "mapped": false,
+   "error": "RSP memory 0x70000000: E14"
+  },
+  {
+   "address": "0x7ffff000",
+   "mapped": false,
+   "error": "RSP memory 0x7ffff000: E14"
+  },
+  {
+   "address": "0xa0000000",
+   "mapped": true,
+   "first16": "00000000000000000000000000000000"
+  },
+  {
+   "address": "0xb0000000",
+   "mapped": true,
+   "first16": "00000000000000000000000000000000"
+  },
+  {
+   "address": "0xfffff000",
+   "mapped": false,
+   "error": "RSP memory 0xfffff000: E14"
+  },
+  {
+   "address": "0x88a00000",
+   "mapped": true,
+   "first16": "00000000000000000000000000000000"
+  }
+ ]
+}

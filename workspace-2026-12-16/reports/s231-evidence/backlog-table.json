@@ -1,0 +1,161 @@
+{
+ "takes": [
+  {
+   "take": "s229-evidence/guard72-repeat",
+   "what": "guard 3840x2560",
+   "firmware": "WI",
+   "last_t": 3.891,
+   "baseline_pending": 6,
+   "onset_s": null,
+   "last_pending": 6,
+   "gap_before_3_5s_max": 0.719,
+   "gap_after_3_5s_max": 0.219,
+   "span_max": null,
+   "avc_hz_0_4": 24.85,
+   "avc_hz_after_4": null
+  },
+  {
+   "take": "s229-evidence/4096s",
+   "what": "4096x2304",
+   "firmware": "WI",
+   "last_t": 4.0,
+   "baseline_pending": 6,
+   "onset_s": null,
+   "last_pending": 6,
+   "gap_before_3_5s_max": 1.969,
+   "gap_after_3_5s_max": 0.188,
+   "span_max": null,
+   "avc_hz_0_4": 25.05,
+   "avc_hz_after_4": null
+  },
+  {
+   "take": "s229-evidence/4096t",
+   "what": "4096x2560",
+   "firmware": "WI",
+   "last_t": 4.047,
+   "baseline_pending": 7,
+   "onset_s": null,
+   "last_pending": 7,
+   "gap_before_3_5s_max": 0.594,
+   "gap_after_3_5s_max": null,
+   "span_max": null,
+   "avc_hz_0_4": 24.43,
+   "avc_hz_after_4": null
+  },
+  {
+   "take": "s229-evidence/4096t-repeat",
+   "what": "4096x2560",
+   "firmware": "WI",
+   "last_t": 6.812,
+   "baseline_pending": 7,
+   "onset_s": 4.328,
+   "last_pending": 0,
+   "gap_before_3_5s_max": 1.422,
+   "gap_after_3_5s_max": 2.125,
+   "span_max": null,
+   "avc_hz_0_4": 24.18,
+   "avc_hz_after_4": 24.15
+  },
+  {
+   "take": "s230-evidence/take1",
+   "what": "4096x2560, NR2, 61 Mbps",
+   "firmware": "WT",
+   "last_t": 6.156,
+   "baseline_pending": 7,
+   "onset_s": 4.234,
+   "last_pending": 14,
+   "gap_before_3_5s_max": 0.531,
+   "gap_after_3_5s_max": 1.078,
+   "span_max": 0.5150000000000006,
+   "avc_hz_0_4": 24.87,
+   "avc_hz_after_4": 24.97
+  },
+  {
+   "take": "s230-evidence/nr0",
+   "what": "4096x2560, NR0, 65 Mbps",
+   "firmware": "WT",
+   "last_t": 6.531,
+   "baseline_pending": 7,
+   "onset_s": 4.359,
+   "last_pending": 17,
+   "gap_before_3_5s_max": 0.532,
+   "gap_after_3_5s_max": 1.563,
+   "span_max": 1.0779999999999994,
+   "avc_hz_0_4": 24.81,
+   "avc_hz_after_4": 23.94
+  },
+  {
+   "take": "s230-evidence/rate40",
+   "what": "4096x2560, 42 Mbps",
+   "firmware": "WT",
+   "last_t": 5.687,
+   "baseline_pending": 7,
+   "onset_s": 4.844,
+   "last_pending": 13,
+   "gap_before_3_5s_max": 0.687,
+   "gap_after_3_5s_max": 0.985,
+   "span_max": 0.4690000000000003,
+   "avc_hz_0_4": 24.81,
+   "avc_hz_after_4": 24.91
+  }
+ ],
+ "stock_controls_s227": [
+  {
+   "name": "DSC_0035.MOV",
+   "seconds": 9.5095,
+   "iip": [
+    5,
+    6
+   ],
+   "attempt_hz": 29.9808,
+   "max_poll_span_ms": 93.44
+  },
+  {
+   "name": "DSC_0036.MOV",
+   "seconds": 4.2042,
+   "iip": [
+    5,
+    6
+   ],
+   "attempt_hz": 29.9827,
+   "max_poll_span_ms": 159.05
+  },
+  {
+   "name": "DSC_0321.MOV",
+   "seconds": 9.5095,
+   "iip": [
+    5,
+    6
+   ],
+   "attempt_hz": 29.9705,
+   "max_poll_span_ms": 93.99
+  },
+  {
+   "name": "DSC_0322.MOV",
+   "seconds": 9.5095,
+   "iip": [
+    5,
+    6
+   ],
+   "attempt_hz": 29.9667,
+   "max_poll_span_ms": 55.72
+  },
+  {
+   "name": "DSC_0039.MOV",
+   "seconds": 9.7097,
+   "iip": [
+    5,
+    6
+   ],
+   "attempt_hz": 29.9433,
+   "max_poll_span_ms": 242.12
+  }
+ ],
+ "s199_minute": {
+  "name": "DSC_0026.MOV",
+  "seconds": 60.12,
+  "distinct": 1503,
+  "polls": "0.5 s and 1.5 s only"
+ },
+ "note": "onset = first sample after 3 s with pending above the 0..3 s maximum; gaps are sample-to-sample intervals"
+}

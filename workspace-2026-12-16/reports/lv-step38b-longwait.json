@@ -1,0 +1,745 @@
+{
+  "firmware_sha256": "b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894",
+  "directory": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\lv-step38b-longwait",
+  "provenance": {
+    "firmware": {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SD.BIN",
+      "bytes": 31406138,
+      "sha256": "b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894"
+    },
+    "qemu": {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 9957612,
+      "sha256": "8a92d1c9e88364ba95b32b75874a42bc3424af63b9b2305560d4c055b0545847"
+    },
+    "generator": {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\prepare_z50.py",
+      "bytes": 65607,
+      "sha256": "4e6bf8eeca251f2387fdf5ef880a8c1b38c57fd1ae64daa9aa3498b8686a5588"
+    },
+    "overlay": {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 205393,
+      "sha256": "55fd47f0e75708ff5c4b7e098a425f204ed8ae584a5e41def90bec32cef2dd81"
+    },
+    "python": "3.12.10",
+    "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+    "overlays": [
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+        "bytes": 205393,
+        "sha256": "55fd47f0e75708ff5c4b7e098a425f204ed8ae584a5e41def90bec32cef2dd81"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+        "bytes": 10785,
+        "sha256": "027a4065662c1c46425dd33cc3487bdf71fce3d8e13b52796d6214fd2923cdca"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+        "bytes": 28417,
+        "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+        "bytes": 4246,
+        "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+        "bytes": 8104,
+        "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+        "bytes": 74525,
+        "sha256": "366bb4d54ca3bf71b99e5a339c676180654b6aada174614dc4f8f6b198d2e037"
+      },
+      {
+        "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\z50-display-map.h",
+        "bytes": 1708,
+        "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+      }
+    ],
+    "build_manifest": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\z50-build.json",
+    "binary_matches_build_manifest": true,
+    "source_matches_build_manifest": true,
+    "command": [
+      "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\lv-step38b-longwait\\uart.log",
+      "-bios",
+      "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SD.BIN",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:58082",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors",
+      "-trace",
+      "enable=sdhci_*",
+      "-trace",
+      "enable=sdcard_read_block",
+      "-trace",
+      "enable=sdcard_write_block",
+      "-trace",
+      "enable=sdcard_*command"
+    ],
+    "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\lv-step38b-longwait\\graphics",
+      "Z50_RESEARCH_SHA256": "b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894",
+      "Z50_RESEARCH_LENGTH": "31406138",
+      "Z50_EXMCU_TEST_DEVICE": "1",
+      "Z50_EXMCU_SYSTEM": "1",
+      "Z50_NOR_FLASH": "1",
+      "Z50_EXMCU_CAPTURE_SYNC_TEST": "1",
+      "Z50_EXMCU_SYSTEM_R8": "echo",
+      "Z50_EXMCU_SERIAL_IDLE_TEST": "1",
+      "Z50_CAPTURE_TRACE": "1",
+      "Z50_V6_ALL_MODELS": "1",
+      "Z50_IMP_COMPLETION_BRIDGE": "1",
+      "Z50_FRAME_PERIOD_NS": "33333333"
+    }
+  },
+  "debugger_calls": [],
+  "fat_mounted": null,
+  "movie_written": false,
+  "hits": [],
+  "boot_hits": [
+    {
+      "pc": "0x1026e398",
+      "registers": {
+        "r0": "0x0439002d",
+        "r1": "0xc515e750",
+        "r2": "0x1026e399",
+        "r3": "0x00000000",
+        "r4": "0x00000003",
+        "r5": "0xc2954bac",
+        "r6": "0x00002000",
+        "r7": "0x0439002d",
+        "r8": "0xc515e750",
+        "r9": "0x00000000",
+        "r10": "0x00000000",
+        "r11": "0x00000000",
+        "r12": "0x00000000",
+        "r13": "0xc515e5d0",
+        "r14": "0x10261ff7",
+        "r15": "0x1026e398",
+        "cpsr": "0x20000033",
+        "packet_bytes": 68
+      },
+      "stage": "recorder filesystem notification",
+      "lr": "0x10261ff7",
+      "r0": "0x0439002d",
+      "r1": "0xc515e750",
+      "r2": "0x1026e399",
+      "r3": "0x00000000"
+    },
+    {
+      "pc": "0x1026e398",
+      "registers": {
+        "r0": "0x0439002d",
+        "r1": "0xc50e8710",
+        "r2": "0x1026e399",
+        "r3": "0x00000000",
+        "r4": "0x00000003",
+        "r5": "0xc2954bac",
+        "r6": "0x00002000",
+        "r7": "0x0439002d",
+        "r8": "0xc50e8710",
+        "r9": "0x00000000",
+        "r10": "0x00000000",
+        "r11": "0x00000000",
+        "r12": "0x00000000",
+        "r13": "0xc50e8590",
+        "r14": "0x10261ff7",
+        "r15": "0x1026e398",
+        "cpsr": "0x20000033",
+        "packet_bytes": 68
+      },
+      "stage": "recorder filesystem notification",
+      "lr": "0x10261ff7",
+      "r0": "0x0439002d",
+      "r1": "0xc50e8710",
+      "r2": "0x1026e399",
+      "r3": "0x00000000"
+    },
+    {
+      "pc": "0x1026e398",
+      "registers": {
+        "r0": "0x0439002e",
+        "r1": "0xc50e8754",
+        "r2": "0x1026e399",
+        "r3": "0x00000000",
+        "r4": "0x00000003",
+        "r5": "0xc2954bac",
+        "r6": "0x00004000",
+        "r7": "0x0439002e",
+        "r8": "0xc50e8754",
+        "r9": "0xc50e874c",
+        "r10": "0x04390080",
+        "r11": "0x00000000",
+        "r12": "0x802a0100",
+        "r13": "0xc50e8730",
+        "r14": "0x10261ff7",
+        "r15": "0x1026e398",
+        "cpsr": "0x20000033",
+        "packet_bytes": 68
+      },
+      "stage": "recorder filesystem notification",
+      "lr": "0x10261ff7",
+      "r0": "0x0439002e",
+      "r1": "0xc50e8754",
+      "r2": "0x1026e399",
+      "r3": "0x00000000"
+    }
+  ],
+  "resources": {
+    "0x5b": "0xc18036f4",
+    "0x149": "0x0",
+    "0x14d": "0xc18015ac"
+  },
+  "storage-context": {
+    "address": "0xc1801548",
+    "hex": "4d010000700980c1240580c10000000000000000000000000000000000000000000000006b41281065412810854128109b412810b1412810bf412810cd412810"
+  },
+  "debugger_fixtures": [
+    {
+      "call": "0x101acbbc",
+      "args": [
+        "scratch+0x0"
+      ],
+      "payload": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x0",
+      "log_before": 602739,
+      "log_after": 604874,
+      "hits": []
+    },
+    {
+      "call": "0x10058e04",
+      "args": [
+        "0x3040002",
+        "scratch+0x0"
+      ],
+      "payload": "000000000200000000000000010000000000000002000000000000000000000000000000",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x0",
+      "log_before": 604874,
+      "log_after": 618068,
+      "hits": []
+    },
+    {
+      "call": "0x101acb5a",
+      "args": [
+        "scratch+0x0"
+      ],
+      "payload": "000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x0",
+      "log_before": 618068,
+      "log_after": 624351,
+      "hits": []
+    },
+    {
+      "call": "0x10173018",
+      "args": [
+        "0xc18fbee4",
+        "0x80"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0xc18fbf64",
+      "log_before": 624351,
+      "log_after": 630451,
+      "hits": []
+    },
+    {
+      "call": "0x101c3cfc",
+      "args": [
+        "0x3dc",
+        "0x1"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x43f0011",
+      "log_before": 630451,
+      "log_after": 636307,
+      "hits": []
+    },
+    {
+      "call": "0x101c3cfc",
+      "args": [
+        "0x3dd",
+        "0x1"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x43f0011",
+      "log_before": 636307,
+      "log_after": 642224,
+      "hits": []
+    },
+    {
+      "call": "0x101c3cdc",
+      "args": [
+        "0x29e"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x0",
+      "log_before": 642224,
+      "log_after": 648141,
+      "hits": []
+    },
+    {
+      "call": "0x101c3cfc",
+      "args": [
+        "0x29e",
+        "0x1"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x43f0011",
+      "log_before": 648141,
+      "log_after": 653387,
+      "hits": []
+    },
+    {
+      "call": "0x101e500e",
+      "args": [
+        "0x3020008",
+        "0x0"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x0",
+      "log_before": 653387,
+      "log_after": 660177,
+      "hits": []
+    },
+    {
+      "call": "0x1005da10",
+      "args": [
+        "0xc181b090",
+        "0x5040016",
+        "0x0"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x0",
+      "log_before": 660177,
+      "log_after": 666338,
+      "hits": []
+    },
+    {
+      "call": "0x1041e100",
+      "args": [
+        "0x1a0c",
+        "0x1"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x1",
+      "log_before": 666338,
+      "log_after": 672581,
+      "hits": []
+    },
+    {
+      "call": "0x101209b8",
+      "args": [
+        "0x0"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x0",
+      "log_before": 672581,
+      "log_after": 678437,
+      "hits": []
+    },
+    {
+      "call": "ramwrite:0xc18faf48:0xe0014:0230",
+      "args": [
+        "0xc18faf48",
+        "0xe0014"
+      ],
+      "pointer": "0xcaf7ed80",
+      "address": "0xcb05ed94",
+      "payload": "0230",
+      "ack": "OK",
+      "readback": "0230",
+      "thread": "01",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "ramwrite:0xc261ee60:0008048a",
+      "args": [
+        "0xc261ee60"
+      ],
+      "pointer": null,
+      "address": "0xc261ee60",
+      "payload": "0008048a",
+      "ack": "OK",
+      "readback": "0008048a",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "0x100e4c88",
+      "args": [
+        "0x1136a49c",
+        "0x29"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x1",
+      "log_before": 678437,
+      "log_after": 684537,
+      "hits": []
+    },
+    {
+      "call": "ramwrite:0xc23879b1:01",
+      "args": [
+        "0xc23879b1"
+      ],
+      "pointer": null,
+      "address": "0xc23879b1",
+      "payload": "01",
+      "ack": "OK",
+      "readback": "01",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "0x1005d136",
+      "args": [
+        "0xc181b090",
+        "0x0"
+      ],
+      "payload": "00",
+      "hits_after": [],
+      "thread": "01",
+      "result": "0x0",
+      "log_before": 684537,
+      "log_after": 690109,
+      "hits": []
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [
+        {
+          "stage": "0x101fb53c",
+          "lr": "0x1005fd97",
+          "r0": "0x00000001",
+          "r1": "0x00000000",
+          "r2": "0x00000000",
+          "pc": "0x101fb53c",
+          "r3": "0x00000000"
+        },
+        {
+          "stage": "0x101fb350",
+          "lr": "0x101fb559",
+          "r0": "0x00000001",
+          "r1": "0x00000000",
+          "r2": "0xc23879b0",
+          "pc": "0x101fb350",
+          "r3": "0x00000000"
+        },
+        {
+          "stage": "0x10143628",
+          "lr": "0x1013ae5d",
+          "r0": "0x00000000",
+          "r1": "0x101fcd41",
+          "r2": "0xc23874fc",
+          "pc": "0x10143628",
+          "r3": "0x00000000"
+        },
+        {
+          "stage": "0x10143628",
+          "lr": "0x10140e63",
+          "r0": "0x00000013",
+          "r1": "0x00000000",
+          "r2": "0x60000013",
+          "pc": "0x10143628",
+          "r3": "0x00000000"
+        },
+        {
+          "stage": "0x10140f0c",
+          "lr": "0x10082c4d",
+          "r0": "0x00000000",
+          "r1": "0x00000000",
+          "r2": "0x60000013",
+          "pc": "0x10140f0c",
+          "r3": "0x00000001"
+        },
+        {
+          "stage": "0x10143628",
+          "lr": "0x10140e63",
+          "r0": "0x00000013",
+          "r1": "0x00000000",
+          "r2": "0x60000013",
+          "pc": "0x10143628",
+          "r3": "0x00000000"
+        },
+        {
+          "stage": "0x10140f0c",
+          "lr": "0x10082c4d",
+          "r0": "0x00000000",
+          "r1": "0x00000000",
+          "r2": "0x60000013",
+          "pc": "0x10140f0c",
+          "r3": "0x00000001"
+        }
+      ],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc2387524:41cd1f10",
+      "args": [
+        "0xc2387524"
+      ],
+      "pointer": null,
+      "address": "0xc2387524",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc2387578:41cd1f10",
+      "args": [
+        "0xc2387578"
+      ],
+      "pointer": null,
+      "address": "0xc2387578",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc2387588:41cd1f10",
+      "args": [
+        "0xc2387588"
+      ],
+      "pointer": null,
+      "address": "0xc2387588",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc238750c:41cd1f10",
+      "args": [
+        "0xc238750c"
+      ],
+      "pointer": null,
+      "address": "0xc238750c",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc2387510:41cd1f10",
+      "args": [
+        "0xc2387510"
+      ],
+      "pointer": null,
+      "address": "0xc2387510",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc2387514:41cd1f10",
+      "args": [
+        "0xc2387514"
+      ],
+      "pointer": null,
+      "address": "0xc2387514",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc2387518:41cd1f10",
+      "args": [
+        "0xc2387518"
+      ],
+      "pointer": null,
+      "address": "0xc2387518",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc238751c:41cd1f10",
+      "args": [
+        "0xc238751c"
+      ],
+      "pointer": null,
+      "address": "0xc238751c",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:3",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    },
+    {
+      "call": "ramwrite:0xc2387520:41cd1f10",
+      "args": [
+        "0xc2387520"
+      ],
+      "pointer": null,
+      "address": "0xc2387520",
+      "payload": "41cd1f10",
+      "ack": "OK",
+      "readback": "41cd1f10",
+      "thread": "02",
+      "result": "OK",
+      "scope": "guest RAM write through RSP M packet"
+    },
+    {
+      "call": "wait:60",
+      "thread": "02",
+      "result": "OK",
+      "hits": [],
+      "hits_after": [],
+      "scope": "guest runs freely; no state is written"
+    }
+  ],
+  "slot_state_hex": "01000000",
+  "gpio_level": "c102ffff",
+  "sdhci_present": "0000fa01",
+  "dumps": {},
+  "sd_command_count": 0,
+  "sd_block_reads": 0,
+  "sd_block_writes": 0,
+  "unmodeled": [],
+  "guest_faults": {
+    "source": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\lv-step38b-longwait\\uart.log",
+    "exceptions": [],
+    "scope": "native UART exception markers only; absence is not proof of successful execution"
+  }
+}

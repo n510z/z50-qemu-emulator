@@ -1,0 +1,20 @@
+[
+ {
+  "file": "DSC_0066.MOV",
+  "reference": "DSC_0065.MOV",
+  "corr": 0.9975,
+  "scale_x": 1.0,
+  "scale_y": 0.94,
+  "shift_y_px_of_270": 12,
+  "meaning": "scale>1: 4K shows less scene than 1080p; <1: more"
+ },
+ {
+  "file": "DSC_0067.MOV",
+  "reference": "DSC_0065.MOV",
+  "corr": 0.9881,
+  "scale_x": 0.99,
+  "scale_y": 0.94,
+  "shift_y_px_of_270": 12,
+  "meaning": "scale>1: 4K shows less scene than 1080p; <1: more"
+ }
+]

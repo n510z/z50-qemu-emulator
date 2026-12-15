@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "kind": "imp_wide_capture",
+  "label": "s120-4k30-rec-wide",
+  "read_only_memory": true,
+  "length": "0x1400",
+  "snapshots": [],
+  "steps": [
+    {
+      "utc": "2026-11-08T10:14:08.610185+00:00",
+      "step": "identify",
+      "value": {
+        "build": "S70R",
+        "magic": "0x53373052",
+        "gate": 1,
+        "gate_setting": "0x158e",
+        "gate_predicate_has_camera_evidence": true
+      }
+    },
+    {
+      "utc": "2026-11-08T10:14:08.645829+00:00",
+      "step": "props_before",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 0,
+        "0xd0a0": 0,
+        "0xd0a4": 16384
+      }
+    },
+    {
+      "utc": "2026-11-08T10:14:08.678970+00:00",
+      "step": "StartLiveView",
+      "value": "0x2001"
+    },
+    {
+      "utc": "2026-11-08T10:14:09.190843+00:00",
+      "step": "StartMovieRecord",
+      "value": [
+        "0xa004",
+        []
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:14:09.207565+00:00",
+      "step": "props_after",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 1,
+        "0xd0a0": 0,
+        "0xd0a4": 16384
+      }
+    }
+  ],
+  "outcome": "done",
+  "camera": {
+    "model": "Z 50",
+    "version": "V2.60"
+  }
+}

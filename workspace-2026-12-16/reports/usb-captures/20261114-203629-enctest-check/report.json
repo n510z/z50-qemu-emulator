@@ -1,0 +1,114 @@
+{
+ "debugger": {
+  "build": "S70R",
+  "magic": "0x53373052",
+  "gate": 1,
+  "gate_setting": "0x158e",
+  "gate_predicate_has_camera_evidence": true
+ },
+ "props": {
+  "0xd1a6": 1,
+  "0xd0a0": 7,
+  "0xd0a4": 16384
+ },
+ "prm_head": [
+  "0xc5dd5555",
+  "0x5dd57d55",
+  "0x5d55555d",
+  "0xc5555555"
+ ],
+ "prm_be0": [
+  "0xd555555d",
+  "0x5d55d55d",
+  "0xd5d5f55f",
+  "0x55555555"
+ ],
+ "act_ec0": [
+  "0x455f5554",
+  "0x455f5554",
+  "0xd595d5dd",
+  "0x5554655d"
+ ],
+ "loader_state": [
+  "0x555555d5",
+  "0x577579d5",
+  "0x5445d55d",
+  "0x555475d5"
+ ],
+ "cfg_c1d77210": [
+  "0x43564f4d",
+  "0x314d4c41",
+  "0x0",
+  "0x0"
+ ],
+ "cfg_c1d77220": [
+  "0x0",
+  "0x0",
+  "0x0",
+  "0x0"
+ ],
+ "cfg_c1d77230": [
+  "0x0",
+  "0x0",
+  "0x0",
+  "0x0"
+ ],
+ "movies": [
+  {
+   "handle": "0x591900c7",
+   "name": "DSC_0199.MOV",
+   "size": 78263359,
+   "captured": "20190115T170504",
+   "parse_error": "ValueError('too many values to unpack (expected 3)')"
+  },
+  {
+   "handle": "0x591900c8",
+   "name": "DSC_0200.MOV",
+   "size": 19197613,
+   "captured": "20190115T171108",
+   "parse_error": "ValueError('too many values to unpack (expected 3)')"
+  },
+  {
+   "handle": "0x591900c9",
+   "name": "DSC_0201.MOV",
+   "size": 63716811,
+   "captured": "20190115T171448",
+   "parse_error": "ValueError('too many values to unpack (expected 3)')"
+  },
+  {
+   "handle": "0x591900ca",
+   "name": "DSC_0202.MOV",
+   "size": 31533919,
+   "captured": "20190115T172132",
+   "parse_error": "ValueError('too many values to unpack (expected 3)')"
+  },
+  {
+   "handle": "0x591900cb",
+   "name": "DSC_0203.MOV",
+   "size": 21377070,
+   "captured": "20190115T172148",
+   "parse_error": "ValueError('too many values to unpack (expected 3)')"
+  },
+  {
+   "handle": "0x591900cd",
+   "name": "DSC_0205.MOV",
+   "size": 3988801,
+   "captured": "20190116T234052",
+   "parse_error": "ValueError('too many values to unpack (expected 3)')"
+  },
+  {
+   "handle": "0x591900ce",
+   "name": "DSC_0206.MOV",
+   "size": 5465184,
+   "captured": "20190116T234136",
+   "parse_error": "ValueError('too many values to unpack (expected 3)')"
+  },
+  {
+   "handle": "0x591900cf",
+   "name": "DSC_0207.MOV",
+   "size": 5192600,
+   "captured": "20190116T234202",
+   "parse_error": "ValueError('too many values to unpack (expected 3)')"
+  }
+ ]
+}

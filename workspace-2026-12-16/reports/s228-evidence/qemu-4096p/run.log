@@ -1,0 +1,16 @@
+﻿python : Traceback (most recent call last):
+At line:1 char:511
++ ... | Out-Null; python -B open+lut/s174-tools/s185_record.py "$env:TEMP\s ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "Z:\proshivka\open+lut\s174-tools\s185_record.py", line 665, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "Z:\proshivka\open+lut\s174-tools\s185_record.py", line 486, in main
+    args.output.mkdir(parents=True, exist_ok=False)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'Z:\\proshivka\\emulator\\reports\\
+s228-evidence\\qemu-4096p'

@@ -1,0 +1,1712 @@
+{
+  "s182-cpu": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [],
+    "last": {
+      "t": 359.985,
+      "ready": 0,
+      "cap_sm": 0,
+      "lock": 0,
+      "queue": 0,
+      "card_allowed": 0,
+      "card_state": 2048,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 0
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "7629fa0bb085d9697f7b67ca444079ffcc889746b287f7de3ed8debf8a9c524d",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": false,
+    "sd_copy": false,
+    "service": [
+      [
+        0.188,
+        0
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": null,
+        "first_stop": null,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-first": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [
+      "0x102098b8",
+      "0x100b1f4c",
+      "0x100b21ea",
+      "0x100b2200",
+      "0x100b226a",
+      "0x100b227a",
+      "0x100b1fa8",
+      "0x100b1fb6",
+      "0x100ab6a4",
+      "0x100ab670",
+      "0x1020a432",
+      "0x1014903a"
+    ],
+    "last": {
+      "t": 225.016,
+      "ready": 0,
+      "cap_sm": 2,
+      "lock": 0,
+      "queue": 60,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 2523,
+      "output_balance": 7569,
+      "stop_count": 754
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "7629fa0bb085d9697f7b67ca444079ffcc889746b287f7de3ed8debf8a9c524d",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": false,
+    "sd_copy": false,
+    "service": [
+      [
+        0.157,
+        0
+      ],
+      [
+        24.469,
+        1
+      ],
+      [
+        26.454,
+        2
+      ],
+      [
+        40.86,
+        3
+      ],
+      [
+        41.829,
+        4
+      ],
+      [
+        42.36,
+        5
+      ],
+      [
+        46.688,
+        9
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 2523,
+        "max_output_balance": 7569,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": 26.422,
+        "first_stop": 40.86,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-fresh": {
+    "waits": {
+      "04190009": {
+        "ok": 2,
+        "failed": 0,
+        "first_s": 103.36
+      }
+    },
+    "first": {},
+    "high_bit": {},
+    "unarmed": [],
+    "last": {
+      "t": 315.0,
+      "ready": 1,
+      "cap_sm": 2,
+      "lock": 1,
+      "queue": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 23
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "9d8c40a3e2e4002a5c81ab53b6d34cf6a1e2612800df9f7bdfa98dd33fab459b",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": true,
+    "sd_copy": false,
+    "service": [
+      [
+        0.079,
+        0
+      ],
+      [
+        40.672,
+        1
+      ],
+      [
+        41.485,
+        2
+      ],
+      [
+        50.594,
+        3
+      ],
+      [
+        51.235,
+        4
+      ],
+      [
+        53.735,
+        5
+      ],
+      [
+        55.219,
+        6
+      ],
+      [
+        103.157,
+        8
+      ],
+      [
+        103.36,
+        9
+      ],
+      [
+        115.266,
+        6
+      ],
+      [
+        119.516,
+        8
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": 41.422,
+        "first_stop": 50.594,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-jobs": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [],
+    "last": {
+      "t": 180.016,
+      "ready": 1,
+      "cap_sm": 2,
+      "lock": 1,
+      "queue": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 25
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "7629fa0bb085d9697f7b67ca444079ffcc889746b287f7de3ed8debf8a9c524d",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": false,
+    "sd_copy": false,
+    "service": [
+      [
+        0.172,
+        0
+      ],
+      [
+        20.406,
+        1
+      ],
+      [
+        20.813,
+        2
+      ],
+      [
+        26.688,
+        3
+      ],
+      [
+        26.969,
+        4
+      ],
+      [
+        28.672,
+        5
+      ],
+      [
+        33.078,
+        6
+      ],
+      [
+        37.766,
+        8
+      ],
+      [
+        37.813,
+        9
+      ],
+      [
+        53.406,
+        6
+      ],
+      [
+        57.781,
+        8
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": 20.766,
+        "first_stop": 26.688,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-long": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [
+      "0x100af5e8",
+      "0x100af4f0",
+      "0x100aee10",
+      "0x100aedc8",
+      "0x100b0266",
+      "0x100b02a8",
+      "0x100b0384",
+      "0x100b1046",
+      "0x100b28cc",
+      "0x100b08e4",
+      "0x100b0770",
+      "0x100b13be",
+      "0x100b21ea",
+      "0x100b1f4c"
+    ],
+    "last": {
+      "t": 113.375,
+      "ready": 0,
+      "cap_sm": 0,
+      "lock": 0,
+      "queue": 0,
+      "card_allowed": 0,
+      "card_state": 2048,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 0
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "9d8c40a3e2e4002a5c81ab53b6d34cf6a1e2612800df9f7bdfa98dd33fab459b",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": true,
+    "sd_copy": false,
+    "service": [
+      [
+        0.156,
+        0
+      ]
+    ],
+    "aborted": true,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": null,
+        "first_stop": null,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-next": {
+    "waits": {
+      "04190009": {
+        "ok": 15,
+        "failed": 0,
+        "first_s": 37.25
+      },
+      "04190006": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 91.25
+      },
+      "start_4": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 92.594
+      },
+      "start_2": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 92.688
+      },
+      "start_final": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 93.344
+      },
+      "output": {
+        "ok": 1,
+        "failed": 2,
+        "first_s": 97.781
+      }
+    },
+    "first": {
+      "0x100ad52e": {
+        "t": 92.594,
+        "iip_frame": 652,
+        "ring_masks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 29
+      },
+      "0x100ad5c0": {
+        "t": 92.688,
+        "iip_frame": 653,
+        "ring_masks": [
+          6,
+          6,
+          6,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 30
+      },
+      "0x100ad5ea": {
+        "t": 93.344,
+        "iip_frame": 654,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 30
+      },
+      "0x102098b8": {
+        "t": 93.375,
+        "iip_frame": 655,
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 31
+      },
+      "0x100b1fa8": {
+        "t": 97.734,
+        "iip_frame": 700,
+        "input_balance": 4,
+        "output_balance": 12,
+        "stop_count": 77
+      },
+      "0x1020a3bc": {
+        "t": 97.75,
+        "iip_frame": 700,
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 77
+      },
+      "0x1020a432": {
+        "t": 97.766,
+        "iip_frame": 700,
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 77
+      },
+      "0x100b226a": {
+        "t": 97.781,
+        "iip_frame": 700,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 77
+      }
+    },
+    "high_bit": {
+      "input_balance": {
+        "first_s": 102.813,
+        "first_raw": "0xffffffff",
+        "signed_min": -3
+      },
+      "output_balance": {
+        "first_s": 103.797,
+        "first_raw": "0xfffffffd",
+        "signed_min": -6
+      }
+    },
+    "unarmed": [],
+    "last": {
+      "t": 172.797,
+      "ready": 3,
+      "cap_sm": 5,
+      "lock": 0,
+      "queue": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 4294967293,
+      "output_balance": 4294967290,
+      "stop_count": 155
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "54cab87688d44cf24369e9c5bad54088bb6372e4538b7557a19a9cb6dd562d16",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": true,
+    "fresh_rows": true,
+    "sd_copy": true,
+    "service": [
+      [
+        0.078,
+        0
+      ],
+      [
+        25.453,
+        1
+      ],
+      [
+        25.906,
+        2
+      ],
+      [
+        27.063,
+        3
+      ],
+      [
+        27.563,
+        5
+      ],
+      [
+        27.766,
+        6
+      ],
+      [
+        37.25,
+        9
+      ],
+      [
+        40.766,
+        6
+      ],
+      [
+        43.781,
+        8
+      ],
+      [
+        89.359,
+        9
+      ],
+      [
+        105.75,
+        11
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [
+        {
+          "samples": 16,
+          "advance": 60,
+          "first": 63,
+          "last": 123,
+          "min_pending": 94,
+          "max_pending": 154,
+          "growth": 60,
+          "max_queue": 1,
+          "modes": [
+            24
+          ],
+          "start": 99.297,
+          "end": 104.891,
+          "within_reference_span": false
+        }
+      ],
+      "output_events": {
+        "comparisons": 6,
+        "matched_skips": 3,
+        "matched_waits": 3,
+        "excess": 4,
+        "skip_hits": 3,
+        "wait_hits": 3,
+        "output_callback_hits": 5,
+        "max_input_balance": 4294967295,
+        "max_output_balance": 4294967293,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": {
+        "received": "0x1b",
+        "missing": "0x4",
+        "count": 155,
+        "since_s": 105.75
+      },
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": 25.813,
+        "first_stop": 27.063,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": 99.297
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [
+        99.297,
+        99.313,
+        99.719,
+        100.172,
+        101.5,
+        101.516,
+        102.813,
+        102.813,
+        102.828,
+        103.781,
+        103.797
+      ],
+      "output_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "first_callback": 97.75,
+      "release_times": [
+        98.609
+      ],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-phase": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [
+      "0x100af5e8",
+      "0x100af4f0",
+      "0x100aee10",
+      "0x100aedc8",
+      "0x100b0266",
+      "0x100b02a8",
+      "0x100b0384",
+      "0x100b1046",
+      "0x100b28cc",
+      "0x100b08e4",
+      "0x100b0770",
+      "0x100b13be",
+      "0x100b21ea",
+      "0x100b1f4c"
+    ],
+    "last": {
+      "t": 295.0,
+      "ready": 0,
+      "cap_sm": 0,
+      "lock": 0,
+      "queue": 0,
+      "card_allowed": 0,
+      "card_state": 2048,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 0
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "7629fa0bb085d9697f7b67ca444079ffcc889746b287f7de3ed8debf8a9c524d",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": false,
+    "sd_copy": false,
+    "service": [
+      [
+        0.234,
+        0
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": null,
+        "first_stop": null,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-plain": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [
+      "0x100af5e8",
+      "0x100af4f0",
+      "0x100aee10",
+      "0x100aedc8",
+      "0x100b0266",
+      "0x100b02a8",
+      "0x100b0384",
+      "0x100b1046",
+      "0x100b28cc",
+      "0x100b08e4",
+      "0x100b0770",
+      "0x100b13be",
+      "0x100b21ea",
+      "0x100b1f4c"
+    ],
+    "last": {
+      "t": 300.0,
+      "ready": 0,
+      "cap_sm": 1,
+      "lock": 0,
+      "queue": 60,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 1
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "9d8c40a3e2e4002a5c81ab53b6d34cf6a1e2612800df9f7bdfa98dd33fab459b",
+    "firmware": "EG1630WO.BIN",
+    "profile": "50",
+    "row_input": false,
+    "fresh_rows": false,
+    "sd_copy": false,
+    "service": [
+      [
+        0.109,
+        0
+      ],
+      [
+        40.187,
+        1
+      ],
+      [
+        41.171,
+        2
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": 41.093,
+        "first_stop": null,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-rec": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [],
+    "last": {
+      "t": 125.422,
+      "ready": 0,
+      "cap_sm": 0,
+      "lock": 0,
+      "queue": 0,
+      "card_allowed": 0,
+      "card_state": 2048,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 0
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "54cab87688d44cf24369e9c5bad54088bb6372e4538b7557a19a9cb6dd562d16",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": true,
+    "fresh_rows": true,
+    "sd_copy": true,
+    "service": [
+      [
+        0.11,
+        0
+      ]
+    ],
+    "aborted": true,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": null,
+        "first_stop": null,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-retry": {
+    "waits": {
+      "04190009": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 46.875
+      },
+      "04190006": {
+        "ok": 14,
+        "failed": 0,
+        "first_s": 301.422
+      },
+      "start_4": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 303.812
+      },
+      "start_2": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 303.968
+      },
+      "start_final": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 306.265
+      },
+      "output": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 311.781
+      }
+    },
+    "first": {
+      "0x100ad52e": {
+        "t": 303.812,
+        "iip_frame": 885,
+        "ring_masks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 9
+      },
+      "0x100ad5c0": {
+        "t": 303.968,
+        "iip_frame": 885,
+        "ring_masks": [
+          6,
+          6,
+          6,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 8
+      },
+      "0x100ad5ea": {
+        "t": 306.265,
+        "iip_frame": 891,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 8
+      },
+      "0x102098b8": {
+        "t": 306.812,
+        "iip_frame": 893,
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 10
+      },
+      "0x1020a3bc": {
+        "t": 311.734,
+        "iip_frame": 907,
+        "input_balance": 13,
+        "output_balance": 12,
+        "stop_count": 24
+      },
+      "0x1020a432": {
+        "t": 311.75,
+        "iip_frame": 907,
+        "input_balance": 13,
+        "output_balance": 12,
+        "stop_count": 24
+      },
+      "0x100b226a": {
+        "t": 311.781,
+        "iip_frame": 907,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 13,
+        "output_balance": 12,
+        "stop_count": 24
+      }
+    },
+    "high_bit": {},
+    "unarmed": [],
+    "last": {
+      "t": 356.797,
+      "ready": 3,
+      "cap_sm": 2,
+      "lock": 1,
+      "queue": 6,
+      "card_allowed": 0,
+      "card_state": 1,
+      "input_balance": 115,
+      "output_balance": 60,
+      "stop_count": 150
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "9d8c40a3e2e4002a5c81ab53b6d34cf6a1e2612800df9f7bdfa98dd33fab459b",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": true,
+    "sd_copy": false,
+    "service": [
+      [
+        0.109,
+        0
+      ],
+      [
+        34.687,
+        1
+      ],
+      [
+        35.468,
+        2
+      ],
+      [
+        38.672,
+        3
+      ],
+      [
+        39.375,
+        5
+      ],
+      [
+        43.562,
+        6
+      ],
+      [
+        46.875,
+        9
+      ],
+      [
+        55.328,
+        6
+      ],
+      [
+        59.39,
+        8
+      ],
+      [
+        300.375,
+        9
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 16,
+        "matched_skips": 15,
+        "matched_waits": 1,
+        "excess": 16,
+        "skip_hits": 16,
+        "wait_hits": 1,
+        "output_callback_hits": 0,
+        "max_input_balance": 115,
+        "max_output_balance": 60,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": 35.515,
+        "first_stop": 38.672,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "first_callback": 311.734,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-rows": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [],
+    "last": {
+      "t": 265.031,
+      "ready": 1,
+      "cap_sm": 2,
+      "lock": 1,
+      "queue": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 23
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "9d8c40a3e2e4002a5c81ab53b6d34cf6a1e2612800df9f7bdfa98dd33fab459b",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": true,
+    "sd_copy": false,
+    "service": [
+      [
+        0.219,
+        0
+      ],
+      [
+        40.469,
+        1
+      ],
+      [
+        41.734,
+        2
+      ],
+      [
+        46.469,
+        3
+      ],
+      [
+        48.25,
+        5
+      ],
+      [
+        49.094,
+        6
+      ],
+      [
+        93.516,
+        8
+      ],
+      [
+        97.531,
+        9
+      ],
+      [
+        119.625,
+        6
+      ],
+      [
+        123.891,
+        8
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": 41.594,
+        "first_stop": 46.469,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  },
+  "s182-wait": {
+    "waits": {},
+    "first": {},
+    "high_bit": {},
+    "unarmed": [],
+    "last": {
+      "t": 210.015,
+      "ready": 0,
+      "cap_sm": 0,
+      "lock": 0,
+      "queue": 0,
+      "card_allowed": 0,
+      "card_state": 2048,
+      "input_balance": 0,
+      "output_balance": 0,
+      "stop_count": 0
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds.",
+    "qemu_sha256": "7629fa0bb085d9697f7b67ca444079ffcc889746b287f7de3ed8debf8a9c524d",
+    "firmware": "EG1630WI.BIN",
+    "profile": "ftz",
+    "row_input": false,
+    "fresh_rows": false,
+    "sd_copy": false,
+    "service": [
+      [
+        0.25,
+        0
+      ]
+    ],
+    "aborted": false,
+    "buffers": {
+      "camera": {
+        "samples": 12,
+        "advance": 99,
+        "first": 60315,
+        "last": 60414,
+        "min_pending": 5,
+        "max_pending": 5,
+        "growth": 0,
+        "max_queue": 0,
+        "modes": [
+          25
+        ]
+      },
+      "runs": [],
+      "output_events": {
+        "comparisons": 0,
+        "matched_skips": 0,
+        "matched_waits": 0,
+        "excess": 0,
+        "skip_hits": 0,
+        "wait_hits": 0,
+        "output_callback_hits": 0,
+        "max_input_balance": 0,
+        "max_output_balance": 0,
+        "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+      },
+      "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+    },
+    "live": {
+      "live_view_observed": false,
+      "pending_stop": null,
+      "target": {
+        "cap_sm": 2,
+        "ready": 3,
+        "queue": 0,
+        "lock": 0,
+        "service": 9
+      },
+      "sdes": {
+        "first_end": null,
+        "first_stop": null,
+        "wait_return": [],
+        "driver_return": [],
+        "masks": [],
+        "err_reads": null,
+        "sequence_pass": false,
+        "first_reference_state": null
+      },
+      "first_verified_s": null,
+      "card_allowed_times_s": [],
+      "times_s": [],
+      "output_numbers": [],
+      "first_callback": null,
+      "release_times": [],
+      "coverage_verified": false,
+      "recording_verified": false,
+      "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "scope": "Archived S214 QEMU descriptor and decoded chart checks. Camera entries are staging data only. No physical 4176 stream.",
+  "staged": {
+    "S210": {
+      "width": 3936,
+      "height": 2624,
+      "pitch": 4080,
+      "delta": 10787584,
+      "slot": 16182272,
+      "macroblocks": 40344,
+      "pitch_over_4095": false,
+      "slot_over_16MiB": false,
+      "y_to_uv_margin": 81680,
+      "uv_tail_margin": 41744,
+      "row_margin": 16,
+      "slots": 38,
+      "ring_margin": 10434560,
+      "secondary_slot": 25165824
+    },
+    "S208": {
+      "width": 4080,
+      "height": 2720,
+      "pitch": 4224,
+      "delta": 11573760,
+      "slot": 17360896,
+      "macroblocks": 43350,
+      "pitch_over_4095": true,
+      "slot_over_16MiB": true,
+      "y_to_uv_margin": 84496,
+      "uv_tail_margin": 42512,
+      "row_margin": 16,
+      "slots": 35,
+      "ring_margin": 17729536,
+      "secondary_slot": 23252992
+    },
+    "S214": {
+      "width": 4176,
+      "height": 2784,
+      "pitch": 4320,
+      "delta": 12113408,
+      "slot": 18170880,
+      "macroblocks": 45414,
+      "pitch_over_4095": true,
+      "slot_over_16MiB": true,
+      "y_to_uv_margin": 86544,
+      "uv_tail_margin": 44048,
+      "row_margin": 16,
+      "slots": 34,
+      "ring_margin": 7550976,
+      "secondary_slot": 25165824
+    }
+  },
+  "og25": {
+    "registers": {
+      "0xe00": "0x9050",
+      "0xe04": "0xae0",
+      "0x480": "0x400010e0",
+      "0xc80": "0xb166",
+      "0x404": "0xf5553400",
+      "0x408": "0xf236b000"
+    },
+    "iip_slot_writes": 64,
+    "descriptor_count": 67,
+    "programmed_pairs": 60,
+    "dma": 54,
+    "distinct_slots": 34,
+    "dma_slot_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      0,
+      2,
+      3,
+      30,
+      31,
+      32,
+      33,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "mov_sha256": "6f56862b9d3544df52176d6e95f952f554df4f912b9ffceb440f82aba1ccf97b",
+    "top": {
+      "rows": 16,
+      "frames": 54,
+      "ranges": {
+        "Y": [
+          41,
+          41
+        ],
+        "Cb": [
+          137,
+          137
+        ],
+        "Cr": [
+          122,
+          122
+        ]
+      }
+    },
+    "preview": {
+      "start": 3099357184,
+      "slot": 23252992,
+      "observed_size": [
+        3840,
+        2160
+      ],
+      "min_margin422": 6664192
+    }
+  },
+  "og30": {
+    "registers": {
+      "0xe00": "0x9050",
+      "0xe04": "0xae0",
+      "0x480": "0x400010e0",
+      "0xc80": "0xb166",
+      "0x404": "0xf5553400",
+      "0x408": "0xf236b000"
+    },
+    "iip_slot_writes": 68,
+    "descriptor_count": 72,
+    "programmed_pairs": 63,
+    "dma": 57,
+    "distinct_slots": 34,
+    "dma_slot_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      1,
+      2,
+      3,
+      30,
+      31,
+      32,
+      33,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "mov_sha256": "5dce5125762884ad1e25f78ab631049b50db5d2009a2e4b84ac24394f5c9391d",
+    "top": {
+      "rows": 16,
+      "frames": 57,
+      "ranges": {
+        "Y": [
+          41,
+          41
+        ],
+        "Cb": [
+          137,
+          137
+        ],
+        "Cr": [
+          122,
+          122
+        ]
+      }
+    },
+    "preview": {
+      "start": 3099357184,
+      "slot": 23252992,
+      "observed_size": [
+        3840,
+        2160
+      ],
+      "min_margin422": 6664192
+    }
+  },
+  "hypothetical_earlier_uv_origin": {
+    "visible_height": {
+      "early_bytes": 86528,
+      "full_luma_lines_before_first_valid_chroma": 40,
+      "unwritten_chroma_bytes_at_left_each_remaining_row": 128
+    },
+    "descriptor_height": {
+      "early_bytes": 17408,
+      "full_luma_lines_before_first_valid_chroma": 8,
+      "unwritten_chroma_bytes_at_left_each_remaining_row": 128
+    },
+    "no_align256": {
+      "early_bytes": 128,
+      "full_luma_lines_before_first_valid_chroma": 0,
+      "unwritten_chroma_bytes_at_left_each_remaining_row": 128
+    }
+  },
+  "pitch_boundary_offline_control": {
+    "width": 3984,
+    "height": 2656,
+    "pitch": 4128,
+    "delta": 11046656,
+    "slot": 16570368,
+    "macroblocks": 41334,
+    "pitch_over_4095": true,
+    "slot_over_16MiB": false,
+    "y_to_uv_margin": 82704,
+    "uv_tail_margin": 41744,
+    "row_margin": 16
+  },
+  "analogues": {
+    "iip_pitch_and_chroma_offset": "https://github.com/abaeyens/qemu-expeed/blob/2a29e303ead1888c52a3b2e3fcb9c70c4cb2e209/qemu/expeed6_iip.c#L135-L140",
+    "z62_width_reader_limited_to_fhd": "https://github.com/xioi/z6iifw_patch/blob/553e0c601c907302ef9938492df01014214d9257/z62_extensions/sdk/raw12_hook_only.h#L166-L172"
+  },
+  "notes": [
+    "Hardware field widths and the pink band on the physical camera are unresolved.",
+    "QEMU applies the horizontal 128-byte offset to both planes and consumes the WI UV pointer.",
+    "The QEMU STOP preview uses a smaller secondary slot than the physical S214 trial.",
+    "Hypothetical UV misalignment would also displace the remaining chroma and expose padding at the left. Padding colour is unknown."
+  ]
+}

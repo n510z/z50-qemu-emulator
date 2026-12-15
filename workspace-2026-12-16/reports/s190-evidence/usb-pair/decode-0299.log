@@ -1,0 +1,41 @@
+[aist#0:1/pcm_s16le @ 000002452ad89900] Guessed Channel Layout: stereo
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'emulator/reports/s190-evidence/usb-pair/DSC_0299.MOV':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    creation_time   : 2019-01-16T17:39:26.000000Z
+  Duration: 00:00:04.32, start: 0.000000, bitrate: 146037 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt709, progressive), 3840x2560, 139343 kb/s, 25 fps, 25 tbr, 25k tbn (default)
+    Metadata:
+      creation_time   : 2019-01-16T17:39:26.000000Z
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](eng): Audio: pcm_s16le (sowt / 0x74776F73), 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      creation_time   : 2019-01-16T17:39:26.000000Z
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    encoder         : Lavf63.1.102
+  Stream #0:0(eng): Video: wrapped_avframe, yuvj420p(pc, bt709, progressive), 3840x2560, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      creation_time   : 2019-01-16T17:39:26.000000Z
+      vendor_id       : [0][0][0][0]
+frame=    1 fps=0.0 q=-0.0 size=N/A time=00:00:00.04 bitrate=N/A speed=0.0794x elapsed=0:00:00.50    
+frame=    5 fps=4.9 q=-0.0 size=N/A time=00:00:00.20 bitrate=N/A speed=0.196x elapsed=0:00:01.02    
+frame=   12 fps=7.8 q=-0.0 size=N/A time=00:00:00.48 bitrate=N/A speed=0.313x elapsed=0:00:01.53    
+frame=   23 fps= 11 q=-0.0 size=N/A time=00:00:00.92 bitrate=N/A speed=0.446x elapsed=0:00:02.06    
+frame=   34 fps= 13 q=-0.0 size=N/A time=00:00:01.36 bitrate=N/A speed=0.53x elapsed=0:00:02.56    
+frame=   43 fps= 14 q=-0.0 size=N/A time=00:00:01.72 bitrate=N/A speed=0.556x elapsed=0:00:03.09    
+frame=   55 fps= 15 q=-0.0 size=N/A time=00:00:02.20 bitrate=N/A speed=0.607x elapsed=0:00:03.62    
+frame=   68 fps= 16 q=-0.0 size=N/A time=00:00:02.72 bitrate=N/A speed=0.658x elapsed=0:00:04.13    
+frame=   80 fps= 17 q=-0.0 size=N/A time=00:00:03.20 bitrate=N/A speed=0.689x elapsed=0:00:04.64    
+frame=   92 fps= 18 q=-0.0 size=N/A time=00:00:03.68 bitrate=N/A speed=0.712x elapsed=0:00:05.16    
+[out#0/null @ 000002452ad3d9c0] video:45KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  108 fps= 20 q=-0.0 Lsize=N/A time=00:00:04.32 bitrate=N/A speed=0.788x elapsed=0:00:05.47    

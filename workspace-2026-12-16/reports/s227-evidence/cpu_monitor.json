@@ -1,0 +1,93 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "monitor": "0x101ab474",
+  "formatter": "0x101ab3fc",
+  "duration_ms": 1000,
+  "tasks_synthetic": {
+    "1": [
+      1,
+      100,
+      100
+    ],
+    "2": [
+      2,
+      100,
+      100
+    ],
+    "3": [
+      1,
+      87,
+      38
+    ],
+    "4": [
+      2,
+      401,
+      100
+    ],
+    "5": [
+      0,
+      13,
+      7
+    ],
+    "6": [
+      1,
+      0,
+      0
+    ],
+    "7": [
+      0,
+      1007,
+      10
+    ],
+    "8": [
+      3,
+      10,
+      10
+    ]
+  },
+  "td_inf_tsk_id_clr": [
+    [
+      3,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      7,
+      1
+    ]
+  ],
+  "synthetic_output": [
+    {
+      "task": 3,
+      "group": 1,
+      "percent": 12.5
+    },
+    {
+      "task": 4,
+      "group": 2,
+      "percent": 50.1
+    },
+    {
+      "task": 5,
+      "group": 0,
+      "percent": 2.0
+    },
+    {
+      "task": 7,
+      "group": 0,
+      "percent": 100.0
+    }
+  ],
+  "scope": "WI scheduler API responses, task list and console mocked. Synthetic test only. This run cannot measure real CPU occupancy."
+}

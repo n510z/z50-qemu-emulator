@@ -1,0 +1,46 @@
+{
+  "stock_viewlut": {
+    "osd_ok": true,
+    "power": 4,
+    "before_cyan": [
+      1,
+      212,
+      212
+    ],
+    "after_cyan": [
+      3,
+      151,
+      65
+    ],
+    "before_green": [
+      1,
+      212,
+      1
+    ],
+    "after_green": [
+      3,
+      151,
+      0
+    ],
+    "lut_transformed_video": true,
+    "screen_before": "C:\\tmp\\z50-sessions\\verify-s168-final\\01-stock-before-lut.png",
+    "screen_after": "C:\\tmp\\z50-sessions\\verify-s168-final\\02-stock-after-viewlut.png"
+  },
+  "opengate_s144": {
+    "osd_ok": true,
+    "power": 4,
+    "lcd": {
+      "live_on": "0x1",
+      "live_format": "0x300000",
+      "live_size": "0x1e002d0",
+      "live_position": "0x0",
+      "osd_on": "0x1",
+      "osd_format": "0x30006",
+      "osd_size": "0x1e002d0",
+      "osd_color": "0xecee7000",
+      "osd_alpha": "0xecf8fc00"
+    },
+    "prohibit": "0x4000",
+    "screen": "C:\\tmp\\z50-sessions\\verify-s168-final\\03-opengate-s144.png"
+  }
+}

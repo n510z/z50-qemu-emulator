@@ -1,0 +1,158 @@
+test_moving_nv12_1080_and_open_gate (test_s189_x264.EncoderTests.test_moving_nv12_1080_and_open_gate) ... FAIL
+
+======================================================================
+FAIL: test_moving_nv12_1080_and_open_gate (test_s189_x264.EncoderTests.test_moving_nv12_1080_and_open_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\test_s189_x264.py", line 394, in test_moving_nv12_1080_and_open_gate
+    self.assertEqual(wait.returncode, 0, wait.stderr.decode(errors='replace'))
+AssertionError: 3 != 0 : Z50_AVC_IIP_WAIT frame=31 y=80000000 uv=80001000 ns=1000000000
+
+Z50_AVC_IIP_TIMEOUT frame=31 ns=1000000000
+
+Z50_IIP_VIDEO_MISS n=1 candidates=0 y=80000000 uv=80001000 size=64x64 pitch=64
+
+Z50_AVC_IIP_WAIT frame=31 y=80000000 uv=80001000 ns=1000000000
+
+Z50_AVC_IIP_READY frame=31 ns=1000000000
+
+Z50_IIP_VIDEO_STALE seq=0 win=0 y=80000000 uv=80001080 pitch=64 size=64x64
+
+Z50_IIP_VIDEO_MISS n=2 candidates=2 y=80000000 uv=80001000 size=64x64 pitch=64
+
+Z50_IIP_NEW_CAPTURE seq=11 retired=2 copied=0
+
+Z50_AVC_IIP_WAIT frame=31 y=80000000 uv=80001000 ns=1000000000
+
+Z50_H264_ERROR frame=31 input_changed_during_wait=1
+
+Z50_H264_PACE wait=5 depth=2 ns=1000000000
+
+Z50_H264_PACE resume=5 depth=3 ns=1000000000
+
+Z50_H264_PACE wait=5 depth=2 ns=1000000000
+
+Z50_H264_PACE resume=5 depth=2 ns=1000000000
+
+Z50_H264_PACE wait=5 depth=2 ns=1000000000
+
+Z50_H264_ERROR frame=5 invalid_wi_ring=30/29
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d600
+
+Z50_IIP_IMP ready=0 origin=6/16 rect=00000000/00000000 other=00000000/00000000
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=0 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_DEFER seq=448 row=3 y=80000080
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_IMP ready=1 origin=6/6 rect=00040aec/10600004 other=00040aec/10600004
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=1 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_RESCAN seq=451 row=3 y=80000080
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d600
+
+Z50_IIP_IMP ready=0 origin=6/16 rect=00000000/00000000 other=00000000/00000000
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=0 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d600
+
+Z50_IIP_IMP ready=0 origin=6/16 rect=00000000/00000000 other=00000000/00000000
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=0 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_DEFER seq=448 row=3 y=80000080
+
+Z50_IIP_VIDEO_ROW seq=456 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_ROW seq=456 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d600
+
+Z50_IIP_IMP ready=0 origin=6/16 rect=00000000/00000000 other=00000000/00000000
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=0 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_DEFER seq=448 row=3 y=80000080
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000400/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d600
+
+Z50_IIP_IMP ready=0 origin=6/16 rect=00000000/00000000 other=00000000/00000000
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=0 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_DEFER seq=448 row=3 y=80000080
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_IMP ready=0 origin=6/16 rect=00040aec/10600004 other=00040aed/10600004
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=0 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d600
+
+Z50_IIP_IMP ready=0 origin=6/16 rect=00000000/00000000 other=00000000/00000000
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=0 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_DEFER seq=448 row=3 y=80000080
+
+Z50_IIP_NEW_CAPTURE seq=450 retired=0 copied=0
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d600
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d700
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=008fb400
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_ROW seq=451 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=1 mask=2 y=80000000 delta=00b8d600
+
+Z50_IIP_IMP ready=0 origin=6/16 rect=00000000/00000000 other=00000000/00000000
+
+Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=0 T1=5600/4200 cycle=16 offX=3 width=4188
+
+Z50_IIP_DEFER seq=448 row=3 y=80000080
+
+Z50_IIP_VIDEO_SLOT seq=448 row=3 slot=3 mask=8 y=f21a6c00 delta=00000000
+
+Assertion failed: v.deferred_y[3]==RAM_BASE, file encoder.c, line 194
+
+
+
+----------------------------------------------------------------------
+Ran 1 test in 10.462s
+
+FAILED (failures=1)

@@ -1,0 +1,180 @@
+test_incomplete_or_changed_marker (test_s206.TestContinuity.test_incomplete_or_changed_marker) ... ok
+test_observed_repeat (test_s206.TestContinuity.test_observed_repeat) ... ok
+test_unused_preload_requires_complete_evidence (test_s206.TestContinuity.test_unused_preload_requires_complete_evidence) ... ok
+test_wi_inputs (test_s206.TestContinuity.test_wi_inputs) ... ok
+test_wrap_and_gap (test_s206.TestContinuity.test_wrap_and_gap) ... ok
+test_boot (test_s206.TestRelease.test_boot) ... ok
+test_counters (test_s206.TestRelease.test_counters) ... ok
+test_empty (test_s206.TestRelease.test_empty) ... ok
+test_foreign (test_s206.TestRelease.test_foreign) ... ok
+test_held (test_s206.TestRelease.test_held) ... ok
+test_imp (test_s206.TestRelease.test_imp) ... ok
+test_irq_read_time_is_not_pts (test_s206.TestRelease.test_irq_read_time_is_not_pts) ... ok
+test_physical_open_gate_reference (test_s206.TestRelease.test_physical_open_gate_reference) ... ok
+test_start_counter_may_recover (test_s206.TestRelease.test_start_counter_may_recover) ... ok
+test_stop (test_s206.TestRelease.test_stop) ... ok
+test_gop (test_s205_40.ClockTests.test_gop) ... ok
+test_stop (test_s205_40.ClockTests.test_stop) ... ok
+test_child_busy (test_s205_release.Release.test_child_busy) ... ok
+test_constructor_inputs_only (test_s205_release.Release.test_constructor_inputs_only) ... ok
+test_dma_after_stop (test_s205_release.Release.test_dma_after_stop) ... ok
+test_live_preview_blocks_teardown (test_s205_release.Release.test_live_preview_blocks_teardown) ... ok
+test_movie_pools_unregistered_but_child_still_live (test_s205_release.Release.test_movie_pools_unregistered_but_child_still_live) ... ok
+test_photo_observation_requires_two_consistent_samples (test_s205_release.Release.test_photo_observation_requires_two_consistent_samples) ... ok
+test_pool_busy (test_s205_release.Release.test_pool_busy) ... ok
+test_release (test_s205_release.Release.test_release) ... ok
+test_archived_inputs (test_s205_sensor.SensorTest.test_archived_inputs) ... ok
+test_budget (test_s205_sensor.SensorTest.test_budget) ... ok
+test_cadence (test_s205_sensor.SensorTest.test_cadence) ... ok
+test_drain_group (test_s204_guard.GuardTest.test_drain_group) ... ok
+test_separate_modes (test_s204_guard.GuardTest.test_separate_modes) ... ok
+test_shadow (test_s204_guard.GuardTest.test_shadow) ... ok
+test_sps (test_s204_guard.GuardTest.test_sps) ... ok
+test_timeline (test_s204_guard.GuardTest.test_timeline) ... ok
+test_bad_index (test_s204_duration.ClockPath.test_bad_index) ... ok
+test_not_controlled_by_recorder_row (test_s204_duration.ClockPath.test_not_controlled_by_recorder_row) ... ok
+test_unchanged_25p (test_s204_duration.ClockPath.test_unchanged_25p) ... ok
+test_join (test_s204_transition.Transition.test_join) ... ok
+test_restore_before_avc_drain (test_s204_transition.Transition.test_restore_before_avc_drain) ... ok
+test_unmodified_step (test_s204_transition.Transition.test_unmodified_step) ... ok
+test_calibration (test_s204_40.TimingTest.test_calibration) ... ok
+test_exact_rate (test_s204_40.TimingTest.test_exact_rate) ... ok
+test_inventory (test_s204_40.TimingTest.test_inventory) ... ok
+test_overlap (test_s203_refs.ReserveTest.test_overlap) ... ok
+test_profiles (test_s203_refs.ReserveTest.test_profiles) ... ok
+test_registers (test_s203_refs.ReserveTest.test_registers) ... ok
+test_rollback (test_s203_refs.ReserveTest.test_rollback) ... ok
+test_stop_drain (test_s203_refs.ReserveTest.test_stop_drain) ... ok
+test_counter_copies (test_s202_ring.RingTest.test_counter_copies) ... ok
+test_extended_trace_and_stop (test_s202_ring.RingTest.test_extended_trace_and_stop) ... ok
+test_native_sequence (test_s202_ring.RingTest.test_native_sequence) ... ok
+test_reject_repeated_or_invalid_dma (test_s202_ring.RingTest.test_reject_repeated_or_invalid_dma) ... ok
+test_secondary (test_s202_ring.RingTest.test_secondary) ... ok
+test_bad_region (test_s201_capacity.CapacityTest.test_bad_region) ... ok
+test_partial_staging (test_s201_capacity.CapacityTest.test_partial_staging) ... ok
+test_read_only (test_s201_capacity.CapacityTest.test_read_only) ... ok
+test_switch (test_s201_capacity.CapacityTest.test_switch) ... ok
+test_4176_is_largest_aligned_3_2_mode_inside_input (test_s200_output.Output200.test_4176_is_largest_aligned_3_2_mode_inside_input) ... ok
+test_exact_scaler_fits_with_same_stride (test_s200_output.Output200.test_exact_scaler_fits_with_same_stride) ... ok
+test_nominal_coverage (test_s200_output.Output200.test_nominal_coverage) ... ok
+test_thumb_classifiers (test_s200_output.Output200.test_thumb_classifiers) ... ok
+test_imp_and_downsampled_buffers (test_s200_input.WiderInput.test_imp_and_downsampled_buffers) ... ok
+test_native_writer_geometry (test_s200_input.WiderInput.test_native_writer_geometry) ... ok
+test_raw_and_preview_restore (test_s200_input.WiderInput.test_raw_and_preview_restore) ... ok
+test_wrong_predecessor_leaves_both_buffers_intact (test_s200_input.WiderInput.test_wrong_predecessor_leaves_both_buffers_intact) ... ok
+test_external_region (test_s195_switch.SwitchTest.test_external_region) ... ok
+test_guest_bounds (test_s195_switch.SwitchTest.test_guest_bounds) ... ok
+test_guest_only (test_s195_switch.SwitchTest.test_guest_only) ... ok
+test_native_4200_pitches (test_s195_switch.SwitchTest.test_native_4200_pitches) ... ok
+test_release_and_select (test_s195_switch.SwitchTest.test_release_and_select) ... ok
+test_default_profile_and_optional_ftz (test_s185_movie.MovieTests.test_default_profile_and_optional_ftz) ... ok
+test_fat_creation_time_matches_wi (test_s185_movie.MovieTests.test_fat_creation_time_matches_wi) ... ok
+test_fat_fraction_at_rollover_keeps_strict_comparison (test_s185_movie.MovieTests.test_fat_fraction_at_rollover_keeps_strict_comparison) ... ok
+test_full_decode_and_truncation (test_s185_movie.MovieTests.test_full_decode_and_truncation) ... ok
+test_missing_or_changed_extraction (test_s185_movie.MovieTests.test_missing_or_changed_extraction) ... ok
+test_paced_ftz_is_opt_in (test_s185_movie.MovieTests.test_paced_ftz_is_opt_in) ... ok
+test_pcm_length_and_silence (test_s185_movie.MovieTests.test_pcm_length_and_silence) ... ok
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmpo4tey5nc\output\run-1
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": true
+}
+WI, FTZ=True, attempt 2, output %USERPROFILE%\AppData\Local\Temp\tmpo4tey5nc\output\run-2
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 2,
+  "will_retry": false
+}
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmptzcqpnv9\output\run-1
+{
+  "keys": [
+    60
+  ],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": false
+}
+test_retry_only_before_first_rec (test_s185_movie.MovieTests.test_retry_only_before_first_rec) ... ok
+test_sd_trace_separates_close_from_input_stall (test_s185_movie.MovieTests.test_sd_trace_separates_close_from_input_stall) ... ok
+test_sensor_input_and_barrier (test_s185_movie.MovieTests.test_sensor_input_and_barrier) ... ok
+test_stop_after_40_irqs_and_two_idle_samples (test_s185_movie.MovieTests.test_stop_after_40_irqs_and_two_idle_samples) ... ok
+test_wi_irq_and_bank_refill_timing (test_s185_movie.MovieTests.test_wi_irq_and_bank_refill_timing) ... ok
+test_before_rec_timeout_keeps_peak_queue_and_last_blockers (test_s186_record.RecordTests.test_before_rec_timeout_keeps_peak_queue_and_last_blockers) ... ok
+test_capture_stop_pending_after_avc (test_s186_record.RecordTests.test_capture_stop_pending_after_avc) ... ok
+test_complete_decode_and_fat_calendar_required (test_s186_record.RecordTests.test_complete_decode_and_fat_calendar_required) ... ok
+test_delayed_recording_and_forward_progress (test_s186_record.RecordTests.test_delayed_recording_and_forward_progress) ... ok
+test_early_stop_recovers_but_does_not_pass (test_s186_record.RecordTests.test_early_stop_recovers_but_does_not_pass) ... ok
+test_failed_trace_preserves_partial_report_without_retry (test_s186_record.RecordTests.test_failed_trace_preserves_partial_report_without_retry) ... ok
+test_frozen_or_restarted_live_view (test_s186_record.RecordTests.test_frozen_or_restarted_live_view) ... ok
+test_metadata_checks_are_independent_of_fat_and_decoding (test_s186_record.RecordTests.test_metadata_checks_are_independent_of_fat_and_decoding) ... ok
+test_not_enough_room_for_disposable_copy (test_s186_record.RecordTests.test_not_enough_room_for_disposable_copy) ... ok
+test_partial_cycle_is_not_success (test_s186_record.RecordTests.test_partial_cycle_is_not_success) ... ok
+test_saturated_boot_needs_no_progress_and_no_rec (test_s186_record.RecordTests.test_saturated_boot_needs_no_progress_and_no_rec) ... ok
+test_startup_backlog_is_sustained_and_before_rec_only (test_s186_record.RecordTests.test_startup_backlog_is_sustained_and_before_rec_only) ... ok
+test_stop_waiting_on_mux_is_visible (test_s186_record.RecordTests.test_stop_waiting_on_mux_is_visible) ... ok
+test_recovers_composition_times (test_s189_motion.MotionTest.test_recovers_composition_times) ... ok
+test_rejects_nonintegral_duplicate_and_missing_times (test_s189_motion.MotionTest.test_rejects_nonintegral_duplicate_and_missing_times) ... ok
+test_only_preview_inputs (test_s196_stop.StopTest.test_only_preview_inputs) ... ok
+test_reject_partial_or_wrong_state (test_s196_stop.StopTest.test_reject_partial_or_wrong_state) ... ok
+
+----------------------------------------------------------------------
+Ran 98 tests in 15.604s
+
+OK

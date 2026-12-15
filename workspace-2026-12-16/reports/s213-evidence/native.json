@@ -1,0 +1,31 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "order": [
+    "depth",
+    "pending"
+  ],
+  "submitted": [
+    18,
+    18
+  ],
+  "bit1_cleared": [
+    18,
+    18
+  ],
+  "six_jobs_completed_before_mask2": [
+    12,
+    18
+  ],
+  "six_last_bits_cleared": [
+    12,
+    12
+  ],
+  "end": [
+    0,
+    0
+  ],
+  "reuse_reverse_mask_order": true,
+  "message": "0x41a0040",
+  "callbacks": 19,
+  "scope": "Synthetic arrivals and mask order. RTOS locks, notification receiver and free intercepted. No accelerator timing."
+}

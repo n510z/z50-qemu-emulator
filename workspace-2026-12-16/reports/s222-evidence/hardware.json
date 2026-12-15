@@ -1,0 +1,439 @@
+{
+  "scope": "Physical Z50 archived USB telemetry only. S214 REC must not be repeated.",
+  "source_sha256": {
+    "s213-evidence/control/timeline.jsonl": "5604d5b7cfd15ac7d73f9bbcf371f13db6800c4ff688ca308484a452ed2cedff",
+    "s214-evidence/control/timeline.jsonl": "9cbb444ce64ae9300d6410bc1b5014314873fbe76650d6d45a0e83cd80bc33f1",
+    "s219-evidence/stock30/timeline.jsonl": "f8bab0ce98cb537065488446e26fe61bf01263e564a742bf0e42d4f907629405",
+    "s219-evidence/burst30/timeline.jsonl": "8b4330bf06c42ba9691ff5351267a3bfe947abb2706b62fc2c68dcc5b7354192",
+    "s214-evidence/take25/record.jsonl": "86bf90724b7bec068de694375d409d91d8043692059437d45ab4330c9137834e",
+    "s214-evidence/take25/stop.jsonl": "9dc1eb2d472734ae6f471bb55f75f3c347d528508c104c9c3d17f9726d6fa4f4"
+  },
+  "units": {
+    "pending": "C18C0650 outstanding capture jobs",
+    "iip": "C233F2E8 entries in IIP list",
+    "sequence": "C1890980 job sequence counter",
+    "attempt": "C180A808 WI input attempts, including rejected submissions",
+    "output_notification": "C180A80C WI output notifications, repeats possible",
+    "input_used": "(C1D774BC - C1D774C0) modulo 30 entries",
+    "ols_change_per_second": "Least squares on host poll end time, counts/s or entries/s"
+  },
+  "limits": [
+    "USB reads are sequential. S214 reads pending after IIP, controls read it first.",
+    "Controls are stock 4K30 during REC. Trial requested 4176x2784 25p. Geometry unverified.",
+    "The post-STOP clock starts after the command returns. REC stays active. Do not splice the REC clock.",
+    "Differences between queues are symptoms, not a count of leaked objects.",
+    "These slopes neither identify IIP service time nor count unique exposures or saved frames."
+  ],
+  "control_by_source": {
+    "s213-evidence/control": {
+      "samples": 145,
+      "range": {
+        "pending": [
+          5,
+          6
+        ],
+        "iip": [
+          5,
+          6
+        ],
+        "sequence": [
+          32,
+          289
+        ],
+        "attempt": [
+          22,
+          278
+        ],
+        "output_notification": [
+          13,
+          269
+        ],
+        "pending_minus_iip": [
+          -1,
+          1
+        ],
+        "pending_minus_sequence": [
+          -283,
+          -27
+        ],
+        "sequence_minus_attempt": [
+          9,
+          12
+        ],
+        "input_used": [
+          2,
+          5
+        ]
+      },
+      "histogram": {
+        "pending_minus_iip": {
+          "-1": 20,
+          "0": 104,
+          "1": 21
+        },
+        "sequence_minus_attempt": {
+          "9": 1,
+          "10": 8,
+          "11": 110,
+          "12": 26
+        },
+        "input_used": {
+          "2": 13,
+          "3": 53,
+          "4": 40,
+          "5": 39
+        }
+      }
+    },
+    "s214-evidence/control": {
+      "samples": 56,
+      "range": {
+        "pending": [
+          5,
+          6
+        ],
+        "iip": [
+          5,
+          6
+        ],
+        "sequence": [
+          32,
+          131
+        ],
+        "attempt": [
+          21,
+          119
+        ],
+        "output_notification": [
+          12,
+          110
+        ],
+        "pending_minus_iip": [
+          -1,
+          1
+        ],
+        "pending_minus_sequence": [
+          -125,
+          -27
+        ],
+        "sequence_minus_attempt": [
+          9,
+          12
+        ],
+        "input_used": [
+          2,
+          5
+        ]
+      },
+      "histogram": {
+        "pending_minus_iip": {
+          "-1": 7,
+          "0": 38,
+          "1": 11
+        },
+        "sequence_minus_attempt": {
+          "9": 1,
+          "10": 1,
+          "11": 40,
+          "12": 14
+        },
+        "input_used": {
+          "2": 8,
+          "3": 18,
+          "4": 20,
+          "5": 10
+        }
+      }
+    },
+    "s219-evidence/stock30": {
+      "samples": 90,
+      "range": {
+        "pending": [
+          5,
+          6
+        ],
+        "iip": [
+          5,
+          6
+        ],
+        "sequence": [
+          32,
+          289
+        ],
+        "attempt": [
+          22,
+          278
+        ],
+        "output_notification": [
+          13,
+          269
+        ],
+        "pending_minus_iip": [
+          -1,
+          1
+        ],
+        "pending_minus_sequence": [
+          -283,
+          -27
+        ],
+        "sequence_minus_attempt": [
+          10,
+          12
+        ],
+        "input_used": [
+          2,
+          5
+        ]
+      },
+      "histogram": {
+        "pending_minus_iip": {
+          "-1": 8,
+          "0": 48,
+          "1": 34
+        },
+        "sequence_minus_attempt": {
+          "10": 10,
+          "11": 76,
+          "12": 4
+        },
+        "input_used": {
+          "2": 10,
+          "3": 31,
+          "4": 32,
+          "5": 17
+        }
+      }
+    },
+    "s219-evidence/burst30": {
+      "samples": 36,
+      "range": {
+        "pending": [
+          5,
+          6
+        ],
+        "iip": [
+          5,
+          6
+        ],
+        "sequence": [
+          32,
+          289
+        ],
+        "attempt": [
+          22,
+          278
+        ],
+        "output_notification": [
+          13,
+          269
+        ],
+        "pending_minus_iip": [
+          -1,
+          1
+        ],
+        "pending_minus_sequence": [
+          -283,
+          -27
+        ],
+        "sequence_minus_attempt": [
+          10,
+          12
+        ],
+        "input_used": [
+          2,
+          5
+        ]
+      },
+      "histogram": {
+        "pending_minus_iip": {
+          "-1": 9,
+          "0": 15,
+          "1": 12
+        },
+        "sequence_minus_attempt": {
+          "10": 1,
+          "11": 30,
+          "12": 5
+        },
+        "input_used": {
+          "2": 4,
+          "3": 12,
+          "4": 13,
+          "5": 7
+        }
+      }
+    }
+  },
+  "control_pooled": {
+    "samples": 327,
+    "range": {
+      "pending": [
+        5,
+        6
+      ],
+      "iip": [
+        5,
+        6
+      ],
+      "sequence": [
+        32,
+        289
+      ],
+      "attempt": [
+        21,
+        278
+      ],
+      "output_notification": [
+        12,
+        269
+      ],
+      "pending_minus_iip": [
+        -1,
+        1
+      ],
+      "pending_minus_sequence": [
+        -283,
+        -27
+      ],
+      "sequence_minus_attempt": [
+        9,
+        12
+      ],
+      "input_used": [
+        2,
+        5
+      ]
+    },
+    "histogram": {
+      "pending_minus_iip": {
+        "-1": 44,
+        "0": 205,
+        "1": 78
+      },
+      "sequence_minus_attempt": {
+        "9": 2,
+        "10": 20,
+        "11": 256,
+        "12": 49
+      },
+      "input_used": {
+        "2": 35,
+        "3": 114,
+        "4": 105,
+        "5": 73
+      }
+    }
+  },
+  "trial_first_rec": {
+    "pending": 28,
+    "iip": 20,
+    "sequence": 25,
+    "attempt": 4,
+    "output_notification": 0,
+    "pending_minus_iip": 8,
+    "pending_minus_sequence": 3,
+    "sequence_minus_attempt": 21,
+    "input_used": 1
+  },
+  "trial_after_stop_command": {
+    "samples": 25,
+    "range": {
+      "pending": [
+        77,
+        126
+      ],
+      "iip": [
+        59,
+        98
+      ],
+      "sequence": [
+        74,
+        123
+      ],
+      "attempt": [
+        53,
+        100
+      ],
+      "output_notification": [
+        229,
+        477
+      ],
+      "pending_minus_iip": [
+        18,
+        28
+      ],
+      "pending_minus_sequence": [
+        3,
+        4
+      ],
+      "sequence_minus_attempt": [
+        21,
+        23
+      ],
+      "input_used": [
+        0,
+        1
+      ]
+    },
+    "histogram": {
+      "pending_minus_iip": {
+        "18": 3,
+        "19": 4,
+        "20": 1,
+        "21": 3,
+        "22": 3,
+        "23": 1,
+        "24": 3,
+        "25": 1,
+        "26": 2,
+        "27": 2,
+        "28": 2
+      },
+      "sequence_minus_attempt": {
+        "21": 20,
+        "22": 4,
+        "23": 1
+      },
+      "input_used": {
+        "0": 16,
+        "1": 9
+      }
+    },
+    "first": {
+      "pending": 77,
+      "iip": 59,
+      "sequence": 74,
+      "attempt": 53,
+      "output_notification": 229,
+      "pending_minus_iip": 18,
+      "pending_minus_sequence": 3,
+      "sequence_minus_attempt": 21,
+      "input_used": 1
+    },
+    "last": {
+      "pending": 126,
+      "iip": 98,
+      "sequence": 123,
+      "attempt": 100,
+      "output_notification": 477,
+      "pending_minus_iip": 28,
+      "pending_minus_sequence": 3,
+      "sequence_minus_attempt": 23,
+      "input_used": 0
+    },
+    "clock_s": [
+      0.094,
+      10.125
+    ],
+    "span_s": 10.031,
+    "ols_change_per_second": {
+      "sequence": 4.869801,
+      "pending": 4.877513,
+      "iip": 3.884043,
+      "attempt": 4.832704,
+      "output_notification": 24.887211,
+      "pending_minus_iip": 0.99347
+    },
+    "usb_end": "WPD command HRESULT 0x800701B1"
+  }
+}

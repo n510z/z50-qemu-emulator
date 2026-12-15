@@ -1,0 +1,196 @@
+{
+  "avc40": {
+    "stop_irq": 70,
+    "keep_tail": false,
+    "setup": {
+      "e0c": [
+        40
+      ],
+      "e10": [
+        20
+      ],
+      "e14": [
+        20
+      ],
+      "e34": [
+        52
+      ],
+      "c80": [
+        32400
+      ],
+      "c84": [
+        25920
+      ],
+      "c88": [
+        0
+      ]
+    },
+    "verified_setup": true,
+    "dma": 84,
+    "processed_at_last_poll": 84,
+    "partial_at_last_poll": 4,
+    "output_empty_at_last_poll": true,
+    "mov": {
+      "codec": "h264",
+      "rate": "40/1",
+      "frames": 83,
+      "duration": 2.075,
+      "size": [
+        3840,
+        2160
+      ],
+      "decoded": true,
+      "all_pts": true,
+      "audio": "pcm_s16le",
+      "rate_hz": 48000,
+      "channels": 2,
+      "samples": 99600,
+      "delta": 0.0
+    },
+    "pcm_targets": [
+      24000,
+      48000,
+      72000,
+      96000,
+      99600
+    ],
+    "decoded_prefix": true,
+    "missing_at_end": [
+      24
+    ],
+    "return_to_lv": true,
+    "intervals_outside_1pct": 0,
+    "failures": [
+      "encoder_decode_count_mismatch",
+      "video_format",
+      "decoded_counter_vs_dma",
+      "all_frames_saved"
+    ],
+    "passed": false
+  },
+  "gop40": {
+    "stop_irq": 47,
+    "keep_tail": false,
+    "setup": {
+      "e0c": [
+        40
+      ],
+      "e10": [
+        20
+      ],
+      "e14": [
+        20
+      ],
+      "e34": [
+        52
+      ],
+      "c80": [
+        32400
+      ],
+      "c84": [
+        25920
+      ],
+      "c88": [
+        0
+      ]
+    },
+    "verified_setup": true,
+    "dma": 63,
+    "processed_at_last_poll": 62,
+    "partial_at_last_poll": 2,
+    "output_empty_at_last_poll": true,
+    "mov": {
+      "codec": "h264",
+      "rate": "40/1",
+      "frames": 63,
+      "duration": 1.575,
+      "size": [
+        3840,
+        2160
+      ],
+      "decoded": true,
+      "all_pts": true,
+      "audio": "pcm_s16le",
+      "rate_hz": 48000,
+      "channels": 2,
+      "samples": 75600,
+      "delta": 0.0
+    },
+    "pcm_targets": [
+      24000,
+      48000,
+      72000,
+      75600
+    ],
+    "decoded_prefix": true,
+    "missing_at_end": [],
+    "return_to_lv": true,
+    "intervals_outside_1pct": 2,
+    "failures": [
+      "virtual_interval"
+    ],
+    "passed": false
+  },
+  "tail40": {
+    "stop_irq": 70,
+    "keep_tail": true,
+    "setup": {
+      "e0c": [
+        40
+      ],
+      "e10": [
+        20
+      ],
+      "e14": [
+        20
+      ],
+      "e34": [
+        52
+      ],
+      "c80": [
+        32400
+      ],
+      "c84": [
+        25920
+      ],
+      "c88": [
+        0
+      ]
+    },
+    "verified_setup": true,
+    "dma": 84,
+    "processed_at_last_poll": 84,
+    "partial_at_last_poll": 4,
+    "output_empty_at_last_poll": true,
+    "mov": {
+      "codec": "h264",
+      "rate": "40/1",
+      "frames": 84,
+      "duration": 2.1,
+      "size": [
+        3840,
+        2160
+      ],
+      "decoded": true,
+      "all_pts": true,
+      "audio": "pcm_s16le",
+      "rate_hz": 48000,
+      "channels": 2,
+      "samples": 100800,
+      "delta": 0.0
+    },
+    "pcm_targets": [
+      24000,
+      48000,
+      72000,
+      96000,
+      100800
+    ],
+    "decoded_prefix": true,
+    "missing_at_end": [],
+    "return_to_lv": true,
+    "intervals_outside_1pct": 0,
+    "failures": [],
+    "passed": true
+  }
+}

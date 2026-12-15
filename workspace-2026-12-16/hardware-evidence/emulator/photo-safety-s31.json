@@ -1,0 +1,24 @@
+{
+ "firmware": "output\\diag-s31\\EG1630T0.BIN",
+ "firmware_sha256": "13ac684ba62a57b59f81327ab3dae8fea656f689b688c92df9d073e026fc5ce1",
+ "static": {
+  "changed_outside_wrapper": [],
+  "appended_bytes": 1504,
+  "movie_gate_index": 41,
+  "logger_call_index": 57,
+  "gate_before_logger": true,
+  "logger": "0x11e13870"
+ },
+ "directory": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\photo-safety-s31",
+ "boot_checkpoint_reached": true,
+ "outcome": "completed",
+ "guest_faults": {
+  "source": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\photo-safety-s31\\uart.log",
+  "exceptions": [],
+  "scope": "native UART exception markers only; absence is not proof of successful execution"
+ },
+ "hits": [],
+ "wrapper_hits": 0,
+ "logger_hits": 0,
+ "photo_safe": true
+}

@@ -1,0 +1,57 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "cases": [
+    {
+      "height": 2784,
+      "pitch": 4320,
+      "guest_lines": 2800,
+      "old_footprint_lines": 2800,
+      "old_footprint_matches": true,
+      "estimated_free_bytes": {
+        "ring": 7550976,
+        "secondary": 939264,
+        "ref_estimate": 656640,
+        "ref1_gap": 11469056,
+        "luma": 86544,
+        "chroma": 44048,
+        "imp": 470784,
+        "raw": 761856
+      }
+    },
+    {
+      "height": 2176,
+      "pitch": 4320,
+      "guest_lines": 2192,
+      "old_footprint_lines": 2192,
+      "old_footprint_matches": true,
+      "estimated_free_bytes": {
+        "ring": 141522944,
+        "secondary": 6192384,
+        "ref_estimate": 5909760,
+        "ref1_gap": 16722176,
+        "luma": 86544,
+        "chroma": 43536,
+        "imp": 470784,
+        "raw": 761856
+      }
+    },
+    {
+      "height": 1984,
+      "pitch": 4320,
+      "guest_lines": 2000,
+      "old_footprint_lines": 4048,
+      "old_footprint_matches": false,
+      "estimated_free_bytes": {
+        "ring": 183824384,
+        "secondary": 7851264,
+        "ref_estimate": 7568640,
+        "ref1_gap": 18381056,
+        "luma": 86544,
+        "chroma": 43536,
+        "imp": 470784,
+        "raw": 761856
+      }
+    }
+  ],
+  "scope": "Archived allocation snapshot. Four Thumb instructions in Unicorn. No live device, no measurement of actual reference writes or frame completion."
+}

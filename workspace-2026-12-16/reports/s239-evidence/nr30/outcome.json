@@ -1,0 +1,197 @@
+{
+  "start_check": [
+    {
+      "mode": 25,
+      "service": 9,
+      "prep": 1,
+      "ready": 3,
+      "rec": 0,
+      "lock": 0,
+      "error": 0,
+      "sequence": 358
+    },
+    {
+      "mode": 16,
+      "service": 8,
+      "prep": 1,
+      "ready": 3,
+      "rec": 0,
+      "lock": 0,
+      "error": 0,
+      "sequence": 358
+    },
+    {
+      "mode": 16,
+      "service": 9,
+      "prep": 2,
+      "ready": 3,
+      "rec": 0,
+      "lock": 0,
+      "error": 0,
+      "sequence": 1
+    },
+    {
+      "mode": 16,
+      "service": 9,
+      "prep": 2,
+      "ready": 3,
+      "rec": 0,
+      "lock": 0,
+      "error": 0,
+      "sequence": 3
+    },
+    {
+      "mode": 16,
+      "service": 9,
+      "prep": 3,
+      "ready": 3,
+      "rec": 1,
+      "lock": 0,
+      "error": 0,
+      "sequence": 5
+    }
+  ],
+  "abort": "REC returned 0xa004",
+  "hold": 2.0,
+  "telemetry": "S230",
+  "order": [
+    "rec",
+    "error",
+    "pending",
+    "depth",
+    "avc"
+  ],
+  "gap": 2.0,
+  "samples": 1,
+  "elapsed": 2.0150000000003274,
+  "telemetry_data": {
+    "rows": [
+      [
+        0.156,
+        {
+          "status": {
+            "rec": 1,
+            "error": 0
+          },
+          "pending": 6,
+          "depth": 6,
+          "avc": [
+            0,
+            0
+          ],
+          "times": [
+            0.156,
+            0.156,
+            0.156,
+            0.156,
+            0.156
+          ]
+        }
+      ]
+    ],
+    "early": {
+      "widths": [
+        1245218,
+        1245218,
+        138870784,
+        138870784,
+        138936322,
+        138936322
+      ]
+    },
+    "during": null
+  },
+  "steps": {
+    "before_split": [
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 284,
+        "ms": 16
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 287,
+        "ms": 125
+      }
+    ],
+    "d0a0_before": 1,
+    "d0a0": 1,
+    "start": "0xa004",
+    "start_observed": "active",
+    "stop": "0x2001",
+    "revert_to_stop_ms": 31.0,
+    "adjacent_stop": true,
+    "disarm_ack_to_stop_ms": 0.0,
+    "split_stop": true,
+    "preview_return": [
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 1,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 0,
+        "ms": 16
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 1,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 3,
+        "ms": 125
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 1,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 5,
+        "ms": 219
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 8,
+        "ms": 328
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 10,
+        "ms": 422
+      }
+    ],
+    "revert": "words restored, PRM1 disarmed, journal closed after STOP"
+  }
+}

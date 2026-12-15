@@ -1,0 +1,5 @@
+s = open('ex_mcu.py', 'rb').read()
+bs = bytes([92])
+s = s.replace(bytes([0]), bs + b'x00').replace(b'\r\n', b'\n')
+open('ex_mcu.py', 'wb').write(s)
+print(s.count(bytes([0])))

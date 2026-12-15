@@ -1,0 +1,203 @@
+{
+  "camera": {
+    "samples": 12,
+    "advance": 338,
+    "first": 779,
+    "last": 1117,
+    "min_pending": 5,
+    "max_pending": 6,
+    "growth": 1,
+    "max_queue": 0,
+    "modes": [
+      24
+    ]
+  },
+  "camera_properties": [
+    1,
+    2,
+    2,
+    0,
+    1,
+    2
+  ],
+  "observed_properties": [
+    [
+      1,
+      2,
+      2,
+      0,
+      1,
+      2
+    ]
+  ],
+  "runs": [],
+  "movie_transitions": [],
+  "gui_pool": [
+    {
+      "t": 4.204,
+      "pc": "0x1041178a",
+      "pool": "0x0",
+      "r0": "0x00000000"
+    },
+    {
+      "t": 4.266,
+      "pc": "0x104117ac",
+      "pool": "0x0",
+      "r0": "0x00000000"
+    },
+    {
+      "t": 7.969,
+      "pc": "0x10203aa6",
+      "pool": "0x0",
+      "r0": "0x00000000"
+    },
+    {
+      "t": 7.969,
+      "pc": "0x102012cc",
+      "pool": "0x0",
+      "r0": "0xc23882fc"
+    },
+    {
+      "t": 8.0,
+      "pc": "0x1012179e",
+      "pool": "0xd045f200",
+      "r0": "0x00000000"
+    }
+  ],
+  "waits": {
+    "start_final": {
+      "ok": 1,
+      "failed": 0,
+      "first_s": 37.407
+    },
+    "mipu_frame": {
+      "ok": 6,
+      "failed": 0,
+      "first_s": 41.75
+    }
+  },
+  "high_bit": {},
+  "samples": [
+    {
+      "t": 15.0,
+      "sequence": 0,
+      "pending": 0,
+      "service": "00",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 26.297,
+      "sequence": 0,
+      "pending": 0,
+      "service": "06",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 30.36,
+      "sequence": 0,
+      "pending": 0,
+      "service": "06",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 34.407,
+      "sequence": 0,
+      "pending": 9,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 34.61,
+      "sequence": 0,
+      "pending": 9,
+      "service": "09",
+      "lock": 0,
+      "queue": 1,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 62.11,
+      "sequence": 0,
+      "pending": 66,
+      "service": "08",
+      "lock": 1,
+      "queue": 0,
+      "balances": [
+        63,
+        189
+      ]
+    },
+    {
+      "t": 66.141,
+      "sequence": 0,
+      "pending": 66,
+      "service": "08",
+      "lock": 1,
+      "queue": 0,
+      "balances": [
+        63,
+        189
+      ]
+    },
+    {
+      "t": 70.172,
+      "sequence": 0,
+      "pending": 66,
+      "service": "08",
+      "lock": 1,
+      "queue": 0,
+      "balances": [
+        63,
+        189
+      ]
+    },
+    {
+      "t": 74.219,
+      "sequence": 0,
+      "pending": 66,
+      "service": "08",
+      "lock": 1,
+      "queue": 0,
+      "balances": [
+        63,
+        189
+      ]
+    }
+  ],
+  "end": {
+    "t": 74.219,
+    "sequence": 0,
+    "pending": 66,
+    "service": "08",
+    "lock": 1,
+    "queue": 0,
+    "balances": [
+      63,
+      189
+    ]
+  },
+  "limits": "Sampled WI preview only. Runs require a matching mode, output, wait mask, live service, no lock, no preparation and writable card. Waits are capped and may include earlier startup phases. No pixel or recording validation."
+}

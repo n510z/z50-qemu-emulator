@@ -1,0 +1,720 @@
+{
+  "firmware": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s31\\EG1630T0.BIN",
+  "firmware_sha256": "13ac684ba62a57b59f81327ab3dae8fea656f689b688c92df9d073e026fc5ce1",
+  "fixture": "Debugger calls logger with synthetic descriptor from existing task on CPU 02",
+  "kernel_stubs": [],
+  "file_stubs": [],
+  "capture_pipeline_executed": false,
+  "movie_written": false,
+  "hits": [
+    {
+      "r0": "0xc512f8e0",
+      "r1": "0xe1f00000",
+      "r2": "0x0000001b",
+      "r3": "0x00000001",
+      "r12": "0x80520100",
+      "r13": "0xc512f8e0",
+      "r14": "0x100200ac",
+      "r15": "0x11e13870",
+      "stage": "spawner entry"
+    },
+    {
+      "r0": "0xc512f898",
+      "r1": "0x00000038",
+      "r2": "0x0000001b",
+      "r3": "0x00000001",
+      "r12": "0x10173019",
+      "r13": "0xc512f898",
+      "r14": "0x100200ac",
+      "r15": "0x11e138a4",
+      "stage": "payload call",
+      "target": "0x10173018"
+    },
+    {
+      "r0": "0xc512f8d0",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc512f898",
+      "r14": "0x11e138a7",
+      "r15": "0x11e138a6",
+      "stage": "payload call returned",
+      "returned_from": "0x10173018"
+    },
+    {
+      "r0": "0xc512f898",
+      "r1": "0x0000504d",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x10035fdc",
+      "r13": "0xc512f898",
+      "r14": "0x11e138a7",
+      "r15": "0x11e138d6",
+      "stage": "payload call",
+      "target": "0x10035fdc",
+      "ctsk": "00000000410000000539e111260000000020000000000000000000000000000000000000000000000000000000000000574c53414d500000"
+    },
+    {
+      "r0": "0x010000fc",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x80010100",
+      "r13": "0xc512f898",
+      "r14": "0x11e138d9",
+      "r15": "0x11e138d8",
+      "stage": "payload call returned",
+      "returned_from": "0x10035fdc"
+    },
+    {
+      "r0": "0x010000fc",
+      "r1": "0x0001030c",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x10036444",
+      "r13": "0xc512f898",
+      "r14": "0x11e138d9",
+      "r15": "0x11e138e8",
+      "stage": "payload call",
+      "target": "0x10036444"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x80030200",
+      "r13": "0xc512f898",
+      "r14": "0x11e138eb",
+      "r15": "0x11e138ea",
+      "stage": "payload call returned",
+      "returned_from": "0x10036444"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x80030200",
+      "r13": "0xc512f898",
+      "r14": "0x11e138eb",
+      "r15": "0x11e138ea",
+      "stage": "payload return-site reached without observed call",
+      "returned_from": null
+    },
+    {
+      "r0": "0x0001030c",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc5202008",
+      "r14": "0x00000000",
+      "r15": "0x11e13904",
+      "stage": "task entry"
+    },
+    {
+      "r0": "0xc5201ee0",
+      "r1": "0x00000100",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x10173019",
+      "r13": "0xc5201ee0",
+      "r14": "0x00000000",
+      "r15": "0x11e1391a",
+      "stage": "payload call",
+      "target": "0x10173018"
+    },
+    {
+      "r0": "0xc5201fe0",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e1391d",
+      "r15": "0x11e1391c",
+      "stage": "payload call returned",
+      "returned_from": "0x10173018"
+    },
+    {
+      "r0": "0x000420d0",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x10172349",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13963",
+      "r15": "0x11e1397c",
+      "stage": "payload call",
+      "target": "0x10172348"
+    },
+    {
+      "r0": "0xc2b4d870",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0xc2b4d870",
+      "r12": "0x80470400",
+      "r13": "0xc5201ee0",
+      "r14": "0x101723ff",
+      "r15": "0x11e1397e",
+      "stage": "payload call returned",
+      "returned_from": "0x10172348"
+    },
+    {
+      "r0": "0xc2b4d870",
+      "r1": "0x000420d0",
+      "r2": "0x60000013",
+      "r3": "0xc2b4d870",
+      "r12": "0x10173019",
+      "r13": "0xc5201ee0",
+      "r14": "0x101723ff",
+      "r15": "0x11e13a22",
+      "stage": "payload call",
+      "target": "0x10173018"
+    },
+    {
+      "r0": "0xc2b8f940",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13a25",
+      "r15": "0x11e13a24",
+      "stage": "payload call returned",
+      "returned_from": "0x10173018"
+    },
+    {
+      "r0": "0xc2b4d870",
+      "r1": "0x000420d0",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x101db011",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13c4b",
+      "r15": "0x11e13c6c",
+      "stage": "payload call",
+      "target": "0x101db010"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000015",
+      "r2": "0xc2b8f940",
+      "r3": "0xc91fffff",
+      "r12": "0x101db011",
+      "r13": "0xc5201ee0",
+      "r14": "0x101ee521",
+      "r15": "0x11e13c6e",
+      "stage": "payload call returned",
+      "returned_from": "0x101db010"
+    },
+    {
+      "r0": "0xc5201ee0",
+      "r1": "0x00000030",
+      "r2": "0xc2b8f940",
+      "r3": "0xc91fffff",
+      "r12": "0x10173019",
+      "r13": "0xc5201ee0",
+      "r14": "0x101ee521",
+      "r15": "0x11e13c7a",
+      "stage": "payload call",
+      "target": "0x10173018"
+    },
+    {
+      "r0": "0xc5201f10",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13c7d",
+      "r15": "0x11e13c7c",
+      "stage": "payload call returned",
+      "returned_from": "0x10173018"
+    },
+    {
+      "r0": "0xc5201ee0",
+      "r1": "0xc5201f10",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3643",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13c7d",
+      "r15": "0x11e13c8e",
+      "stage": "payload call",
+      "target": "0x102e3642",
+      "path": "A:\\WHP1.BIN"
+    },
+    {
+      "r0": "0xc5201ee0",
+      "r1": "0xc5201f10",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3643",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13c91",
+      "r15": "0x11e13c90",
+      "stage": "payload call returned",
+      "returned_from": "0x102e3642"
+    },
+    {
+      "r0": "0xc5201ee0",
+      "r1": "0x00000301",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3647",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13c91",
+      "r15": "0x11e13ca0",
+      "stage": "payload call",
+      "target": "0x102e3646"
+    },
+    {
+      "r0": "0x04390080",
+      "r1": "0x00000301",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x80240200",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13ca2",
+      "stage": "payload call returned",
+      "returned_from": "0x102e3646"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0xc2b4d870",
+      "r2": "0x00010000",
+      "r3": "0xc5201f40",
+      "r12": "0x102924fb",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13cd2",
+      "stage": "payload call",
+      "target": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x80240200",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13cd4",
+      "stage": "payload call returned",
+      "returned_from": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0xc2b5d870",
+      "r2": "0x00010000",
+      "r3": "0xc5201f40",
+      "r12": "0x102924fb",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13d08",
+      "stage": "payload call",
+      "target": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x80240200",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13d0a",
+      "stage": "payload call returned",
+      "returned_from": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0xc2b6d870",
+      "r2": "0x00010000",
+      "r3": "0xc5201f40",
+      "r12": "0x102924fb",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13d3e",
+      "stage": "payload call",
+      "target": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x80240200",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13d40",
+      "stage": "payload call returned",
+      "returned_from": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0xc2b7d870",
+      "r2": "0x00010000",
+      "r3": "0xc5201f40",
+      "r12": "0x102924fb",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13d74",
+      "stage": "payload call",
+      "target": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x80240200",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13d76",
+      "stage": "payload call returned",
+      "returned_from": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0xc2b8d870",
+      "r2": "0x000020d0",
+      "r3": "0xc5201f40",
+      "r12": "0x102924fb",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13daa",
+      "stage": "payload call",
+      "target": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x80240200",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13dac",
+      "stage": "payload call returned",
+      "returned_from": "0x102924fa"
+    },
+    {
+      "r0": "0xc5201ee0",
+      "r1": "0x000020d0",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x102e36d3",
+      "r13": "0xc5201ee0",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e13dc8",
+      "stage": "payload call",
+      "target": "0x102e36d2"
+    },
+    {
+      "r0": "0x04390080",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0xc5201ef8",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13dcb",
+      "r15": "0x11e13dca",
+      "stage": "payload call returned",
+      "returned_from": "0x102e36d2"
+    },
+    {
+      "r0": "0xc2b4d870",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x1017235b",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13dcb",
+      "r15": "0x11e13dd4",
+      "stage": "payload call",
+      "target": "0x1017235a"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x80480200",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13dd7",
+      "r15": "0x11e13dd6",
+      "stage": "payload call returned",
+      "returned_from": "0x1017235a"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x80480200",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13dd7",
+      "r15": "0x11e13de4",
+      "stage": "payload return-site reached without observed call",
+      "returned_from": null
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x1005223c",
+      "r13": "0xc5201ee0",
+      "r14": "0x11e13dd7",
+      "r15": "0x11e13dec",
+      "stage": "payload call",
+      "target": "0x1005223c"
+    }
+  ],
+  "synthetic_pixels": true,
+  "directory": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\diag-s31-native-mutate",
+  "card_slot_before": "01000000",
+  "pixel_fixture": {
+    "base": "0xe1000000",
+    "slot": 2097152,
+    "window_sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+    "source": "debugger-written repeating bytes, no hardware producer"
+  },
+  "spawns": [
+    {
+      "iteration": 0,
+      "return": "0x0"
+    }
+  ],
+  "state_fixture": "0xe1f00000: state[0]=1 movie, [4]=1 preview branch, [0x491]=1 FHD; r3=1",
+  "mutations": [
+    {
+      "iteration": 0,
+      "after_s": 8.0,
+      "region": "0x23 slot 2 start 0x88c00000"
+    }
+  ],
+  "outcome": "native_probe_completed",
+  "sd_copy": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\diag-s31-native-mutate-6qbx8qx3.img",
+  "files_before": [],
+  "files_after": [
+    {
+      "path": "/NIKON001.DSC",
+      "directory": false,
+      "size": 512,
+      "cluster": 3
+    },
+    {
+      "path": "/DCIM",
+      "directory": true,
+      "size": 0,
+      "cluster": 4
+    },
+    {
+      "path": "/NIKON",
+      "directory": true,
+      "size": 0,
+      "cluster": 5
+    },
+    {
+      "path": "/NIKON/Z_50",
+      "directory": true,
+      "size": 0,
+      "cluster": 6
+    },
+    {
+      "path": "/WHP1.BIN",
+      "directory": false,
+      "size": 270544,
+      "cluster": 7
+    }
+  ],
+  "extracted_logs": [
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\diag-s31-native-mutate\\WHP1.BIN",
+      "bytes": 270544,
+      "sha256": "8312312f40c00e7f2bbd8e9a6e2456f029f08fe7d93a9bd4258002dc93854fb9"
+    }
+  ],
+  "sd_copy_deleted": true,
+  "guest_faults": {
+    "source": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\diag-s31-native-mutate\\uart.log",
+    "exceptions": [],
+    "scope": "native UART exception markers only; absence is not proof of successful execution"
+  },
+  "task_body_observed": true,
+  "file_open_observed": true,
+  "task_entries": 1,
+  "exit_delete_calls": 1,
+  "closed_wt_log_verified": true,
+  "all_pixel_windows_match": true,
+  "wh_logs": [
+    {
+      "file": "WHP1.BIN",
+      "status": "complete",
+      "snapshots": 30,
+      "interval_ms": 650,
+      "spawn_context": {
+        "slot": 12,
+        "branch": "preview",
+        "s19_condition": true,
+        "state_491": 1
+      },
+      "delay_errors": [],
+      "pools": [
+        {
+          "id": "0x1b",
+          "base": "0xe1000000",
+          "pool_bytes": "0x400000",
+          "slot_bytes": "0x200000",
+          "count": 2,
+          "in_use_snapshots": [],
+          "read": true,
+          "live": false,
+          "slots": [
+            {
+              "slot": 0,
+              "where": "slot start",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 0,
+              "where": "slot middle (slot/2 & ~63)",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 1,
+              "where": "slot start",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 1,
+              "where": "slot middle (slot/2 & ~63)",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            }
+          ]
+        },
+        {
+          "id": "0x23",
+          "base": "0x88a00000",
+          "pool_bytes": "0x400000",
+          "slot_bytes": "0x100000",
+          "count": 4,
+          "in_use_snapshots": [],
+          "read": true,
+          "live": true,
+          "slots": [
+            {
+              "slot": 0,
+              "where": "slot start",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 0,
+              "where": "slot middle (slot/2 & ~63)",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 1,
+              "where": "slot start",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 1,
+              "where": "slot middle (slot/2 & ~63)",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 2,
+              "where": "slot start",
+              "writes": 1,
+              "first": 20,
+              "last": 20,
+              "change_snapshots": [
+                20
+              ],
+              "fill_pattern": false
+            },
+            {
+              "slot": 2,
+              "where": "slot middle (slot/2 & ~63)",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 3,
+              "where": "slot start",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            },
+            {
+              "slot": 3,
+              "where": "slot middle (slot/2 & ~63)",
+              "writes": 0,
+              "first": null,
+              "last": null,
+              "change_snapshots": [],
+              "fill_pattern": false
+            }
+          ]
+        }
+      ],
+      "live_ids": [
+        "0x23"
+      ]
+    }
+  ],
+  "cache_contract": {
+    "applies": true,
+    "buffer": "0xc2b4d870",
+    "bytes": 270544,
+    "cleaned_before_card_write": true,
+    "violation": false,
+    "uncleaned_writes": []
+  },
+  "required_log_passed": true,
+  "logger_outcome": "log_files_written"
+}

@@ -1,0 +1,122 @@
+{
+  "utc": "2026-12-13T09:23:35.289371+00:00",
+  "model": "Z 50",
+  "firmware": "V2.60",
+  "usbw": {
+    "version": 148,
+    "movie_gate": 1
+  },
+  "storage": [
+    {
+      "id": "0x10001",
+      "response": "0x2001",
+      "storage_type": 4,
+      "filesystem": 3,
+      "access": 2,
+      "capacity": 63831015424,
+      "free": 54267609088,
+      "images": 7527
+    }
+  ],
+  "battery": 100,
+  "prm_active": false,
+  "hold": false,
+  "pending": false,
+  "busy": false,
+  "errors": 0,
+  "initial": {
+    "size": 0,
+    "app": 0,
+    "gate": 1,
+    "req": 1431655765,
+    "act": 1431655765,
+    "tg": 3174,
+    "ready": 3,
+    "pool1": [
+      32,
+      4063669248,
+      35696640,
+      17848320
+    ],
+    "pool2": [
+      536870915,
+      2330984448,
+      781701120,
+      26056704
+    ],
+    "ring": 557627689,
+    "pyr": [
+      288788612,
+      288788612
+    ]
+  },
+  "initial_diff": {},
+  "allocator": {
+    "runtime": [
+      17,
+      2278233088,
+      13920256,
+      3480064,
+      7,
+      4,
+      0,
+      3480
+    ],
+    "tag": 19005440,
+    "region": [
+      19005440,
+      2278233088,
+      13920256,
+      3480064,
+      4,
+      0
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layout": 3,
+    "slot": 3480064,
+    "base": 2278233088,
+    "active": 1
+  },
+  "wi_source": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "wi_compare": {
+    "0x1012721c": {
+      "value": "40f69070",
+      "matches": true
+    },
+    "0x10127222": {
+      "value": "40f68002",
+      "matches": true
+    },
+    "0x100b2e42": {
+      "value": "b0f5706f",
+      "matches": true
+    },
+    "0x100b2e5c": {
+      "value": "b0f5076f",
+      "matches": true
+    },
+    "0x100b2f56": {
+      "value": "b1f5f06f",
+      "matches": true
+    },
+    "0x101247ac": {
+      "value": "40a4cf00",
+      "matches": true
+    }
+  },
+  "frames": [
+    287,
+    301
+  ],
+  "guard_imp_slot": 21417984,
+  "required_imp_bytes": 23441664,
+  "guard_shortfall": 2023680,
+  "lab_imp_slot": 23912448,
+  "guard_2d_remaining_if_resized": 7550976,
+  "scope": "Read-only USB. Capacity comparison uses saved S199 Guard capture and S200 exact-4176 plan. No REC or settings change."
+}

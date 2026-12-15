@@ -1,0 +1,86 @@
+{
+  "short": 0.375,
+  "iip": 1.187,
+  "samples": 10,
+  "steps": {
+    "before_split": [
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 397,
+        "ms": 47
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 401,
+        "ms": 172
+      }
+    ],
+    "d0a0_before": 1,
+    "d0a0": 1,
+    "start": "0x2001",
+    "stop": "0x2001",
+    "revert_to_stop_ms": 31.0,
+    "adjacent_stop": true,
+    "disarm_ack_to_stop_ms": 0.0,
+    "split_stop": true,
+    "preview_return": [
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 1,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 3,
+        "ms": 31
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 1,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 5,
+        "ms": 125
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 8,
+        "ms": 234
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 10,
+        "ms": 328
+      }
+    ],
+    "revert": "words restored, PRM1 disarmed, journal closed after STOP"
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "label": "noop-rearm2",
+ "arm": "self",
+ "steps": [
+  [
+   1794155138.61,
+   "identify",
+   {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 0,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+   }
+  ]
+ ]
+}

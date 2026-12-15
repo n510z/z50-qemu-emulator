@@ -1,0 +1,142 @@
+{
+ "note": "Back-end write of the NV12 frame (pitch x h x 1.5) per second. Front end (sensor, IMP 3988x2656) is identical for all Guard-derived steps, so only the back end differs.",
+ "table": [
+  {
+   "name": "stock 4K30",
+   "w": 3840,
+   "h": 2160,
+   "pitch": 3984,
+   "fps": 29.97,
+   "mpix_s": 248.6,
+   "wi_mb_s": 386.9,
+   "avc_mb_per_s": 971028,
+   "outcome": "ok: 5 clips to 9.7 s, IIP 5-6, continuous polling (S227)",
+   "wi_vs_guard": 1.012
+  },
+  {
+   "name": "guard 3840x2560 25p",
+   "w": 3840,
+   "h": 2560,
+   "pitch": 3984,
+   "fps": 25,
+   "mpix_s": 245.8,
+   "wi_mb_s": 382.5,
+   "avc_mb_per_s": 960000,
+   "outcome": "ok: 60.12 s, 1503 distinct frames, 2 polls (S199)",
+   "wi_vs_guard": 1.0
+  },
+  {
+   "name": "4096s 4096x2304 25p",
+   "w": 4096,
+   "h": 2304,
+   "pitch": 4240,
+   "fps": 25,
+   "mpix_s": 235.9,
+   "wi_mb_s": 366.3,
+   "avc_mb_per_s": 921600,
+   "outcome": "4.0 s only, no growth by 4.0 s (S229)",
+   "wi_vs_guard": 0.958
+  },
+  {
+   "name": "4096t 4096x2560 25p",
+   "w": 4096,
+   "h": 2560,
+   "pitch": 4240,
+   "fps": 25,
+   "mpix_s": 262.1,
+   "wi_mb_s": 407.0,
+   "avc_mb_per_s": 1024000,
+   "outcome": "IIP grows from 4.23-4.84 s in every take > 4.2 s (S229-S230)",
+   "wi_vs_guard": 1.064
+  },
+  {
+   "name": "4096t 4096x2560 24p",
+   "w": 4096,
+   "h": 2560,
+   "pitch": 4240,
+   "fps": 24,
+   "mpix_s": 251.7,
+   "wi_mb_s": 390.8,
+   "avc_mb_per_s": 983040,
+   "outcome": "not run (needs a 24p container row)",
+   "wi_vs_guard": 1.022
+  },
+  {
+   "name": "4096x2432 25p (34x20 mesh)",
+   "w": 4096,
+   "h": 2432,
+   "pitch": 4240,
+   "fps": 25,
+   "mpix_s": 249.0,
+   "wi_mb_s": 386.7,
+   "avc_mb_per_s": 972800,
+   "outcome": "not built",
+   "wi_vs_guard": 1.011
+  },
+  {
+   "name": "3840x2160 35p",
+   "w": 3840,
+   "h": 2160,
+   "pitch": 3984,
+   "fps": 35,
+   "mpix_s": 290.3,
+   "wi_mb_s": 451.8,
+   "avc_mb_per_s": 1134000,
+   "outcome": "input queue grew on camera at 35.09 fps (report 17)",
+   "wi_vs_guard": 1.181
+  },
+  {
+   "name": "3840x2160 40p",
+   "w": 3840,
+   "h": 2160,
+   "pitch": 3984,
+   "fps": 40,
+   "mpix_s": 331.8,
+   "wi_mb_s": 516.3,
+   "avc_mb_per_s": 1296000,
+   "outcome": "AVC estimate 25.37 ms per frame vs 25 ms budget; 35p already grew the input queue on camera (report 17)",
+   "wi_vs_guard": 1.35
+  },
+  {
+   "name": "4096x2160 40p",
+   "w": 4096,
+   "h": 2160,
+   "pitch": 4240,
+   "fps": 40,
+   "mpix_s": 353.9,
+   "wi_mb_s": 549.5,
+   "avc_mb_per_s": 1382400,
+   "outcome": "not built",
+   "wi_vs_guard": 1.437
+  }
+ ],
+ "plans": {
+  "guard": {
+   "w": 3840,
+   "h": 2560,
+   "pitch": 3984,
+   "ring": 40,
+   "slot": 15418368,
+   "y": 10278720,
+   "uv": 10278912
+  },
+  "4096s": {
+   "w": 4096,
+   "h": 2304,
+   "pitch": 4240,
+   "ring": 36,
+   "slot": 14781440,
+   "y": 9853760,
+   "uv": 9853952
+  },
+  "4096t": {
+   "w": 4096,
+   "h": 2560,
+   "pitch": 4240,
+   "ring": 36,
+   "slot": 16409600,
+   "y": 10939200,
+   "uv": 10939392
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+  "fat_path": "/DCIM/100NZ_50/DSC_0001.MOV",
+  "fat_times": {
+    "created": "2026-12-14T08:47:24",
+    "modified": "2026-12-14T08:47:24",
+    "creation_10ms": 63
+  },
+  "wi_stamps": [
+    [
+      2026,
+      12,
+      14,
+      8,
+      47,
+      24,
+      0,
+      612
+    ]
+  ],
+  "descriptors": [
+    [
+      2026,
+      12,
+      14,
+      8,
+      47,
+      24,
+      0,
+      612
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "verified_local": "2026-12-14T08:47:24",
+  "headers": [
+    {
+      "atom": "mvhd",
+      "offset": 44,
+      "width": 4,
+      "created_utc": "2026-12-14T08:47:24+00:00",
+      "modified_utc": "2026-12-14T08:47:24+00:00"
+    },
+    {
+      "atom": "tkhd",
+      "offset": 160,
+      "width": 4,
+      "created_utc": "2026-12-14T08:47:24+00:00",
+      "modified_utc": "2026-12-14T08:47:24+00:00"
+    },
+    {
+      "atom": "mdhd",
+      "offset": 296,
+      "width": 4,
+      "created_utc": "2026-12-14T08:47:24+00:00",
+      "modified_utc": "2026-12-14T08:47:24+00:00"
+    },
+    {
+      "atom": "tkhd",
+      "offset": 956,
+      "width": 4,
+      "created_utc": "2026-12-14T08:47:24+00:00",
+      "modified_utc": "2026-12-14T08:47:24+00:00"
+    },
+    {
+      "atom": "mdhd",
+      "offset": 1056,
+      "width": 4,
+      "created_utc": "2026-12-14T08:47:24+00:00",
+      "modified_utc": "2026-12-14T08:47:24+00:00"
+    }
+  ],
+  "udta_bytes": [
+    531564
+  ],
+  "NCDT": true,
+  "NCTG": {
+    "0x11": "2026:12:14 08:47:24",
+    "0x12": "2026:12:14 08:47:24",
+    "0x19": "+00:00",
+    "0x1002": "2026:12:14 08:47:24"
+  },
+  "handlers": [
+    "vide",
+    "soun"
+  ],
+  "mdat_bytes": 661573,
+  "previews": {
+    "NCTH": [
+      160,
+      120
+    ],
+    "NCVW": [
+      3840,
+      2160
+    ],
+    "NCM1": [
+      640,
+      360
+    ]
+  },
+  "native_dates_match": true
+}

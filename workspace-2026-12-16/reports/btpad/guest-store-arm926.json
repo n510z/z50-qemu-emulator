@@ -1,0 +1,15 @@
+{
+ "firmware_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+ "outcome": "emulation_error",
+ "rows": [
+  {
+   "error": "Checkpoint not reached: 0x10024374"
+  }
+ ],
+ "guest_faults": {
+  "source": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\guest-store-arm926\\uart.log",
+  "exceptions": [],
+  "scope": "native UART exception markers only; absence is not proof of successful execution"
+ },
+ "method": "native memset from task context; gdbstub only seeds/restores bytes"
+}

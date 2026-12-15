@@ -1,0 +1,141 @@
+{
+  "kind": "t174_preview_probe",
+  "outcome": "done",
+  "steps": [
+    {
+      "step": "identify",
+      "value": {
+        "build": "S70R",
+        "magic": "0x53373052",
+        "gate": 1,
+        "gate_setting": "0x158e",
+        "gate_predicate_has_camera_evidence": true
+      }
+    },
+    {
+      "step": "arm",
+      "value": {
+        "width": 4000,
+        "t1_out_w": 3200,
+        "t1_in_w": 5600,
+        "t2_b": 492,
+        "predicted_b": 492,
+        "stride": 6000,
+        "height": 2268,
+        "flags": 239,
+        "tiles": null,
+        "source": "reports\\tmp-t1-74\\EG1630VR-t174.BIN",
+        "writes": 165
+      }
+    },
+    {
+      "step": "D0A0",
+      "value": 2
+    },
+    {
+      "step": "params",
+      "value": {
+        "magic": "0x314d5250",
+        "flags": 239,
+        "stride": 6000,
+        "width": 4000,
+        "height": 2268,
+        "hit_t1": 0,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 4000,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xf8c000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1900320",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      }
+    },
+    {
+      "step": "isp_status",
+      "value": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1111",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "step": "line_count",
+      "value": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "step": "t1_regs",
+      "value": [
+        "0x57815e0",
+        "0xc0810",
+        "0x5574545d",
+        "0x5d5555dd",
+        "0x5d57dfff",
+        "0x0",
+        "0x444d7d55",
+        "0x4155fd4d"
+      ]
+    },
+    {
+      "step": "t2_regs",
+      "value": [
+        "0x5754d513",
+        "0x0",
+        "0x457",
+        "0x22b6",
+        "0x5a44",
+        "0x2290",
+        "0xdd5508",
+        "0xd7"
+      ]
+    },
+    {
+      "step": "out_channel",
+      "value": [
+        "0x0",
+        "0x0",
+        "0x840",
+        "0x0",
+        "0x0",
+        "0x1",
+        "0x1",
+        "0x0"
+      ]
+    },
+    {
+      "step": "D0A4",
+      "value": "0x400"
+    },
+    {
+      "step": "D0A0_final",
+      "value": 2
+    }
+  ]
+}

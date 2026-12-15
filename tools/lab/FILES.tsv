@@ -1,0 +1,291 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+arm926_hidh_model.py	7413	2026-11-13	The ARM926 side of the Bluetooth gamepad in Unicorn: the stock C2.60 ARM926 blob with HIDH926 put in exactly the	build_hidh926, unicorn	FWREF
+blind_check_lab.py	46503	2026-11-08	Bounded native-stage laboratory for TZ v6 Section 5 (S13..S45).	_ctypes, atexit, ctypes, unicorn	FWREF
+boot_z50.py	9609	2026-11-05	Boot real Z50 instructions in the experimental QEMU peripheral model.	rsp	FWREF
+build_evidence.py	2409	2026-11-05	Record the completed local QEMU build and its generated source identity.		
+camera_console.py	17616	2026-11-22	S110 ЭМ-3: virtual camera console over a live QEMU boot.	PIL, boot_health	FWREF
+capture_mmio_trace.py	6533	2026-11-05	Capture-path MMIO trace with PC/LR and busy-wait detection (parametrized step 37).		
+capture_packet_lab.py	8089	2026-11-05	Execute selected EG selector -> packet builder -> coordinate helpers.	unicorn	
+control_z50.py	4248	2026-11-05	Virtual menu keys through native Z50 APIs, with QEMU frames and audit trail.		
+diag_task_probe.py	24650	2026-11-05	Run an EG logger spawner against the native SMP kernel in full QEMU.	build_z50, capstone, read_diag_s28, read_diag_s30, read_diag_s31, read_diag_s32, read_diag_s58	
+downstream_contract_lab.py	4719	2026-11-09	Native S84+ parameter consumers, IMP rectangle and pyramid geometry contracts.	z50_native, z50_params	
+encoder_geometry_lab.py	3488	2026-11-05	Execute Z50 C2.60 AVC parameter construction and register serialization.	build_z50, unicorn, z50_native	
+extract_resizer_inputs.py	1720	2026-11-05	Refresh explicit T2 input bytes from real EG images; never read camera outcomes.		FWREF
+fat_list.py	3608	2026-11-05	List a FAT32 SD image (first MBR partition) read-only: what the guest wrote.		
+fetch_python_ranges.py	1580	2026-11-05	Resume a slow public package download; pacman verifies its signature later.	concurrent	
+final_scaler_model.py	2141	2026-11-09	Final post-IMP scaler (FUN_10127c8e coefficients, job FUN_1012a2d6; RAM copy 0xc18b6630).		
+frame_dma_probe.py	7015	2026-11-05	Full QEMU device integration via real C2.60 memcpy and ch8 FIFO filler.		
+grid_beat_lab.py	5894	2026-11-09	Э7 (TZ-S109): 12-row residue beat periods against the vertical step.		
+guest_evidence.py	1867	2026-11-05	Recognize native exception reports, including historical interleaved UART logs.		
+guest_store_probe.py	2514	2026-11-05	Does a guest CPU store to an address succeed under the firmware's page tables?	build_z50	
+imp_native_qemu_probe.py	7932	2026-11-05	TZ v10 item 1, A-tier: run the native IMP configuration writers in QEMU.		FWREF
+irq_callback_lab.py	5122	2026-11-05	Execute native IMP callbacks with captured group/status and explicit state fixtures.	read_s77_irq, unicorn	
+isp_row_ram_probe.py	1635	2026-11-05	Locate the RAM copy of the ISP row table (EG 0x11e07dc4.., row 5 at 0x11e07e64) after a QEMU boot.		FWREF
+isp_selection_lab.py	6307	2026-11-07	Trace native ISP row selection to the configuration boundary, not hardware.	unicorn	
+kept_data_lab.py	5454	2026-11-05	Native KeptData decoder/callback contracts, not an MCU or capture model.	unicorn	FWREF
+live_camera.py	4245	2026-11-22	Open the live QEMU LCD and operate camera keys. Close the window to stop QEMU.	boot_health	FWREF
+lv_assist_probe.py	9714	2026-11-05	Z50 port of WonderLantern z7-qemu's assisted live-view startup (boot_shooting).		FWREF
+lv_step22_post_probe.py	1321	2026-11-05	Step 22: identify who posts the capture mode-0 rollback work item.		
+lv_step22_runner.py	2363	2026-11-05	Step 22 runner: lv_assist recipe + queue-post/mode-enqueue watch points.		FWREF
+lv_step22_stage_runner.py	2837	2026-11-05	Step 22c runner: resource-init fixture early, 0x1a0b set mid-run (after mode 2).		FWREF
+lv_step22_state_probe.py	1131	2026-11-05	Step 22b: FrontEnd state before each op + notification payloads.		
+lv_step22_state_runner.py	2616	2026-11-05	Step 22b runner: state watch on FrontEnd ops (minimal points, honest wait).		FWREF
+lv_step23_runner.py	1806	2026-11-05	Step 23 runner: known-good lv_assist recipe + gate-check watch points.		
+lv_step23_substate_probe.py	669	2026-11-05	Step 23d probe: read mode struct at the executor gate branch. Observation only.		
+lv_step23b_runner.py	2008	2026-11-05	Step 23b runner: who fires the mode-0 shim, and the op-4 gate outcome.		
+lv_step23c_runner.py	1143	2026-11-05	Step 23c: does anything WRITE the FrontEnd transition table 0xc18c09b0?		FWREF
+lv_step23d_runner.py	2648	2026-11-05	Step 23d: do the mode sub-state byte+1 writers ever fire in the emulator?		FWREF
+lv_step24_gate_probe.py	686	2026-11-05	Step 24 probe: capture every mode-change gate decision. Observation only.		
+lv_step24_runner.py	2261	2026-11-05	Step 24 runner: gate decisions trace (entry current/requested, exit result).		FWREF
+lv_step24b_runner.py	2419	2026-11-05	Step 24b: which gate-tbb path actually executes for each decision?		FWREF
+lv_step24c_runner.py	2401	2026-11-05	Step 24c: executor decision trace - gate result vs taken path per request.		FWREF
+lv_step24d_runner.py	1457	2026-11-05	Step 24d: dump runtime bytes of the gate tbb table right after boot.		FWREF
+lv_step24e_runner.py	2934	2026-11-05	Step 24e: behavioral test - mode sub-state byte+1 := 1 from the start.		FWREF
+lv_step24f_runner.py	3427	2026-11-05	Step 24f: PREPRO resource-0x29 registration fixture + substate byte+1 test.		FWREF
+lv_step24g_runner.py	2968	2026-11-05	Step 24g: substate byte+1 behavioral test with the surviving point set.		FWREF
+lv_step25a_runner.py	991	2026-11-05	Step 25a: who writes the pool table 0xc1f1dbe4 region during boot?		FWREF
+lv_step25b_runner.py	3470	2026-11-05	Step 25b: pool-table writes from RESET (watch armed before any execution).		
+lv_step25c_runner.py	3716	2026-11-05	Step 25c: native pool registration for resource 0x29 + real-path run.		FWREF
+lv_step26_probe.py	966	2026-11-05	Step 26 probe: the op-0x13 driver path with the state values. Observation only.		
+lv_step26_runner.py	3336	2026-11-05	Step 26 runner: the op-0x13 driver path, light vs real (byte+1 set before).		FWREF
+lv_step27_runner.py	3260	2026-11-05	Step 27: seed request slot 10 with the native receiver value (fixture) and		FWREF
+lv_step29_probe.py	685	2026-11-05	Step 29 probe: every frontend_request_store with slot/value/caller. Read-only.		
+lv_step29_runner.py	2624	2026-11-05	Step 29 runner: full request-slot store trace in the real path.		FWREF
+lv_step30_mode_runner.py	2120	2026-11-05	Step 30b: sensor FIFO stream per video mode (1080p vs 4K) for the diff.		FWREF
+lv_step30_runner.py	2854	2026-11-05	Step 30: MMIO trace of the real capture path (byte+1=1, full fixtures).		FWREF
+lv_step31_nocap_runner.py	2356	2026-11-05	Step 31 control: same run WITHOUT Z50_CAPTURE_TRACE (model disabled).		FWREF
+lv_step31_runner.py	2605	2026-11-05	Step 31 runner: real capture path with Z50_CAPTURE_TRACE=1 (retained regs).		FWREF
+lv_step33_probe.py	693	2026-11-05	Step 33 probe: capture r0-r3 at the TG poll-wait function entry (0x100208d4).		
+lv_step33_runner.py	2361	2026-11-05	Step 33 runner: capture TG poll args (mask/timeout) in the real path.		FWREF
+lv_step33b_runner.py	2429	2026-11-05	Step 33b: capture TG poll args with Z50_CAPTURE_TRACE active (model triggers the polling).		FWREF
+lv_step34_runner.py	2568	2026-11-05	Step 34 runner: real path with TG ready-bit model.		FWREF
+lv_step35_runner.py	3415	2026-11-05	Step 35: slot-10 seed + capture trace — what does the next stage program?		FWREF
+lv_step36_runner.py	3437	2026-11-05	Step 36: TG-ready model + zeroed slots + slot-10 seed → how far does the chain get?		FWREF
+lv_step37_runner.py	3231	2026-11-05	Step 37: scripted stage sequence - short waits with slot writes between them.		FWREF
+lv_step38_runner.py	3622	2026-11-05	Step 38: step-37 slot seeding with the FULL v6 model set enabled.		FWREF
+lv_step39_runner.py	4320	2026-11-05	Step 39 (S110 ЭМ-1): step-38 sequence + the T10 0x2016 input-block model.		FWREF
+lv_step40_runner.py	4986	2026-11-06	Step 40 (S110 addendum): step-39 recipe + GICD enable/pending snapshots.		FWREF
+lv_step41_runner.py	5006	2026-11-06	Step 40 (S110 addendum): step-39 recipe + GICD enable/pending snapshots.		FWREF
+lv_step42_runner.py	5616	2026-11-06	Step 42 (S111 Ф1/Ф2): step-39 recipe + the T10 IRQ-delivery hypothesis.		USERPATH FWREF
+lv_step43_runner.py	6258	2026-11-06	Step 43 (S111 Ф2-продолжение): step-42 recipe + a TEST-ONLY injection that		FWREF
+lv_step44_runner.py	7435	2026-11-07	Step 44 (S112 A2): runtime confirmation of the module-101f StartLV wait map		FWREF
+lv_step45_probe.py	17215	2026-11-07	Step 45 (S113): capture the error-5 producer that aborts StartLV op-0.	display_session, guest_call	
+lv_step45_runner.py	16868	2026-11-07	Step 45 (S113 A3): identify the error-5 producer that aborts StartLV op-0.		FWREF
+lv_step46_probe.py	14568	2026-11-08	Step 46: drive the mode-transition completion producer -> honest StartLV.	display_session	
+lv_step46_runner.py	2596	2026-11-08	Step 46 runner: launch lv_step46_probe (producer -> StartLV), 3 attempts.		FWREF
+mmio_evidence.py	2886	2026-11-05	Parse passive QEMU observations and compare actual ordered transactions.		
+mmu_probe.py	2463	2026-11-05	Check which guest virtual addresses the firmware's own MMU tables map.	build_z50	
+native_pipeline_probe.py	11397	2026-11-22	Full-size QEMU RAW/resizer integration using native C2.60 register writers.	PIL, numpy	
+nes_cost_probe.py	798	2026-11-12	Guest code executed per NES frame by NES.NKA (Unicorn block hook): bytes of Thumb code per frame.	unicorn	USERPATH
+nes_cost_probe_s142.py	1222	2026-11-13	Guest code executed per NES frame by NES.NKA S142 with and without sound (Unicorn block hook):	unicorn	
+pdaf_gen_probe.py	3599	2026-11-20	S166: does the stock EG boot run the PixelMapping generator, and who writes 0x2006B3E0?		
+photo_safety_probe.py	13441	2026-11-13	Photo-mode safety check for diagnostic EGs (S27+).	build_diag_s20, build_diag_s58, build_open_gate_s100, build_open_gate_s101, build_open_gate_s103, build_open_gate_s104, build_open_gate_s105, build_open_gate_s106, build_open_gate_s107, build_open_gate_s114, build_open_gate_s115, build_open_gate_s116, build_open_gate_s117, build_open_gate_s118, build_open_gate_s119, build_open_gate_s120, build_open_gate_s121, build_open_gate_s121r3, build_open_gate_s122, build_open_gate_s126, build_open_gate_s127, build_open_gate_s128, build_open_gate_s131, build_open_gate_s132, build_open_gate_s133, build_open_gate_s134, build_open_gate_s135, build_open_gate_s136, build_open_gate_s137, build_open_gate_s138, build_open_gate_s139, build_open_gate_s143, build_open_gate_s144, build_open_gate_s90, build_open_gate_s90r1, build_open_gate_s91, build_open_gate_s92, build_open_gate_s93, build_open_gate_s96, build_open_gate_s99, build_z50, capstone	FWREF
+pipeline_consistency_lab.py	12385	2026-11-05	Geometry agreement between capture packets, ISP row and 3A statistics.	unicorn	
+pipeline_v9.py	10443	2026-11-08	Execute native writers and check producer/consumer raster extents.		FWREF
+power_input_probe.py	6252	2026-11-21	Trace the connection flags and the state-2 power decision in stock C2.60.	boot_health	
+prepare_z50.py	85063	2026-11-16	Prepare an explicitly experimental Z50 board from the Z30 device model.		
+ptp_socket_server.py	10243	2026-11-06	S111 Ф5a: virtual-camera PTP endpoint -- a TCP bridge over the live S70R	build_usb_debug_s69, build_usb_debug_s70r	FWREF
+ptp_virtual_session.py	9192	2026-11-06	S110 ЭМ-5a: virtual PTP/FEE session against live S70R firmware in QEMU.	build_usb_debug_s69, build_usb_debug_s70r	FWREF
+pyramid_contract.py	2819	2026-11-09	4K record pyramid (buffers 0x22 quarter / 0x24 eighth): producer vs consumer raster.		
+readout_geometry_lab.py	5319	2026-11-05	Native readout-type selector and geometry tables. Not a sensor or ISP model.		FWREF
+rec_ui_probe.py	5726	2026-11-23	Native shooting screen -> REC key, without fixtures: why the firmware forbids movie recording in QEMU.	PIL, boot_health	
+record_probe.py	22512	2026-11-21	Fire the native movie-record request in full QEMU and trace the record path.		
+recording_lab.py	17051	2026-11-11	Execute Z50 recording helpers together; never equate a passed gate with a movie.	build_z50, unicorn, verify_video_v2, z50_native	FWREF
+run_evidence.py	3118	2026-11-23	Identity of the actual executable, firmware and source used by a probe.		
+run_photo_safety_s122.py	688	2026-11-08	Run emulator/photo_safety_probe.py for S122 without editing the project tree.	build_open_gate_s122	USERPATH
+run_photo_safety_s123.py	438	2026-11-08	Run emulator/photo_safety_probe.py for S123 (static gate = byte-exact S123 rebuild).	build_open_gate_s123	USERPATH
+run_photo_safety_s124.py	443	2026-11-08		build_open_gate_s124	USERPATH
+run_tests.py	2719	2026-11-05	Run real libraries and native unit tests; any skip makes acceptance fail.		FWREF
+s111_filter_b_sweep.py	2641	2026-11-06	S111 Ф6a: native-pipeline b-sweep on S77 (the S73-compatible OVR hook),		FWREF
+s36_hook_probe.py	6735	2026-11-05	S36-diag in full QEMU: hook transparency and arm/record/dump path.	build_z50, read_diag_s36	
+s37_hook_probe.py	4138	2026-11-05	S37 in full QEMU: the RAW-window hook rewrites only the 4K mode-13 window.	build_z50	
+s49_sensor_window_probe.py	5922	2026-11-05	S49 in full QEMU: the sensor-window rewrite on the channel-8 FIFO filler.	build_z50	
+s57_pasp_probe.py	5372	2026-11-05	Native check of the S57 'pasp' sample-entry patch (no RTOS, no card, no encoder).	z50_native	FWREF
+s69_native_probe.py	4040	2026-11-05	S69-dbg in the real QEMU kernel: table getter, lookup, gate query and chk.	build_usb_debug_s69, build_z50	FWREF
+s70r_native_probe.py	4153	2026-11-05	S70R in QEMU: unchanged native table, operation pointers, movie getter and	build_usb_debug_s69, build_usb_debug_s70r, build_z50	FWREF
+s70r_ptp_dispatch_probe.py	6140	2026-11-05	Execute bounded S70R service helpers in QEMU.	build_usb_debug_s69, build_usb_debug_s70r, build_z50	FWREF
+sensor_capture_contracts.py	5664	2026-11-05	Link timestamped camera request inputs to native selectors without replaying BSS.	unicorn	
+sensor_source.py	4223	2026-11-22	Synthetic RAW input for the inherited QEMU ingress experiment, not Z50 calibration.	PIL, numpy	
+session_z50.py	8212	2026-11-12	Z50 native menu session; GPU output is never replaced by host artwork.	display_session, rsp	
+slow_host.py	1079	2026-11-12	Run an emulator probe on a loaded host: every wall-clock wait of the probe lasts K times longer.	runpy	
+soak_boot.py	4397	2026-11-05	Boot one firmware N times and compare MULTISETS of capture-block MMIO writes.		FWREF
+storage_probe.py	15362	2026-11-07	Observe native storage startup. Debugger calls, when requested, are explicit fixtures.		
+task_stacks.py	2844	2026-11-05	Waiting RTOS tasks after boot: saved SP and code-looking words on each stack.		
+test_2016_model.py	15340	2026-11-06	S110 ЭМ-1: T10 model of the 0x2016 multi-channel input block.	ctypes	USERPATH
+test_apps_s140.py	12553	2026-11-13	S140 applications (exclusive Snake) as compiled ARM code in Unicorn. NES.NKA: test_apps_s142.py	build_nka, testrom, unicorn	
+test_apps_s142.py	21821	2026-11-13	commands allowed per driver state: the stock table 0x106330f8 (columns 0x101 0x102 0x10a 0x103 0x104 0x105 0x106 0x107 0x108)	build_nka, test_nes_sound, testrom, unicorn	
+test_apps_s145.py	17076	2026-11-13	S145 NES.NKA with the Bluetooth gamepad: the compiled application (Cortex-A7 Thumb) and the compiled HIDH926	build_hidh926, build_nka, testrom, unicorn	FWREF
+test_boot_battery.py	2974	2026-11-18	Execute the stock battery decoder; compare with independent camera RAM capture.	unicorn	FWREF
+test_boot_calibration.py	3957	2026-11-20	Compare passive boot diagnostics to the unmodified ARM version checker.	boot_health, unicorn	FWREF
+test_boot_health.py	951	2026-11-18		boot_health	
+test_boot_lens.py	4251	2026-11-21	Bounded MCU boot acknowledgment: generated transport and stock decoder.	unicorn	FWREF
+test_build_registry.py	3807	2026-11-05	Э10 (TZ-S109): the S102..S108 list covered by ONE regression run.		
+test_camera_console.py	2584	2026-11-18	S110 ЭМ-3: virtual camera console wrapper.		
+test_camera_input.py	3276	2026-11-16	S154: keys, dials and touch in a live QEMU boot, by the paths proven on a camera.		
+test_diag_s20.py	14749	2026-11-08	S20-diag logger: executed with an observed file API, never real card I/O.	unicorn	FWREF
+test_diag_s26.py	6536	2026-11-05	S26-diag: background T-Kernel logger task, run with an observed kernel/file API.	unicorn	FWREF
+test_diag_s27.py	7290	2026-11-05	Error injection/ABI tests. RTOS/file fixtures here do NOT validate the kernel.	build_diag_s27, read_diag_s26, unicorn	FWREF
+test_diag_s28.py	5007	2026-11-05	S28-diag: reproducible build, unchanged S27 prefix, call targets and WS decoder.	build_diag_s28, build_z50, capstone, read_diag_s28	FWREF
+test_diag_s29.py	2510	2026-11-05	S29-diag: reproducible build, only gate wrapper + appended block differ from S24, call targets.	build_diag_s20, build_diag_s29, build_z50, capstone	FWREF
+test_diag_s30.py	2639	2026-11-05	S30-diag: reproducible build, only gate wrapper changed inside S24, spawner = S29, decoder.	build_diag_s20, build_diag_s30, build_z50, read_diag_s30	FWREF
+test_diag_s31.py	3987	2026-11-05	S31-diag build, decoder, photo-mode static gate, cache-contract and MMIO-trace parsers.	build_diag_s20, build_diag_s31, build_z50, read_diag_s31	FWREF
+test_diag_s32.py	2796	2026-11-05	S32-diag build, wrapper/spawner identity with hardware-run S31, photo gate, rate decoder.	build_diag_s20, build_diag_s32, build_z50, read_diag_s32	
+test_diag_s36.py	1807	2026-11-05	S36-diag: reproducible build, hook site bytes, trampoline replays the displaced code.	build_diag_s36, build_z50, capstone	
+test_diag_s58.py	6114	2026-11-05	Execute diagnostic machine code with explicit kernel/filesystem fixtures.	build_diag_s58, read_diag_s58, unicorn, z50_native	
+test_downstream_contract_lab.py	1715	2026-11-05			FWREF
+test_encoder_geometry_lab.py	933	2026-11-05		build_z50	FWREF
+test_final_scaler_model.py	1643	2026-11-09	Final scaler model against the native S122 coefficient words (scaler-native.json).		
+test_finish_chain_lab.py	5358	2026-11-10	Э2/Э5 (TZ-S109): ISP bit-6 rule and the MOV finish chain, camera replay.	ctypes	
+test_finish_trace_decode.py	1003	2026-11-05		read_finish_trace	
+test_frame_device.py	6664	2026-11-21	Exercise generated QEMU handlers with memory, timer and interrupt spies.		
+test_grid_beat_lab.py	1312	2026-11-05	Э7 acceptance: beat periods 7.14 / 7.71 / 8.27 reproduced per step.		
+test_guest_evidence.py	1718	2026-11-05	Regression: a guest Data abort must not become a clean emulator outcome.		
+test_hidh926.py	6857	2026-11-13	HIDH926 (tools/nka/bt/hidh926.c) on the stock ARM926 blob in Unicorn (fixture: emulator/arm926_hidh_model.py).	build_hidh926	FWREF
+test_irq_callback_lab.py	1574	2026-11-05			FWREF
+test_irq_capture_decode.py	3151	2026-11-05		read_s77_irq	
+test_kept_data_lab.py	2337	2026-11-05			FWREF
+test_lcd_camera_layout.py	8121	2026-11-16	S154: LCD scanout in the camera layout, checked pixel by pixel in QEMU.		
+test_nor_dma.py	2311	2026-11-20	Exercise actual generated DMA handler with supplied NOR bytes.		
+test_open_gate_s100.py	1790	2026-11-05	S100 FEE6: native write handler and dispatcher on a mapped register page; the ISP block itself is not modeled.	build_open_gate_s100	
+test_open_gate_s101.py	2521	2026-11-05	S101: native 0x1011643a and mode record hook, unarmed against armed; the ISP and encoder are not modeled.	build_open_gate_s101, unicorn, z50_native	
+test_open_gate_s102.py	1059	2026-11-05	S102 byte edits: reverted sites equal S13, everything else equals S98; capture and ISP are not modeled.	build_open_gate_s102	FWREF
+test_open_gate_s103.py	2845	2026-11-05	S103 rectangle stub: native tail of FUN_101681f4 from the hook to the common return; LCD and callers are not modeled.	build_open_gate_s103, unicorn, z50_native	FWREF
+test_open_gate_s104.py	1556	2026-11-05	S104 static edits on S103: widths, pasp and the S103 rectangle stub; ISP and encoder are not modeled.	build_open_gate_s103, build_open_gate_s104	FWREF
+test_open_gate_s105.py	2562	2026-11-05	S105 size sites: each runs from the patched site through island and stub to its resume; pipeline and encoder are not modeled.	build_open_gate_s105, unicorn, z50_native	FWREF
+test_open_gate_s106.py	3222	2026-11-05	S106: window gate and preview record stubs natively, with setting and size getters replaced; LCD and ISP are not modeled.	build_open_gate_s103, build_open_gate_s106, unicorn, z50_native	FWREF
+test_open_gate_s107.py	2070	2026-11-05		build_open_gate_s107	FWREF
+test_open_gate_s115.py	13740	2026-11-08	S115 acceptance: baked P2 plan (T1/T2 out 3248, in 5278, b 826, stride 4880)	build_z50, capstone, unicorn	FWREF
+test_open_gate_s119.py	4904	2026-11-08	S119 verification: split-stage 3248x2160 Open Gate + P4 movie-playback fix.	build_open_gate_s119, build_z50, check_bake_coverage, unicorn	FWREF
+test_open_gate_s120.py	9902	2026-11-08	S120 verification: full-width 3840x2160 Open Gate (pasp 56:65, 3:2 LCD) + complete P4 UV fix.	build_open_gate_s107, build_open_gate_s120, build_z50, unicorn, z50_native	FWREF
+test_open_gate_s121.py	5362	2026-11-08	S121 IMP0 window stub: unit/value-gated rect substitution, executed in Unicorn.	unicorn, z50_native	FWREF
+test_open_gate_s122.py	5903	2026-11-08	S122 verification: S119 capture/record path byte-identical + S120 UV hook for 3248 playback.	build_open_gate_s120, build_open_gate_s122, build_z50, unicorn	USERPATH FWREF
+test_open_gate_s126.py	3617	2026-11-09	S126 verification: S122 + pyramid tables 0x113690e8 / 0x11369160 back to stock 1000 / 500.	build_open_gate_s122, build_open_gate_s126, build_z50	FWREF
+test_open_gate_s127.py	3908	2026-11-10	S127 verification: S126 with the coded width 3248 -> 3296 (full written width of T1 13/8).	build_open_gate_s107, build_open_gate_s122, build_open_gate_s127, build_open_gate_s94, build_z50	FWREF
+test_open_gate_s128.py	8689	2026-11-10	S128 verification: full-sensor readout chain (5/3 both axes, 3780 sensor rows, coded 3216).	build_diag_s47, build_open_gate_s127, build_open_gate_s128, build_open_gate_s73, build_z50, unicorn, z50_native	FWREF
+test_open_gate_s130.py	5233	2026-11-10	S130 acceptance: native hook behaviour + baked geometry. No camera, no pixels, no file close.	build_open_gate_s126, build_open_gate_s127, build_open_gate_s130, build_z50, s125_scaler_probe, unicorn, z50_native	
+test_open_gate_s131.py	8050	2026-11-10	S131 verification: S128 with the T1 5/3 cycle stored twice (P 6, S 20).	build_open_gate_s131, build_open_gate_s73, build_z50, z50_native	FWREF
+test_open_gate_s132.py	4548	2026-11-10	Native patched writer, original validators and scaler; MMIO is a register fixture.	build_open_gate_s132, unicorn, z50_native	
+test_open_gate_s133.py	2866	2026-11-11	Reproduce S132's missing-source-callback transition with native T1 writer.	build_open_gate_s132, build_open_gate_s133, build_open_gate_s73	
+test_open_gate_s134.py	12577	2026-11-11	S134: native playback fit and native LCD request validation around the two appended stubs.	build_open_gate_s134, capstone, unicorn, z50_native	
+test_open_gate_s135.py	22147	2026-11-11	S135: every bypass wrapper against its two references, executed natively in Unicorn.	build_open_gate_s134, build_open_gate_s135, build_z50, capstone, unicorn, z50_native	FWREF
+test_open_gate_s136.py	8941	2026-11-11	S136: the S135 wrapper tests with the reversed polarity, plus the frame size page.	build_open_gate_s136, build_z50, unicorn, z50_native	FWREF
+test_open_gate_s138.py	13672	2026-11-11	S137 (icons in the Open Gate rows) and S138 (application row + NKA1 loader).	build_nka, build_open_gate_s136, build_open_gate_s137, build_open_gate_s138, build_z50, unicorn	
+test_open_gate_s139.py	6545	2026-11-12	S139: the LCD hold of complete(), executed natively in Unicorn against the camera timeline.	build_open_gate_s134, build_open_gate_s135, build_open_gate_s139, build_z50, z50_native	
+test_open_gate_s143.py	8513	2026-11-13	S143/S144: clip pictures of an Open Gate clip from the coded columns, run natively in Unicorn.	build_open_gate_s143, build_open_gate_s144, unicorn, z50_native	
+test_open_gate_s15.py	5537	2026-11-05	S15 binary/ABI/isolation regressions, not a hardware recording test.	build_open_gate_s15	FWREF
+test_open_gate_s16.py	4147	2026-11-05	S15 wrapper/trampoline and S13 payload preceding the new ISP hook are byte-identical: all S15 optional-packet/ABI tests still apply.	build_open_gate_s16	FWREF
+test_open_gate_s19.py	3585	2026-11-05	S19 post-ISP hooks: exact photo-LV output only for 1080p record type 3.		FWREF
+test_open_gate_s25.py	3040	2026-11-05	S25 hooks on buffers 0x22/0x24: photo-LV geometry only for 1080p type 3.		FWREF
+test_open_gate_s33.py	2147	2026-11-05	S33 open-gate attempt: 6 table bytes over S13, photo columns untouched, lab correction rule.	build_open_gate_s33, build_z50	
+test_open_gate_s34.py	1835	2026-11-05	S34: one instruction over S33; native geometry changes only for 4K readout types 4 and 8.	build_open_gate_s34, build_z50	
+test_open_gate_s35.py	1903	2026-11-05	S35: request 5 (4K) takes the sensor setting block of request 9 (mode 21); everything else unchanged.	build_open_gate_s35, build_z50	
+test_open_gate_s37.py	1513	2026-11-05	S37: reproducible build, hook site, trampoline gate constants.	build_open_gate_s37, build_z50, capstone	
+test_open_gate_s59.py	13622	2026-11-05	Execute every patched S59/S60 block natively and compare with S54.	build_z50, unicorn	FWREF
+test_open_gate_s73.py	6126	2026-11-05	S73 live filter override: run the selected EG bytes in Unicorn.	build_open_gate_s73, build_z50, unicorn	FWREF
+test_open_gate_s76.py	4247	2026-11-05	S76 dual-IMP release snapshot: run the selected EG bytes in Unicorn.	build_open_gate_s73, build_open_gate_s76, build_z50, unicorn	FWREF
+test_open_gate_s77.py	4282	2026-11-05	S77 IMP callback logging wrappers: run the selected EG bytes in Unicorn.	build_open_gate_s73, build_open_gate_s77, build_z50, unicorn	FWREF
+test_open_gate_s78.py	2458	2026-11-05	Execute S78 wrappers with preview, dual-job, disabled and full-log fixtures.	build_open_gate_s77, build_open_gate_s78, build_z50	FWREF
+test_open_gate_s79.py	3924	2026-11-05		build_open_gate_s79, build_z50, unicorn	FWREF
+test_open_gate_s80.py	4608	2026-11-05	S80 = S79 diagnostics on the working width 4000: native width chain equals S70R, hooks kept.	build_open_gate_s80, build_z50, unicorn	FWREF
+test_open_gate_s81.py	6050	2026-11-05	S81: RAM-gated single-IMP decision and dual-or-single IRQ wrappers, executed in Unicorn.	build_open_gate_s73, build_open_gate_s77, build_open_gate_s81, build_z50, unicorn	FWREF
+test_open_gate_s82.py	7551	2026-11-05	S82/S82c wide IMP IRQ journal, executed in Unicorn; inherited S80/S81 behaviour on the new images.	build_open_gate_s73, build_open_gate_s77, build_open_gate_s82, build_z50, unicorn	FWREF
+test_open_gate_s83.py	4101	2026-11-05	S83 = S82 at resizer output width 3440: native chain, tiles, live b hook and inherited diagnostics.	build_open_gate_s83, build_z50	FWREF
+test_open_gate_s84.py	10311	2026-11-05	S84 universal live-parameter build, executed in Unicorn: every hook is stock while unarmed and reads the	build_open_gate_s73, build_open_gate_s84, build_z50, unicorn	FWREF
+test_open_gate_s85.py	4238	2026-11-05	S85 = S84 + live IMP tile count: re-implemented split equals the original; armed override equals S72's	build_open_gate_s84, build_open_gate_s85, build_z50, unicorn	FWREF
+test_open_gate_s86.py	4074	2026-11-05	S86 = S85 + extended FEE2 MMIO whitelist: the real S70R FEE2 handler runs in Unicorn through the 94FD	build_open_gate_s73, build_open_gate_s84, build_open_gate_s86, build_z50, unicorn	FWREF
+test_open_gate_s87.py	4312	2026-11-05	S87 = S86 + width record of unit 0x2020 from RAM: native selector 0x100baed4 runs in Unicorn.	build_open_gate_s84, build_open_gate_s87, build_z50, unicorn	FWREF
+test_open_gate_s88.py	3875	2026-11-05	S88 = S87 + IMP output rectangle from RAM: native 0x10111910 runs in Unicorn up to its MMIO stores.	build_open_gate_s84, build_open_gate_s88, build_z50, unicorn	FWREF
+test_open_gate_s89.py	4705	2026-11-05	S89 = S88 + buffers 0x22/0x24 widths from RAM: native builders FUN_10125aa4 / FUN_10125dda run in Unicorn.	build_open_gate_s84, build_open_gate_s89, build_z50, unicorn	FWREF
+test_open_gate_s90.py	4250	2026-11-05	Native equivalence of finalization with explicitly substituted service boundaries.	build_open_gate_s90, build_z50, unicorn, z50_native	FWREF
+test_open_gate_s90r1.py	2131	2026-11-05	Drain instrumentation equivalence; OS/service calls are explicit fixtures.	build_open_gate_s90r1, unicorn, z50_native	FWREF
+test_open_gate_s91.py	4438	2026-11-05	S91 journal hooks: native equivalence with S90-r1 and logging only while armed.	build_open_gate_s91, capstone, unicorn, z50_native	FWREF
+test_open_gate_s92.py	2778	2026-11-05	S92 hook at FUN_100c7cce: native equivalence unarmed, journal, and the USB-armed frame-end substitute.	build_open_gate_s92, unicorn, z50_native	
+test_open_gate_s93.py	2290	2026-11-05	S93 stop substitute at the capture callback: native dispatch only when armed; the ISP is not modeled.	build_open_gate_s93, unicorn, z50_native	
+test_open_gate_s94.py	2010	2026-11-05	S94 static edits: bytes, native T1 writer and buffer builder; the ISP and encoder are not modeled.	build_open_gate_s94, unicorn, z50_native	
+test_open_gate_s95.py	1746	2026-11-05	S95 static edits: T1/T2 8/5 records and native T1 register writer; ISP, encoder and playback are not modeled.	build_open_gate_s95, unicorn, z50_native	
+test_open_gate_s96.py	2852	2026-11-05	S96 sensor patch table: native hook run on a fake ch8 context; the sensor itself is not modeled.	build_diag_s47, build_open_gate_s96, unicorn, z50_native	
+test_open_gate_s97.py	1992	2026-11-05	S97 window start: native sensor hook run on a fake ch8 context; the sensor itself is not modeled.	build_diag_s47, build_open_gate_s97, unicorn, z50_native	
+test_open_gate_s98.py	1241	2026-11-05	S98 window start: native sensor hook on a fake ch8 context; the sensor itself is not modeled.	build_open_gate_s98	
+test_open_gate_s99.py	876	2026-11-05	S99 reference build: stock bytes restored and the sensor hook keeps the stock window; the sensor itself is not modeled.	build_open_gate_s99	
+test_open_gate_v10.py	20795	2026-11-08	TZ v10 device acceptance: resizer (width, b) gate, IMP0/IMP1 model, encoder bridge.	build_z50, ctypes, unicorn	FWREF
+test_orientation_device.py	4064	2026-11-18	Compile and exercise the generated controller and timed sensor model.		
+test_orientation_variant.py	1886	2026-11-18	Validate the hardware strap with the original firmware GPIO reader.	unicorn	FWREF
+test_period_mechanism_s111.py	7506	2026-11-06	S111 Ф6e (П3 residue): ONE 12-sensor-row gain-error pattern produces BOTH	ctypes, resizer_filter_model	
+test_pipeline_consistency.py	4874	2026-11-05	Stage-agreement lab against hardware reports (user, 2026-10-31).		FWREF
+test_pipeline_v9.py	6068	2026-11-08	Counterfactual changes ONLY the uploaded coefficient cycle span. The structural filter failure clears; TZ v10 adds the honest		FWREF
+test_pixel_fidelity_s110.py	8407	2026-11-06	S110 ЭМ-6: pixel-level fidelity of the resizer engine vs camera data.	ctypes	
+test_ptp_socket_server.py	4752	2026-11-06	S111 Ф5a: virtual-camera PTP socket bridge -- protocol and transport	emu_camera	
+test_ptp_virtual_session.py	3949	2026-11-08	S110 ЭМ-5a: virtual PTP/FEE session wrapper.		
+test_pyramid_contract.py	2259	2026-11-09	S126 acceptance: pyramid producer/consumer contract and the 27.94-row grid.	z50_params	FWREF
+test_readout_geometry_lab.py	1802	2026-11-05			FWREF
+test_recording_lab.py	11114	2026-11-05	Regressions anchored to firmware branches and reported hardware failures.	create_sd, unicorn	FWREF
+test_resizer_rules_lab.py	4869	2026-11-05	Э3/Э4 (TZ-S109): IMP 0x2000 status, b window, phase limit, 3728-row extent.	ctypes	
+test_sensor_blob.py	3745	2026-11-07	S116 Я4 unit 1: the captured 24-mode sensor table inside the C model.	ctypes	
+test_sensor_image.py	2909	2026-11-22		PIL	
+test_sensor_read_contract.py	2674	2026-11-05	Execute the stock read helper to verify wire opcode and RX turnaround.	unicorn	FWREF
+test_sequence_capture.py	17723	2026-11-05	State restoration and failure paths for camera sequence acquisition, no USB.	z50_firmware_identity, z50_mmio_scan, z50_params, z50_sequence_capture	FWREF
+test_sibling_contracts.py	7742	2026-11-08	Resizer stage selectors vs an independent oracle (sibling-project contract).	build_z50, unicorn	FWREF
+test_trace_evidence.py	2508	2026-11-05	Regression controls for corrupted callbacks and misleading trace acceptance.		
+test_usb_debug_host.py	5059	2026-11-07		z50_debug, z50_ptp	
+test_usb_debug_s69.py	11875	2026-11-05	Execute the S69-dbg service-channel additions natively and check them against S57.	build_usb_debug_s69, build_z50, unicorn, video_profiles_lab	FWREF
+test_usb_debug_s70r.py	6601	2026-11-05		build_usb_debug_s69, build_usb_debug_s70r, unicorn	FWREF
+test_usb_fee_bench.py	6554	2026-11-05	Э9 (TZ-S109): the FEE0..FEE6 USB command set exercised on a test bench.	build_usb_debug_s69, build_usb_debug_s70r, z50_debug, z50_params	
+test_v10_import_audit.py	3065	2026-11-05		eg_query, make_z50_svd, read_s77_irq, z50_debug	
+test_window_rule_lab.py	2341	2026-11-05	Э1 acceptance: the 501 window rule marks 32 and passes 26 and 308.		
+test_z122_session_fetch.py	5853	2026-11-09	Offline transfer-integrity checks; no camera, COM session or firmware emulation.	z122_session	
+test_z50_c_models.py	28610	2026-11-21	C unit and isolated native-helper regressions, not T1-T7 acceptance.	ctypes	
+test_z50_device_dispatch.py	8961	2026-11-21	Execute generated device handlers with bounded RAM/IRQ spies, not a QEMU boot.		
+tg_register_probe.py	4628	2026-11-05	Execute native TG/RAW writers and CPU reads in full QEMU.		
+tm_exit_probe.py	2553	2026-11-12	QEMU: where does the T-Monitor service call (svc #4) go, and what does tm_exit(mode) execute?		
+verify_boot_pair.py	2035	2026-11-05	Record comparable real QEMU boot attempts for stock Z50 and video-v3.		
+watch_probe.py	4575	2026-11-05	Who reads given addresses: gdbstub read watchpoints (Z3) after boot.		
+watch_write_probe.py	3851	2026-11-05	Who WRITES given addresses: gdbstub write watchpoints (Z2) after boot.		
+window_rule_lab.py	4055	2026-11-05	Э1 (TZ-S109): rule of the sensor window start against the 4K readout chain.		
+z50_addresses.py	3472	2026-11-05	Z50 C2.60 menu addresses identified from native code and scatter data.		FWREF
+z50_input.py	9409	2026-11-16	S154: keys, dials and touch for a live QEMU session, by the paths proven on a camera.		
+emulator-tools/s164-exmcu/apply_bridge_edit.py	557	2026-11-20	S164: insert the EX MCU bridge block into prepare_z50.py (idempotent).		USERPATH
+emulator-tools/s164-exmcu/blref.py	776	2026-11-20			USERPATH
+emulator-tools/s164-exmcu/bridge.py	4164	2026-11-20	S164: EX MCU side of the QEMU co-simulation bridge (Z50_EXMCU_BRIDGE=port in the QEMU env).		
+emulator-tools/s164-exmcu/busy_probe.py	1016	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/co_probe.py	1329	2026-11-20	S164: run the EX MCU for N simulated ms, optionally feed a SoC frame, print USART2 traffic.		
+emulator-tools/s164-exmcu/crash_probe.py	1069	2026-11-20	S165: per-instruction trace near the post-POWER-ON crash in memclr (0x08020572..).	unicorn	
+emulator-tools/s164-exmcu/crash_probe2.py	914	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/crash_probe3.py	671	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/crash_probe4.py	511	2026-11-20			
+emulator-tools/s164-exmcu/crash_probe5.py	897	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/crash_probe6.py	400	2026-11-20			
+emulator-tools/s164-exmcu/crash_probe7.py	743	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/crash_probe8.py	1098	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/crash_probe9.py	1668	2026-11-20	find IT instructions and check the next executed addresses	capstone, unicorn	USERPATH
+emulator-tools/s164-exmcu/ctx_probe.py	1877	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/ctx_probe2.py	612	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/ex_mcu.py	19099	2026-11-20	S164: EX MCU (ex1630, STM32F407-class) core for co-simulation with the Z50 QEMU.	run_ex1630, unicorn	USERPATH
+emulator-tools/s164-exmcu/exdis.py	704	2026-11-20		capstone	USERPATH
+emulator-tools/s164-exmcu/fix_anchor.py	929	2026-11-20			USERPATH
+emulator-tools/s164-exmcu/fix_newlines.py	552	2026-11-20			USERPATH
+emulator-tools/s164-exmcu/fix_nul.py	175	2026-11-20			
+emulator-tools/s164-exmcu/guard_bridge.py	1160	2026-11-20	S164: compile the bridge only when the real qemu/sockets.h is present (host model tests use API stubs).		USERPATH
+emulator-tools/s164-exmcu/it_emu.py	368	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/it_iso.py	844	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/it_iso2.py	881	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/it_iso3.py	1130	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/it_iso4.py	776	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/it_iso5.py	992	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/it_iso6.py	943	2026-11-20	run memclr(0x20013a6f) but stop with count landing right after 'it ge' (0802054e) and resume	unicorn	USERPATH
+emulator-tools/s164-exmcu/it_iso7.py	1129	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/it_iso8.py	1569	2026-11-20		unicorn	USERPATH
+emulator-tools/s164-exmcu/it_probe.py	720	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/it_probe2.py	848	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/link_probe.py	1174	2026-11-20			
+emulator-tools/s164-exmcu/link_test.py	4116	2026-11-20	S165: deliver one SoC frame over the modelled SPI1/DMA2 link after POWER-ON and watch the MCU react.	unicorn	
+emulator-tools/s164-exmcu/link_test_lib.py	315	2026-11-20			
+emulator-tools/s164-exmcu/lits.py	313	2026-11-20			USERPATH
+emulator-tools/s164-exmcu/mcu_probe.py	1798	2026-11-20	S164: probe the Unicorn EX MCU (ex1630) state - enabled IRQs, SysTick, USART2, DMA1 regs.	run_ex1630	USERPATH
+emulator-tools/s164-exmcu/patch_hb.py	752	2026-11-20	S165: stop only for a pending IRQ that is enabled in the NVIC. The base stopped for any pending		
+emulator-tools/s164-exmcu/patch_nvic.py	1678	2026-11-20	S165: NVIC set/clear semantics (base stored ISER writes verbatim, so each write wiped the other		
+emulator-tools/s164-exmcu/patch_spi4.py	1925	2026-11-20	, """SPI1 = 0x40013000		
+emulator-tools/s164-exmcu/periph_probe.py	1265	2026-11-20			
+emulator-tools/s164-exmcu/run_cosim.sh	897	2026-11-20	S165: real EX MCU (SPI1/SPI4 link) + Z50 QEMU in lockstep. Usage: run_cosim.sh VIRTUAL_SECONDS TAG		FWREF
+emulator-tools/s164-exmcu/run_variant.py	2787	2026-11-20	S164: run boot_health.py with an EX MCU frame variant, without editing z50_input.py.	z50_input	
+emulator-tools/s164-exmcu/tb_probe.py	661	2026-11-20		unicorn	
+emulator-tools/s164-exmcu/wake_probe.py	3278	2026-11-20	S164: boot the EX MCU, wait for the dispatcher, then post PowMg 0x10 (POWER-ON) and watch.	unicorn	

@@ -1,0 +1,125 @@
+{
+  "pyav": "19.0.2",
+  "err_detect": "explode",
+  "source": "../s229-evidence/<profile>/camera.mov",
+  "results": {
+    "guard72": {
+      "file": "DSC_0044.MOV",
+      "sha256": "bff8c22ebe1db651a40ab59e7630458989027ee41dfbd81de446ebd83844ee03",
+      "sha_matches": true,
+      "dimensions": [
+        3840,
+        2560
+      ],
+      "rate": "25/1",
+      "declared": 150,
+      "decoded": 150,
+      "unique_yuv": 150,
+      "corrupt": 0,
+      "error": null,
+      "pts_intervals": [
+        "1/25"
+      ],
+      "audio_samples_per_channel": 288000,
+      "audio_hz": 48000
+    },
+    "guard72-repeat": {
+      "file": "DSC_0045.MOV",
+      "sha256": "7e8eaf147c7510a0dca13f53eacecf164d3b7b2c0698ccffc27c0ee1581a6867",
+      "sha_matches": true,
+      "dimensions": [
+        3840,
+        2560
+      ],
+      "rate": "25/1",
+      "declared": 99,
+      "decoded": 99,
+      "unique_yuv": 99,
+      "corrupt": 0,
+      "error": null,
+      "pts_intervals": [
+        "1/25"
+      ],
+      "audio_samples_per_channel": 190080,
+      "audio_hz": 48000
+    },
+    "4224m": {
+      "file": "DSC_0046.MOV",
+      "sha256": "ef3b2f3fd22455449ef2ebf14c7cc787b4b0c14a6aa462b230a6c94892d2b824",
+      "sha_matches": true,
+      "dimensions": [
+        4224,
+        2816
+      ],
+      "rate": "25/1",
+      "declared": 12,
+      "decoded": 0,
+      "unique_yuv": 0,
+      "corrupt": 0,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'",
+      "pts_intervals": [],
+      "audio_samples_per_channel": 23040,
+      "audio_hz": 48000
+    },
+    "4096s": {
+      "file": "DSC_0047.MOV",
+      "sha256": "e55f6d5239824a934b6270a19be862819fa62b6ef2215e5cd14c47982c6b2c2d",
+      "sha_matches": true,
+      "dimensions": [
+        4096,
+        2304
+      ],
+      "rate": "25/1",
+      "declared": 102,
+      "decoded": 102,
+      "unique_yuv": 102,
+      "corrupt": 0,
+      "error": null,
+      "pts_intervals": [
+        "1/25"
+      ],
+      "audio_samples_per_channel": 195840,
+      "audio_hz": 48000
+    },
+    "4096t": {
+      "file": "DSC_0048.MOV",
+      "sha256": "cf3fd6f38f2fcff6f4e2d9d0ccd3b0921771f622beb66b791438d94745d43fc4",
+      "sha_matches": true,
+      "dimensions": [
+        4096,
+        2560
+      ],
+      "rate": "25/1",
+      "declared": 120,
+      "decoded": 120,
+      "unique_yuv": 120,
+      "corrupt": 0,
+      "error": null,
+      "pts_intervals": [
+        "1/25"
+      ],
+      "audio_samples_per_channel": 230400,
+      "audio_hz": 48000
+    },
+    "4096t-repeat": {
+      "file": "DSC_0049.MOV",
+      "sha256": "fd1c4e22d05dbcf4fbe05778d22a09e9ce154c81537ce9f9ec35cece951e114a",
+      "sha_matches": true,
+      "dimensions": [
+        4096,
+        2560
+      ],
+      "rate": "25/1",
+      "declared": 144,
+      "decoded": 144,
+      "unique_yuv": 144,
+      "corrupt": 0,
+      "error": null,
+      "pts_intervals": [
+        "1/25"
+      ],
+      "audio_samples_per_channel": 276480,
+      "audio_hz": 48000
+    }
+  }
+}

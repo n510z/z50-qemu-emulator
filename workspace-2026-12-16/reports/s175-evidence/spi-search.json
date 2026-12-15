@@ -1,0 +1,606 @@
+{
+  "folders": [
+    "abaeyens_qemu-expeed",
+    "AleLosco_OpenEXPEED-Nikon-D90-Firmware-Research",
+    "Aristyo2006_z50-HighBitrate",
+    "chen001-design_nikon-z50-downloads",
+    "cokeenet_zve10-qemu",
+    "FenchylFeng_z7-qemu",
+    "Fly-beep-256_z62_qemu",
+    "killsmm_m10v_multimedia_server",
+    "killsmm_m10v_qt_host_controller",
+    "LuisVergara-kun_d3500-expeed4-research",
+    "LuoStickmin_D750-QEMU",
+    "LuoStickmin_D780-QEMU",
+    "LuoStickmin_D850-QEMU",
+    "LuoStickmin_Nikon-Expeed-4-and-5-firmware-tool",
+    "m10v_ca7_rtos",
+    "m10v_mono",
+    "n3therlands_z7-qemu",
+    "new-Beginner_nikon-z62-qemu",
+    "new-Beginner_z62-qemu",
+    "nightglasses_z7ii-qemu",
+    "Origami-Forever_nikon-z50-3x3-grid",
+    "s3lemming_z9-qemu",
+    "wonder-lantern-z50-firmware",
+    "WonderLantern_z30-qemu",
+    "WonderLantern_z63-qemu",
+    "WonderLantern_z7-qemu",
+    "WonderLantern_z8-qemu",
+    "WonderLantern_z9-qemu",
+    "WonderLantern_zr-qemu",
+    "xiaoqingfeng0526_z62-qemu-lab",
+    "xioi_z6iifw_patch",
+    "xtd1145_z6ii-fw-lab",
+    "YCX81_z8-qemu",
+    "z5-qemu",
+    "z6-qemu-ref",
+    "zhaoo_m10v"
+  ],
+  "matches": [
+    [
+      "abaeyens_qemu-expeed",
+      "HEAD:qemu/expeed6_hdmac.c:133:    uint32_t txreg = 0x2c0a0000 + 0x100 * ch;"
+    ],
+    [
+      "abaeyens_qemu-expeed",
+      "HEAD:qemu/expeed6_sio.c:2: * The Expeed 6 SIO block at 0x2c0a0000"
+    ],
+    [
+      "abaeyens_qemu-expeed",
+      "HEAD:qemu/expeed6_sio.c:24:#define EXMCU_UART 0x2C0A0000ULL"
+    ],
+    [
+      "cokeenet_zve10-qemu",
+      "HEAD:docs/analysis/qemu/QEMU_BOOT_PROGRESS.md:17834:- rom-loader \u6253\u5f00 console \u540e\u5b9a\u4f4d\u771f\u5b9e\u5931\u8d25\u70b9\uff1aPowerIC type7/SIO3 \u534f\u8bae CRC \u4e0d\u5339\u914d \u2192"
+    ],
+    [
+      "FenchylFeng_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:864:    if (!s->graphics_profile || addr < 0x2c0a0000 || addr >= 0x2c0a0b00 ||"
+    ],
+    [
+      "FenchylFeng_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:866:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "FenchylFeng_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:946:    if (!s->recovery_profile || size != 4 || addr < 0x2c0a0000 ||"
+    ],
+    [
+      "FenchylFeng_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:948:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "FenchylFeng_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:2932:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 && size == 4) {"
+    ],
+    [
+      "FenchylFeng_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:2933:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "FenchylFeng_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:3024:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 &&"
+    ],
+    [
+      "FenchylFeng_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:3026:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/harness/z6ii/nikon-z6ii-devices.h:631:    if (!s->graphics_profile || addr < 0x2c0a0000 || addr >= 0x2c0a0b00 ||"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/harness/z6ii/nikon-z6ii-devices.h:633:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/harness/z6ii/nikon-z6ii-devices.h:712:    if (!s->recovery_profile || size != 4 || addr < 0x2c0a0000 ||"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/harness/z6ii/nikon-z6ii-devices.h:714:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/harness/z6ii/nikon-z6ii-devices.h:3333:    if (size == 4 && addr >= 0x2c0a0000 && addr < 0x2c0a0b00) {"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/harness/z6ii/nikon-z6ii-devices.h:3334:        unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/harness/z6ii/nikon-z6ii.c:880:    if (addr < 0x2c0a0000 || addr >= 0x2c0a0b00 || size != 4 || (addr & 3)) {"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/harness/z6ii/nikon-z6ii.c:883:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/allwinner-r40.c:103:    { \"spi3\",       0x01c1f000, 4 * KiB },"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/ex1850-spi-apb1-control.h:2:/* Review candidate only: STM32F412 SPI2/SPI3 disabled control latches."
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/ex1850-spi-apb1-control.h:4: * Original 0803AD18 -> 0804545E configures SPI3 as CR1=0x2bb, CR2=0,"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/ex1850-spi-apb1-control.h:22:    uint32_t cr1[2], cr2[2], i2scfgr[2]; /* [0] SPI2; [1] SPI3 */"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/mps2-tz.c:948:                { \"spi3\", make_spi, &mms->spi[3], 0x4020a000, 0x1000, { 54 } },"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/nikon-ex1850-reset.c:2889:/* SPI3 disabled controls only. SPI2 is owned by its DMA backend;"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/nikon-z6.c:870:    if (!s->graphics_profile || addr < 0x2c0a0000 || addr >= 0x2c0a0b00 ||"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/nikon-z6.c:872:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/nikon-z6.c:950:    if (!s->recovery_profile || size != 4 || addr < 0x2c0a0000 ||"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/nikon-z6.c:952:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/nikon-z6.c:3087:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 && size == 4) {"
+    ],
+    [
+      "Fly-beep-256_z62_qemu",
+      "HEAD:src/qemu/hw/arm/nikon-z6.c:3088:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:ca7_rtos/target/cpu_tkernel/basefw/MILB_API/include/dd_top.h:740:#define\tDd_Top_Get_PERSEL3_AU1WPPS()\t\t(IO_CHIPTOP.PERSEL3.bit.AU1WPPS)\t\t\t\t\t\t\t\t\t\t\t/**< Get AU0DO1 SPI3 IO Control */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:ca7_rtos/target/cpu_tkernel/basefw/MILB_API/include/dd_top.h:743:\t\t\t\t\t\t\t\t\t\t\t\tDd_ARM_Critical_Section_End(gDD_Top_Spin_Lock);}\t\t\t\t\t\t/**< Set AU0DO1 SPI3 IO Control */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/arm/mach-davinci/dm365.c:319:\t.name\t\t= \"spi3\","
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/arm/mach-davinci/include/mach/mux.h:279:\t/* SPI3 */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/arm/mach-imx/iomux-mx3.h:744: * XXX: The SS0, SS1, SS2, SS3 lines of spi3 are multiplexed with cspi2_ss0,"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/arm/mach-omap2/omap_hwmod_43xx_data.c:267:\t.name\t\t= \"spi3\","
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/arm/mach-pxa/zeus.c:398:\tREGULATOR_SUPPLY(\"vdd\", \"spi3.0\");"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/blackfin/mach-bf609/boards/ezkit.c:1815:\t.name = \"adi-spi3\","
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/blackfin/mach-bf609/boards/ezkit.c:1830:\t.name = \"adi-spi3\","
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/blackfin/mach-bf609/boards/ezkit.c:2132:\tPIN_MAP_MUX_GROUP_DEFAULT(\"adi-spi3.0\",  \"pinctrl-adi2.0\", NULL, \"spi0\"),"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/blackfin/mach-bf609/boards/ezkit.c:2133:\tPIN_MAP_MUX_GROUP_DEFAULT(\"adi-spi3.1\",  \"pinctrl-adi2.0\", NULL, \"spi1\"),"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/m32r/include/asm/m32102.h:198:#define M32R_ICU_CR54_PORTL   (0x2D4+M32R_ICU_OFFSET)  /* SIO3 */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/m32r/include/asm/m32102.h:199:#define M32R_ICU_CR55_PORTL   (0x2D8+M32R_ICU_OFFSET)  /* SIO3 */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/m32r/include/asm/m32102.h:262:#define M32R_IRQ_SIO3_R  (46)  /* SIO3 send    */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/m32r/include/asm/m32102.h:263:#define M32R_IRQ_SIO3_S  (47)  /* SIO3 receive */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/m32r/include/asm/m32102.h:275:#define M32R_IRQ_SIO3_R  (54)  /* SIO3 send    */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/m32r/include/asm/m32102.h:276:#define M32R_IRQ_SIO3_S  (55)  /* SIO3 receive */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/mips/include/asm/txx9/rbtx4939.h:76:#define RBTX4939_PE2_SIO3\t0x04"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/mips/txx9/generic/setup_tx4939.c:310:\t\tch_mask |= 1 << 3; /* disable SIO3 by PCFG setting */"
+    ],
+    [
+      "m10v_mono",
+      "HEAD:linux-bsp/linux-4.4.15/arch/mips/txx9/generic/setup_tx4939.c:566:\t\tstrcat(buf, \" SIO3\");"
+    ],
+    [
+      "n3therlands_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:864:    if (!s->graphics_profile || addr < 0x2c0a0000 || addr >= 0x2c0a0b00 ||"
+    ],
+    [
+      "n3therlands_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:866:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "n3therlands_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:946:    if (!s->recovery_profile || size != 4 || addr < 0x2c0a0000 ||"
+    ],
+    [
+      "n3therlands_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:948:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "n3therlands_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:2932:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 && size == 4) {"
+    ],
+    [
+      "n3therlands_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:2933:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "n3therlands_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:3024:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 &&"
+    ],
+    [
+      "n3therlands_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:3026:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:docs/porting.md:129:content (controller bit-banks `0x04281034/58/5C`, companion page `0x2C0A0000`,"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:qemu/nikon-z62-profile.h:55:    {0x2C0A0000, 0x00001000, \"z62-console-companion-lab\"},"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:qemu/nikon-z62-profile.h:73:    {0x2C0A0000, 0x00001000, \"z62-slave-console-companion-lab\"},"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:qemu/nikon-z72-profile.h:65:    {0x2C0A0000, 0x00001000, \"z72-console-companion-lab\"},"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:qemu/nikon-z72-profile.h:93:    {0x2C0A0000, 0x00001000, \"z72-slave-console-companion-lab\"},"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:qemu/nikon-z72.c:2805:    memory_region_add_subregion_overlap(view, 0x2c0a0000,"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/controller_embedded.md:8:\u4e3a `/machine/controller/spi0` \u81f3 `spi3`\u3002"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/controller_link.md:9:| `master-spi0`\uff0c\u7a97\u53e3 `0x2C0A0000` | SPI1 `0x40013000` | \u5f15\u64ce\u8bf7\u6c42\u5230\u63a7\u5236\u5668\u63a5\u6536 DMA |"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/controller_spi.md:4:SPI3 `0x40003C00` \u548c SPI2 `0x40003800`\uff0c\u4e2d\u65ad\u5206\u522b\u4e3a 35\u300184\u300151\u300136\u3002"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/controller_spi.md:31:\u5b83\u4eec\u6309\u6a21\u578b\u5b9e\u4f8b\u987a\u5e8f\u7f16\u53f7\uff0c\u4e0e\u7269\u7406\u63a5\u53e3\u540d\u79f0\u4e0d\u540c\u3002SPI3 \u7684 DMA \u8bf7\u6c42"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/controller_spi.md:36:\u5b83\u662f\u4e3b\u673a\u6a21\u5f0f\u3002\u6a21\u578b\u5b9e\u4f8b\u8def\u5f84\u4e3a `/machine/spi3`\uff0c\u603b\u7ebf\u540d\u4e3a"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/controller_spi.md:37:`controller-spi3`\uff0cDMA \u8bf7\u6c42\u5c1a\u672a\u8fde\u63a5\u3002\u5408\u6210\u6d4b\u8bd5\u68c0\u67e5\u8be5\u7a97\u53e3\u7684"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/kernel_handoff.md:70:\u6539\u7531 realize \u65f6\u6309\u7ec4\u9996\u5730\u5740\u67e5\u627e,\u8ffd\u52a0\u4e0d\u518d\u9519\u4f4d),`0x2C0A0000` \u9875\u6309\u6d88\u606f RAM"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/kernel_handoff.md:83:| 2 | `0x2C0A0000` \u9875(console \u90bb\u63a5\u5757,\u89c2\u5bdf `+0x560` \u5199) | CPU1 \u5199\u8bbf\u95ee\u6bb5\u5931\u6548 |"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:research/z7ii/serial_bus.md:4:\u5bc4\u5b58\u5668\u57fa\u5740\u4ece `0x2C0A0000` \u8d77\uff0c\u6bcf\u901a\u9053\u95f4\u9694 `0x100`\u3002\u53d1\u9001\u4e2d\u65ad\u4e3a"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:tests/test_controller_embedded.py:128:                bus = 0x2c0a0000"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:tests/test_spi.py:45:                bus = 0x2C0A0000 + channel * 0x100"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:tests/test_spi.py:96:                bus = 0x2C0A0000 + channel * 0x100"
+    ],
+    [
+      "new-Beginner_nikon-z62-qemu",
+      "HEAD:tests/test_structure.py:212:            expected.add((0x2C0A0000, 0x1000))"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/devices/lens/protocol.md:26:| `10382f02 \u2192 10368b0a(3)` | The observed serial map selects CSIO3, whose low object identifies **PA `2c0a0300`**. The command endpoint attaches to that controller's upstream SSI bus. |"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/devices/spi/protocol.md:81:The original objects supply `2c0a0000 + channel*100`, IRQ pairs `193/192` through `213/212`, and FIFO-depth consumers at `+48`. Open writes `+60=0`; close/init write `+60=1`. Setup stops and polls EN, pr"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/appstages.md:36:| MAS record TX to `0x2c0a0000`/`0x2c0a0100` | runs | `probeMAS3` (0x80-byte frames) |"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/exstartup.md:267:The \"no `0x2c0a0000`/`0x1024...` FIFO write\" item is an instrumentation"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/exstartup.md:275:set MMIO watchpoints on `0x2c0a0000`/`0x2c0a0100` and none reported a hit,"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guidispatch.md:1101:| `+0x1C` | MMIO base `0x2C0A0000 + N*0x100` |"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1010:and no `0x2c0a0000`/`0x2c0a0100` write. This reproduces the scheduler/data-path"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1047:MAS SSI0 `0x2c0a0000` or SSI1 `0x2c0a0100`. MAS did reach a higher-level client"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1112:cleanup. FIFO watchpoints at `0x2c0a0000` and `0x2c0a0100` remained silent"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1205:repeated `0x1020b60e` records with `r0=6`, while both `0x2c0a0000` and"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1244:both `0x2c0a0000` and `0x2c0a0100` watchpoints stayed silent"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1290:`0x2c0a0000/0x2c0a0100` access, event-6 is not an SSI producer. Any eventual"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1326:write to `0x2c0a0000/0x2c0a0100`."
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1335:`datareg=0x2c0a0000` (TX channel 0) with 0x80-byte frames split into 0x20-byte"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/guiqualification.md:1366:`0x2c0a0000/0x2c0a0100` data register, or raises an SSI completion."
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/transport.md:22:and maps object *N* at `0x2C0A0000 + N*0x100`. The firmware's own descriptor"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/runtime/transport.md:31:| `+0x00` | MMIO base | `0x2C0A0000` | `0x2C0A0400` |"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/startup/ex.md:283:SPI2/SPI3 master buses. It clocks 128 distinct 16-bit words in each direction,"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/startup/sla.md:393:`0x2c0a0000 + 0x100*i`, first IRQ `193+2*i`, second IRQ `192+2*i`, and both"
+    ],
+    [
+      "nightglasses_z7ii-qemu",
+      "HEAD:docs/validation/exreports.md:26:| MAS record TX writes `0x2c0a0000`/`0x2c0a0100` | `0x1024325c` with `datareg=0x2c0a0000/0x2c0a0100`, 0x80-byte frames |"
+    ],
+    [
+      "WonderLantern_z30-qemu",
+      "HEAD:qemu/nikon-z30-display.c:894:    if (!s->graphics_profile || addr < 0x2c0a0000 || addr >= 0x2c0a0b00 ||"
+    ],
+    [
+      "WonderLantern_z30-qemu",
+      "HEAD:qemu/nikon-z30-display.c:896:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "WonderLantern_z30-qemu",
+      "HEAD:qemu/nikon-z30-display.c:974:    if (!s->recovery_profile || size != 4 || addr < 0x2c0a0000 ||"
+    ],
+    [
+      "WonderLantern_z30-qemu",
+      "HEAD:qemu/nikon-z30-display.c:976:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "WonderLantern_z30-qemu",
+      "HEAD:qemu/nikon-z30-display.c:3190:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 && size == 4) {"
+    ],
+    [
+      "WonderLantern_z30-qemu",
+      "HEAD:qemu/nikon-z30-display.c:3191:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "WonderLantern_z30-qemu",
+      "HEAD:qemu/nikon-z30-display.c:3282:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 &&"
+    ],
+    [
+      "WonderLantern_z30-qemu",
+      "HEAD:qemu/nikon-z30-display.c:3284:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "WonderLantern_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:864:    if (!s->graphics_profile || addr < 0x2c0a0000 || addr >= 0x2c0a0b00 ||"
+    ],
+    [
+      "WonderLantern_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:866:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "WonderLantern_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:946:    if (!s->recovery_profile || size != 4 || addr < 0x2c0a0000 ||"
+    ],
+    [
+      "WonderLantern_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:948:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "WonderLantern_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:2932:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 && size == 4) {"
+    ],
+    [
+      "WonderLantern_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:2933:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "WonderLantern_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:3024:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 &&"
+    ],
+    [
+      "WonderLantern_z7-qemu",
+      "HEAD:qemu/nikon-z7-lab.c:3026:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "WonderLantern_z8-qemu",
+      "HEAD:qemu/nikon-z8-stm32.h:2031: * SPI3 0x40003c00, SPI4 0x40013400, SPI5 0x40015000, SPI6 0x40015400."
+    ],
+    [
+      "WonderLantern_z8-qemu",
+      "HEAD:qemu/nikon-z8-stm32.h:2056:    0x40003c00,     /* SPI3 */"
+    ],
+    [
+      "WonderLantern_z8-qemu",
+      "HEAD:qemu/nikon-z8-stm32.h:2100: * how the SbCtl task's transfers on SPI3 finish; without the line its HAL"
+    ],
+    [
+      "WonderLantern_z8-qemu",
+      "HEAD:qemu/nikon-z8-stm32.h:2138: * and SPI3 hang off APB1 (45 MHz here), the rest off APB2 (90 MHz). */"
+    ],
+    [
+      "xtd1145_z6ii-fw-lab",
+      "HEAD:qemu-patches/hw/arm/nikon-z62-profile.h:69:    {0x2C0A0000, 0x00001000, \"z62-console-companion-lab\"},"
+    ],
+    [
+      "xtd1145_z6ii-fw-lab",
+      "HEAD:qemu-patches/hw/arm/nikon-z62-profile.h:87:    {0x2C0A0000, 0x00001000, \"z62-slave-console-companion-lab\"},"
+    ],
+    [
+      "xtd1145_z6ii-fw-lab",
+      "HEAD:qemu-patches/hw/arm/nikon-z72-profile.h:65:    {0x2C0A0000, 0x00001000, \"z72-console-companion-lab\"},"
+    ],
+    [
+      "xtd1145_z6ii-fw-lab",
+      "HEAD:qemu-patches/hw/arm/nikon-z72-profile.h:93:    {0x2C0A0000, 0x00001000, \"z72-slave-console-companion-lab\"},"
+    ],
+    [
+      "xtd1145_z6ii-fw-lab",
+      "HEAD:qemu-patches/hw/arm/nikon-z72.c:4326:    memory_region_add_subregion_overlap(view, 0x2c0a0000,"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z5-qemu/qemu/nikon-z5.c:925:    if (!s->graphics_profile || addr < 0x2c0a0000 || addr >= 0x2c0a0b00 ||"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z5-qemu/qemu/nikon-z5.c:927:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z5-qemu/qemu/nikon-z5.c:1005:    if (!s->recovery_profile || size != 4 || addr < 0x2c0a0000 ||"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z5-qemu/qemu/nikon-z5.c:1007:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z5-qemu/qemu/nikon-z5.c:3499:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 && size == 4) {"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z5-qemu/qemu/nikon-z5.c:3500:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z5-qemu/qemu/nikon-z5.c:3593:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 &&"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z5-qemu/qemu/nikon-z5.c:3595:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z6-qemu/qemu/nikon-z6.c:895:    if (!s->graphics_profile || addr < 0x2c0a0000 || addr >= 0x2c0a0b00 ||"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z6-qemu/qemu/nikon-z6.c:897:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z6-qemu/qemu/nikon-z6.c:975:    if (!s->recovery_profile || size != 4 || addr < 0x2c0a0000 ||"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z6-qemu/qemu/nikon-z6.c:977:    unsigned ch = (addr - 0x2c0a0000) / 0x100, off = addr & 0xff;"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z6-qemu/qemu/nikon-z6.c:3185:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 && size == 4) {"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z6-qemu/qemu/nikon-z6.c:3186:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z6-qemu/qemu/nikon-z6.c:3277:    if (s->driver_fifo_depth && addr >= 0x2c0a0000 && addr < 0x2c0a0b00 &&"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:reference/z6-qemu/qemu/nikon-z6.c:3279:        unsigned ch = (addr - 0x2c0a0000) / 0x100;"
+    ],
+    [
+      "z5-qemu",
+      "HEAD:research/qemu/inspect_inputs.py:26:    0x2C010000, 0x2C020000, 0x2C090000, 0x2C0A0000,"
+    ]
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "wi_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "begin": "0x10142ba4",
+  "end_exclusive": "0x10142bfe",
+  "scope": "Isolated branch, synthetic mask, pointers, stack and counters. Locks and resource destructors intercepted. No USB or accelerator timing.",
+  "cases": [
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 1,
+      "source_offset_nonzero": 0,
+      "stack_38": 0,
+      "descriptor_release": true,
+      "source_release": true,
+      "writes": [
+        [
+          "0x1014901c",
+          "0xc18c0650",
+          27
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 1,
+      "source_offset_nonzero": 0,
+      "stack_38": 1,
+      "descriptor_release": true,
+      "source_release": true,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 1,
+      "source_offset_nonzero": 16,
+      "stack_38": 0,
+      "descriptor_release": true,
+      "source_release": true,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 1,
+      "source_offset_nonzero": 16,
+      "stack_38": 1,
+      "descriptor_release": true,
+      "source_release": true,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 1,
+      "source_offset_nonzero": 20,
+      "stack_38": 0,
+      "descriptor_release": true,
+      "source_release": true,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 1,
+      "source_offset_nonzero": 20,
+      "stack_38": 1,
+      "descriptor_release": true,
+      "source_release": true,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 2,
+      "source_offset_nonzero": 0,
+      "stack_38": 0,
+      "descriptor_release": true,
+      "source_release": false,
+      "writes": [
+        [
+          "0x1014901c",
+          "0xc18c0650",
+          27
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 2,
+      "source_offset_nonzero": 0,
+      "stack_38": 1,
+      "descriptor_release": true,
+      "source_release": false,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 2,
+      "source_offset_nonzero": 16,
+      "stack_38": 0,
+      "descriptor_release": true,
+      "source_release": false,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 2,
+      "source_offset_nonzero": 16,
+      "stack_38": 1,
+      "descriptor_release": true,
+      "source_release": false,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 2,
+      "source_offset_nonzero": 20,
+      "stack_38": 0,
+      "descriptor_release": true,
+      "source_release": false,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "remaining": 0,
+      "initial_refs": 2,
+      "source_offset_nonzero": 20,
+      "stack_38": 1,
+      "descriptor_release": true,
+      "source_release": false,
+      "writes": [
+        [
+          "0x1014956a",
+          "0xc18c06b8",
+          10
+        ]
+      ]
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 1,
+      "source_offset_nonzero": 0,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 1,
+      "source_offset_nonzero": 0,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 1,
+      "source_offset_nonzero": 16,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 1,
+      "source_offset_nonzero": 16,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 1,
+      "source_offset_nonzero": 20,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 1,
+      "source_offset_nonzero": 20,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 2,
+      "source_offset_nonzero": 0,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 2,
+      "source_offset_nonzero": 0,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 2,
+      "source_offset_nonzero": 16,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 2,
+      "source_offset_nonzero": 16,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 2,
+      "source_offset_nonzero": 20,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 3,
+      "remaining": 1,
+      "initial_refs": 2,
+      "source_offset_nonzero": 20,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 1,
+      "source_offset_nonzero": 0,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 1,
+      "source_offset_nonzero": 0,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 1,
+      "source_offset_nonzero": 16,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 1,
+      "source_offset_nonzero": 16,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 1,
+      "source_offset_nonzero": 20,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 1,
+      "source_offset_nonzero": 20,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 2,
+      "source_offset_nonzero": 0,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 2,
+      "source_offset_nonzero": 0,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 2,
+      "source_offset_nonzero": 16,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 2,
+      "source_offset_nonzero": 16,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 2,
+      "source_offset_nonzero": 20,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 6,
+      "remaining": 4,
+      "initial_refs": 2,
+      "source_offset_nonzero": 20,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 1,
+      "source_offset_nonzero": 0,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 1,
+      "source_offset_nonzero": 0,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 1,
+      "source_offset_nonzero": 16,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 1,
+      "source_offset_nonzero": 16,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 1,
+      "source_offset_nonzero": 20,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 1,
+      "source_offset_nonzero": 20,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 2,
+      "source_offset_nonzero": 0,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 2,
+      "source_offset_nonzero": 0,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 2,
+      "source_offset_nonzero": 16,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 2,
+      "source_offset_nonzero": 16,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 2,
+      "source_offset_nonzero": 20,
+      "stack_38": 0,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    },
+    {
+      "mask": 10,
+      "remaining": 8,
+      "initial_refs": 2,
+      "source_offset_nonzero": 20,
+      "stack_38": 1,
+      "descriptor_release": false,
+      "source_release": false,
+      "writes": []
+    }
+  ]
+}

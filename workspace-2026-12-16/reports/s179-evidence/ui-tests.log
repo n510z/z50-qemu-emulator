@@ -1,0 +1,17 @@
+test_empty_entry (test_s179_ui.UiCoverageTests.test_empty_entry) ... ok
+test_preview_without_new_movie (test_s179_ui.UiCoverageTests.test_preview_without_new_movie) ... ok
+test_same_size_overwrite_without_decoder (test_s179_ui.UiCoverageTests.test_same_size_overwrite_without_decoder) ... ok
+test_synthetic_fat_mov_roundtrip (test_s179_ui.UiCoverageTests.test_synthetic_fat_mov_roundtrip) ... ok
+test_split_bursts (test_s175_summary.ProbeTests.test_split_bursts) ... ok
+test_stop_on_bad_data (test_s175_summary.ProbeTests.test_stop_on_bad_data) ... ok
+test_wrap_and_missing_sequence (test_s175_summary.ProbeTests.test_wrap_and_missing_sequence) ... ok
+test_card_permission_is_independent_of_movie_and_menu (test_s179_check.LiveViewTraceTests.test_card_permission_is_independent_of_movie_and_menu) ... ok
+test_guest_output (test_s179_check.LiveViewTraceTests.test_guest_output) ... ok
+test_needs_callback_unlock_and_empty_queue (test_s179_check.LiveViewTraceTests.test_needs_callback_unlock_and_empty_queue) ... ok
+test_numbering_alone_is_insufficient (test_s179_check.LiveViewTraceTests.test_numbering_alone_is_insufficient) ... ok
+test_order_and_counter_progress (test_s179_check.LiveViewTraceTests.test_order_and_counter_progress) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.563s
+
+OK

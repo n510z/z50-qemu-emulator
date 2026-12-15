@@ -1,0 +1,322 @@
+[
+  {
+    "run": "193-long",
+    "profile": "c2-i8",
+    "lab": "9ac40bee8388520074a8b70d3834b41363f2aad89fa17530a259d750b0617360",
+    "qemu": "85509cdf18491f9588b187bef9b20a9158e73c07d44fa59f16be44039358d350",
+    "sha256": "507ad83bca3a1b66d7dcd83eeb066941400db66b733bcb1daed6d2d7f9c802b2",
+    "checked_irqs": 600,
+    "decoded": 609,
+    "seconds": 24.36,
+    "pcm": {
+      "decoded_stereo_samples_48k": 1169280,
+      "silent": true,
+      "duration_s": 24.36,
+      "video_s": 24.36,
+      "delta_samples": 0.0,
+      "expected_wi_samples": 1169280,
+      "length_match": true
+    },
+    "capture_queue": [
+      0,
+      0
+    ],
+    "input_balance": [
+      2,
+      2
+    ],
+    "output_balance": [
+      10,
+      10
+    ],
+    "iip_max": [
+      0,
+      0,
+      2
+    ],
+    "idle_frame_advance": 14,
+    "last": {
+      "t": 573.032,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 48,
+      "sequence": 33
+    }
+  },
+  {
+    "run": "193-aligned",
+    "profile": "c2-i4-p666",
+    "lab": "b4e60b72de18739619bf020847fe570669559c312e52c08460bb299da09a6a2c",
+    "qemu": "b58d6cc5345b6249f2231659d4705a4e7849daa9355b79a8ebd3ba76a848428b",
+    "sha256": "2845324d65ac703cdc069ccdae04a5fd6067fd9594eacdf1ac92624d9d4744cd",
+    "checked_irqs": 12,
+    "decoded": 27,
+    "seconds": 1.08,
+    "pcm": {
+      "decoded_stereo_samples_48k": 51840,
+      "silent": true,
+      "duration_s": 1.08,
+      "video_s": 1.08,
+      "delta_samples": 0.0,
+      "expected_wi_samples": 51840,
+      "length_match": true
+    },
+    "capture_queue": [
+      0,
+      0
+    ],
+    "input_balance": [
+      2,
+      2
+    ],
+    "output_balance": [
+      10,
+      10
+    ],
+    "iip_max": [
+      0,
+      0,
+      2
+    ],
+    "idle_frame_advance": 8,
+    "last": {
+      "t": 212.578,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 33,
+      "sequence": 19
+    }
+  },
+  {
+    "run": "193-aligned-stress",
+    "profile": "c2-i4-p666",
+    "lab": "b4e60b72de18739619bf020847fe570669559c312e52c08460bb299da09a6a2c",
+    "qemu": "b58d6cc5345b6249f2231659d4705a4e7849daa9355b79a8ebd3ba76a848428b",
+    "sha256": "f0db2899be3de149117fc702e87c9f9bbe1ae29822a0e39a328783f761a9da4c",
+    "checked_irqs": 600,
+    "decoded": 609,
+    "seconds": 24.36,
+    "pcm": {
+      "decoded_stereo_samples_48k": 1169280,
+      "silent": true,
+      "duration_s": 24.36,
+      "video_s": 24.36,
+      "delta_samples": 0.0,
+      "expected_wi_samples": 1169280,
+      "length_match": true
+    },
+    "capture_queue": [
+      0,
+      0
+    ],
+    "input_balance": [
+      2,
+      2
+    ],
+    "output_balance": [
+      10,
+      10
+    ],
+    "iip_max": [
+      0,
+      0,
+      2
+    ],
+    "idle_frame_advance": 5,
+    "last": {
+      "t": 869.047,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 29,
+      "sequence": 13
+    }
+  },
+  {
+    "run": "193-wide",
+    "profile": "c2-wide-p666",
+    "lab": "f20944a1a7af406ac61b3f5a40ad2441a77b3f843d73b36a6869b33d7381f41b",
+    "qemu": "b58d6cc5345b6249f2231659d4705a4e7849daa9355b79a8ebd3ba76a848428b",
+    "sha256": "cd1d278a7b37bf1956878cffa24f7bd2a834e62ec193b9c900d15e1df12d4f76",
+    "checked_irqs": 30,
+    "decoded": 42,
+    "seconds": 1.68,
+    "pcm": {
+      "decoded_stereo_samples_48k": 80640,
+      "silent": true,
+      "duration_s": 1.68,
+      "video_s": 1.68,
+      "delta_samples": 0.0,
+      "expected_wi_samples": 80640,
+      "length_match": true
+    },
+    "capture_queue": [
+      0,
+      0
+    ],
+    "input_balance": [
+      2,
+      2
+    ],
+    "output_balance": [
+      10,
+      10
+    ],
+    "iip_max": [
+      0,
+      0,
+      2
+    ],
+    "idle_frame_advance": 4,
+    "last": {
+      "t": 314.093,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 28,
+      "sequence": 13
+    }
+  },
+  {
+    "run": "193-w4",
+    "profile": "c2-w4-p666",
+    "lab": "462b251fc793117d2e6a75812bf3c91c7ded7246f258982587d367ad14069fcd",
+    "qemu": "b58d6cc5345b6249f2231659d4705a4e7849daa9355b79a8ebd3ba76a848428b",
+    "sha256": "e4d709daacb5b1cf95d824c01df7b91e427ef7036e1b9866966d2e3a1c5d30b1",
+    "checked_irqs": 12,
+    "decoded": 27,
+    "seconds": 1.08,
+    "pcm": {
+      "decoded_stereo_samples_48k": 51840,
+      "silent": true,
+      "duration_s": 1.08,
+      "video_s": 1.08,
+      "delta_samples": 0.0,
+      "expected_wi_samples": 51840,
+      "length_match": true
+    },
+    "capture_queue": [
+      0,
+      0
+    ],
+    "input_balance": [
+      2,
+      2
+    ],
+    "output_balance": [
+      10,
+      10
+    ],
+    "iip_max": [
+      0,
+      0,
+      2
+    ],
+    "idle_frame_advance": 5,
+    "last": {
+      "t": 197.266,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 28,
+      "sequence": 13
+    }
+  }
+]

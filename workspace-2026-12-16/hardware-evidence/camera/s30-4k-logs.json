@@ -1,0 +1,1539 @@
+{
+ "schema": 1,
+ "status": "logs_found",
+ "files": [
+  {
+   "file": "WGP1.BIN",
+   "status": "complete",
+   "snapshots": 24,
+   "spawn_context": {
+    "slot": 12,
+    "branch": "preview",
+    "s19_condition": true,
+    "size_code": 1,
+    "size": "1080p"
+   },
+   "delay_errors": [],
+   "ids": [
+    {
+     "id": "0x0",
+     "pool_base": "0x8af00000",
+     "pool_bytes": "0x2ff37c00",
+     "slot_bytes": "0x4fb600",
+     "slots": 154,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x1",
+     "pool_base": "0xbae37c00",
+     "pool_bytes": "0x1757000",
+     "slot_bytes": "0xef000",
+     "slots": 25,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x2",
+     "pool_base": "0xbc58ec00",
+     "pool_bytes": "0xfa000",
+     "slot_bytes": "0xa000",
+     "slots": 25,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x3",
+     "pool_base": "0xbc688c00",
+     "pool_bytes": "0x1c2000",
+     "slot_bytes": "0x12000",
+     "slots": 25,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x4",
+     "pool_base": "0xbc84ac00",
+     "pool_bytes": "0x546000",
+     "slot_bytes": "0x36000",
+     "slots": 25,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x5",
+     "pool_base": "0xbfd49600",
+     "pool_bytes": "0x258000",
+     "slot_bytes": "0x18000",
+     "slots": 25,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x6",
+     "pool_base": "0x87a0e200",
+     "pool_bytes": "0x2a3200",
+     "slot_bytes": "0x2a3200",
+     "slots": 1,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x7",
+     "pool_base": "0xbfb43800",
+     "pool_bytes": "0x1a5e00",
+     "slot_bytes": "0x10e00",
+     "slots": 25,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x8",
+     "pool_base": "0xef56a800",
+     "pool_bytes": "0x7644000",
+     "slot_bytes": "0x276c000",
+     "slots": 3,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x9",
+     "pool_base": "0xf6bae800",
+     "pool_bytes": "0x7644000",
+     "slot_bytes": "0x276c000",
+     "slots": 3,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0xc",
+     "pool_base": "0xcea00000",
+     "pool_bytes": "0xdd2200",
+     "slot_bytes": "0x49b600",
+     "slots": 3,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0xd",
+     "pool_base": "0xbcd90c00",
+     "pool_bytes": "0x4db200",
+     "slot_bytes": "0xf8a00",
+     "slots": 5,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0xe",
+     "pool_base": "0xcf7d2200",
+     "pool_bytes": "0x400000",
+     "slot_bytes": "0x80000",
+     "slots": 8,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0xf",
+     "pool_base": "0xcfbd2200",
+     "pool_bytes": "0x200000",
+     "slot_bytes": "0x80000",
+     "slots": 4,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x10",
+     "pool_base": "0xd4e00000",
+     "pool_bytes": "0x107e8000",
+     "slot_bytes": "0x34c800",
+     "slots": 80,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x11",
+     "pool_base": "0x82800000",
+     "pool_bytes": "0x46a0000",
+     "slot_bytes": "0x11a8000",
+     "slots": 4,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x12",
+     "pool_base": "0x86ea0000",
+     "pool_bytes": "0x3c000",
+     "slot_bytes": "0xa000",
+     "slots": 6,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x13",
+     "pool_base": "0x86edc000",
+     "pool_bytes": "0x6c000",
+     "slot_bytes": "0x12000",
+     "slots": 6,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x14",
+     "pool_base": "0x86f48000",
+     "pool_bytes": "0x144000",
+     "slot_bytes": "0x36000",
+     "slots": 6,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x15",
+     "pool_base": "0xbfb00000",
+     "pool_bytes": "0x43800",
+     "slot_bytes": "0x10e00",
+     "slots": 4,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x16",
+     "pool_base": "0x8708c000",
+     "pool_bytes": "0x195000",
+     "slot_bytes": "0x65400",
+     "slots": 4,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x17",
+     "pool_base": "0xbfce9600",
+     "pool_bytes": "0x60000",
+     "slot_bytes": "0x18000",
+     "slots": 4,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x18",
+     "pool_base": "0x87221000",
+     "pool_bytes": "0x3c00",
+     "slot_bytes": "0xc00",
+     "slots": 5,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x19",
+     "pool_base": "0x87224c00",
+     "pool_bytes": "0x7e9600",
+     "slot_bytes": "0x2a3200",
+     "slots": 3,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x1a",
+     "pool_base": "0x88a14400",
+     "pool_bytes": "0x36000",
+     "slot_bytes": "0xd800",
+     "slots": 4,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x1b",
+     "pool_base": "0xefc2c000",
+     "pool_bytes": "0x220b000",
+     "slot_bytes": "0x1105800",
+     "slots": 2,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x1c",
+     "pool_base": "0xef194000",
+     "pool_bytes": "0xa98000",
+     "slot_bytes": "0x1c4000",
+     "slots": 6,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x1d",
+     "pool_base": "0xede3b000",
+     "pool_bytes": "0x1359000",
+     "slot_bytes": "0x339800",
+     "slots": 6,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x1e",
+     "pool_base": "0xcfdd2200",
+     "pool_bytes": "0x486600",
+     "slot_bytes": "0x182200",
+     "slots": 3,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x1f",
+     "pool_base": "0xd0258800",
+     "pool_bytes": "0x206a00",
+     "slot_bytes": "0xace00",
+     "slots": 3,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x20",
+     "pool_base": "0xf1e37000",
+     "pool_bytes": "0x3c1c00",
+     "slot_bytes": "0x1e0e00",
+     "slots": 2,
+     "in_use_snapshots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "in_use_values": [
+      0,
+      2
+     ],
+     "pointer_changes": 2,
+     "descriptor_bases": [
+      "0xc2b86c59",
+      "0xc2b86c71"
+     ],
+     "descriptor_shapes": [
+      [
+       49848,
+       [
+        49848,
+        596
+       ]
+      ],
+      [
+       49848,
+       [
+        49848,
+        27944
+       ]
+      ]
+     ],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x21",
+     "pool_base": "0xe47bf000",
+     "pool_bytes": "0xbdd800",
+     "slot_bytes": "0xbdd800",
+     "slots": 1,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x22",
+     "pool_base": "0x87cb1400",
+     "pool_bytes": "0xd46800",
+     "slot_bytes": "0x351a00",
+     "slots": 4,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x23",
+     "pool_base": "0x88a00000",
+     "pool_bytes": "0x14400",
+     "slot_bytes": "0x6c00",
+     "slots": 3,
+     "in_use_snapshots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "in_use_values": [
+      3
+     ],
+     "pointer_changes": 12,
+     "descriptor_bases": [
+      "0x0",
+      "0x1",
+      "0x108c0dc5",
+      "0x182200",
+      "0xc2adcbcc",
+      "0xc2b89fb0",
+      "0xc2ba5ca8",
+      "0xc2ba5ca9",
+      "0xc2ba5cc1",
+      "0xc2ba6db1",
+      "0xc2ba8c21",
+      "0xc2ba99d8"
+     ],
+     "descriptor_shapes": [
+      [
+       0,
+       [
+        0,
+        51976
+       ]
+      ],
+      [
+       0,
+       [
+        52233,
+        50
+       ]
+      ],
+      [
+       0,
+       [
+        52234,
+        14
+       ]
+      ],
+      [
+       49749,
+       [
+        0,
+        47016
+       ]
+      ],
+      [
+       49749,
+       [
+        0,
+        47136
+       ]
+      ],
+      [
+       49749,
+       [
+        24,
+        33912
+       ]
+      ],
+      [
+       49749,
+       [
+        49850,
+        27584
+       ]
+      ],
+      [
+       49749,
+       [
+        49851,
+        61040
+       ]
+      ],
+      [
+       49835,
+       [
+        49851,
+        35
+       ]
+      ],
+      [
+       49848,
+       [
+        49848,
+        0
+       ]
+      ],
+      [
+       49848,
+       [
+        49851,
+        2
+       ]
+      ],
+      [
+       49850,
+       [
+        49545,
+        38016
+       ]
+      ],
+      [
+       49850,
+       [
+        49848,
+        45672
+       ]
+      ],
+      [
+       49850,
+       [
+        49850,
+        3
+       ]
+      ],
+      [
+       49850,
+       [
+        49850,
+        46080
+       ]
+      ],
+      [
+       49850,
+       [
+        49851,
+        1
+       ]
+      ],
+      [
+       60899,
+       [
+        198,
+        44944
+       ]
+      ],
+      [
+       61098,
+       [
+        198,
+        23760
+       ]
+      ],
+      [
+       61098,
+       [
+        198,
+        23800
+       ]
+      ],
+      [
+       61297,
+       [
+        198,
+        23776
+       ]
+      ],
+      [
+       61496,
+       [
+        198,
+        26888
+       ]
+      ],
+      [
+       61893,
+       [
+        28,
+        23776
+       ]
+      ],
+      [
+       61893,
+       [
+        28,
+        37280
+       ]
+      ],
+      [
+       62006,
+       [
+        272,
+        36040
+       ]
+      ],
+      [
+       62006,
+       [
+        272,
+        46744
+       ]
+      ]
+     ],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x24",
+     "pool_base": "0x88a4a400",
+     "pool_bytes": "0x1403400",
+     "slot_bytes": "0x6abc00",
+     "slots": 3,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x25",
+     "pool_base": "0xd48cb400",
+     "pool_bytes": "0x500000",
+     "slot_bytes": "0x500000",
+     "slots": 1,
+     "in_use_snapshots": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "in_use_values": [
+      0,
+      1
+     ],
+     "pointer_changes": 1,
+     "descriptor_bases": [
+      "0xc2b85599"
+     ],
+     "descriptor_shapes": [
+      [
+       140,
+       [
+        49831,
+        54064
+       ]
+      ]
+     ],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x26",
+     "pool_base": "0xbbcd1000",
+     "pool_bytes": "0x500000",
+     "slot_bytes": "0x500000",
+     "slots": 1,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x27",
+     "pool_base": "0x89e4d800",
+     "pool_bytes": "0x603000",
+     "slot_bytes": "0x201000",
+     "slots": 3,
+     "in_use_snapshots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "in_use_values": [
+      2,
+      3
+     ],
+     "pointer_changes": 2,
+     "descriptor_bases": [
+      "0x1401e0",
+      "0x3f011d00",
+      "0x64000000",
+      "0xc2ab1530",
+      "0xc2b9ac39"
+     ],
+     "descriptor_shapes": [
+      [
+       49663,
+       [
+        4236,
+        39692
+       ]
+      ],
+      [
+       49848,
+       [
+        49848,
+        11800
+       ]
+      ],
+      [
+       49848,
+       [
+        49849,
+        3
+       ]
+      ],
+      [
+       49849,
+       [
+        49849,
+        60008
+       ]
+      ],
+      [
+       49849,
+       [
+        49849,
+        63996
+       ]
+      ]
+     ],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x28",
+     "pool_base": "0x8a450800",
+     "pool_bytes": "0x402000",
+     "slot_bytes": "0x201000",
+     "slots": 2,
+     "in_use_snapshots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "in_use_values": [
+      1,
+      2
+     ],
+     "pointer_changes": 2,
+     "descriptor_bases": [
+      "0x0",
+      "0x64000000",
+      "0xc2a9d511"
+     ],
+     "descriptor_shapes": [
+      [
+       273,
+       [
+        33408,
+        0
+       ]
+      ],
+      [
+       49660,
+       [
+        4238,
+        10372
+       ]
+      ],
+      [
+       49663,
+       [
+        4236,
+        39692
+       ]
+      ],
+      [
+       49833,
+       [
+        49833,
+        28104
+       ]
+      ]
+     ],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x29",
+     "pool_base": "0x8a852800",
+     "pool_bytes": "0x18f000",
+     "slot_bytes": "0x39000",
+     "slots": 7,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x2a",
+     "pool_base": "0x8a9e1800",
+     "pool_bytes": "0x400000",
+     "slot_bytes": "0x400000",
+     "slots": 1,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x2b",
+     "pool_base": "0x8ade1800",
+     "pool_bytes": "0xc0000",
+     "slot_bytes": "0x60000",
+     "slots": 2,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x2c",
+     "pool_base": "0x80000000",
+     "pool_bytes": "0x10000",
+     "slot_bytes": "0x10000",
+     "slots": 1,
+     "in_use_snapshots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "in_use_values": [
+      1
+     ],
+     "pointer_changes": 1,
+     "descriptor_bases": [
+      "0x1",
+      "0xc2b89e21"
+     ],
+     "descriptor_shapes": [
+      [
+       0,
+       [
+        52234,
+        14
+       ]
+      ],
+      [
+       34545,
+       [
+        1,
+        40496
+       ]
+      ]
+     ],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x2d",
+     "pool_base": "0x8af00000",
+     "pool_bytes": "0x305e8000",
+     "slot_bytes": "0x19cc000",
+     "slots": 30,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x2e",
+     "pool_base": "0xbb4e8000",
+     "pool_bytes": "0x7e9000",
+     "slot_bytes": "0x3f4800",
+     "slots": 2,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x2f",
+     "pool_base": "0xf21f8c00",
+     "pool_bytes": "0xc000000",
+     "slot_bytes": "0x3000000",
+     "slots": 4,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x30",
+     "pool_base": "0xde5bf000",
+     "pool_bytes": "0x400000",
+     "slot_bytes": "0x400000",
+     "slots": 1,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    },
+    {
+     "id": "0x31",
+     "pool_base": "0xde9bf000",
+     "pool_bytes": "0x5800000",
+     "slot_bytes": "0x5800000",
+     "slots": 1,
+     "in_use_snapshots": [],
+     "in_use_values": [
+      0
+     ],
+     "pointer_changes": 0,
+     "descriptor_bases": [],
+     "descriptor_shapes": [],
+     "fingerprinted": false,
+     "fill_pattern": false,
+     "live_snapshots": []
+    }
+   ],
+   "timeline": [
+    {
+     "snapshot": 0,
+     "in_use": [
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 1,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 2,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 3,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 4,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 5,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 6,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 7,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 8,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 9,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 10,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 11,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 12,
+     "in_use": [
+      "0x20",
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 13,
+     "in_use": [
+      "0x23",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 14,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 15,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 16,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 17,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 18,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 19,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 20,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 21,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 22,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    },
+    {
+     "snapshot": 23,
+     "in_use": [
+      "0x23",
+      "0x25",
+      "0x27",
+      "0x28",
+      "0x2c"
+     ],
+     "live": []
+    }
+   ]
+  }
+ ]
+}

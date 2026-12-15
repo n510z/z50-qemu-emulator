@@ -1,0 +1,38 @@
+test_layout (test_s224.OutputTest.test_layout) ... ok
+test_level (test_s224.OutputTest.test_level) ... ok
+test_wrong_guest (test_s224.OutputTest.test_wrong_guest) ... ok
+test_descriptor_origin (test_s215_planes.Planes.test_descriptor_origin) ... ok
+test_end_slots (test_s215_planes.Planes.test_end_slots) ... ok
+test_narrow_register (test_s215_planes.Planes.test_narrow_register) ... ok
+test_staged (test_s215_planes.Planes.test_staged) ... ok
+test_wrong_origin (test_s215_planes.Planes.test_wrong_origin) ... ok
+test_clock (test_s207_repeat.TestPair.test_clock) ... ok
+test_direct_release (test_s207_repeat.TestPair.test_direct_release) ... ok
+test_guarded_second_long_stream (test_s207_repeat.TestPair.test_guarded_second_long_stream) ... ok
+test_observed_stall (test_s207_repeat.TestPair.test_observed_stall) ... ok
+test_rearm_once (test_s207_repeat.TestPair.test_rearm_once) ... ok
+test_reject_single_clip (test_s207_repeat.TestPair.test_reject_single_clip) ... ok
+test_second_stream_preserves_unread_warning (test_s207_repeat.TestPair.test_second_stream_preserves_unread_warning) ... ok
+test_second_stream_rejects_stale_or_lost_input (test_s207_repeat.TestPair.test_second_stream_rejects_stale_or_lost_input) ... ok
+test_selector_order (test_s207_repeat.TestPair.test_selector_order) ... ok
+test_two_stops (test_s207_repeat.TestPair.test_two_stops) ... ok
+test_bounds (test_s207_timing.TimingTests.test_bounds) ... ok
+test_discontinuity_rejected (test_s207_timing.TimingTests.test_discontinuity_rejected) ... ok
+test_insufficient_precision (test_s207_timing.TimingTests.test_insufficient_precision) ... ok
+test_s206 (test_s207_timing.TimingTests.test_s206) ... ok
+test_sps (test_s221.Chromas.test_sps) ... ok
+test_cannot_hide_an_active_drop (test_s221.ProductionOrder.test_cannot_hide_an_active_drop) ... ok
+test_old_restart_cannot_retire_live_slot (test_s221.ProductionOrder.test_old_restart_cannot_retire_live_slot) ... ok
+test_verified (test_s221.ProductionOrder.test_verified) ... ok
+test_startup_is_not_drain (test_s221.RestartDrain.test_startup_is_not_drain) ... ok
+test_boot (test_s222.BurstTests.test_boot) ... ok
+test_intervals (test_s222.BurstTests.test_intervals) ... ok
+test_native_cases (test_s222.BurstTests.test_native_cases) ... ok
+test_physical_poll_order (test_s222.BurstTests.test_physical_poll_order) ... ok
+test_rescan (test_s222.BurstTests.test_rescan) ... ok
+test_tail_and_ring (test_s222.BurstTests.test_tail_and_ring) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 15.644s
+
+OK

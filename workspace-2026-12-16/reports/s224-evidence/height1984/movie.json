@@ -1,0 +1,530 @@
+{
+  "input_path": {
+    "transfers": 114,
+    "wi_order": false,
+    "m3_handshake": true,
+    "phase_frames": 0,
+    "phase_order": false,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": 0,
+    "grids": 0,
+    "distinct_slots": 114,
+    "contiguous": true,
+    "input_frames": 59,
+    "windows": [
+      1
+    ],
+    "geometries": [
+      "4176x1984"
+    ],
+    "sensor_spans": [
+      [
+        2,
+        3723
+      ]
+    ],
+    "submitted_only": 110,
+    "x264": true,
+    "errors": 0
+  },
+  "keys": [
+    100.547,
+    207.672,
+    276.5,
+    368.0
+  ],
+  "return_to_live_view_s": 416.672,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": 45,
+  "timestamps": [
+    [
+      2026,
+      12,
+      14,
+      19,
+      25,
+      19,
+      0,
+      999
+    ],
+    [
+      2026,
+      12,
+      14,
+      19,
+      25,
+      26,
+      0,
+      932
+    ]
+  ],
+  "dcf_results": [
+    1,
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "drained_from": [
+    55
+  ],
+  "encoder_stops": [
+    57,
+    57
+  ],
+  "encoder_timing": {
+    "frame_irqs": 57,
+    "stop_ms": 2212.528,
+    "bank_refills": [
+      {
+        "irq": 3,
+        "bank": 0,
+        "delay_us": 207.288
+      },
+      {
+        "irq": 6,
+        "bank": 32,
+        "delay_us": 205.04
+      },
+      {
+        "irq": 9,
+        "bank": 0,
+        "delay_us": 203.512
+      },
+      {
+        "irq": 12,
+        "bank": 32,
+        "delay_us": 207.856
+      },
+      {
+        "irq": 15,
+        "bank": 0,
+        "delay_us": 247.696
+      },
+      {
+        "irq": 18,
+        "bank": 32,
+        "delay_us": 206.208
+      },
+      {
+        "irq": 21,
+        "bank": 0,
+        "delay_us": 202.248
+      },
+      {
+        "irq": 24,
+        "bank": 32,
+        "delay_us": 204.088
+      },
+      {
+        "irq": 27,
+        "bank": 0,
+        "delay_us": 290.12
+      },
+      {
+        "irq": 30,
+        "bank": 32,
+        "delay_us": 275.496
+      },
+      {
+        "irq": 33,
+        "bank": 0,
+        "delay_us": 432.352
+      },
+      {
+        "irq": 36,
+        "bank": 32,
+        "delay_us": 472.256
+      },
+      {
+        "irq": 39,
+        "bank": 0,
+        "delay_us": 314.624
+      },
+      {
+        "irq": 42,
+        "bank": 32,
+        "delay_us": 200.408
+      },
+      {
+        "irq": 45,
+        "bank": 0,
+        "delay_us": 228.36
+      },
+      {
+        "irq": 48,
+        "bank": 32,
+        "delay_us": 219.76
+      },
+      {
+        "irq": 51,
+        "bank": 0,
+        "delay_us": 206.216
+      },
+      {
+        "irq": 54,
+        "bank": 32,
+        "delay_us": 242.264
+      },
+      {
+        "irq": 57,
+        "bank": 0,
+        "delay_us": 209.152
+      }
+    ]
+  },
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 1577280,
+      "fat_times": {
+        "created": "2026-12-14T19:25:20",
+        "modified": "2026-12-14T19:25:20",
+        "creation_10ms": 1
+      },
+      "created_matches_wi": false,
+      "creation_delta_ms": null,
+      "decoded_frames": 57,
+      "distinct_frames": 57,
+      "decode_time_base": "1/25",
+      "dimensions": "4176x1984",
+      "audio": {
+        "decoded_stereo_samples_48k": 109440,
+        "silent": true,
+        "duration_s": 2.28,
+        "video_s": 2.28,
+        "delta_samples": 0.0,
+        "expected_wi_samples": 109440,
+        "length_match": true
+      }
+    },
+    {
+      "path": "/DCIM/100NZ_50/DSC_0002.MOV",
+      "size": 1592510,
+      "fat_times": {
+        "created": "2026-12-14T19:25:26",
+        "modified": "2026-12-14T19:25:26",
+        "creation_10ms": 93
+      },
+      "created_matches_wi": true,
+      "creation_delta_ms": null,
+      "decoded_frames": 57,
+      "distinct_frames": 57,
+      "decode_time_base": "1/25",
+      "dimensions": "4176x1984",
+      "audio": {
+        "decoded_stereo_samples_48k": 109440,
+        "silent": true,
+        "duration_s": 2.28,
+        "video_s": 2.28,
+        "delta_samples": 0.0,
+        "expected_wi_samples": 109440,
+        "length_match": true
+      }
+    }
+  ],
+  "multiple_frames": true,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "cycle": {
+    "passed": false,
+    "delivery_verified": false,
+    "failures": [
+      "FFmpeg or FAT metadata"
+    ],
+    "clips": [
+      {
+        "frames": 57,
+        "fps": 25,
+        "seconds": 2.28,
+        "file": "fat-001.mov",
+        "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+        "sha256": "19b2cc90f46b6b8cf9fd925601b759b3cc1bb817eac8a8e55b9c8d6664ed5053",
+        "saved_frames": 57,
+        "before_stop_command": 55,
+        "clock": {
+          "frames": 57,
+          "min_ns": 40000000,
+          "max_ns": 40000000,
+          "max_read_delay_ns": 192280,
+          "outside_1pct": 0,
+          "draining": [
+            56,
+            57
+          ]
+        },
+        "pending": [
+          3,
+          2,
+          2
+        ]
+      }
+    ],
+    "direct_iip": {
+      "status_masks": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "wi_wait_masks": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "wi_release_s": [
+        233.343,
+        233.672,
+        233.906,
+        234.14,
+        393.109,
+        393.281,
+        393.515,
+        393.75
+      ],
+      "pixel_dma": false
+    }
+  },
+  "iip_experiment": "Z50_IIP_REC_HOLD=1",
+  "avc_wait_iip": true,
+  "iip_schedule": "baseline",
+  "photo_exit": {
+    "states": [
+      {
+        "time": 417.343,
+        "at": "exit_10121e0c",
+        "layout": 3,
+        "different_from_photo": [
+          "0x1b",
+          "0x2d",
+          "0x2e"
+        ],
+        "stock_child": false,
+        "unregistered": [],
+        "preview_free": 0,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": false
+      },
+      {
+        "time": 417.468,
+        "at": "exit_1019091e",
+        "layout": 3,
+        "different_from_photo": [
+          "0x1b",
+          "0x2d",
+          "0x2e"
+        ],
+        "stock_child": false,
+        "unregistered": [],
+        "preview_free": 0,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": false
+      },
+      {
+        "time": 417.562,
+        "at": "exit_10121ea8",
+        "layout": 3,
+        "different_from_photo": [
+          "0x1b",
+          "0x2d",
+          "0x2e"
+        ],
+        "stock_child": false,
+        "unregistered": [
+          "0x2d",
+          "0x2e"
+        ],
+        "preview_free": null,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": false
+      },
+      {
+        "time": 419.156,
+        "at": "exit_1019083e",
+        "layout": 0,
+        "different_from_photo": [],
+        "stock_child": false,
+        "unregistered": [
+          "0x2d",
+          "0x2e"
+        ],
+        "preview_free": null,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": false
+      },
+      {
+        "time": 423.203,
+        "at": "sample",
+        "layout": 0,
+        "different_from_photo": [],
+        "stock_child": true,
+        "unregistered": [
+          "0x2d",
+          "0x2e"
+        ],
+        "preview_free": null,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": true
+      },
+      {
+        "time": 427.265,
+        "at": "sample",
+        "layout": 0,
+        "different_from_photo": [],
+        "stock_child": true,
+        "unregistered": [
+          "0x2d",
+          "0x2e"
+        ],
+        "preview_free": null,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": true
+      },
+      {
+        "time": 431.297,
+        "at": "sample",
+        "layout": 0,
+        "different_from_photo": [],
+        "stock_child": true,
+        "unregistered": [
+          "0x2d",
+          "0x2e"
+        ],
+        "preview_free": null,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": true
+      },
+      {
+        "time": 435.343,
+        "at": "sample",
+        "layout": 0,
+        "different_from_photo": [],
+        "stock_child": true,
+        "unregistered": [
+          "0x2d",
+          "0x2e"
+        ],
+        "preview_free": null,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": true
+      },
+      {
+        "time": 439.375,
+        "at": "sample",
+        "layout": 0,
+        "different_from_photo": [],
+        "stock_child": true,
+        "unregistered": [
+          "0x2d",
+          "0x2e"
+        ],
+        "preview_free": null,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": true
+      },
+      {
+        "time": 443.437,
+        "at": "sample",
+        "layout": 0,
+        "different_from_photo": [],
+        "stock_child": true,
+        "unregistered": [
+          "0x2d",
+          "0x2e"
+        ],
+        "preview_free": null,
+        "ready": 3,
+        "lock": 0,
+        "error_mask": 0,
+        "photo_memory": true
+      }
+    ],
+    "expected_layouts": {
+      "0": {
+        "34": [
+          2278233088,
+          13920256,
+          3480064
+        ],
+        "27": [
+          4263454720,
+          24087552,
+          12043776
+        ],
+        "45": null,
+        "46": null
+      },
+      "2": {
+        "34": [
+          2278233088,
+          13920256,
+          3480064
+        ],
+        "27": [
+          4022517760,
+          35696640,
+          17848320
+        ],
+        "45": [
+          2330984448,
+          811499520,
+          27049984
+        ],
+        "46": [
+          3142483968,
+          8294400,
+          4147200
+        ]
+      }
+    },
+    "confirmed": true
+  },
+  "attempt": 1,
+  "will_retry": false
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "t": 1.5,
+  "name": "load_item_d",
+  "lr": "0x1017f3e5",
+  "r0": "0x0000000f",
+  "r1": "0xc4f9e548",
+  "r2": "0xc4f9e554",
+  "r3": "0x0000005b",
+  "r4": "0x00000000",
+  "r6": "0x00000001"
+ },
+ {
+  "t": 1.5,
+  "name": "storage_read",
+  "lr": "0x101db6bd",
+  "r0": "0xc4f9e500",
+  "r1": "0xc4f9e554",
+  "r2": "0x00040000",
+  "r3": "0x00000069",
+  "r4": "0xc18894dc",
+  "r6": "0x0000000f",
+  "req": "00000000ac044ec278600100000000200000e01200001e1300000400000004000000000000000400949188c1ac044ec278600100",
+  "items": "5b00000060aa8cc11e000000b0044ec2"
+ },
+ {
+  "t": 1.5,
+  "name": "after_select_call",
+  "lr": "0x101db6bd",
+  "r0": "0x00016078",
+  "r1": "0xc4f9e4d8",
+  "r2": "0x0000001e",
+  "r3": "0xc20aca04",
+  "r4": "0xc4f9e500",
+  "r6": "0xc24e04b0"
+ },
+ {
+  "t": 1.5,
+  "name": "copy_index",
+  "lr": "0x1009ad19",
+  "r0": "0xffffffff",
+  "r1": "0x00000000",
+  "r2": "0x00000000",
+  "r3": "0x131e0000",
+  "r4": "0xc4f9e500",
+  "r6": "0xc24e04b0"
+ },
+ {
+  "t": 1.5,
+  "name": "read_result",
+  "lr": "0x1009ad19",
+  "r0": "0x00000000",
+  "r1": "0x00000000",
+  "r2": "0xc1888ed0",
+  "r3": "0x131e0000",
+  "r4": "0xc4f9e500",
+  "r6": "0xc24e04b0"
+ },
+ {
+  "t": 1.7,
+  "name": "load_item_a",
+  "lr": "0x1017f411",
+  "r0": "0x00000007",
+  "r1": "0xc2522914",
+  "r2": "0x0000f700",
+  "r3": "0x00000000",
+  "r4": "0x00000000",
+  "r6": "0x00000000"
+ },
+ {
+  "t": 1.7,
+  "name": "load_item_a",
+  "lr": "0x1017f42d",
+  "r0": "0x0000000d",
+  "r1": "0xc24f6524",
+  "r2": "0x00013bd8",
+  "r3": "0x00000000",
+  "r4": "0xc18c5888",
+  "r6": "0x00000000"
+ },
+ {
+  "t": 1.7,
+  "name": "load_item_a",
+  "lr": "0x1017f447",
+  "r0": "0x0000000e",
+  "r1": "0xc250a0fc",
+  "r2": "0x00013bd8",
+  "r3": "0x00000000",
+  "r4": "0xc18c5888",
+  "r6": "0x00000000"
+ },
+ {
+  "t": 3.2,
+  "name": "load_item_a",
+  "lr": "0x1017f649",
+  "r0": "0x00000010",
+  "r1": "0xc251dcd4",
+  "r2": "0x00004c40",
+  "r3": "0x00000000",
+  "r4": "0x00000001",
+  "r6": "0x00000003"
+ },
+ {
+  "final": {
+   "item3b": "0000000000000000000000000000000000000000000000000000000000000000",
+   "item38": "00000000000000000000000000000000",
+   "nor": "00000000008016000000000000000000"
+  },
+  "counts": {
+   "load_item_a": 4,
+   "load_item_b": 0,
+   "load_item_c": 0,
+   "load_item_d": 1,
+   "storage_read": 1,
+   "after_select_call": 1,
+   "copy_index": 1,
+   "endm_pos": 0,
+   "index_done": 0,
+   "read_result": 1
+  },
+  "provenance": {
+   "firmware": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin",
+    "bytes": 31404090,
+    "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+   },
+   "qemu": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "bytes": 9979670,
+    "sha256": "c68c25ca0bdd9e5d482f62265f29799e8f1ced419a6d954e68bbbf3219930fd0"
+   },
+   "generator": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+    "bytes": 102093,
+    "sha256": "a736d302750392beecb9431274a74900bee0b548b06f659dff480e3a6f76c3cb"
+   },
+   "overlay": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 226713,
+    "sha256": "7c98286b0f65ce6661a48d6a534d3c4e811393d1f61ba2c4369b66249acbb55b"
+   },
+   "python": "3.12.14",
+   "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+   "overlays": [
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+     "bytes": 11928,
+     "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+     "bytes": 226713,
+     "sha256": "7c98286b0f65ce6661a48d6a534d3c4e811393d1f61ba2c4369b66249acbb55b"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+     "bytes": 10755,
+     "sha256": "c644ab48e170d3ec85247a53a8e0c0fcba4b38545094434cebb0f2e553c06f4f"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+     "bytes": 28417,
+     "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+     "bytes": 4246,
+     "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+     "bytes": 8104,
+     "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-orientation.h",
+     "bytes": 4798,
+     "sha256": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+     "bytes": 97360,
+     "sha256": "7e1de3f3aacfdbeb06d60a62aef12a9ba093a0e421c23cbe6eb3985f568a6612"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+     "bytes": 1708,
+     "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+    }
+   ],
+   "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+   "binary_matches_build_manifest": false,
+   "source_matches_build_manifest": false,
+   "command": [
+    "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "-M",
+    "nikon-z50-display",
+    "-smp",
+    "2",
+    "-accel",
+    "tcg,thread=single",
+    "-display",
+    "none",
+    "-serial",
+    "none",
+    "-monitor",
+    "none",
+    "-chardev",
+    "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\probe-s159-nvload\\uart.log",
+    "-bios",
+    "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin",
+    "-device",
+    "loader,addr=0x10020000,cpu-num=0",
+    "-device",
+    "loader,addr=0x10020000,cpu-num=1",
+    "-gdb",
+    "tcp:127.0.0.1:51207",
+    "-S",
+    "-icount",
+    "shift=6,align=off,sleep=off",
+    "-d",
+    "guest_errors"
+   ],
+   "device_options": {
+    "Z50_MMIO_QUIET": "1",
+    "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\probe-s159-nvload\\graphics",
+    "Z50_RESEARCH_SHA256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+    "Z50_RESEARCH_LENGTH": "31404090",
+    "Z50_ORIENTATION_VARIANT": "1",
+    "Z50_EXMCU_TEST_DEVICE": "1",
+    "Z50_EXMCU_SYSTEM": "1",
+    "Z50_EXMCU_SYSTEM_STATUS": "0",
+    "Z50_EXMCU_SYSTEM_PUSH": "03000000000000000000000000000001000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100",
+    "Z50_EXMCU_BOOT_FRAMES": "500:16:2:01000000010000000000000034000000340000001800000000000000de150000ac1e00000000000060000000db8ec4230000000000000000000000000000000000000000000000000000000000000000010c0c0c0c0c0c0c0c0c0c0c50042003cb5500f4;200:4:2:13000000f1000000dd0b000000000000110b110b110b110b000000000000000000000000000000001e00000000001307d20544058307000000000000000000000000000000000000000000000000000000000000000000000000000000000000;200:4:2:03000000000000000100000000000000000000000000000000000000000000000000000000100000;800:4:2:130000000000000000000000000000000000000000000000000000000000000000000000000000000f0000009b09b205b905a0040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;1300:2:2:01000000010000000000000000000003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000",
+    "Z50_ORIENTATION_MODEL": "1",
+    "Z50_EXMCU_LENS_ACK": "1",
+    "Z50_NOR_FLASH": "1",
+    "Z50_NOR_IMAGE": "13420000:\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\hardware-inputs\\nor-s159\\nor-13420000.bin;13e80000:\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\hardware-inputs\\nor-s159\\nor-13e80000.bin"
+   }
+  }
+ }
+]

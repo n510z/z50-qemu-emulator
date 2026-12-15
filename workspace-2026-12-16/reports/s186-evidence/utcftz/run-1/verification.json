@@ -1,0 +1,120 @@
+{
+  "keys": [
+    45.062,
+    188.265
+  ],
+  "return_to_live_view_s": 340.015,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": 12,
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      13,
+      47,
+      35,
+      0,
+      316
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "drained_from": [
+    59
+  ],
+  "encoder_stops": [
+    60
+  ],
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 6623866,
+      "fat_times": {
+        "created": "2026-12-12T13:47:34",
+        "modified": "2026-12-12T13:47:34"
+      },
+      "created_matches_wi": true,
+      "decoded_frames": 60,
+      "distinct_frames": 2,
+      "dimensions": "1920x1080"
+    }
+  ],
+  "multiple_frames": true,
+  "scope": "Full video decode with normalized PTS. No timing, audio, sensor or Open Gate validation.",
+  "native_dates_match": true,
+  "previews": {
+    "NCTH": [
+      160,
+      120
+    ],
+    "NCVW": [
+      1920,
+      1080
+    ],
+    "NCM1": [
+      640,
+      360
+    ]
+  },
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": 0,
+    "startup_last": {
+      "t": 45.062,
+      "mode": 24,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "sequence": 64
+    },
+    "startup_peak_queue": 14,
+    "observed_start_s": 183.437,
+    "rec_to_start_s": 138.375,
+    "last": {
+      "t": 340.015,
+      "mode": 24,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 2,
+      "output_balance": 6,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "sequence": 12
+    }
+  }
+}

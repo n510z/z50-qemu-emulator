@@ -1,0 +1,20 @@
+test_generated_transport_rejects_unmodeled_operations (test_boot_lens.BootLens.test_generated_transport_rejects_unmodeled_operations) ... ok
+test_stock_decoder_matches_camera_capture (test_boot_lens.BootLens.test_stock_decoder_matches_camera_capture) ... ok
+test_generated_controller_and_sensor (test_orientation_device.OrientationDevice.test_generated_controller_and_sensor) ... ok
+test_native_gpio_reader_matches_camera_variant (test_orientation_variant.OrientationVariant.test_native_gpio_reader_matches_camera_variant) ... ok
+test_native_decoder_matches_camera (test_boot_battery.BatteryBootFrame.test_native_decoder_matches_camera) ... ok
+test_profile_includes_battery_before_periodic_status (test_boot_battery.BatteryBootFrame.test_profile_includes_battery_before_periodic_status) ... ok
+test_absent_observations_are_not_success (test_boot_health.BootMilestones.test_absent_observations_are_not_success) ... ok
+test_battery_error_result_is_not_ready (test_boot_health.BootMilestones.test_battery_error_result_is_not_ready) ... ok
+test_battery_fix_does_not_claim_power_or_display (test_boot_health.BootMilestones.test_battery_fix_does_not_claim_power_or_display) ... ok
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+test_console_passed (test_camera_console.CameraConsole.test_console_passed) ... ok
+test_dial_submit_accepted (test_camera_console.CameraConsole.test_dial_submit_accepted) ... ok
+test_manager_flags_readable (test_camera_console.CameraConsole.test_manager_flags_readable) ... ok
+test_setting_read_native (test_camera_console.CameraConsole.test_setting_read_native) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 62.673s
+
+OK

@@ -1,0 +1,378 @@
+[
+  {
+    "frame": 0,
+    "matches": 40,
+    "inliers": 39,
+    "rms_px": 0.177,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2252,
+      "edge_loss_percent": [
+        -0.0913,
+        -0.1339
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3047,
+      "edge_loss_percent": [
+        -0.0286,
+        -0.2761
+      ]
+    },
+    "rectangular_overlap_percent": 100.0
+  },
+  {
+    "frame": 12,
+    "matches": 37,
+    "inliers": 37,
+    "rms_px": 0.135,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [
+      "bottom"
+    ],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        697.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.226,
+      "edge_loss_percent": [
+        -0.09,
+        -0.136
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.313,
+      "edge_loss_percent": [
+        -0.03,
+        -0.2829
+      ]
+    },
+    "rectangular_overlap_percent": null
+  },
+  {
+    "frame": 25,
+    "matches": 39,
+    "inliers": 38,
+    "rms_px": 0.139,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2232,
+      "edge_loss_percent": [
+        -0.0865,
+        -0.1366
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3111,
+      "edge_loss_percent": [
+        -0.0292,
+        -0.2818
+      ]
+    },
+    "rectangular_overlap_percent": 100.0
+  },
+  {
+    "frame": 50,
+    "matches": 39,
+    "inliers": 39,
+    "rms_px": 0.181,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2207,
+      "edge_loss_percent": [
+        -0.087,
+        -0.1336
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3072,
+      "edge_loss_percent": [
+        -0.0296,
+        -0.2776
+      ]
+    },
+    "rectangular_overlap_percent": 100.0
+  },
+  {
+    "frame": 75,
+    "matches": 38,
+    "inliers": 38,
+    "rms_px": 0.128,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2245,
+      "edge_loss_percent": [
+        -0.0877,
+        -0.1368
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3114,
+      "edge_loss_percent": [
+        -0.0306,
+        -0.2808
+      ]
+    },
+    "rectangular_overlap_percent": 100.0
+  },
+  {
+    "frame": 100,
+    "matches": 41,
+    "inliers": 41,
+    "rms_px": 0.166,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2291,
+      "edge_loss_percent": [
+        -0.09,
+        -0.1391
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3023,
+      "edge_loss_percent": [
+        -0.0262,
+        -0.2762
+      ]
+    },
+    "rectangular_overlap_percent": 100.0
+  },
+  {
+    "frame": 125,
+    "matches": 37,
+    "inliers": 37,
+    "rms_px": 0.123,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [
+      "bottom"
+    ],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        697.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2233,
+      "edge_loss_percent": [
+        -0.0886,
+        -0.1347
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3124,
+      "edge_loss_percent": [
+        -0.0298,
+        -0.2826
+      ]
+    },
+    "rectangular_overlap_percent": null
+  },
+  {
+    "frame": 148,
+    "matches": 37,
+    "inliers": 37,
+    "rms_px": 0.127,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [
+      "bottom"
+    ],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        697.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2234,
+      "edge_loss_percent": [
+        -0.0881,
+        -0.1353
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3125,
+      "edge_loss_percent": [
+        -0.0299,
+        -0.2826
+      ]
+    },
+    "rectangular_overlap_percent": null
+  },
+  {
+    "frame": 150,
+    "matches": 40,
+    "inliers": 40,
+    "rms_px": 0.135,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2237,
+      "edge_loss_percent": [
+        -0.0882,
+        -0.1355
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3083,
+      "edge_loss_percent": [
+        -0.0298,
+        -0.2785
+      ]
+    },
+    "rectangular_overlap_percent": 100.0
+  },
+  {
+    "frame": 152,
+    "matches": 40,
+    "inliers": 39,
+    "rms_px": 0.184,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.2339,
+      "edge_loss_percent": [
+        -0.0918,
+        -0.1421
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.3097,
+      "edge_loss_percent": [
+        -0.0292,
+        -0.2805
+      ]
+    },
+    "rectangular_overlap_percent": 100.0
+  }
+]

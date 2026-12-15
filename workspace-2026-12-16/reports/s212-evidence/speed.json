@@ -1,0 +1,115 @@
+{
+  "assumption": "Uniform arrivals, single serial server, repeated 4K30 delays. No clock writes.",
+  "min_median_max": [
+    25.156479166666667,
+    25.239645833333334,
+    25.371958333333332
+  ],
+  "gain_for_10pct_frame_headroom_at_max": 1.1276425925925926,
+  "bursts": [
+    {
+      "tag": "32",
+      "seconds": 4.974556700000903,
+      "count": 159,
+      "max_poll_gap_s": 0.07456460000139487,
+      "pending_first_last": [
+        6,
+        6
+      ],
+      "depth_first_last": [
+        6,
+        6
+      ],
+      "periodic_estimate_at_requested_rate": {
+        "uncompleted": 0,
+        "drain_ms": 0
+      },
+      "work_ms_at_max_sample": 4034.1413749999997,
+      "elapsed_ms": 4974.556700000903
+    },
+    {
+      "tag": "35",
+      "seconds": 1.5178073499992024,
+      "count": 53,
+      "max_poll_gap_s": 0.10696250000000873,
+      "pending_first_last": [
+        6,
+        11
+      ],
+      "depth_first_last": null,
+      "periodic_estimate_at_requested_rate": {
+        "uncompleted": 0,
+        "drain_ms": 0
+      },
+      "work_ms_at_max_sample": 1344.7137916666666,
+      "elapsed_ms": 1517.8073499992024
+    },
+    {
+      "tag": "40",
+      "seconds": 0.7048615500007145,
+      "count": 27,
+      "max_poll_gap_s": 0.5792037999999593,
+      "pending_first_last": [
+        6,
+        18
+      ],
+      "depth_first_last": [
+        6,
+        17
+      ],
+      "periodic_estimate_at_requested_rate": {
+        "uncompleted": 1,
+        "drain_ms": 6.462312499999939
+      },
+      "work_ms_at_max_sample": 685.042875,
+      "elapsed_ms": 704.8615500007145
+    }
+  ],
+  "trials": [
+    {
+      "gain": 1,
+      "median_ms": 25.239645833333334,
+      "longest_ms": 25.371958333333332,
+      "simulated_60s_40fps": {
+        "uncompleted": 23,
+        "drain_ms": 574.2088541667181
+      }
+    },
+    {
+      "gain": 1.02,
+      "median_ms": 24.744750816993463,
+      "longest_ms": 24.874468954248364,
+      "simulated_60s_40fps": {
+        "uncompleted": 0,
+        "drain_ms": 0
+      }
+    },
+    {
+      "gain": 1.05,
+      "median_ms": 24.037757936507937,
+      "longest_ms": 24.16376984126984,
+      "simulated_60s_40fps": {
+        "uncompleted": 0,
+        "drain_ms": 0
+      }
+    },
+    {
+      "gain": 1.1,
+      "median_ms": 22.945132575757576,
+      "longest_ms": 23.065416666666664,
+      "simulated_60s_40fps": {
+        "uncompleted": 0,
+        "drain_ms": 0
+      }
+    },
+    {
+      "gain": 1.25,
+      "median_ms": 20.191716666666668,
+      "longest_ms": 20.297566666666665,
+      "simulated_60s_40fps": {
+        "uncompleted": 0,
+        "drain_ms": 0
+      }
+    }
+  ]
+}

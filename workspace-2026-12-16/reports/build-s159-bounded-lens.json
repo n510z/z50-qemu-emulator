@@ -1,0 +1,10 @@
+{
+  "scope": "Recompiled board object and relinked existing QEMU objects; not a clean full build",
+  "files": {
+    "emulator/.build/build/qemu-system-arm.exe": "a5032084d3a82b17b95d100b95c4f4a98b7ef86475bb40d80c677c92f239d861",
+    "emulator/prepare_z50.py": "2bb97d188361860f20e1e821aa44cf119dc3fa96844153dd11bd21322537a0d0",
+    "emulator/qemu/nikon-z50-display.c": "e9a54c2059527f4cd07ee0c8685e12c39a18378555fdc345df85c332a367d094",
+    "emulator/models/nikon-z50-orientation.h": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f",
+    "firmware/extracted/z50-eg-stock.bin": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+  }
+}

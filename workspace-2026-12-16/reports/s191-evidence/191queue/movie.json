@@ -1,0 +1,194 @@
+{
+  "input_path": {
+    "transfers": 27,
+    "wi_order": true,
+    "m3_handshake": true,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": 0,
+    "grids": 0,
+    "distinct_slots": 27,
+    "contiguous": true,
+    "input_frames": 1,
+    "windows": [
+      1
+    ],
+    "geometries": [
+      "3840x2560"
+    ],
+    "sensor_spans": [
+      [
+        16,
+        3696
+      ]
+    ],
+    "submitted_only": 23,
+    "x264": true,
+    "errors": 0
+  },
+  "keys": [
+    73.438,
+    120.032
+  ],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": 12,
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      18,
+      24,
+      21,
+      0,
+      492
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "drained_from": [],
+  "encoder_stops": [
+    27
+  ],
+  "encoder_timing": {
+    "frame_irqs": 27,
+    "stop_ms": 1813.783,
+    "bank_refills": [
+      {
+        "irq": 3,
+        "bank": 0,
+        "delay_us": 5382.024
+      },
+      {
+        "irq": 6,
+        "bank": 32,
+        "delay_us": 3686.144
+      },
+      {
+        "irq": 9,
+        "bank": 0,
+        "delay_us": 5061.224
+      },
+      {
+        "irq": 12,
+        "bank": 32,
+        "delay_us": 4188.056
+      },
+      {
+        "irq": 15,
+        "bank": 0,
+        "delay_us": 4167.448
+      },
+      {
+        "irq": 18,
+        "bank": 32,
+        "delay_us": 4112.968
+      },
+      {
+        "irq": 21,
+        "bank": 0,
+        "delay_us": 4267.888
+      },
+      {
+        "irq": 24,
+        "bank": 32,
+        "delay_us": 4080.944
+      },
+      {
+        "irq": 27,
+        "bank": 0,
+        "delay_us": 4050.624
+      }
+    ]
+  },
+  "fat_error": null,
+  "movies": [],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "incomplete_command_cycle",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": {
+      "completed": true,
+      "events": 5,
+      "signalled": true,
+      "frames": 1,
+      "wall_s": 1.078
+    },
+    "startup_last": {
+      "t": 73.438,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 78,
+      "sequence": 64
+    },
+    "startup_peak_queue": 13,
+    "observed_start_s": 82.407,
+    "rec_to_start_s": 8.969,
+    "last": {
+      "t": 203.016,
+      "mode": 16,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 0,
+      "prep": 6,
+      "rec_state": 2,
+      "input_balance": 1,
+      "output_balance": 5,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "0f",
+      "workers": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        1
+      ],
+      "allocated": 0,
+      "sequence": 40
+    }
+  }
+}

@@ -1,0 +1,739 @@
+{
+  "cpu25": {
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 12977572,
+      "sha256": "87b996e1dc67e7cfb11760a15d36ea3b9792a13d710c45fc2abb829504ea8c32"
+    },
+    "request": null,
+    "last": {
+      "t": 117.093,
+      "name": "sample",
+      "mode": 25,
+      "prep": 0,
+      "queue": 60,
+      "stop_count": 55,
+      "allocated": 73,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 133,
+      "output_balance": 399,
+      "rec_workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "og": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ]
+    },
+    "waits": {}
+  },
+  "irqcontrol": {
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 12978084,
+      "sha256": "3ba69ab9a8c5a9419cc90cc84fd4900c98af59ae283c9b0354780bc79a873cc4"
+    },
+    "request": {
+      "t": 37.375,
+      "name": "sample",
+      "mode": 25,
+      "prep": 0,
+      "queue": 0,
+      "stop_count": 64,
+      "allocated": 83,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "rec_workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "og": [
+        0,
+        0
+      ],
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ]
+    },
+    "last": {
+      "t": 349.968,
+      "name": "sample",
+      "mode": 16,
+      "prep": 3,
+      "queue": 1,
+      "stop_count": 39,
+      "allocated": 406,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 4294967295,
+      "output_balance": 4294967293,
+      "rec_workers": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "og": [
+        0,
+        0
+      ],
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ]
+    },
+    "waits": {}
+  },
+  "bank": {
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 12978084,
+      "sha256": "0d2d8519b0db94feaa467ff242176053671e5b44921f7c00fc1c9e1e05001549"
+    },
+    "request": {
+      "t": 79.016,
+      "name": "sample",
+      "mode": 25,
+      "prep": 0,
+      "queue": 0,
+      "stop_count": 69,
+      "allocated": 80,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 2,
+      "output_balance": 6,
+      "rec_workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "og": [
+        827606863,
+        827606863
+      ],
+      "row5": [
+        4000,
+        2688,
+        6,
+        8,
+        3976,
+        2640,
+        3976,
+        2640
+      ]
+    },
+    "last": {
+      "t": 310.0,
+      "name": "sample",
+      "mode": 16,
+      "prep": 3,
+      "queue": 0,
+      "stop_count": 42,
+      "allocated": 461,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "rec_workers": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "og": [
+        827606863,
+        827606863
+      ],
+      "row5": [
+        4000,
+        2688,
+        6,
+        8,
+        3976,
+        2640,
+        3976,
+        2640
+      ]
+    },
+    "waits": {
+      "04190009": {
+        "ok": 6,
+        "failed": 0,
+        "first_s": 79.047
+      },
+      "04190006": {
+        "ok": 6,
+        "failed": 0,
+        "first_s": 79.063
+      },
+      "mipu_frame": {
+        "ok": 4,
+        "failed": 2,
+        "first_s": 79.266
+      },
+      "iip_main": {
+        "ok": 4,
+        "failed": 2,
+        "first_s": 79.375
+      },
+      "input": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 81.078
+      },
+      "output": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 81.078
+      }
+    }
+  },
+  "workers": {
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 12978084,
+      "sha256": "0d2d8519b0db94feaa467ff242176053671e5b44921f7c00fc1c9e1e05001549"
+    },
+    "request": {
+      "t": 40.797,
+      "name": "sample",
+      "mode": 25,
+      "prep": 0,
+      "queue": 0,
+      "stop_count": 58,
+      "allocated": 67,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 1,
+      "output_balance": 0,
+      "rec_workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "og": [
+        0,
+        0
+      ],
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ]
+    },
+    "last": {
+      "t": 116.016,
+      "name": "sample",
+      "mode": 16,
+      "prep": 3,
+      "queue": 0,
+      "stop_count": 56,
+      "allocated": 84,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 0,
+      "output_balance": 4294967293,
+      "rec_workers": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "og": [
+        0,
+        0
+      ],
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ]
+    },
+    "waits": {},
+    "waiting": {
+      "t": 40.891,
+      "name": "0x100aec00",
+      "pc": "0x100aec00",
+      "error_mask": 0,
+      "error_1814": 0,
+      "wait_mask": 751,
+      "fe_flags": 2,
+      "fe_drain": 0,
+      "fe_pending": 0,
+      "fe_context": "04040402040200010000000097810710e9900710",
+      "svc15": "00090519192000000414020000020303230000000000000000000000010000020206000000000000",
+      "cap_sm": 2,
+      "allocated": 67,
+      "submitted": 86,
+      "stop_count": 58,
+      "stop_acks": 0,
+      "retained_count": 0,
+      "output_balance": 0,
+      "input_balance": 1,
+      "output_live": 25,
+      "ready": 3,
+      "lvsub": "0200",
+      "lock": 0,
+      "mode": 25,
+      "prep": 0,
+      "movie_buffer": 0,
+      "setting": 1,
+      "remaining_ms": 192000,
+      "card_allowed": 1,
+      "card_state": 0,
+      "volume_event": 1,
+      "media_state": 5,
+      "media_second": 1,
+      "media_index": 0,
+      "output_request": 1,
+      "output_mode": 2,
+      "display_block": 0,
+      "display_mask": 1,
+      "display_config": "d002e00100002600d002ba018007380408011c007806bc0301000000",
+      "frame_control": "0102190000000000f073aac26071aac243231410df6b1410237614105576141000000000000000000000000000000000000000000100000000000000000000000000000000000000000000003d0000003d00000001000000000000000700000000000000",
+      "lens_service": "0012",
+      "lens_mount": "01010201",
+      "op": 18,
+      "callback": "0x1006547b",
+      "event1": 0,
+      "lvsvc": "0303020401038b00",
+      "obj": [
+        0,
+        0,
+        0
+      ],
+      "capture": "07000000",
+      "queue": 0,
+      "callbacks": "b74006107b540610",
+      "keys": "0300000000000100",
+      "movie_ui": [
+        2,
+        5,
+        0,
+        0
+      ],
+      "og": [
+        0,
+        0
+      ],
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ],
+      "rec_state": 0,
+      "rec_result": 0,
+      "rec_workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rec_words": [
+        0,
+        0,
+        0
+      ],
+      "iip_frame": 130,
+      "job_header": [
+        10,
+        0,
+        3265950048,
+        3266986432,
+        0,
+        0,
+        0,
+        5,
+        1,
+        3254221080,
+        32,
+        0,
+        3254221080,
+        64,
+        0,
+        3254221080,
+        128,
+        0,
+        3254221080,
+        256,
+        0,
+        3254221080,
+        512,
+        0,
+        5,
+        4,
+        10,
+        4,
+        0,
+        0
+      ],
+      "job_table": [
+        16777448,
+        269549629,
+        22,
+        4096,
+        2,
+        0,
+        1313166924,
+        68,
+        16777296,
+        1313166924,
+        68,
+        269375533,
+        67108864,
+        269167019,
+        269167023,
+        16777444
+      ],
+      "job_stage": [
+        3266987784,
+        3247010024,
+        3267005252,
+        2,
+        3266987292,
+        269027439,
+        1124597761,
+        3266987284,
+        3266987056,
+        1,
+        50331648,
+        3266987784
+      ],
+      "job_functions": [
+        0,
+        0,
+        269166743,
+        0,
+        0,
+        269151233,
+        0,
+        0,
+        269166739,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "workers": [
+        [
+          0,
+          "0xc18970e8",
+          1,
+          "0x3000000",
+          "0xc2ba451c",
+          [
+            "0x100b2897",
+            "0x100aec01",
+            "0x100b2893",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ]
+        ],
+        [
+          1,
+          "0xc1897200",
+          4294967295,
+          "0x10000000",
+          "0xc2ba4548",
+          [
+            "0x100aeded",
+            "0x100b0c37",
+            "0x100aec1b",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ]
+        ],
+        [
+          2,
+          "0xc1897318",
+          4294967295,
+          "0x20000000",
+          "0xc2ba4574",
+          [
+            "0x100b0821",
+            "0x100aec1b",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ]
+        ],
+        [
+          3,
+          "0xc1897430",
+          0,
+          "0x30000000",
+          "0xc2ba45a0",
+          [
+            "0x100b0aa3",
+            "0x100aec1b",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ]
+        ],
+        [
+          4,
+          "0xc1897548",
+          4294967295,
+          "0x42000000",
+          "0xc2ba45cc",
+          [
+            "0x100b131d",
+            "0x100aec1b",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ]
+        ],
+        [
+          5,
+          "0xc1897778",
+          4294967295,
+          "0x53000000",
+          "0xc2ba45f8",
+          [
+            "0x100b23e7",
+            "0x100b25c1",
+            "0x100b1add",
+            "0x100aec1b",
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ]
+        ]
+      ],
+      "regs": {
+        "r0": "0xc2ba4708",
+        "r1": "0x100aec01",
+        "r2": "0xc18970e8",
+        "r3": "0x00000003",
+        "r4": "0xc2ba4514",
+        "r5": "0x00000000",
+        "r6": "0xc2aa7160",
+        "r7": "0xc18aa408",
+        "r8": "0x00000008",
+        "r9": "0x00000004",
+        "r10": "0x00000000",
+        "r11": "0x00000000",
+        "r12": "0x80300500",
+        "r14": "0x100e57d7"
+      }
+    }
+  },
+  "stages": {
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 12978084,
+      "sha256": "0d2d8519b0db94feaa467ff242176053671e5b44921f7c00fc1c9e1e05001549"
+    },
+    "request": {
+      "t": 65.907,
+      "name": "sample",
+      "mode": 25,
+      "prep": 0,
+      "queue": 0,
+      "stop_count": 57,
+      "allocated": 68,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "rec_workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "og": [
+        0,
+        0
+      ],
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ]
+    },
+    "last": {
+      "t": 155.0,
+      "name": "sample",
+      "mode": 16,
+      "prep": 3,
+      "queue": 0,
+      "stop_count": 55,
+      "allocated": 122,
+      "ready": 3,
+      "lock": 0,
+      "error_mask": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "rec_workers": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "og": [
+        0,
+        0
+      ],
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ]
+    },
+    "waits": {}
+  }
+}

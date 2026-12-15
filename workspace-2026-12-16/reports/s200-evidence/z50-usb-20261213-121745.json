@@ -1,0 +1,57 @@
+{
+  "utc": "2026-12-13T09:17:45.302188+00:00",
+  "model": "Z 50",
+  "firmware": "V2.60",
+  "storage": [
+    {
+      "id": "0x10001",
+      "response": "0x2001",
+      "storage_type": 4,
+      "filesystem": 3,
+      "access": 2,
+      "capacity": 63831015424,
+      "free": 54267609088,
+      "images": 7527
+    }
+  ],
+  "battery": 100,
+  "selector": 1,
+  "movie_size": 0,
+  "app": 0,
+  "lv": 0,
+  "usbw": {
+    "version": 148,
+    "movie_gate": 1
+  },
+  "prm": 1432180053,
+  "request": 1431655765,
+  "active": 1431655765,
+  "tg": 3174,
+  "ready": 3,
+  "mask": 0,
+  "row5": [
+    4000,
+    2268,
+    6,
+    8,
+    3976,
+    2236,
+    3976,
+    2236
+  ],
+  "ring": "0x213cb929",
+  "frames": [
+    {
+      "counter": 463,
+      "mode": 3
+    },
+    {
+      "counter": 469,
+      "mode": 3
+    },
+    {
+      "counter": 475,
+      "mode": 3
+    }
+  ]
+}

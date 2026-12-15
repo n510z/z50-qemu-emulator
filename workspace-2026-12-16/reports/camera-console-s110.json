@@ -1,0 +1,144 @@
+{
+ "firmware": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SD.BIN",
+ "commands": [
+  {
+   "setting": "0x158e",
+   "value": 0,
+   "command": "read 0x158e"
+  },
+  {
+   "command": "dial_main 1",
+   "detents": 1,
+   "submit_ret": 0,
+   "hypothesis": "detent offsets +0x10/+0x14 (z6 lineage, same submit fn)",
+   "mgr": "0xc1f94b84",
+   "event_flags": "0x1"
+  },
+  {
+   "command": "dial_main -1",
+   "detents": -1,
+   "submit_ret": 0,
+   "hypothesis": "detent offsets +0x10/+0x14 (z6 lineage, same submit fn)",
+   "mgr": "0xc1f94b84",
+   "event_flags": "0xffffffff"
+  },
+  {
+   "command": "dial_sub 2",
+   "detents": 2,
+   "submit_ret": 0,
+   "hypothesis": "detent offsets +0x10/+0x14 (z6 lineage, same submit fn)",
+   "mgr": "0xc1f94b84",
+   "event_flags": "0x0"
+  },
+  {
+   "mgr": "0xc1f94b84",
+   "event_flags": "0x0",
+   "command": "flags"
+  }
+ ],
+ "passed": true,
+ "directory": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\camera-console-s110",
+ "provenance": {
+  "firmware": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SD.BIN",
+   "bytes": 31406138,
+   "sha256": "b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894"
+  },
+  "qemu": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 9959660,
+   "sha256": "6a1cb3b429134f9ea89da2c284c43fa5beaee3d6eac07a473ba30eadb051d85b"
+  },
+  "generator": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 67000,
+   "sha256": "d7a059939f34c2edc526d2100b4e3839e285ca9ab40e73039b3cd9645f64e8bb"
+  },
+  "overlay": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 205568,
+   "sha256": "b4aec9bb23a3448a7c3d67b8ff389f9ca12a179145ce98f9afba9a0c8999f0f7"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 205568,
+    "sha256": "b4aec9bb23a3448a7c3d67b8ff389f9ca12a179145ce98f9afba9a0c8999f0f7"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 10785,
+    "sha256": "027a4065662c1c46425dd33cc3487bdf71fce3d8e13b52796d6214fd2923cdca"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4246,
+    "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 8104,
+    "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 84394,
+    "sha256": "a24beb730a589502459c00eb03f034b14002ec1458a2eb308f703f0aed0261be"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": false,
+  "source_matches_build_manifest": false,
+  "command": [
+   "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\camera-console-s110\\uart.log",
+   "-bios",
+   "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SD.BIN",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:63978",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\sd-lab.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\camera-console-s110\\graphics",
+   "Z50_RESEARCH_SHA256": "b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894",
+   "Z50_RESEARCH_LENGTH": "31406138"
+  }
+ },
+ "outcome": "completed"
+}

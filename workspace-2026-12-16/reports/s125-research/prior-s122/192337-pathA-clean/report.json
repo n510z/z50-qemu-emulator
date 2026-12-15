@@ -1,0 +1,124 @@
+{
+ "label": "pathA-clean",
+ "arm": "pathA",
+ "steps": [
+  [
+   1794155017.28,
+   "identify",
+   {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 1,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+   }
+  ],
+  [
+   1794155017.29,
+   "D1A6/D0A0/D0A4",
+   [
+    1,
+    0,
+    16384
+   ]
+  ],
+  [
+   1794155017.5,
+   "rom_s122",
+   {
+    "S122": true,
+    "S123": false,
+    "S124": false
+   }
+  ],
+  [
+   1794155017.52,
+   "events_flush",
+   [
+    [
+     "0x4008",
+     "0x0"
+    ],
+    [
+     "0x4006",
+     "0xd0b5"
+    ]
+   ]
+  ],
+  [
+   1794155019.09,
+   "arm",
+   {
+    "width": 4000,
+    "t1_out_w": 4000,
+    "t1_in_w": 5600,
+    "t2_b": 492,
+    "predicted_b": 492,
+    "stride": 6000,
+    "height": 2268,
+    "flags": 239,
+    "tiles": null,
+    "source": "Z:\\proshivka\\emulator\\output\\open-gate-s120\\EG1630VR.BIN",
+    "writes": 165
+   }
+  ],
+  [
+   1794155019.29,
+   "prm",
+   {
+    "magic": "0x314d5250",
+    "flags": 239,
+    "stride": 6000,
+    "width": 4000,
+    "height": 2268,
+    "hit_t1": 0,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 4000,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xf8c000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1f403e8",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794155019.3,
+   "D1F0",
+   "0x2001"
+  ],
+  [
+   1794155019.33,
+   "StartLiveView",
+   "0x2001"
+  ],
+  [
+   1794155021.34,
+   "D0A4_before",
+   0
+  ],
+  [
+   1794155021.35,
+   "lv_preview",
+   35515
+  ],
+  [
+   1794155022.65,
+   "StartMovieRecord",
+   "0x2001"
+  ]
+ ]
+}

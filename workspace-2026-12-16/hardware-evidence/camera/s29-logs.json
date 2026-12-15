@@ -1,0 +1,626 @@
+{
+ "schema": 1,
+ "status": "logs_found",
+ "files": [
+  {
+   "file": "WSPC.BIN",
+   "status": "complete",
+   "header": {
+    "magic": "0x33534c57",
+    "stacd": 66316,
+    "samples": 560,
+    "interval_ms": 33,
+    "record_bytes": 280,
+    "flags": 7,
+    "base_1b": "0xefc2c000",
+    "slot_1b": "0x1105800",
+    "base_20": "0xf1e37000",
+    "slot_20": "0x1e0e00",
+    "window_sample0": 90,
+    "window_sample1": 270,
+    "window_sample2": 450,
+    "window_bytes": 16384,
+    "completed": 560,
+    "total_bytes": 255168
+   },
+   "completed_word_stale": false,
+   "time_ms": "sample i ~ 100 + i*(33 ms + sampling cost)",
+   "spawn_context": {
+    "slot": 12,
+    "branch": "preview",
+    "s19_condition": true,
+    "size_code": 1
+   },
+   "index_mismatch": [],
+   "delay_errors": [],
+   "pools": {
+    "0x1b": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    },
+    "0x20": {
+     "in_use_count_values": [
+      0,
+      2
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 2,
+     "first_pointer_changes": [
+      1,
+      234
+     ],
+     "last_pointer_change": 234
+    },
+    "0x1d": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    },
+    "0x22": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    },
+    "0x24": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    }
+   },
+   "descriptors_1b": [
+    {
+     "word": 9,
+     "distinct": 0,
+     "first": []
+    },
+    {
+     "word": 10,
+     "distinct": 0,
+     "first": []
+    }
+   ],
+   "fingerprints": [
+    {
+     "name": "0x1b slot0 +0x22000",
+     "zero": false,
+     "changes": 3,
+     "change_samples": [
+      535,
+      537,
+      544
+     ],
+     "last_change": 544,
+     "cadence": {
+      "median_gap_samples": 4.5,
+      "median_gap_ms": 148.5
+     }
+    },
+    {
+     "name": "0x1b slot0 +0xa0000",
+     "zero": false,
+     "changes": 3,
+     "change_samples": [
+      535,
+      537,
+      544
+     ],
+     "last_change": 544,
+     "cadence": {
+      "median_gap_samples": 4.5,
+      "median_gap_ms": 148.5
+     }
+    },
+    {
+     "name": "0x1b slot1 +0x22000",
+     "zero": false,
+     "changes": 1,
+     "change_samples": [
+      536
+     ],
+     "last_change": 536,
+     "cadence": null
+    },
+    {
+     "name": "0x1b slot1 +0xa0000",
+     "zero": false,
+     "changes": 1,
+     "change_samples": [
+      536
+     ],
+     "last_change": 536,
+     "cadence": null
+    },
+    {
+     "name": "0x20 slot0 +0xa0000",
+     "zero": false,
+     "changes": 0,
+     "change_samples": [],
+     "last_change": null,
+     "cadence": null
+    },
+    {
+     "name": "0x20 slot1 +0xa0000",
+     "zero": false,
+     "changes": 0,
+     "change_samples": [],
+     "last_change": null,
+     "cadence": null
+    }
+   ],
+   "windows": [
+    {
+     "sample": 90,
+     "slot": 0,
+     "mean": 169.3,
+     "std": 15.1,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1678,
+       "corr": 0.028
+      },
+      {
+       "stride": 1880,
+       "corr": 0.027
+      },
+      {
+       "stride": 1478,
+       "corr": 0.025
+      }
+     ]
+    },
+    {
+     "sample": 90,
+     "slot": 1,
+     "mean": 87.8,
+     "std": 22.7,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1158,
+       "corr": 0.025
+      },
+      {
+       "stride": 2096,
+       "corr": 0.023
+      },
+      {
+       "stride": 1068,
+       "corr": 0.022
+      }
+     ]
+    },
+    {
+     "sample": 270,
+     "slot": 0,
+     "mean": 169.3,
+     "std": 15.1,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1678,
+       "corr": 0.028
+      },
+      {
+       "stride": 1880,
+       "corr": 0.027
+      },
+      {
+       "stride": 1478,
+       "corr": 0.025
+      }
+     ],
+     "changed_since_sample90": 0
+    },
+    {
+     "sample": 270,
+     "slot": 1,
+     "mean": 87.8,
+     "std": 22.7,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1158,
+       "corr": 0.025
+      },
+      {
+       "stride": 2096,
+       "corr": 0.023
+      },
+      {
+       "stride": 1068,
+       "corr": 0.022
+      }
+     ],
+     "changed_since_sample90": 0
+    },
+    {
+     "sample": 450,
+     "slot": 0,
+     "mean": 169.3,
+     "std": 15.1,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1678,
+       "corr": 0.028
+      },
+      {
+       "stride": 1880,
+       "corr": 0.027
+      },
+      {
+       "stride": 1478,
+       "corr": 0.025
+      }
+     ],
+     "changed_since_sample270": 0
+    },
+    {
+     "sample": 450,
+     "slot": 1,
+     "mean": 87.8,
+     "std": 22.7,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1158,
+       "corr": 0.025
+      },
+      {
+       "stride": 2096,
+       "corr": 0.023
+      },
+      {
+       "stride": 1068,
+       "corr": 0.022
+      }
+     ],
+     "changed_since_sample270": 0
+    }
+   ],
+   "interpretation": "Fingerprint changes measure when bytes changed, sampled about every interval; not synchronised with frame-done. No change after a sample = writes stopped there or cached/unchanged scene; native clean+invalidate preceded every read."
+  },
+  {
+   "file": "WSRC.BIN",
+   "status": "complete",
+   "header": {
+    "magic": "0x33534c57",
+    "stacd": 66060,
+    "samples": 560,
+    "interval_ms": 33,
+    "record_bytes": 280,
+    "flags": 7,
+    "base_1b": "0xefc2c000",
+    "slot_1b": "0x1105800",
+    "base_20": "0xf1e37000",
+    "slot_20": "0x1e0e00",
+    "window_sample0": 90,
+    "window_sample1": 270,
+    "window_sample2": 450,
+    "window_bytes": 16384,
+    "completed": 560,
+    "total_bytes": 255168
+   },
+   "completed_word_stale": false,
+   "time_ms": "sample i ~ 100 + i*(33 ms + sampling cost)",
+   "spawn_context": {
+    "slot": 12,
+    "branch": "record",
+    "s19_condition": true,
+    "size_code": 1
+   },
+   "index_mismatch": [],
+   "delay_errors": [],
+   "pools": {
+    "0x1b": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    },
+    "0x20": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    },
+    "0x1d": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    },
+    "0x22": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    },
+    "0x24": {
+     "in_use_count_values": [
+      0
+     ],
+     "in_use_first": [
+      0
+     ],
+     "in_use_last": [
+      0
+     ],
+     "pointer_changes": 0,
+     "first_pointer_changes": [],
+     "last_pointer_change": null
+    }
+   },
+   "descriptors_1b": [
+    {
+     "word": 9,
+     "distinct": 0,
+     "first": []
+    },
+    {
+     "word": 10,
+     "distinct": 0,
+     "first": []
+    }
+   ],
+   "fingerprints": [
+    {
+     "name": "0x1b slot0 +0x22000",
+     "zero": false,
+     "changes": 0,
+     "change_samples": [],
+     "last_change": null,
+     "cadence": null
+    },
+    {
+     "name": "0x1b slot0 +0xa0000",
+     "zero": false,
+     "changes": 0,
+     "change_samples": [],
+     "last_change": null,
+     "cadence": null
+    },
+    {
+     "name": "0x1b slot1 +0x22000",
+     "zero": false,
+     "changes": 0,
+     "change_samples": [],
+     "last_change": null,
+     "cadence": null
+    },
+    {
+     "name": "0x1b slot1 +0xa0000",
+     "zero": false,
+     "changes": 0,
+     "change_samples": [],
+     "last_change": null,
+     "cadence": null
+    },
+    {
+     "name": "0x20 slot0 +0xa0000",
+     "zero": false,
+     "changes": 0,
+     "change_samples": [],
+     "last_change": null,
+     "cadence": null
+    },
+    {
+     "name": "0x20 slot1 +0xa0000",
+     "zero": false,
+     "changes": 0,
+     "change_samples": [],
+     "last_change": null,
+     "cadence": null
+    }
+   ],
+   "windows": [
+    {
+     "sample": 90,
+     "slot": 0,
+     "mean": 142.9,
+     "std": 69.8,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1392,
+       "corr": 0.959
+      },
+      {
+       "stride": 1390,
+       "corr": 0.444
+      },
+      {
+       "stride": 1394,
+       "corr": 0.44
+      }
+     ]
+    },
+    {
+     "sample": 90,
+     "slot": 1,
+     "mean": 12.4,
+     "std": 14.5,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1392,
+       "corr": 0.955
+      },
+      {
+       "stride": 1394,
+       "corr": 0.894
+      },
+      {
+       "stride": 1390,
+       "corr": 0.884
+      }
+     ]
+    },
+    {
+     "sample": 270,
+     "slot": 0,
+     "mean": 142.9,
+     "std": 69.8,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1392,
+       "corr": 0.959
+      },
+      {
+       "stride": 1390,
+       "corr": 0.444
+      },
+      {
+       "stride": 1394,
+       "corr": 0.44
+      }
+     ],
+     "changed_since_sample90": 0
+    },
+    {
+     "sample": 270,
+     "slot": 1,
+     "mean": 12.4,
+     "std": 14.5,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1392,
+       "corr": 0.955
+      },
+      {
+       "stride": 1394,
+       "corr": 0.894
+      },
+      {
+       "stride": 1390,
+       "corr": 0.884
+      }
+     ],
+     "changed_since_sample90": 0
+    },
+    {
+     "sample": 450,
+     "slot": 0,
+     "mean": 142.9,
+     "std": 69.8,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1392,
+       "corr": 0.959
+      },
+      {
+       "stride": 1390,
+       "corr": 0.444
+      },
+      {
+       "stride": 1394,
+       "corr": 0.44
+      }
+     ],
+     "changed_since_sample270": 0
+    },
+    {
+     "sample": 450,
+     "slot": 1,
+     "mean": 12.4,
+     "std": 14.5,
+     "zero": false,
+     "stride": [
+      {
+       "stride": 1392,
+       "corr": 0.955
+      },
+      {
+       "stride": 1394,
+       "corr": 0.894
+      },
+      {
+       "stride": 1390,
+       "corr": 0.884
+      }
+     ],
+     "changed_since_sample270": 0
+    }
+   ],
+   "interpretation": "Fingerprint changes measure when bytes changed, sampled about every interval; not synchronised with frame-done. No change after a sample = writes stopped there or cached/unchanged scene; native clean+invalidate preceded every read."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+test_overlap (test_s203_refs.ReserveTest.test_overlap) ... ok
+test_profiles (test_s203_refs.ReserveTest.test_profiles) ... ok
+test_registers (test_s203_refs.ReserveTest.test_registers) ... ok
+test_rollback (test_s203_refs.ReserveTest.test_rollback) ... ok
+test_stop_drain (test_s203_refs.ReserveTest.test_stop_drain) ... ok
+test_counter_copies (test_s202_ring.RingTest.test_counter_copies) ... ok
+test_extended_trace_and_stop (test_s202_ring.RingTest.test_extended_trace_and_stop) ... ok
+test_native_sequence (test_s202_ring.RingTest.test_native_sequence) ... ok
+test_reject_repeated_or_invalid_dma (test_s202_ring.RingTest.test_reject_repeated_or_invalid_dma) ... ok
+test_secondary (test_s202_ring.RingTest.test_secondary) ... ok
+test_bad_region (test_s201_capacity.CapacityTest.test_bad_region) ... ok
+test_partial_staging (test_s201_capacity.CapacityTest.test_partial_staging) ... ok
+test_read_only (test_s201_capacity.CapacityTest.test_read_only) ... ok
+test_switch (test_s201_capacity.CapacityTest.test_switch) ... ok
+test_4176_is_largest_aligned_3_2_mode_inside_input (test_s200_output.Output200.test_4176_is_largest_aligned_3_2_mode_inside_input) ... ok
+test_exact_scaler_fits_with_same_stride (test_s200_output.Output200.test_exact_scaler_fits_with_same_stride) ... ok
+test_nominal_coverage (test_s200_output.Output200.test_nominal_coverage) ... ok
+test_thumb_classifiers (test_s200_output.Output200.test_thumb_classifiers) ... ok
+test_imp_and_downsampled_buffers (test_s200_input.WiderInput.test_imp_and_downsampled_buffers) ... ok
+test_native_writer_geometry (test_s200_input.WiderInput.test_native_writer_geometry) ... ok
+test_raw_and_preview_restore (test_s200_input.WiderInput.test_raw_and_preview_restore) ... ok
+test_wrong_predecessor_leaves_both_buffers_intact (test_s200_input.WiderInput.test_wrong_predecessor_leaves_both_buffers_intact) ... ok
+test_external_region (test_s195_switch.SwitchTest.test_external_region) ... ok
+test_guest_bounds (test_s195_switch.SwitchTest.test_guest_bounds) ... ok
+test_guest_only (test_s195_switch.SwitchTest.test_guest_only) ... ok
+test_native_4200_pitches (test_s195_switch.SwitchTest.test_native_4200_pitches) ... ok
+test_release_and_select (test_s195_switch.SwitchTest.test_release_and_select) ... ok
+test_default_profile_and_optional_ftz (test_s185_movie.MovieTests.test_default_profile_and_optional_ftz) ... ok
+test_fat_creation_time_matches_wi (test_s185_movie.MovieTests.test_fat_creation_time_matches_wi) ... ok
+test_fat_fraction_at_rollover_keeps_strict_comparison (test_s185_movie.MovieTests.test_fat_fraction_at_rollover_keeps_strict_comparison) ... ok
+test_full_decode_and_truncation (test_s185_movie.MovieTests.test_full_decode_and_truncation) ... ok
+test_missing_or_changed_extraction (test_s185_movie.MovieTests.test_missing_or_changed_extraction) ... ok
+test_paced_ftz_is_opt_in (test_s185_movie.MovieTests.test_paced_ftz_is_opt_in) ... ok
+test_pcm_length_and_silence (test_s185_movie.MovieTests.test_pcm_length_and_silence) ... ok
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmp0cwqs8yg\output\run-1
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": true
+}
+WI, FTZ=True, attempt 2, output %USERPROFILE%\AppData\Local\Temp\tmp0cwqs8yg\output\run-2
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 2,
+  "will_retry": false
+}
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmptdv5e98s\output\run-1
+{
+  "keys": [
+    60
+  ],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": false
+}
+test_retry_only_before_first_rec (test_s185_movie.MovieTests.test_retry_only_before_first_rec) ... ok
+test_sd_trace_separates_close_from_input_stall (test_s185_movie.MovieTests.test_sd_trace_separates_close_from_input_stall) ... ok
+test_sensor_input_and_barrier (test_s185_movie.MovieTests.test_sensor_input_and_barrier) ... ok
+test_stop_after_40_irqs_and_two_idle_samples (test_s185_movie.MovieTests.test_stop_after_40_irqs_and_two_idle_samples) ... ok
+test_wi_irq_and_bank_refill_timing (test_s185_movie.MovieTests.test_wi_irq_and_bank_refill_timing) ... ok
+test_before_rec_timeout_keeps_peak_queue_and_last_blockers (test_s186_record.RecordTests.test_before_rec_timeout_keeps_peak_queue_and_last_blockers) ... ok
+test_complete_decode_and_fat_calendar_required (test_s186_record.RecordTests.test_complete_decode_and_fat_calendar_required) ... ok
+test_delayed_recording_and_forward_progress (test_s186_record.RecordTests.test_delayed_recording_and_forward_progress) ... ok
+test_early_stop_recovers_but_does_not_pass (test_s186_record.RecordTests.test_early_stop_recovers_but_does_not_pass) ... ok
+test_failed_trace_preserves_partial_report_without_retry (test_s186_record.RecordTests.test_failed_trace_preserves_partial_report_without_retry) ... ok
+test_frozen_or_restarted_live_view (test_s186_record.RecordTests.test_frozen_or_restarted_live_view) ... ok
+test_metadata_checks_are_independent_of_fat_and_decoding (test_s186_record.RecordTests.test_metadata_checks_are_independent_of_fat_and_decoding) ... ok
+test_not_enough_room_for_disposable_copy (test_s186_record.RecordTests.test_not_enough_room_for_disposable_copy) ... ok
+test_partial_cycle_is_not_success (test_s186_record.RecordTests.test_partial_cycle_is_not_success) ... ok
+test_saturated_boot_needs_no_progress_and_no_rec (test_s186_record.RecordTests.test_saturated_boot_needs_no_progress_and_no_rec) ... ok
+test_startup_backlog_is_sustained_and_before_rec_only (test_s186_record.RecordTests.test_startup_backlog_is_sustained_and_before_rec_only) ... ok
+test_stop_waiting_on_mux_is_visible (test_s186_record.RecordTests.test_stop_waiting_on_mux_is_visible) ... ok
+test_recovers_composition_times (test_s189_motion.MotionTest.test_recovers_composition_times) ... ok
+test_rejects_nonintegral_duplicate_and_missing_times (test_s189_motion.MotionTest.test_rejects_nonintegral_duplicate_and_missing_times) ... ok
+test_only_preview_inputs (test_s196_stop.StopTest.test_only_preview_inputs) ... ok
+test_reject_partial_or_wrong_state (test_s196_stop.StopTest.test_reject_partial_or_wrong_state) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 7.987s
+
+OK

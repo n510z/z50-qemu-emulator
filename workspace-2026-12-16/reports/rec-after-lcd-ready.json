@@ -1,0 +1,418 @@
+{
+ "firmware": "firmware\\extracted\\z50-eg-stock.bin",
+ "commands": [
+  {
+   "size": [
+    720,
+    480
+   ],
+   "power": 4,
+   "command": "wait_lcd 300"
+  },
+  {
+   "waited": 3.0,
+   "command": "wait 3"
+  },
+  {
+   "frame": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\rec-after-lcd-ready\\ready.png",
+   "command": "frame ready"
+  },
+  {
+   "sent": [
+    "0x200",
+    "0x2000",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "r0": 0,
+   "key_store": [
+    "0x200",
+    "0x2000",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "copied": true,
+   "command": "press rec"
+  },
+  {
+   "waited": 0.3,
+   "command": "wait 0.3"
+  },
+  {
+   "sent": [
+    "0x200",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "r0": 0,
+   "key_store": [
+    "0x200",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "copied": true,
+   "command": "release"
+  },
+  {
+   "waited": 9.0,
+   "command": "wait 9"
+  },
+  {
+   "frame": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\rec-after-lcd-ready\\during.png",
+   "command": "frame during"
+  },
+  {
+   "sent": [
+    "0x200",
+    "0x2000",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "r0": 0,
+   "key_store": [
+    "0x200",
+    "0x2000",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "copied": true,
+   "command": "press rec"
+  },
+  {
+   "waited": 0.3,
+   "command": "wait 0.3"
+  },
+  {
+   "sent": [
+    "0x200",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "r0": 0,
+   "key_store": [
+    "0x200",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "copied": true,
+   "command": "release"
+  },
+  {
+   "waited": 4.0,
+   "command": "wait 4"
+  },
+  {
+   "sent": [
+    "0xc0000200",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "r0": 0,
+   "key_store": [
+    "0xc0000200",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "copied": true,
+   "command": "press half shutter"
+  },
+  {
+   "waited": 0.3,
+   "command": "wait 0.3"
+  },
+  {
+   "sent": [
+    "0x200",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "r0": 0,
+   "key_store": [
+    "0x200",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3",
+    "0x10000",
+    "0x0",
+    "0x0"
+   ],
+   "copied": true,
+   "command": "release"
+  },
+  {
+   "waited": 8.0,
+   "command": "wait 8"
+  },
+  {
+   "frame": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\rec-after-lcd-ready\\done.png",
+   "command": "frame done"
+  }
+ ],
+ "passed": true,
+ "nor_inputs": {
+  "manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\hardware-inputs\\nor-s159\\nor-partitions.json",
+  "scope": "Reconstructed from camera RAM copies of loaded NVRAM items; not a physical NOR dump",
+  "partitions": [
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\hardware-inputs\\nor-s159\\nor-13e80000.bin",
+    "base": "0x13e80000",
+    "bytes": 1572864,
+    "sha256": "387743671c6c6efac8f2e0b310978bf7af0ea031eb494c498ed723924bf91a76"
+   }
+  ]
+ },
+ "saved_card": "C:\\tmp\\z50-record-after-lcd.img",
+ "directory": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\rec-after-lcd-ready",
+ "provenance": {
+  "firmware": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin",
+   "bytes": 31404090,
+   "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+  },
+  "qemu": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 9984917,
+   "sha256": "f835043320ab12d77909a10d2aaf35dd4b8d205ea0f95eb26518f1320e890214"
+  },
+  "generator": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 116499,
+   "sha256": "4ee520dfca02e41d8bc557c0e5482c460a36126f4bbaaab51f6d3748c2f8107b"
+  },
+  "overlay": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 241198,
+   "sha256": "841bb1081edb3064623007781108c3f7e1f383deba20f35ebc9777d77acda272"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+    "bytes": 11928,
+    "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 241198,
+    "sha256": "841bb1081edb3064623007781108c3f7e1f383deba20f35ebc9777d77acda272"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 12341,
+    "sha256": "b5654f9cea735747384a3ecb41f8d1ef13af3efacd1d48bfa6e9146b6b105229"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4723,
+    "sha256": "f6fed66f7fca56adfe5a133d347371c73020e56424cd195d89ecdb8f38e9376f"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 9295,
+    "sha256": "c35288829453e627b7a460e1fd6768ef909b203fdee2be8bc618da40e24d5bdd"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-orientation.h",
+    "bytes": 4798,
+    "sha256": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 97542,
+    "sha256": "0d0fab30dce2b7083149a7e2816e618aa47dcd81fa823f39c8dd3450c0e23bbd"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": false,
+  "source_matches_build_manifest": false,
+  "command": [
+   "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\rec-after-lcd-ready\\uart.log",
+   "-bios",
+   "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:58581",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=C:\\tmp\\z50-record-after-lcd.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\rec-after-lcd-ready\\graphics",
+   "Z50_RESEARCH_SHA256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+   "Z50_RESEARCH_LENGTH": "31404090",
+   "Z50_RAW_NATIVE0_TEST": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\rec-after-lcd-ready\\scene.raw",
+   "Z50_TG_PERIODIC_TEST": "1",
+   "Z50_TG_PAIRED_TEST": "1",
+   "Z50_ORIENTATION_VARIANT": "1",
+   "Z50_ORIENTATION_MODEL": "1",
+   "Z50_EXMCU_TEST_DEVICE": "1",
+   "Z50_EXMCU_SYSTEM": "1",
+   "Z50_EXMCU_SYSTEM_STATUS": "0",
+   "Z50_EXMCU_SYSTEM_PUSH": "03000000000000000000000000000001000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100",
+   "Z50_EXMCU_BOOT_FRAMES": "500:16:2:01000000010000000000000034000000340000001800000000000000de150000ac1e00000000000060000000db8ec4230000000000000000000000000000000000000000000000000000000000000000010c0c0c0c0c0c0c0c0c0c0c50042003cb5500f4;200:4:2:13000000f1000000dd0b000000000000110b110b110b110b000000000000000000000000000000001e00000000001307d20544058307000000000000000000000000000000000000000000000000000000000000000000000000000000000000;200:4:2:03000000000000000100000000000000000000000000000000000000000000000000000000100000;800:4:2:130000000000000000000000000000000000000000000000000000000000000000000000000000000f0000009b09b205b905a0040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;1300:2:2:01000000010000000000000000000003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000",
+   "Z50_EXMCU_LENS_ACK": "1",
+   "Z50_LCD_SCANOUT_TEST": "1",
+   "Z50_NOR_FLASH": "1",
+   "Z50_NOR_IMAGE": "13e80000:\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\hardware-inputs\\nor-s159\\nor-13e80000.bin"
+  },
+  "sensor_image": {
+   "image": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\probe-scene-sensor.png",
+   "image_sha256": "754fa9221747d1da8b51f6125a982a4dc0bab14426c227bc16b236945ae1b585",
+   "raw_sha256": "b4c56d5e8bcf4aa05615e9173df6789a97e88d0cc0d095c1d79a224bf22d0bea",
+   "width": 2780,
+   "height": 932,
+   "stride": 5568,
+   "content_box": [
+    644,
+    0,
+    2135,
+    932
+   ],
+   "packing": "synthetic RGGB12 in LE16",
+   "z50_validated": false
+  }
+ },
+ "outcome": "completed",
+ "sensor_evidence": {
+  "raw_transfers": 0,
+  "frame_dma_transfers": 0,
+  "frame_dma_blockers": [],
+  "timing_events": 1122,
+  "sensor_hardware_validated": false,
+  "encoder_hardware_validated": false
+ },
+ "new_or_changed_entries": []
+}

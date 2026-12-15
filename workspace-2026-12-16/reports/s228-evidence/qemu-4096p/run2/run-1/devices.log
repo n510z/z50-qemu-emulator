@@ -1,0 +1,6 @@
+Z50_ISP_STATS_MODEL replay=stdW1 measured_this_frame=0 hypothesis=1
+Z50_EXMCU_TEST_DEVICE transport=spi0_spi1 capcom=2_4 no_lens=0 diagnostic_only=1
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=15.00 hypothesis=1
+Z50_AUDIO_UHD25_PACE frame_ns=66666666 hypothesis=1
+Z50_AUDIO_DMA enabled=1 rate=48000 stereo=1 silent=1 hypothesis=1
+Z50_JPEG_MODEL requires a build with libjpeg

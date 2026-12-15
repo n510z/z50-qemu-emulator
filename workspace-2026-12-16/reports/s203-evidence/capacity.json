@@ -1,0 +1,160 @@
+{
+  "sha256": "0f605934a656d105aeaf8951376c8c711805df2af07432c7471fa116cbc42e88",
+  "stock": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "refs": [
+    "0xf5553400",
+    "0xf236b000"
+  ],
+  "registers": {
+    "0x24070404": "0xf5553400",
+    "0x24070408": "0xf236b000",
+    "0x24070480": "0x400010e0"
+  },
+  "input_bytes": 18040320,
+  "scenarios": [
+    {
+      "base": "0xf5553400",
+      "end_exclusive": "0xf6d0e400",
+      "capacity": 24883200,
+      "slack": {
+        "visible420": 7444224,
+        "input_pitch420": 6842880,
+        "m10v_bank_scenario": 7172096,
+        "pitch422": 829440,
+        "pitch422_plus20": 656640
+      }
+    },
+    {
+      "base": "0xf236b000",
+      "end_exclusive": "0xf4575c00",
+      "capacity": 35695616,
+      "slack": {
+        "visible420": 18256640,
+        "input_pitch420": 17655296,
+        "m10v_bank_scenario": 17984512,
+        "pitch422": 11641856,
+        "pitch422_plus20": 11469056
+      }
+    }
+  ],
+  "pyramid_gap": 79618048,
+  "secondary": [
+    {
+      "case": "active",
+      "slot_index": 0,
+      "slot_bytes": 23252992,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 2,
+      "index": 2,
+      "visible": [
+        4176,
+        2784
+      ],
+      "pitch_y_uv": [
+        4176,
+        4176
+      ],
+      "plane_rows": 2784,
+      "base": "0xb8bc7000",
+      "luma": "0xb8bc7000",
+      "chroma": "0xb96dd600",
+      "chroma_offset": 11625984,
+      "end_exclusive": "0xba1f4000",
+      "margin_if_420": 5814016,
+      "margin_if_422": 1024,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100501050105010e00a5010e00a0000000000000070bcb800d66db900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "active",
+      "slot_index": 1,
+      "slot_bytes": 23252992,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 2,
+      "index": 2,
+      "visible": [
+        4176,
+        2784
+      ],
+      "pitch_y_uv": [
+        4176,
+        4176
+      ],
+      "plane_rows": 2784,
+      "base": "0xba1f4000",
+      "luma": "0xba1f4000",
+      "chroma": "0xbad0a600",
+      "chroma_offset": 11625984,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": 5814016,
+      "margin_if_422": 1024,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100501050105010e00a5010e00a00000000000000401fba00a6d0ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "split",
+      "slot_index": 0,
+      "slot_bytes": 23252992,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": false,
+      "downstream_class_if_unmodified": 1,
+      "index": 2,
+      "visible": [
+        3840,
+        2160
+      ],
+      "pitch_y_uv": [
+        3840,
+        3840
+      ],
+      "plane_rows": 2160,
+      "base": "0xb8bc7000",
+      "luma": "0xb8bc7000",
+      "chroma": "0xb93b0000",
+      "chroma_offset": 8294400,
+      "end_exclusive": "0xba1f4000",
+      "margin_if_420": 10811392,
+      "margin_if_422": 6664192,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f70080000000000000070bcb800003bb900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "split",
+      "slot_index": 1,
+      "slot_bytes": 23252992,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": false,
+      "downstream_class_if_unmodified": 1,
+      "index": 2,
+      "visible": [
+        3840,
+        2160
+      ],
+      "pitch_y_uv": [
+        3840,
+        3840
+      ],
+      "plane_rows": 2160,
+      "base": "0xba1f4000",
+      "luma": "0xba1f4000",
+      "chroma": "0xba9dd000",
+      "chroma_offset": 8294400,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": 10811392,
+      "margin_if_422": 6664192,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000401fba00d09dba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    }
+  ],
+  "scope": "Isolated WI code with fixture allocators and locks. Reference DMA not measured. 2E is a QEMU-only enlargement."
+}

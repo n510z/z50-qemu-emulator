@@ -1,0 +1,1232 @@
+{
+  "ghidra_entries": 51615,
+  "paths": {
+    "0x10053884": {
+      "file": "firewere/firmware/auto/kernel/syscalls/10053884_FUN_10053884.c",
+      "callers": [
+        [
+          "0x10053068",
+          "static"
+        ],
+        [
+          "0x10053074",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x1005392e",
+          "static"
+        ]
+      ]
+    },
+    "0x100539bc": {
+      "file": "firewere/firmware/auto/kernel/syscalls/100539bc_FUN_100539bc.c",
+      "callers": [
+        [
+          "0x10053068",
+          "static"
+        ],
+        [
+          "0x10053074",
+          "static"
+        ]
+      ],
+      "calls": []
+    },
+    "0x102067fc": {
+      "file": "firewere/firmware/auto/services/capture/102067fc_FUN_102067fc.c",
+      "callers": [
+        [
+          "0x100e45ec",
+          "static"
+        ],
+        [
+          "0x100e45fc",
+          "static"
+        ],
+        [
+          "0x100e460c",
+          "static"
+        ]
+      ],
+      "calls": []
+    },
+    "0x10206808": {
+      "file": "firewere/firmware/auto/services/capture/10206808_FUN_10206808.c",
+      "callers": [
+        [
+          "0x102f986c",
+          "static"
+        ],
+        [
+          "0x102f9874",
+          "static"
+        ]
+      ],
+      "calls": []
+    },
+    "0x1020681a": {
+      "file": "firewere/firmware/auto/services/capture/1020681a_FUN_1020681a.c",
+      "callers": [
+        [
+          "0x10055594",
+          "static"
+        ],
+        [
+          "0x1005b536",
+          "static"
+        ],
+        [
+          "0x1008f3ee",
+          "static"
+        ],
+        [
+          "0x1008f43e",
+          "static"
+        ],
+        [
+          "0x1008f834",
+          "static"
+        ],
+        [
+          "0x1008f86e",
+          "static"
+        ],
+        [
+          "0x100da35e",
+          "static"
+        ],
+        [
+          "0x100da3b2",
+          "static"
+        ],
+        [
+          "0x100da658",
+          "static"
+        ],
+        [
+          "0x100da6e8",
+          "static"
+        ],
+        [
+          "0x10110274",
+          "static"
+        ],
+        [
+          "0x101102c6",
+          "static"
+        ],
+        [
+          "0x1011093a",
+          "static"
+        ],
+        [
+          "0x10110c30",
+          "static"
+        ],
+        [
+          "0x10113936",
+          "static"
+        ],
+        [
+          "0x10113988",
+          "static"
+        ],
+        [
+          "0x10113db2",
+          "static"
+        ],
+        [
+          "0x10113e0e",
+          "static"
+        ],
+        [
+          "0x1011424a",
+          "static"
+        ],
+        [
+          "0x1011429c",
+          "static"
+        ],
+        [
+          "0x10114a56",
+          "static"
+        ],
+        [
+          "0x10114adc",
+          "static"
+        ],
+        [
+          "0x101174e2",
+          "static"
+        ],
+        [
+          "0x1018c718",
+          "static"
+        ],
+        [
+          "0x1018c7ba",
+          "static"
+        ],
+        [
+          "0x1018cd12",
+          "static"
+        ],
+        [
+          "0x1018cd8a",
+          "static"
+        ],
+        [
+          "0x1018d3c2",
+          "static"
+        ],
+        [
+          "0x1018d92e",
+          "static"
+        ],
+        [
+          "0x1018d994",
+          "static"
+        ],
+        [
+          "0x1018dfde",
+          "static"
+        ],
+        [
+          "0x1018e04e",
+          "static"
+        ],
+        [
+          "0x1021a2ac",
+          "static"
+        ],
+        [
+          "0x1021a326",
+          "static"
+        ],
+        [
+          "0x1026671c",
+          "static"
+        ],
+        [
+          "0x102688b8",
+          "static"
+        ],
+        [
+          "0x102ebf94",
+          "static"
+        ],
+        [
+          "0x102ebfd8",
+          "static+tail"
+        ],
+        [
+          "0x104d63fc",
+          "static"
+        ],
+        [
+          "0x104d647a",
+          "static"
+        ],
+        [
+          "0x10526f8c",
+          "static"
+        ],
+        [
+          "0x101bc5be",
+          "static+tail"
+        ],
+        [
+          "0x101bc5d4",
+          "static+tail"
+        ],
+        [
+          "0x10055628",
+          "static"
+        ],
+        [
+          "0x10055658",
+          "static"
+        ],
+        [
+          "0x100582ec",
+          "static"
+        ],
+        [
+          "0x1011758c",
+          "static"
+        ],
+        [
+          "0x1018c7b8",
+          "static"
+        ],
+        [
+          "0x1018d452",
+          "static"
+        ],
+        [
+          "0x1018d5aa",
+          "static"
+        ],
+        [
+          "0x1018d4ae",
+          "static"
+        ],
+        [
+          "0x1018d54c",
+          "static"
+        ],
+        [
+          "0x102ebfd6",
+          "static"
+        ],
+        [
+          "0x10526fbe",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x10172f44",
+          "static"
+        ],
+        [
+          "0x10172f3e",
+          "static+tail"
+        ]
+      ]
+    },
+    "0x104d63fc": {
+      "file": "firewere/firmware/auto/services/network/104d63fc_FUN_104d63fc.c",
+      "callers": [
+        [
+          "0x10276caa",
+          "static"
+        ],
+        [
+          "0x104f236e",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x101bbfb4",
+          "static"
+        ],
+        [
+          "0x101d91d6",
+          "static"
+        ],
+        [
+          "0x10206780",
+          "static"
+        ],
+        [
+          "0x10117afe",
+          "static"
+        ],
+        [
+          "0x101d9250",
+          "static"
+        ],
+        [
+          "0x1020681a",
+          "static"
+        ],
+        [
+          "0x10117b5a",
+          "static"
+        ],
+        [
+          "0x10291900",
+          "static"
+        ]
+      ]
+    },
+    "0x104d647a": {
+      "file": "firewere/firmware/auto/services/network/104d647a_FUN_104d647a.c",
+      "callers": [
+        [
+          "0x10276caa",
+          "static"
+        ],
+        [
+          "0x104f26a8",
+          "static"
+        ],
+        [
+          "0x10276e4c",
+          "static"
+        ],
+        [
+          "0x104f267e",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x1029194e",
+          "static"
+        ],
+        [
+          "0x101bbfb4",
+          "static"
+        ],
+        [
+          "0x101d9288",
+          "static"
+        ],
+        [
+          "0x1020681a",
+          "static"
+        ],
+        [
+          "0x10117ba2",
+          "static"
+        ],
+        [
+          "0x101d91d8",
+          "static"
+        ],
+        [
+          "0x10206782",
+          "static"
+        ],
+        [
+          "0x10117b00",
+          "static+tail"
+        ]
+      ]
+    },
+    "0x10291900": {
+      "file": "firewere/firmware/auto/services/movie/10291900_FUN_10291900.c",
+      "callers": [
+        [
+          "0x104d63fc",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x102aa6f8",
+          "static"
+        ],
+        [
+          "0x102bed64",
+          "static"
+        ],
+        [
+          "0x104d5cea",
+          "static"
+        ],
+        [
+          "0x104d5d4e",
+          "static"
+        ],
+        [
+          "0x104d5d12",
+          "static"
+        ]
+      ]
+    },
+    "0x101d9250": {
+      "file": "firewere/firmware/auto/drivers/gpio/101d9250_gpio_power_bits.c",
+      "callers": [
+        [
+          "0x10055c70",
+          "static"
+        ],
+        [
+          "0x1005b592",
+          "static"
+        ],
+        [
+          "0x1006907e",
+          "static"
+        ],
+        [
+          "0x1008f638",
+          "static"
+        ],
+        [
+          "0x1008f73e",
+          "static"
+        ],
+        [
+          "0x1008f7e4",
+          "static"
+        ],
+        [
+          "0x1008f80c",
+          "static"
+        ],
+        [
+          "0x100d767e",
+          "static"
+        ],
+        [
+          "0x100d76e4",
+          "static"
+        ],
+        [
+          "0x100d8946",
+          "static"
+        ],
+        [
+          "0x100d9e84",
+          "static"
+        ],
+        [
+          "0x100da2de",
+          "static"
+        ],
+        [
+          "0x100da35e",
+          "static"
+        ],
+        [
+          "0x100da5e4",
+          "static"
+        ],
+        [
+          "0x100da658",
+          "static"
+        ],
+        [
+          "0x100dc3ba",
+          "static"
+        ],
+        [
+          "0x10110274",
+          "static"
+        ],
+        [
+          "0x1011071a",
+          "static"
+        ],
+        [
+          "0x101107fa",
+          "static"
+        ],
+        [
+          "0x101108fa",
+          "static"
+        ],
+        [
+          "0x1011093a",
+          "static"
+        ],
+        [
+          "0x10113936",
+          "static"
+        ],
+        [
+          "0x10113c38",
+          "static"
+        ],
+        [
+          "0x10113d04",
+          "static"
+        ],
+        [
+          "0x10113d5e",
+          "static"
+        ],
+        [
+          "0x10113d88",
+          "static"
+        ],
+        [
+          "0x1011424a",
+          "static"
+        ],
+        [
+          "0x1011493c",
+          "static"
+        ],
+        [
+          "0x101149ba",
+          "static"
+        ],
+        [
+          "0x10114a56",
+          "static"
+        ],
+        [
+          "0x10116c28",
+          "static"
+        ],
+        [
+          "0x101174e2",
+          "static"
+        ],
+        [
+          "0x1018c34a",
+          "static"
+        ],
+        [
+          "0x1018c6a8",
+          "static"
+        ],
+        [
+          "0x1018d92e",
+          "static"
+        ],
+        [
+          "0x1018dfde",
+          "static"
+        ],
+        [
+          "0x1018e71a",
+          "static"
+        ],
+        [
+          "0x1021a2ac",
+          "static"
+        ],
+        [
+          "0x10266606",
+          "static"
+        ],
+        [
+          "0x102666ae",
+          "static"
+        ],
+        [
+          "0x102672d2",
+          "static"
+        ],
+        [
+          "0x10268e30",
+          "static"
+        ],
+        [
+          "0x1026a522",
+          "static"
+        ],
+        [
+          "0x102852ba",
+          "static"
+        ],
+        [
+          "0x10285328",
+          "static"
+        ],
+        [
+          "0x10287792",
+          "static"
+        ],
+        [
+          "0x102877f4",
+          "static"
+        ],
+        [
+          "0x102a96c4",
+          "static"
+        ],
+        [
+          "0x104d63fc",
+          "static"
+        ],
+        [
+          "0x10526f10",
+          "static"
+        ],
+        [
+          "0x10528600",
+          "static"
+        ],
+        [
+          "0x100d8948",
+          "static"
+        ],
+        [
+          "0x100d9f10",
+          "static"
+        ],
+        [
+          "0x101149d4",
+          "static"
+        ],
+        [
+          "0x1026a580",
+          "static"
+        ],
+        [
+          "0x1026b85c",
+          "static"
+        ],
+        [
+          "0x10528610",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x101d963a",
+          "static"
+        ],
+        [
+          "0x101ab99c",
+          "static"
+        ],
+        [
+          "0x101d91f6",
+          "static"
+        ],
+        [
+          "0x101ab9ac",
+          "static"
+        ]
+      ]
+    },
+    "0x101d9288": {
+      "file": "firewere/firmware/auto/drivers/gpio/101d9288_gpio_power_bits2.c",
+      "callers": [
+        [
+          "0x10055c70",
+          "static"
+        ],
+        [
+          "0x1005b592",
+          "static"
+        ],
+        [
+          "0x100690de",
+          "static"
+        ],
+        [
+          "0x1008f662",
+          "static"
+        ],
+        [
+          "0x1008f73e",
+          "static"
+        ],
+        [
+          "0x1008f7e4",
+          "static"
+        ],
+        [
+          "0x1008f80c",
+          "static"
+        ],
+        [
+          "0x100d7704",
+          "static"
+        ],
+        [
+          "0x100d8946",
+          "static"
+        ],
+        [
+          "0x100d9e84",
+          "static"
+        ],
+        [
+          "0x100da2de",
+          "static"
+        ],
+        [
+          "0x100da35e",
+          "static"
+        ],
+        [
+          "0x100da3b2",
+          "static"
+        ],
+        [
+          "0x100da61e",
+          "static"
+        ],
+        [
+          "0x100da658",
+          "static"
+        ],
+        [
+          "0x100da6e8",
+          "static"
+        ],
+        [
+          "0x100dc3ba",
+          "static"
+        ],
+        [
+          "0x101102c6",
+          "static"
+        ],
+        [
+          "0x101106fa",
+          "static"
+        ],
+        [
+          "0x101107fa",
+          "static"
+        ],
+        [
+          "0x1011093a",
+          "static"
+        ],
+        [
+          "0x10110bec",
+          "static"
+        ],
+        [
+          "0x10110c30",
+          "static"
+        ],
+        [
+          "0x10113988",
+          "static"
+        ],
+        [
+          "0x10113c16",
+          "static"
+        ],
+        [
+          "0x10113d04",
+          "static"
+        ],
+        [
+          "0x10113d5e",
+          "static"
+        ],
+        [
+          "0x10113d88",
+          "static"
+        ],
+        [
+          "0x1011429c",
+          "static"
+        ],
+        [
+          "0x1011491c",
+          "static"
+        ],
+        [
+          "0x101149ba",
+          "static"
+        ],
+        [
+          "0x10114adc",
+          "static"
+        ],
+        [
+          "0x10116c28",
+          "static"
+        ],
+        [
+          "0x101174e2",
+          "static"
+        ],
+        [
+          "0x1018c34a",
+          "static"
+        ],
+        [
+          "0x1018c6a8",
+          "static"
+        ],
+        [
+          "0x1018d994",
+          "static"
+        ],
+        [
+          "0x1018e04e",
+          "static"
+        ],
+        [
+          "0x1018e752",
+          "static"
+        ],
+        [
+          "0x1021a326",
+          "static"
+        ],
+        [
+          "0x10266606",
+          "static"
+        ],
+        [
+          "0x1026671c",
+          "static"
+        ],
+        [
+          "0x1026729c",
+          "static"
+        ],
+        [
+          "0x10268ddc",
+          "static"
+        ],
+        [
+          "0x1026a522",
+          "static"
+        ],
+        [
+          "0x102852ba",
+          "static"
+        ],
+        [
+          "0x10285328",
+          "static"
+        ],
+        [
+          "0x102877f4",
+          "static"
+        ],
+        [
+          "0x102a9828",
+          "static"
+        ],
+        [
+          "0x104d647a",
+          "static"
+        ],
+        [
+          "0x10526f4e",
+          "static"
+        ],
+        [
+          "0x10528600",
+          "static"
+        ],
+        [
+          "0x10287792",
+          "tail"
+        ],
+        [
+          "0x100d8964",
+          "static"
+        ],
+        [
+          "0x100d9f56",
+          "static"
+        ],
+        [
+          "0x100da31e",
+          "static"
+        ],
+        [
+          "0x101149d4",
+          "static"
+        ],
+        [
+          "0x1011758c",
+          "static"
+        ],
+        [
+          "0x1026a5c8",
+          "static"
+        ],
+        [
+          "0x1026ab60",
+          "static"
+        ],
+        [
+          "0x10528658",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x101d963a",
+          "static"
+        ],
+        [
+          "0x101ab99c",
+          "static"
+        ],
+        [
+          "0x101d91f6",
+          "static"
+        ],
+        [
+          "0x101ab9ac",
+          "static"
+        ],
+        [
+          "0x10172f44",
+          "static"
+        ],
+        [
+          "0x10172f3e",
+          "tail"
+        ]
+      ]
+    },
+    "0x10117b5a": {
+      "file": "firewere/firmware/auto/drivers/videopipe/10117b5a_FUN_10117b5a.c",
+      "callers": [
+        [
+          "0x101107fa",
+          "static"
+        ],
+        [
+          "0x1011093a",
+          "static"
+        ],
+        [
+          "0x101174e2",
+          "static"
+        ],
+        [
+          "0x102666ae",
+          "static"
+        ],
+        [
+          "0x10269272",
+          "static"
+        ],
+        [
+          "0x1026a522",
+          "static"
+        ],
+        [
+          "0x104d63fc",
+          "static"
+        ],
+        [
+          "0x10528600",
+          "static"
+        ],
+        [
+          "0x1026a580",
+          "static"
+        ],
+        [
+          "0x10528610",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x10172f44",
+          "static"
+        ],
+        [
+          "0x10117bfc",
+          "static"
+        ],
+        [
+          "0x10117b02",
+          "static"
+        ],
+        [
+          "0x10117bea",
+          "static"
+        ],
+        [
+          "0x10172f3e",
+          "static+tail"
+        ]
+      ]
+    },
+    "0x10117ba2": {
+      "file": "firewere/firmware/auto/drivers/videopipe/10117ba2_FUN_10117ba2.c",
+      "callers": [
+        [
+          "0x101107fa",
+          "static"
+        ],
+        [
+          "0x10110c30",
+          "static"
+        ],
+        [
+          "0x101174e2",
+          "static"
+        ],
+        [
+          "0x1026671c",
+          "static"
+        ],
+        [
+          "0x102692b2",
+          "static"
+        ],
+        [
+          "0x1026a522",
+          "static"
+        ],
+        [
+          "0x104d647a",
+          "static"
+        ],
+        [
+          "0x10528600",
+          "static"
+        ],
+        [
+          "0x1011758c",
+          "static"
+        ],
+        [
+          "0x1026a5c8",
+          "static"
+        ],
+        [
+          "0x10528658",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x10172f44",
+          "static"
+        ],
+        [
+          "0x10117bea",
+          "static"
+        ],
+        [
+          "0x10117bfc",
+          "static"
+        ],
+        [
+          "0x10117b02",
+          "static"
+        ],
+        [
+          "0x10172f3e",
+          "static+tail"
+        ]
+      ]
+    },
+    "0x10117bea": {
+      "file": "firewere/firmware/auto/drivers/videopipe/10117bea_FUN_10117bea.c",
+      "callers": [
+        [
+          "0x10117b5a",
+          "static"
+        ],
+        [
+          "0x10117ba2",
+          "static"
+        ]
+      ],
+      "calls": []
+    },
+    "0x10117bfc": {
+      "file": "firewere/firmware/auto/drivers/videopipe/10117bfc_FUN_10117bfc.c",
+      "callers": [
+        [
+          "0x10117b5a",
+          "static"
+        ],
+        [
+          "0x10117ba2",
+          "static"
+        ]
+      ],
+      "calls": []
+    },
+    "0x10117b02": {
+      "file": "firewere/firmware/auto/drivers/videopipe/10117b02_FUN_10117b02.c",
+      "callers": [
+        [
+          "0x10117b5a",
+          "static"
+        ],
+        [
+          "0x10117ba2",
+          "static"
+        ]
+      ],
+      "calls": [
+        [
+          "0x10173186",
+          "static"
+        ],
+        [
+          "0x1017318e",
+          "static+tail"
+        ]
+      ]
+    }
+  },
+  "boot_100539bc": [
+    {
+      "initial": "0x0",
+      "registers": {
+        "0x4280030": "0x410",
+        "0x4280034": "0x50000000",
+        "0x4280038": "0x620000",
+        "0x428003c": "0x55550000",
+        "0x4280040": "0x5555",
+        "0x4280044": "0xc5"
+      },
+      "gpio_words": 60
+    },
+    {
+      "initial": "0xffffffff",
+      "registers": {
+        "0x4280030": "0x410",
+        "0x4280034": "0x5fffffff",
+        "0x4280038": "0xff6effff",
+        "0x428003c": "0x5555ffff",
+        "0x4280040": "0xffff5555",
+        "0x4280044": "0xfffffff5"
+      },
+      "gpio_words": 60
+    },
+    {
+      "initial": "playback",
+      "registers": {
+        "0x4280030": "0x410",
+        "0x4280034": "0x50000000",
+        "0x4280038": "0x620000",
+        "0x428003c": "0x55550000",
+        "0x4280040": "0x5555",
+        "0x4280044": "0xc5"
+      },
+      "gpio_words": 60
+    }
+  ],
+  "gpio_table": "zero filled in simulation",
+  "mailbox_simulated_status": [
+    {
+      "fn": "0x10117b5a",
+      "owner_bit": 1,
+      "status": 0,
+      "owners": 1,
+      "command": "0x1110"
+    },
+    {
+      "fn": "0x10117b5a",
+      "owner_bit": 2,
+      "status": 2,
+      "owners": 3,
+      "command": null
+    },
+    {
+      "fn": "0x10117ba2",
+      "owner_bit": 1,
+      "status": 2,
+      "owners": 2,
+      "command": null
+    },
+    {
+      "fn": "0x10117ba2",
+      "owner_bit": 2,
+      "status": 2,
+      "owners": 0,
+      "command": "0x1010"
+    },
+    {
+      "fn": "0x10117b5a",
+      "owner_bit": 2,
+      "status": 0,
+      "owners": 2,
+      "command": "0x1110"
+    },
+    {
+      "fn": "0x10117ba2",
+      "owner_bit": 2,
+      "status": 2,
+      "owners": 0,
+      "command": "0x1010"
+    }
+  ]
+}

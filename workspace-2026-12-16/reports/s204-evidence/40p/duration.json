@@ -1,0 +1,41 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "start": "0x102559d2",
+  "end_exclusive": "0x102559ee",
+  "index_address": "0xc288fe6d",
+  "rate_table": "0x11382f54",
+  "slot": 2,
+  "scope": "R0+0x28 supplied as a frame count. No proof of runtime call or MOV timestamp source. Global rate-table edit would affect other modes.",
+  "results": [
+    {
+      "input": 39,
+      "stock": 1,
+      "recorder_rows_only": 1,
+      "isolated_40Hz": 0
+    },
+    {
+      "input": 40,
+      "stock": 1,
+      "recorder_rows_only": 1,
+      "isolated_40Hz": 1
+    },
+    {
+      "input": 1200,
+      "stock": 40,
+      "recorder_rows_only": 40,
+      "isolated_40Hz": 30
+    },
+    {
+      "input": 2400,
+      "stock": 80,
+      "recorder_rows_only": 80,
+      "isolated_40Hz": 60
+    },
+    {
+      "input": 72000,
+      "stock": 2402,
+      "recorder_rows_only": 2402,
+      "isolated_40Hz": 1800
+    }
+  ]
+}

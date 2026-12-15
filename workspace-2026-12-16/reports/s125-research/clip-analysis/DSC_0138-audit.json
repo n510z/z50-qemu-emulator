@@ -1,0 +1,93 @@
+{
+  "file": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\reports\\s125-research\\source-clips\\DSC_0138.MOV",
+  "bytes": 140539910,
+  "sha256": "3dacc815898d96a1524fd24a152082768a507be0eedc3976613d3f0ed4440f57",
+  "decode_complete": true,
+  "motion_warning": "Frame differences alone do not prove live video of a static scene.",
+  "top_level_atoms": [
+    {
+      "offset": 0,
+      "type": "ftyp",
+      "size": 24
+    },
+    {
+      "offset": 24,
+      "type": "moov",
+      "size": 2770193
+    },
+    {
+      "offset": 2770217,
+      "type": "free",
+      "size": 113367
+    },
+    {
+      "offset": 2883584,
+      "type": "mdat",
+      "size": 137656326
+    }
+  ],
+  "atoms_cover_complete_file": true,
+  "width": 3248,
+  "height": 2160,
+  "codec": "h264",
+  "profile": "High",
+  "declared_frames": 216,
+  "fps": "30000/1001",
+  "duration_s": 7.2072,
+  "sample_aspect_ratio": "0/1",
+  "display_aspect_ratio": "0/1",
+  "streams": [
+    {
+      "type": "video",
+      "codec": "h264"
+    },
+    {
+      "type": "audio",
+      "codec": "pcm_s16le"
+    }
+  ],
+  "sps": [
+    {
+      "nal_hex": "67640033ad00d200cb010fa6e020202800001f480007530420",
+      "fields": {
+        "profile_idc": 100,
+        "constraints": 0,
+        "level_idc": 51,
+        "sps_id": 0,
+        "chroma_format_idc": 1,
+        "bit_depth_luma": 0,
+        "bit_depth_chroma": 0,
+        "qpprime_bypass": 0,
+        "seq_scaling_matrix_present": 1,
+        "scaling_lists_end": null,
+        "log2_max_frame_num": 0,
+        "pic_order_cnt_type": 0,
+        "log2_max_poc_lsb": 1,
+        "max_num_ref_frames": 1,
+        "gaps_allowed": 0,
+        "pic_width_in_mbs_minus1": 202,
+        "pic_height_in_map_units_minus1": 134,
+        "frame_mbs_only": 1,
+        "direct_8x8": 1,
+        "frame_cropping": 0,
+        "vui_flag_at": null,
+        "vui_parameters_present": 1,
+        "aspect_flag_at": null,
+        "aspect_ratio_info_present": 0
+      }
+    }
+  ],
+  "decoded_frames": 216,
+  "first_timestamp": 0.0,
+  "last_timestamp": 7.1738333333333335,
+  "timestamps_strictly_increasing": true,
+  "frame_difference_percentiles": [
+    2.3718117131910237,
+    4.946761539864988,
+    7.920589308520343,
+    10.527108191935778,
+    11.655993431855501
+  ],
+  "exactly_identical_adjacent_thumbnails": 0,
+  "sampled_frames": 22
+}

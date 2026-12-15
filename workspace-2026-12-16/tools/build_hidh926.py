@@ -1,0 +1,154 @@
+﻿# SPDX-License-Identifier: GPL-3.0-or-later
+"""Build the ARM926 HID host (tools/nka/bt/hidh926.c) into tools/nka/bt/hidh926_blob.h for the EG application.
+
+The code is linked at HIDH_BASE (zero padding of the stock ARM926 blob before its page table 0xc1238000) and is
+written there by the application while the ARM926 is held in reset. The header carries: the image bytes, the
+entry addresses, the stock word of the stack handler table that is replaced (0xc110a420: class 1 code 0x0b,
+CAM_SetDebugMode), and every BL site of the disabled stack log 0xc11047ec (two halfwords each, stock and new).
+Checks against the stock EG: the padding is zero, the table word and every BL halfword are as expected.
+
+  build_hidh926.py [--eg firmware/extracted/z50-eg-stock.bin] [--check]
+"""
+import argparse
+import hashlib
+import json
+import struct
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parent
+ROOT = TOOLS.parent
+sys.path.insert(0, str(TOOLS))
+import build_nka  # noqa: E402
+
+BT = TOOLS/'nka'/'bt'
+EG_BASE = 0x10020000
+BLOB_IMAGE, BLOB_END, RUN = 0x119ec030, 0x11c32ef0, 0xc1000000
+BASE, LIMIT = 0xc1235d00, 0xc1238000
+TABLE_WORD, TABLE_STOCK = 0xc110a420, 0xc108dfa7      # stack handler of class 1 code 0x0b (SetDebugMode)
+LOG_STUB = 0xc11047ec
+CODE_END = 0xc110c000
+CFLAGS = ['-mcpu=arm926ej-s', '-mthumb', '-mthumb-interwork', '-mfloat-abi=soft', '-Os', '-ffreestanding',
+          '-fno-builtin', '-nostdlib', '-fno-jump-tables', '-fno-pic', '-fno-common', '-ffunction-sections', '-fdata-sections',
+          '-Wall', '-Wextra', '-Werror', f'-I{BT}']
+LD = f'''SECTIONS {{
+  . = {BASE:#x};
+  .shared : {{ KEEP(*(.shared)) }}
+  .text : {{ *(.text*) *(.rodata*) }}
+  .data : {{ *(.data*) }}
+  .bss : {{ *(.bss*) *(COMMON) }}
+  . = ALIGN(4);
+  __end = .;
+  /DISCARD/ : {{ *(.ARM.exidx*) *(.ARM.extab*) *(.comment) *(.ARM.attributes) *(.note*) }}
+}}
+'''
+
+
+def tool(name):
+    return str(build_nka.GCC_BIN/f'arm-none-eabi-{name}.exe')
+
+
+def symbols(elf):
+    out = subprocess.run([tool('nm'), elf], capture_output=True, text=True, check=True).stdout
+    return {p[2]: int(p[0], 16) for p in (line.split() for line in out.splitlines()) if len(p) == 3}
+
+
+def bl(at, target):
+    """Thumb BL (ARMv5: J1 = J2 = 1 form) from at to target, as two halfwords."""
+    off = target - (at + 4)
+    if not -(1 << 22) <= off < (1 << 22) or off & 1:
+        raise ValueError(f'BL out of range {at:#x} -> {target:#x}')
+    off = (off >> 1) & 0x3fffff
+    return 0xf000 | off >> 11, 0xf800 | off & 0x7ff
+
+
+def bl_target(blob, o):
+    a, b = struct.unpack_from('<HH', blob, o)
+    if (a & 0xf800) != 0xf000 or (b & 0xf800) != 0xf800:
+        return None
+    off = (a & 0x7ff) << 11 | (b & 0x7ff)
+    if off & 0x200000:
+        off -= 0x400000
+    return RUN + o + 4 + off * 2
+
+
+def log_sites(blob):
+    return [RUN + o for o in range(0, CODE_END - RUN, 2) if bl_target(blob, o) == LOG_STUB]
+
+
+def build(eg_path):
+    eg = Path(eg_path).read_bytes()
+    blob = eg[BLOB_IMAGE - EG_BASE:BLOB_END - EG_BASE]
+    if any(blob[BASE - RUN:LIMIT - RUN]):
+        raise ValueError('padding before the ARM926 page table is not zero')
+    if struct.unpack_from('<I', blob, TABLE_WORD - RUN)[0] != TABLE_STOCK:
+        raise ValueError('stack handler table word is not the stock one')
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        obj, elf, raw = tmp/'h.o', tmp/'h.elf', tmp/'h.bin'
+        (tmp/'h.ld').write_text(LD)
+        subprocess.run([tool('gcc'), *CFLAGS, '-c', str(BT/'hidh926.c'), '-o', str(obj)], check=True)
+        subprocess.run([tool('ld'), '--no-warn-rwx-segments', '-T', str(tmp/'h.ld'), '--gc-sections', '-e', 'hidh_command',
+                        '-u', 'hidh_log', str(obj), '-o', str(elf)], check=True)
+        subprocess.run([tool('objcopy'), '-O', 'binary', str(elf), str(raw)], check=True)
+        sym = symbols(str(elf))
+        image = raw.read_bytes()
+    end = sym['__end']
+    image += bytes(end - BASE - len(image))
+    if BASE + len(image) > LIMIT:
+        raise ValueError(f'image too large: {len(image):#x}')
+    command, log = sym['hidh_command'] | 1, sym['hidh_log'] | 1
+    image = bytearray(image)
+    struct.pack_into('<II', image, 8, command, log)          # entry_command, entry_log in the shared block
+    sites = log_sites(blob)
+    patch = []
+    for at in sites:
+        stock = struct.unpack_from('<HH', blob, at - RUN)
+        patch.append((at, stock, bl(at, log & ~1)))
+    return bytes(image), dict(base=BASE, size=len(image), command=command, log=log, sites=patch,
+                              table=(TABLE_WORD, TABLE_STOCK, command), symbols=sym)
+
+
+def header(image, info):
+    rows = ', '.join(f'0x{b:02x}' for b in image)
+    sites = ',\n    '.join(f'{{0x{a:08x}u, {{0x{s[0]:04x}u, 0x{s[1]:04x}u}}, {{0x{n[0]:04x}u, 0x{n[1]:04x}u}}}}'
+                           for a, s, n in info['sites'])
+    t = info['table']
+    return f'''/* SPDX-License-Identifier: GPL-3.0-or-later
+ * GENERATED by tools/build_hidh926.py from tools/nka/bt/hidh926.c - do not edit.
+ * ARM926 image {len(image)} bytes at {info['base']:#x}, sha256 {hashlib.sha256(image).hexdigest()}.
+ */
+#ifndef HIDH926_BLOB_H
+#define HIDH926_BLOB_H
+#include <stdint.h>
+#define HIDH_IMAGE_SIZE   {len(image)}u
+#define HIDH_ENTRY_COMMAND 0x{info['command']:08x}u
+#define HIDH_ENTRY_LOG     0x{info['log']:08x}u
+#define HIDH_TABLE_WORD    0x{t[0]:08x}u
+#define HIDH_TABLE_STOCK   0x{t[1]:08x}u
+#define HIDH_LOG_SITES     {len(info['sites'])}u
+typedef struct {{ uint32_t at; uint16_t stock[2], hook[2]; }} hidh_site_t;
+static const uint8_t HIDH_IMAGE[HIDH_IMAGE_SIZE] __attribute__((aligned(4))) = {{ {rows} }};
+static const hidh_site_t HIDH_SITES[HIDH_LOG_SITES] = {{
+    {sites}
+}};
+#endif
+'''
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument('--eg', type=Path, default=ROOT/'firmware/extracted/z50-eg-stock.bin')
+    p.add_argument('--output', type=Path, default=BT/'hidh926_blob.h')
+    a = p.parse_args()
+    image, info = build(a.eg)
+    text = header(image, info)
+    a.output.write_text(text, encoding='utf8')
+    print(json.dumps(dict(file=str(a.output), image=len(image), sha256=hashlib.sha256(image).hexdigest(),
+                          command=hex(info['command']), log=hex(info['log']), sites=len(info['sites']))))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,141 @@
+{
+  "WI": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "tables": {
+    "rate_list_address": "0x11382f54",
+    "pairs": [
+      [
+        60000,
+        1001
+      ],
+      [
+        50000,
+        1000
+      ],
+      [
+        30000,
+        1001
+      ],
+      [
+        25000,
+        1000
+      ],
+      [
+        24000,
+        1001
+      ],
+      [
+        120000,
+        1001
+      ],
+      [
+        100000,
+        1000
+      ]
+    ],
+    "uhd_entries": [
+      {
+        "address": "0x106459d0",
+        "rate": [
+          30000,
+          1001
+        ],
+        "M": 1,
+        "N": 15,
+        "bps": [
+          180000000,
+          150000000
+        ]
+      },
+      {
+        "address": "0x106459ec",
+        "rate": [
+          30000,
+          1001
+        ],
+        "M": 1,
+        "N": 15,
+        "bps": [
+          72000000,
+          60000000
+        ]
+      },
+      {
+        "address": "0x10645a08",
+        "rate": [
+          25000,
+          1000
+        ],
+        "M": 1,
+        "N": 12,
+        "bps": [
+          180000000,
+          150000000
+        ]
+      },
+      {
+        "address": "0x10645a24",
+        "rate": [
+          25000,
+          1000
+        ],
+        "M": 1,
+        "N": 12,
+        "bps": [
+          72000000,
+          60000000
+        ]
+      },
+      {
+        "address": "0x10645a40",
+        "rate": [
+          24000,
+          1001
+        ],
+        "M": 1,
+        "N": 12,
+        "bps": [
+          180000000,
+          150000000
+        ]
+      },
+      {
+        "address": "0x10645a5c",
+        "rate": [
+          24000,
+          1001
+        ],
+        "M": 1,
+        "N": 12,
+        "bps": [
+          72000000,
+          60000000
+        ]
+      }
+    ],
+    "has_40p_in_list": false
+  },
+  "observed_at_25p": {
+    "source": "20261115-022055-calib-4k25.json",
+    "samples": 18,
+    "median_ms": 24.653104166666665,
+    "max_ms": 24.92575,
+    "irq_overrun_count": 0,
+    "blocks_s": 1314236
+  },
+  "projection_40p": {
+    "period_ms": 25.0,
+    "blocks_per_second": 1296000,
+    "median_slack_us": 346.896,
+    "worst_observed_slack_us": 74.25,
+    "pcm_stereo_samples_per_frame": 1200,
+    "PCM_difference_after_60s_if_40000_over_1001_for_2400_frames": 2880,
+    "gop_N_if_half_second": 20,
+    "candidate_rate": [
+      40000,
+      1000
+    ],
+    "tested_in_qemu": false,
+    "tested_on_camera": false
+  },
+  "scope": "25p IRQ timing extrapolated to 40p. Sensor, ISP, clock selection, MOV and sustained AVC performance unverified."
+}

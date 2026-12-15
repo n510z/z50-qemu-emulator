@@ -1,0 +1,22 @@
+test_bad_region (test_s201_capacity.CapacityTest.test_bad_region) ... ok
+test_partial_staging (test_s201_capacity.CapacityTest.test_partial_staging) ... ok
+test_read_only (test_s201_capacity.CapacityTest.test_read_only) ... ok
+test_switch (test_s201_capacity.CapacityTest.test_switch) ... ok
+test_external_region (test_s195_switch.SwitchTest.test_external_region) ... ok
+test_guest_bounds (test_s195_switch.SwitchTest.test_guest_bounds) ... ok
+test_guest_only (test_s195_switch.SwitchTest.test_guest_only) ... ok
+test_native_4200_pitches (test_s195_switch.SwitchTest.test_native_4200_pitches) ... ok
+test_release_and_select (test_s195_switch.SwitchTest.test_release_and_select) ... ok
+test_imp_and_downsampled_buffers (test_s200_input.WiderInput.test_imp_and_downsampled_buffers) ... ok
+test_native_writer_geometry (test_s200_input.WiderInput.test_native_writer_geometry) ... ok
+test_raw_and_preview_restore (test_s200_input.WiderInput.test_raw_and_preview_restore) ... ok
+test_wrong_predecessor_leaves_both_buffers_intact (test_s200_input.WiderInput.test_wrong_predecessor_leaves_both_buffers_intact) ... ok
+test_4176_is_largest_aligned_3_2_mode_inside_input (test_s200_output.Output200.test_4176_is_largest_aligned_3_2_mode_inside_input) ... ok
+test_exact_scaler_fits_with_same_stride (test_s200_output.Output200.test_exact_scaler_fits_with_same_stride) ... ok
+test_nominal_coverage (test_s200_output.Output200.test_nominal_coverage) ... ok
+test_thumb_classifiers (test_s200_output.Output200.test_thumb_classifiers) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 4.855s
+
+OK

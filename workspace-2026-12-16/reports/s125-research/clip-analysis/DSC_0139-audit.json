@@ -1,0 +1,97 @@
+{
+  "file": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\reports\\s125-research\\source-clips\\DSC_0139.MOV",
+  "bytes": 13351792,
+  "sha256": "68fe07daf1a16a8ee2973d705484e3e03bf7f933ec942b8a71be8c2e3193f4cf",
+  "decode_complete": true,
+  "motion_warning": "Frame differences alone do not prove live video of a static scene.",
+  "top_level_atoms": [
+    {
+      "offset": 0,
+      "type": "ftyp",
+      "size": 24
+    },
+    {
+      "offset": 24,
+      "type": "moov",
+      "size": 593145
+    },
+    {
+      "offset": 593169,
+      "type": "free",
+      "size": 62191
+    },
+    {
+      "offset": 655360,
+      "type": "mdat",
+      "size": 12696432
+    }
+  ],
+  "atoms_cover_complete_file": true,
+  "width": 1920,
+  "height": 1080,
+  "codec": "h264",
+  "profile": "High",
+  "declared_frames": 72,
+  "fps": "30000/1001",
+  "duration_s": 2.4024,
+  "sample_aspect_ratio": "0/1",
+  "display_aspect_ratio": "0/1",
+  "streams": [
+    {
+      "type": "video",
+      "codec": "h264"
+    },
+    {
+      "type": "audio",
+      "codec": "pcm_s16le"
+    }
+  ],
+  "sps": [
+    {
+      "nal_hex": "67640029ad00d301e0089f966e020202800001f48000753042",
+      "fields": {
+        "profile_idc": 100,
+        "constraints": 0,
+        "level_idc": 41,
+        "sps_id": 0,
+        "chroma_format_idc": 1,
+        "bit_depth_luma": 0,
+        "bit_depth_chroma": 0,
+        "qpprime_bypass": 0,
+        "seq_scaling_matrix_present": 1,
+        "scaling_lists_end": null,
+        "log2_max_frame_num": 0,
+        "pic_order_cnt_type": 0,
+        "log2_max_poc_lsb": 1,
+        "max_num_ref_frames": 2,
+        "gaps_allowed": 0,
+        "pic_width_in_mbs_minus1": 119,
+        "pic_height_in_map_units_minus1": 67,
+        "frame_mbs_only": 1,
+        "direct_8x8": 1,
+        "frame_cropping": 1,
+        "crop_left": 0,
+        "crop_right": 0,
+        "crop_top": 0,
+        "crop_bottom": 4,
+        "vui_flag_at": null,
+        "vui_parameters_present": 1,
+        "aspect_flag_at": null,
+        "aspect_ratio_info_present": 0
+      }
+    }
+  ],
+  "decoded_frames": 72,
+  "first_timestamp": 0.0,
+  "last_timestamp": 2.3690333333333333,
+  "timestamps_strictly_increasing": true,
+  "frame_difference_percentiles": [
+    3.892685185185185,
+    6.9211728395061725,
+    11.636203703703703,
+    15.778117283950618,
+    16.362685185185185
+  ],
+  "exactly_identical_adjacent_thumbnails": 0,
+  "sampled_frames": 8
+}

@@ -1,0 +1,101 @@
+{
+  "keys": [
+    53.015,
+    67.765
+  ],
+  "return_to_live_view_s": 113.687,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": 12,
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      16,
+      44,
+      40,
+      0,
+      29
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "drained_from": [],
+  "encoder_stops": [
+    60
+  ],
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 6623866,
+      "fat_times": {
+        "created": "2026-12-12T16:44:40",
+        "modified": "2026-12-12T16:44:40"
+      },
+      "created_matches_wi": true,
+      "decoded_frames": 60,
+      "distinct_frames": 2,
+      "dimensions": "1920x1080"
+    }
+  ],
+  "multiple_frames": true,
+  "scope": "Full video decode with normalized PTS. No timing, audio, sensor or Open Gate validation.",
+  "cycle": {
+    "passed": true,
+    "failures": [],
+    "idle_frame_advance": 26,
+    "startup_last": {
+      "t": 53.015,
+      "mode": 24,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "00000200",
+      "error_mask": 0,
+      "service": "09",
+      "sequence": 85
+    },
+    "startup_peak_queue": 34,
+    "observed_start_s": 64.796,
+    "rec_to_start_s": 11.781,
+    "last": {
+      "t": 113.687,
+      "mode": 24,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "00000200",
+      "error_mask": 0,
+      "service": "09",
+      "sequence": 53
+    }
+  }
+}

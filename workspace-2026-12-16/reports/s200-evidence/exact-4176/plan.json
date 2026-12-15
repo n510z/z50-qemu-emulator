@@ -1,0 +1,108 @@
+{
+  "profile": "lab-exact-4176",
+  "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "imp_x": 4,
+  "experimental": true,
+  "photo_alignment_verified": false,
+  "isp_row": [
+    4200,
+    2816,
+    3,
+    8,
+    4188,
+    2792,
+    4188,
+    2792
+  ],
+  "pyramid": [
+    704,
+    352
+  ],
+  "imp_y": 4,
+  "pool34": {
+    "base": 3004170240,
+    "slot": 3892224,
+    "bytes": 15568896
+  },
+  "raw_pitch": 6304,
+  "raw_size": 17752064,
+  "raw_slot": 18513920,
+  "pool1b": {
+    "base": 2956345344,
+    "slot": 23912448,
+    "bytes": 47824896
+  },
+  "donor_t2_b": 1638,
+  "timing_verified": false,
+  "output_experiment": {
+    "pitch": 4320,
+    "offset": 128,
+    "slot": 18170880,
+    "slots": 34,
+    "scaled_from": [
+      4188,
+      2792
+    ],
+    "camera_verified": false,
+    "reference_capacity_verified": false
+  },
+  "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+  "prm_sha256": "ab14ece9889ce2ea30397df5a7bdf142851ff658119a2c1b1c8aca07966e2465",
+  "lab_sha256": "f133e472b152d3ac9b10e5a64b175b52bf69105160cd7342f47aabef9f62d52d",
+  "imp": {
+    "rect": [
+      4,
+      4,
+      4192,
+      2796
+    ],
+    "pitch": 4192,
+    "slot": 23912448,
+    "free": 470784,
+    "quarter": [
+      1050,
+      704,
+      4736
+    ],
+    "eighth": [
+      525,
+      352,
+      1584
+    ]
+  },
+  "region": {
+    "base": 2330984448,
+    "total": 617809920,
+    "capacity": 625360896,
+    "slot": 18170880,
+    "count": 34,
+    "free": 7550976
+  },
+  "output": [
+    4176,
+    2784
+  ],
+  "descriptor": {
+    "pitch": 4320,
+    "row_tail": 16,
+    "plane_rows": 2800,
+    "chroma_delta": 12113408,
+    "active_tail_bytes": [
+      86544,
+      44048
+    ]
+  },
+  "slots_checked": 34,
+  "secondary": {
+    "start": 3110981632,
+    "total": 34881536,
+    "slot": 17440768
+  },
+  "instructions": {
+    "0x1012721c": "movw r0, #0x10e0",
+    "0x10127222": "movw r2, #0xaf0",
+    "0x100b2e42": "movw r4, #0x1050",
+    "0x100b2e5c": "cmp.w r0, #0xae0",
+    "0x100b2f56": "movw r6, #0x1050"
+  }
+}

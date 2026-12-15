@@ -1,0 +1,81 @@
+Z50_SPI3_FIFO_MODEL disconnected_miso=high device_reply=0 hypothesis=1
+Z50_SDES_MODEL source=z6-qemu mode_ack=irq87 sequence_end=irq92 frames=0 hypothesis=1
+Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1
+Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=2 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=3 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_SDES_ARMED at mode request
+Z50_SDES_CONFIG value=0 pc=100d9bd6 mode_unchanged=1 hypothesis=1
+Z50_PPC_CHANNELS seq=4 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=5 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=6 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=7 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=60 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=120 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=180 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=240 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=300 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=360 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=420 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=480 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=540 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=600 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=660 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=720 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_SDES_MODE_REQUEST bank=1 mode=0 value=0
+Z50_SDES_MODE_COMPLETE irq87_status=400 new_frames=0
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8000
+Z50_SDES_MODE_COMPLETE irq87_status=40000 new_frames=0
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8000
+Z50_SDES_MODE_COMPLETE irq87_status=40000 new_frames=0
+Z50_SDES_CONFIG value=0 pc=100d9bd6 mode_unchanged=1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=780 n=23 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=780 gates=ffffffe2/1/1d enable=a1/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=810 n=53 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=840 n=83 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=840 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=870 n=113 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=900 n=143 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=900 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=930 n=173 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=960 n=203 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=960 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=990 n=233 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1020 n=263 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1020 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1050 n=293 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1080 n=323 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1080 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1110 n=353 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1140 n=383 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1140 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1170 n=413 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1200 n=443 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1200 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1230 n=473 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1260 n=503 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1260 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1290 n=533 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1320 n=563 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1320 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1350 n=593 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1380 n=623 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1380 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1410 n=653 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1440 n=683 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1440 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1470 n=713 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1500 n=743 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1500 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1530 n=773 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1560 n=803 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1560 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1590 n=833 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1620 n=863 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1620 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1650 n=893 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1680 n=923 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1680 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1710 n=953 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1740 n=983 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1740 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1

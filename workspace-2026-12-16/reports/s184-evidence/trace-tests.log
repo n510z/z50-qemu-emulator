@@ -1,0 +1,47 @@
+test_split_bursts (test_s175_summary.ProbeTests.test_split_bursts) ... ok
+test_stop_on_bad_data (test_s175_summary.ProbeTests.test_stop_on_bad_data) ... ok
+test_wrap_and_missing_sequence (test_s175_summary.ProbeTests.test_wrap_and_missing_sequence) ... ok
+test_card_permission_is_independent_of_movie_and_menu (test_s179_check.LiveViewTraceTests.test_card_permission_is_independent_of_movie_and_menu) ... ok
+test_guest_output (test_s179_check.LiveViewTraceTests.test_guest_output) ... ok
+test_needs_callback_unlock_and_empty_queue (test_s179_check.LiveViewTraceTests.test_needs_callback_unlock_and_empty_queue) ... ok
+test_numbering_alone_is_insufficient (test_s179_check.LiveViewTraceTests.test_numbering_alone_is_insufficient) ... ok
+test_order_and_counter_progress (test_s179_check.LiveViewTraceTests.test_order_and_counter_progress) ... ok
+test_card_status_measured_with_and_without_media (test_s179_ui.UiCoverageTests.test_card_status_measured_with_and_without_media) ... ok
+test_empty_entry (test_s179_ui.UiCoverageTests.test_empty_entry) ... ok
+test_preview_without_new_movie (test_s179_ui.UiCoverageTests.test_preview_without_new_movie) ... ok
+test_same_size_overwrite_without_decoder (test_s179_ui.UiCoverageTests.test_same_size_overwrite_without_decoder) ... ok
+test_synthetic_fat_mov_roundtrip (test_s179_ui.UiCoverageTests.test_synthetic_fat_mov_roundtrip) ... ok
+test_first_job_is_not_a_skip (test_s180_buffers.BufferTests.test_first_job_is_not_a_skip) ... ok
+test_reference_and_leak (test_s180_buffers.BufferTests.test_reference_and_leak) ... ok
+test_release_and_restart_split (test_s180_buffers.BufferTests.test_release_and_restart_split) ... ok
+test_wrap_and_reset (test_s180_buffers.BufferTests.test_wrap_and_reset) ... ok
+test_replay_camera_layout (test_s181_ptp.PtpTests.test_replay_camera_layout) ... ok
+test_requires_complete_matching_payload (test_s181_ptp.PtpTests.test_requires_complete_matching_payload) ... ok
+test_wi_guest_dispatch_replay (test_s181_ptp.PtpTests.test_wi_guest_dispatch_replay) ... ok
+test_keep_raw_balances (test_s182_jobs.JobTests.test_keep_raw_balances) ... ok
+test_menu_does_not_imply_a_complete_stop (test_s182_jobs.JobTests.test_menu_does_not_imply_a_complete_stop) ... ok
+test_missing_measurements (test_s182_jobs.JobTests.test_missing_measurements) ... ok
+test_ring_and_job (test_s182_jobs.JobTests.test_ring_and_job) ... ok
+test_waits_and_arming (test_s182_jobs.JobTests.test_waits_and_arming) ... ok
+test_dispatch_without_movie (test_s183_rec.RecordTests.test_dispatch_without_movie) ... ok
+test_optional_usb_words (test_s183_rec.RecordTests.test_optional_usb_words) ... ok
+test_rec_matches_usb_without_passing_live_check (test_s183_rec.RecordTests.test_rec_matches_usb_without_passing_live_check) ... ok
+test_no_progress (test_s184_buffers.Samples.test_no_progress) ... ok
+test_restart (test_s184_buffers.Samples.test_restart) ... ok
+test_usb (test_s184_buffers.Samples.test_usb) ... ok
+test_wait (test_s184_buffers.Samples.test_wait) ... ok
+test_invalid_evidence (test_s184_camera.CameraModes.test_invalid_evidence) ... ok
+test_record_stop_and_usb (test_s184_camera.CameraModes.test_record_stop_and_usb) ... ok
+test_verified_profiles (test_s184_camera.CameraModes.test_verified_profiles) ... ok
+test_measured_record_cycle (test_s184_mode.HardwareTest.test_measured_record_cycle) ... ok
+test_exceptions_not_all_size_two_modes_are_25 (test_s184_mode.SelectorTests.test_exceptions_not_all_size_two_modes_are_25) ... ok
+test_one_selector_change (test_s184_mode.SelectorTests.test_one_selector_change) ... ok
+test_property_mapping (test_s184_mode.SelectorTests.test_property_mapping) ... ok
+test_rate_and_profile_change_result (test_s184_mode.SelectorTests.test_rate_and_profile_change_result) ... ok
+test_record_matches_s177_with_synthetic_descriptor (test_s184_mode.SelectorTests.test_record_matches_s177_with_synthetic_descriptor) ... ok
+test_usb_replay_and_controls (test_s184_mode.SelectorTests.test_usb_replay_and_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 5.534s
+
+OK

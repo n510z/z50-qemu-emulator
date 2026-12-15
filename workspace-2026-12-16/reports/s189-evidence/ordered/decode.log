@@ -1,0 +1,39 @@
+[in#0 @ 0000027391163880] st: 0 edit list: 1 Missing key frame while searching for timestamp: 1001
+[in#0 @ 0000027391163880] st: 0 edit list 1 Cannot find an index entry before timestamp: 1001.
+[aist#0:1/pcm_s16le @ 00000273911ca100] Guessed Channel Layout: stereo
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'emulator/reports/s189-evidence/ordered/fat-001.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    creation_time   : 2026-12-12T15:07:38.000000Z
+  Duration: 00:00:01.35, start: 0.000000, bitrate: 18207 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 14731 kb/s, 59.94 fps, 59.94 tbr, 60k tbn (default)
+    Metadata:
+      creation_time   : 2026-12-12T15:07:38.000000Z
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](eng): Audio: pcm_s16le (sowt / 0x74776F73), 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      creation_time   : 2026-12-12T15:07:38.000000Z
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (pcm_s16le (native) -> pcm_s16le (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    encoder         : Lavf63.1.102
+  Stream #0:0(eng): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 1920x1080, q=2-31, 200 kb/s, 59.94 fps, 59.94 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      creation_time   : 2026-12-12T15:07:38.000000Z
+      vendor_id       : [0][0][0][0]
+  Stream #0:1(eng): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      creation_time   : 2026-12-12T15:07:38.000000Z
+      vendor_id       : [0][0][0][0]
+[out#0/null @ 000002739117e0c0] video:34KiB audio:253KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   81 fps=0.0 q=-0.0 Lsize=N/A time=00:00:01.35 bitrate=N/A speed=4.69x elapsed=0:00:00.28    

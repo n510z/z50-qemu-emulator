@@ -1,0 +1,111 @@
+{
+  "run": "s178-frame",
+  "wall_seconds": 112,
+  "sha256": {
+    "qemu": "6e7d53eba7ed45501a3f10c758248dc871ca205bcba421590162838a556d8111",
+    "firmware": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180"
+  },
+  "manifest": {
+    "binary": true,
+    "source": true
+  },
+  "packets": 246,
+  "commands": {
+    "1f:00": 1,
+    "10:00": 1,
+    "11:00": 1,
+    "74:00": 1,
+    "70:40": 7,
+    "78:00": 1,
+    "70:41": 7,
+    "70:28": 56,
+    "75:00": 1,
+    "7e:01": 1,
+    "13:00": 1,
+    "15:00": 1,
+    "16:00": 51,
+    "7e:00": 1,
+    "76:00": 111,
+    "70:e7": 1,
+    "78:02": 1,
+    "50:00": 1,
+    "51:00": 1
+  },
+  "rejected": {},
+  "errors": {
+    "Z50_EXMCU_LENS_UNMODELED": 1
+  },
+  "history_last_logged": 5001,
+  "first_packet": {
+    "1f:00": "Z50_LENS_PACKET seq=0 mode=ff cmd=1f:00 len=4 packets=1 event=2 in=550100aa out=550001aa",
+    "10:00": "Z50_LENS_PACKET seq=1 mode=01 cmd=10:00 len=28 packets=2 event=2 in=55660002 out=55050000",
+    "11:00": "Z50_LENS_PACKET seq=2 mode=01 cmd=11:00 len=74 packets=3 event=2 in=55000000 out=55000000",
+    "74:00": "Z50_LENS_PACKET seq=3 mode=01 cmd=74:00 len=8 packets=4 event=2 in=55000000 out=55012300",
+    "70:40": "Z50_LENS_PACKET seq=4 mode=01 cmd=70:40 len=12 packets=5 event=2 in=55000000 out=55000000",
+    "78:00": "Z50_LENS_PACKET seq=5 mode=01 cmd=78:00 len=4 packets=6 event=2 in=550100aa out=550000ab",
+    "70:41": "Z50_LENS_PACKET seq=6 mode=01 cmd=70:41 len=6 packets=7 event=2 in=55000000 out=55000000",
+    "70:28": "Z50_LENS_PACKET seq=7 mode=01 cmd=70:28 len=6 packets=8 event=2 in=55000000 out=55000000",
+    "75:00": "Z50_LENS_PACKET seq=8 mode=01 cmd=75:00 len=8 packets=9 event=2 in=55100500 out=55000000",
+    "7e:01": "Z50_LENS_PACKET seq=9 mode=01 cmd=7e:01 len=4 packets=10 event=2 in=550100aa out=550000ab",
+    "13:00": "Z50_LENS_PACKET seq=10 mode=01 cmd=13:00 len=14 packets=11 event=2 in=55000000 out=55000000",
+    "15:00": "Z50_LENS_PACKET seq=11 mode=01 cmd=15:00 len=6 packets=12 event=2 in=55000000 out=55000000",
+    "16:00": "Z50_LENS_PACKET seq=12 mode=01 cmd=16:00 len=4 packets=13 event=2 in=550100aa out=550000ab",
+    "7e:00": "Z50_LENS_PACKET seq=13 mode=01 cmd=7e:00 len=4 packets=14 event=2 in=550000ab out=550000ab",
+    "76:00": "Z50_LENS_PACKET seq=16 mode=01 cmd=76:00 len=12 packets=17 event=2 in=55000000 out=55020280",
+    "70:e7": "Z50_LENS_PACKET seq=241 mode=01 cmd=70:e7 len=8 packets=242 event=2 in=55000000 out=55000000",
+    "78:02": "Z50_LENS_PACKET seq=242 mode=01 cmd=78:02 len=4 packets=243 event=2 in=550000ab out=550000ab",
+    "50:00": "Z50_LENS_PACKET seq=244 mode=01 cmd=50:00 len=4 packets=245 event=2 in=550000ab out=550000ab",
+    "51:00": "Z50_LENS_PACKET seq=245 mode=01 cmd=51:00 len=4 packets=246 event=2 in=550000ab out=550000ab"
+  },
+  "spi3_check": {
+    "valid": 16,
+    "observed": 16
+  },
+  "spi2_check": {
+    "valid": 16,
+    "observed": 16
+  },
+  "svc15_states": [
+    0
+  ],
+  "ready_hits": [
+    0,
+    0
+  ],
+  "last": {
+    "t": 112.015,
+    "lens_service": "0000",
+    "lens_mount": "01010201",
+    "ready": 0,
+    "queue": 0,
+    "lock": 0,
+    "mode": 0,
+    "cap_sm": 0,
+    "setting": 1,
+    "lvsvc": "0500000001030000"
+  },
+  "hits": {
+    "checkpoint": 2,
+    "lv_publish": 15,
+    "lens_notice": 2,
+    "sample": 23,
+    "lens_init": 1,
+    "lens_gpio": 16,
+    "lens_wake_result": 1,
+    "lens_probe": 1,
+    "lens_payload_start": 16,
+    "lens_validate": 16,
+    "0x1008e7d6": 16,
+    "usb_read": 1
+  },
+  "sdes": {
+    "first_end": null,
+    "first_stop": null,
+    "wait_return": [],
+    "driver_return": [],
+    "masks": [],
+    "err_reads": 0,
+    "sequence_pass": false,
+    "first_reference_state": null
+  }
+}

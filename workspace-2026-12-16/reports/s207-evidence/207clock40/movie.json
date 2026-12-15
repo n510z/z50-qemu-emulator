@@ -1,0 +1,250 @@
+{
+  "input_path": {
+    "transfers": 69,
+    "wi_order": true,
+    "m3_handshake": true,
+    "phase_frames": 0,
+    "phase_order": false,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": 0,
+    "grids": 0,
+    "distinct_slots": 69,
+    "contiguous": true,
+    "input_frames": 59,
+    "windows": [
+      1
+    ],
+    "geometries": [
+      "3840x2160"
+    ],
+    "sensor_spans": [
+      [
+        298,
+        3131
+      ]
+    ],
+    "submitted_only": 65,
+    "x264": true,
+    "errors": 0
+  },
+  "keys": [
+    117.157,
+    193.11,
+    403.125
+  ],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": 52,
+  "timestamps": [
+    [
+      2026,
+      12,
+      13,
+      14,
+      51,
+      16,
+      0,
+      186
+    ],
+    [
+      2026,
+      12,
+      13,
+      14,
+      51,
+      26,
+      0,
+      899
+    ]
+  ],
+  "dcf_results": [
+    1,
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1,
+    2,
+    3
+  ],
+  "drained_from": [
+    67
+  ],
+  "encoder_stops": [
+    69
+  ],
+  "encoder_timing": {
+    "frame_irqs": 69,
+    "stop_ms": 1699.159,
+    "bank_refills": [
+      {
+        "irq": 3,
+        "bank": 0,
+        "delay_us": 501.528
+      },
+      {
+        "irq": 6,
+        "bank": 32,
+        "delay_us": 96.052
+      },
+      {
+        "irq": 9,
+        "bank": 0,
+        "delay_us": 52.472
+      },
+      {
+        "irq": 12,
+        "bank": 32,
+        "delay_us": 88.744
+      },
+      {
+        "irq": 15,
+        "bank": 0,
+        "delay_us": 75.888
+      },
+      {
+        "irq": 18,
+        "bank": 32,
+        "delay_us": 707.7
+      },
+      {
+        "irq": 21,
+        "bank": 0,
+        "delay_us": 315.508
+      },
+      {
+        "irq": 24,
+        "bank": 32,
+        "delay_us": 135.024
+      },
+      {
+        "irq": 27,
+        "bank": 0,
+        "delay_us": 348.792
+      },
+      {
+        "irq": 30,
+        "bank": 32,
+        "delay_us": 70.656
+      },
+      {
+        "irq": 33,
+        "bank": 0,
+        "delay_us": 327.596
+      },
+      {
+        "irq": 36,
+        "bank": 32,
+        "delay_us": 78.852
+      },
+      {
+        "irq": 39,
+        "bank": 0,
+        "delay_us": 471.116
+      },
+      {
+        "irq": 42,
+        "bank": 32,
+        "delay_us": 96.4
+      },
+      {
+        "irq": 45,
+        "bank": 0,
+        "delay_us": 360.448
+      },
+      {
+        "irq": 48,
+        "bank": 32,
+        "delay_us": 73.172
+      },
+      {
+        "irq": 51,
+        "bank": 0,
+        "delay_us": 70.116
+      },
+      {
+        "irq": 54,
+        "bank": 32,
+        "delay_us": 531.512
+      },
+      {
+        "irq": 57,
+        "bank": 0,
+        "delay_us": 169.172
+      },
+      {
+        "irq": 60,
+        "bank": 32,
+        "delay_us": 98.604
+      },
+      {
+        "irq": 63,
+        "bank": 0,
+        "delay_us": 328.0
+      },
+      {
+        "irq": 66,
+        "bank": 32,
+        "delay_us": 751.944
+      },
+      {
+        "irq": 69,
+        "bank": 0,
+        "delay_us": 437.832
+      }
+    ]
+  },
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 1452762,
+      "fat_times": {
+        "created": "2026-12-13T14:51:16",
+        "modified": "2026-12-13T14:51:16",
+        "creation_10ms": 20
+      },
+      "created_matches_wi": true,
+      "creation_delta_ms": null,
+      "decoded_frames": 69,
+      "distinct_frames": 69,
+      "decode_time_base": "1/40",
+      "dimensions": "3840x2160",
+      "audio": {
+        "decoded_stereo_samples_48k": 82800,
+        "silent": true,
+        "duration_s": 1.725,
+        "video_s": 1.725,
+        "delta_samples": 0.0,
+        "expected_wi_samples": 82800,
+        "length_match": true
+      },
+      "uhd40_audio_pace": true,
+      "sps_rate": "40"
+    }
+  ],
+  "multiple_frames": true,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "Two LV returns required",
+      "trace_process_failed"
+    ],
+    "clips": []
+  },
+  "trace_exit": 1,
+  "attempt": 1,
+  "will_retry": false
+}

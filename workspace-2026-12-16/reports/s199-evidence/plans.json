@@ -1,0 +1,240 @@
+{
+  "guard": {
+    "profile": "lab-guard",
+    "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+    "imp_x": 4,
+    "experimental": true,
+    "photo_alignment_verified": false,
+    "isp_row": [
+      4000,
+      2688,
+      3,
+      8,
+      3988,
+      2656,
+      3988,
+      2656
+    ],
+    "pyramid": [
+      670,
+      335
+    ],
+    "imp_y": 2,
+    "pool34": {
+      "base": 2999181312,
+      "slot": 3528704,
+      "bytes": 14114816
+    },
+    "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+    "prm_sha256": "2436c98c98d8928a38abd40b85baca1d9872c0260e5ba27583e31a4d4eeb3ea1",
+    "lab_sha256": "02d661943320c5f00b8ecec5a1b659a663076750e73fa79a2b2b8c48bae2910d",
+    "imp": {
+      "rect": [
+        4,
+        2,
+        3992,
+        2660
+      ],
+      "pitch": 4000,
+      "slot": 21417984,
+      "free": 137984,
+      "quarter": [
+        1000,
+        670,
+        4512
+      ],
+      "eighth": [
+        500,
+        335,
+        1504
+      ]
+    },
+    "region": {
+      "base": 2330984448,
+      "total": 616734720,
+      "capacity": 625360896,
+      "slot": 15418368,
+      "count": 40,
+      "free": 8626176
+    },
+    "output": [
+      3840,
+      2560
+    ],
+    "descriptor": {
+      "pitch": 3984,
+      "row_tail": 16,
+      "plane_rows": 2576,
+      "chroma_delta": 10278912,
+      "active_tail_bytes": [
+        79888,
+        39952
+      ]
+    },
+    "slots_checked": 40,
+    "secondary": {
+      "start": 3112685568,
+      "total": 33177600,
+      "slot": 16588800
+    },
+    "isolated_scaler": {
+      "output": [
+        3840,
+        2560
+      ],
+      "origin": [
+        6.0446624755859375,
+        2.9879302978515625
+      ],
+      "step": [
+        1.0385284423828125,
+        1.0387115478515625
+      ],
+      "end_exclusive": [
+        3993.993881225586,
+        2662.0894927978516
+      ]
+    },
+    "sample_margin_lrtb": [
+      2.0446624755859375,
+      2.044647216796875,
+      0.9879302978515625,
+      -0.05078125
+    ],
+    "projected_lrtb": {
+      "DSC_0021.MOV": [
+        2.3225,
+        3.8423,
+        1.7044,
+        5.1796
+      ],
+      "DSC_0022.MOV": [
+        1.1949,
+        2.3555,
+        0.2269,
+        4.1653
+      ]
+    }
+  },
+  "large": {
+    "profile": "lab-guard-4096",
+    "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+    "imp_x": 4,
+    "experimental": true,
+    "photo_alignment_verified": false,
+    "isp_row": [
+      4000,
+      2688,
+      3,
+      8,
+      3988,
+      2656,
+      3988,
+      2656
+    ],
+    "pyramid": [
+      670,
+      335
+    ],
+    "imp_y": 2,
+    "pool34": {
+      "base": 2999181312,
+      "slot": 3528704,
+      "bytes": 14114816
+    },
+    "output_experiment": {
+      "pitch": 4240,
+      "offset": 128,
+      "slot": 17528832,
+      "slots": 35,
+      "scaled_from": [
+        3988,
+        2656
+      ],
+      "camera_verified": false,
+      "reference_capacity_verified": false
+    },
+    "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+    "prm_sha256": "e4c89968f73047ee7a6f99182f0d986889d077e50b431d54fdd5ce4322abefd5",
+    "lab_sha256": "3da5159af5845b043e2fe5a10d2947b36c25dbde582130f7ee1cd799f10fbe8e",
+    "imp": {
+      "rect": [
+        4,
+        2,
+        3992,
+        2660
+      ],
+      "pitch": 4000,
+      "slot": 21417984,
+      "free": 137984,
+      "quarter": [
+        1000,
+        670,
+        4512
+      ],
+      "eighth": [
+        500,
+        335,
+        1504
+      ]
+    },
+    "region": {
+      "base": 2330984448,
+      "total": 613509120,
+      "capacity": 625360896,
+      "slot": 17528832,
+      "count": 35,
+      "free": 11851776
+    },
+    "output": [
+      4096,
+      2736
+    ],
+    "descriptor": {
+      "pitch": 4240,
+      "row_tail": 16,
+      "plane_rows": 2752,
+      "chroma_delta": 11685632,
+      "active_tail_bytes": [
+        85008,
+        42896
+      ]
+    },
+    "slots_checked": 35,
+    "secondary": {
+      "start": 3112243200,
+      "total": 33619968,
+      "slot": 16809984
+    },
+    "isolated_scaler": {
+      "output": [
+        4096,
+        2736
+      ],
+      "origin": [
+        5.98681640625,
+        0.1059112548828125
+      ],
+      "step": [
+        0.9736328125,
+        0.9739532470703125
+      ],
+      "end_exclusive": [
+        3993.98681640625,
+        2664.841995239258
+      ]
+    },
+    "sample_margin_lrtb": [
+      1.98681640625,
+      1.98681640625,
+      -1.8940887451171875,
+      -2.8680419921875
+    ]
+  },
+  "limits": [
+    "WI allocator and locks are fixtures. No DMA in the isolated test.",
+    "Isolated 10127c8e with preserve_aspect=1 and origin IMP+2 is a hypothesis.",
+    "Projected margins are in 3840 output pixels. No optical or filter model.",
+    "Sample margins are in IMP pixels. Positive does not imply all filter taps are valid."
+  ]
+}

@@ -1,0 +1,155 @@
+WI, FTZ=True, attempt 1, output Z:\proshivka\emulator\reports\s229-evidence\mb256\run-1
+{
+  "input_path": {
+    "transfers": 0,
+    "wi_order": false,
+    "m3_handshake": true,
+    "phase_frames": 0,
+    "phase_order": false,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": null,
+    "grids": 0,
+    "distinct_slots": null,
+    "contiguous": false,
+    "input_frames": 0,
+    "windows": [],
+    "geometries": [],
+    "sensor_spans": [],
+    "submitted_only": 0,
+    "x264": false,
+    "errors": 2
+  },
+  "keys": [
+    171.532
+  ],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": null,
+  "timestamps": [
+    [
+      2026,
+      12,
+      15,
+      5,
+      37,
+      45,
+      0,
+      908
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "drained_from": [],
+  "encoder_stops": [
+    0
+  ],
+  "encoder_timing": {
+    "frame_irqs": 0,
+    "stop_ms": 1831.925,
+    "bank_refills": []
+  },
+  "fat_error": null,
+  "movies": [],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "firmware_stopped_before_requested_irq",
+      "split_stop_unverified",
+      "uhd_isp_window_unconfirmed",
+      "iip_to_x264_not_confirmed",
+      "wi_input_order_not_confirmed",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed",
+      "trace_process_failed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": {
+      "completed": true,
+      "events": 5,
+      "signalled": true,
+      "frames": 1,
+      "wall_s": 1.109
+    },
+    "startup_last": {
+      "t": 171.532,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "stop_count": 3,
+      "stop_acks": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 80,
+      "sequence": 66
+    },
+    "startup_peak_queue": 13,
+    "observed_start_s": 192.594,
+    "rec_to_start_s": 21.062,
+    "last": {
+      "t": 564.266,
+      "mode": 16,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 0,
+      "prep": 6,
+      "rec_state": 2,
+      "input_balance": 0,
+      "output_balance": 5,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "stop_count": 0,
+      "stop_acks": 0,
+      "service": "0f",
+      "workers": [
+        2,
+        0,
+        3,
+        3,
+        2,
+        1
+      ],
+      "allocated": 0,
+      "sequence": 41
+    }
+  },
+  "trace_exit": 1,
+  "attempt": 1,
+  "will_retry": false
+}

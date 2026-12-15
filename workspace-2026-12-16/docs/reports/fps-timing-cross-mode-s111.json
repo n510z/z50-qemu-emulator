@@ -1,0 +1,34 @@
+{
+ "source": "%USERPROFILE%\\Desktop\\emulator\\hardware-evidence\\camera\\s48-sensor-setup-frames-s111.json",
+ "evidence": "user camera run 2026-11-06 [\u041a]",
+ "blank_field_0x0802": {
+  "4k": 315,
+  "1080p": 603,
+  "photo": 315
+ },
+ "window_rows": {
+  "4k": 3174,
+  "1080p": 1058,
+  "photo": 1132
+ },
+ "finding_4k24_eq_4k30": "all five 4K bursts have identical timing registers; movie fps is set downstream of the sensor",
+ "candidates": [],
+ "honest_limits": [
+  "register semantics unnamed; matches are numeric coincidences until a register write changes fps measurably",
+  "the 1080p menu rate actually selected in this run is not recorded; candidates list all rate pairings that share one clock"
+ ],
+ "structural_facts": {
+  "window_4k_rows": 3174,
+  "window_1080p_rows": 1058,
+  "exact_relation": "3174 == 3 * 1058 (4K band = exactly 3x the 1080p band)",
+  "field_0x0802": {
+   "4k": 315,
+   "photo": 315,
+   "1080p": 603
+  },
+  "all_5_4k_bursts_identical": true,
+  "conclusion_4k_fps": "4K24 and 4K30 menu rates share ONE sensor setup: the movie frame rate for 4K is produced downstream of the sensor (TG/ISP cadence), not by the sensor serial timing"
+ },
+ "formula_verdict": "both tested families (A_common x B_mode products, (rows+0x0802) x common) yield ZERO cross-mode-consistent clock candidates at 0.1% -> naive product formulas refuted for these registers",
+ "next_decisive_capture": "same S48-diag, switch ONLY the 1080p frame-rate submenu 30->60->120 with pauses (and 4K30<->4K24 once more explicitly), dump WSN20 again: any register that changes = the fps-relevant field; if none changes, P7 is closed as sensor-rate-fixed-per-band"
+}

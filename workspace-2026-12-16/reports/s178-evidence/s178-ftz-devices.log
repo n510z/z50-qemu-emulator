@@ -1,0 +1,204 @@
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000010000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000020000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000040000000001000002000000
+Z50_LENS_PACKET seq=0 mode=ff cmd=1f:00 len=4 packets=1 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=1 mode=01 cmd=10:00 len=28 packets=2 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=2 mode=01 cmd=11:00 len=74 packets=3 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=3 mode=01 cmd=74:00 len=8 packets=4 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000090000000001000001000000
+Z50_LENS_REJECT seq=4 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=5 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=6 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=7 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=8 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=9 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=10 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=11 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=12 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=13 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=14 mode=01 cmd=70:40 len=12 packets=4 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000160000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000170000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000190000000001000002000000
+Z50_LENS_PACKET seq=15 mode=ff cmd=1f:00 len=4 packets=5 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=16 mode=01 cmd=10:00 len=28 packets=6 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=17 mode=01 cmd=11:00 len=74 packets=7 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=18 mode=01 cmd=74:00 len=8 packets=8 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=020000001e0000000001000001000000
+Z50_LENS_REJECT seq=19 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=20 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=21 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=22 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=23 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=24 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=25 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=26 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=27 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=28 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=29 mode=01 cmd=70:40 len=12 packets=8 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=020000002b0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=010000002c0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=4 checksum=ff valid=1 data=040000002d0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000300000000001000002000000
+Z50_LENS_PACKET seq=30 mode=01 cmd=10:00 len=28 packets=9 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=31 mode=01 cmd=11:00 len=74 packets=10 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=32 mode=01 cmd=74:00 len=8 packets=11 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000340000000001000001000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000350000000001000001000000
+Z50_LENS_REJECT seq=33 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=34 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=35 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=36 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=37 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=38 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=39 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=40 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=41 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=42 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=43 mode=01 cmd=70:40 len=12 packets=11 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000420000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000430000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000450000000001000002000000
+Z50_LENS_PACKET seq=44 mode=ff cmd=1f:00 len=4 packets=12 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=45 mode=01 cmd=10:00 len=28 packets=13 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=46 mode=01 cmd=11:00 len=74 packets=14 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=47 mode=01 cmd=74:00 len=8 packets=15 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=020000004a0000000001000001000000
+Z50_LENS_REJECT seq=48 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=49 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=50 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=51 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=52 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=53 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=54 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=55 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=56 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=57 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=58 mode=01 cmd=70:40 len=12 packets=15 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000570000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000580000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=010000005a0000000001000002000000
+Z50_LENS_PACKET seq=59 mode=ff cmd=1f:00 len=4 packets=16 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=60 mode=01 cmd=10:00 len=28 packets=17 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=61 mode=01 cmd=11:00 len=74 packets=18 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=62 mode=01 cmd=74:00 len=8 packets=19 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=020000005f0000000001000001000000
+Z50_LENS_REJECT seq=63 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=64 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=65 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=66 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=67 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=68 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=69 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=70 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=71 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=72 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=73 mode=01 cmd=70:40 len=12 packets=19 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=020000006c0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=010000006d0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=010000006e0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=010000006f0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000710000000001000002000000
+Z50_LENS_PACKET seq=74 mode=ff cmd=1f:00 len=4 packets=20 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=75 mode=01 cmd=10:00 len=28 packets=21 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=76 mode=01 cmd=11:00 len=74 packets=22 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=77 mode=01 cmd=74:00 len=8 packets=23 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000760000000001000001000000
+Z50_LENS_REJECT seq=78 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=79 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=80 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=81 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=82 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=83 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=84 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=85 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=86 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=87 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=88 mode=01 cmd=70:40 len=12 packets=23 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000830000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000840000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000860000000001000002000000
+Z50_LENS_PACKET seq=89 mode=ff cmd=1f:00 len=4 packets=24 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=90 mode=01 cmd=10:00 len=28 packets=25 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=91 mode=01 cmd=11:00 len=74 packets=26 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=92 mode=01 cmd=74:00 len=8 packets=27 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=020000008b0000000001000001000000
+Z50_LENS_REJECT seq=93 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=94 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=95 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=96 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=97 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=98 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=99 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=100 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=101 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=102 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=103 mode=01 cmd=70:40 len=12 packets=27 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000980000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000990000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=010000009b0000000001000002000000
+Z50_LENS_PACKET seq=104 mode=ff cmd=1f:00 len=4 packets=28 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=105 mode=01 cmd=10:00 len=28 packets=29 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=106 mode=01 cmd=11:00 len=74 packets=30 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=107 mode=01 cmd=74:00 len=8 packets=31 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000a00000000001000001000000
+Z50_LENS_REJECT seq=108 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=109 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=110 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=111 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=112 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=113 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=114 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=115 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=116 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=117 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=118 mode=01 cmd=70:40 len=12 packets=31 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000ad0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000ae0000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000b00000000001000002000000
+Z50_LENS_PACKET seq=119 mode=ff cmd=1f:00 len=4 packets=32 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=120 mode=01 cmd=10:00 len=28 packets=33 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=121 mode=01 cmd=11:00 len=74 packets=34 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=122 mode=01 cmd=74:00 len=8 packets=35 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000b50000000001000001000000
+Z50_LENS_REJECT seq=123 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=124 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=125 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=126 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=127 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=128 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=129 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=130 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=131 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=132 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=133 mode=01 cmd=70:40 len=12 packets=35 event=3 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000c20000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000c30000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000c50000000001000002000000
+Z50_LENS_PACKET seq=134 mode=ff cmd=1f:00 len=4 packets=36 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=135 mode=01 cmd=10:00 len=28 packets=37 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=136 mode=01 cmd=11:00 len=74 packets=38 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=137 mode=01 cmd=74:00 len=8 packets=39 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000ca0000000001000001000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000cb0000000001000001000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000cd0000000001000001000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000ce0000000001000001000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000d00000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000d10000000001000000000000
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000d30000000001000002000000
+Z50_LENS_PACKET seq=138 mode=ff cmd=1f:00 len=4 packets=40 event=2 in=550100aa out=550001aa
+Z50_LENS_PACKET seq=139 mode=01 cmd=10:00 len=28 packets=41 event=2 in=55660002 out=55050000
+Z50_LENS_PACKET seq=140 mode=01 cmd=11:00 len=74 packets=42 event=2 in=55000000 out=55000000
+Z50_LENS_PACKET seq=141 mode=01 cmd=74:00 len=8 packets=43 event=2 in=55000000 out=55012300
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000d80000000001000001000000
+Z50_LENS_REJECT seq=142 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=143 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=144 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=145 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=146 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=147 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=148 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=149 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=150 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=151 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300
+Z50_LENS_REJECT seq=152 mode=01 cmd=70:40 len=12 packets=43 event=3 in=55000000 out=55012300

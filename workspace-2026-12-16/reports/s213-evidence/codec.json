@@ -1,0 +1,544 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "compare_25_to_30": {
+    "0xe0c": [
+      "0x19",
+      "0x1d"
+    ],
+    "0xe10": [
+      "0xc",
+      "0xf"
+    ],
+    "0xe14": [
+      "0xc",
+      "0xf"
+    ],
+    "0xc84": [
+      "0x4ccc",
+      "0x4010"
+    ]
+  },
+  "variations": {
+    "25": {
+      "dc0": {
+        "0xe94": [
+          "0x170c",
+          "0x110c"
+        ]
+      },
+      "dc1": {
+        "0xe94": [
+          "0x170c",
+          "0x130c"
+        ]
+      },
+      "dc2": {
+        "0xe94": [
+          "0x170c",
+          "0x150c"
+        ]
+      },
+      "dc3": {},
+      "dc4": {
+        "0xe94": [
+          "0x170c",
+          "0x190c"
+        ]
+      },
+      "deblock": {
+        "0xe4c": [
+          "0x0",
+          "0x100"
+        ],
+        "0xe50": [
+          "0x0",
+          "0x100"
+        ],
+        "0xe54": [
+          "0x0",
+          "0x100"
+        ]
+      },
+      "gop1": {
+        "0xe10": [
+          "0xc",
+          "0x1"
+        ]
+      },
+      "gop1_both": {
+        "0xe10": [
+          "0xc",
+          "0x1"
+        ],
+        "0xe14": [
+          "0xc",
+          "0x1"
+        ]
+      },
+      "main": {
+        "0xe30": [
+          "0x64",
+          "0x4d"
+        ]
+      },
+      "baseline": {
+        "0xe30": [
+          "0x64",
+          "0x42"
+        ]
+      },
+      "fixed_qp_flag": {
+        "0xdc8": [
+          "0x54",
+          "0x14"
+        ]
+      },
+      "level52": {
+        "0xe34": [
+          "0x33",
+          "0x34"
+        ],
+        "0xc84": [
+          "0x4ccc",
+          "0xa200"
+        ]
+      },
+      "fps40": {
+        "0xe0c": [
+          "0x19",
+          "0x28"
+        ],
+        "0xc84": [
+          "0x4ccc",
+          "0x3000"
+        ]
+      },
+      "fps40_level52": {
+        "0xe0c": [
+          "0x19",
+          "0x28"
+        ],
+        "0xe34": [
+          "0x33",
+          "0x34"
+        ],
+        "0xc84": [
+          "0x4ccc",
+          "0x6540"
+        ]
+      }
+    },
+    "30": {
+      "dc0": {
+        "0xe94": [
+          "0x170c",
+          "0x110c"
+        ]
+      },
+      "dc1": {
+        "0xe94": [
+          "0x170c",
+          "0x130c"
+        ]
+      },
+      "dc2": {
+        "0xe94": [
+          "0x170c",
+          "0x150c"
+        ]
+      },
+      "dc3": {},
+      "dc4": {
+        "0xe94": [
+          "0x170c",
+          "0x190c"
+        ]
+      },
+      "deblock": {
+        "0xe4c": [
+          "0x0",
+          "0x100"
+        ],
+        "0xe50": [
+          "0x0",
+          "0x100"
+        ],
+        "0xe54": [
+          "0x0",
+          "0x100"
+        ]
+      },
+      "gop1": {
+        "0xe10": [
+          "0xf",
+          "0x1"
+        ]
+      },
+      "gop1_both": {
+        "0xe10": [
+          "0xf",
+          "0x1"
+        ],
+        "0xe14": [
+          "0xf",
+          "0x1"
+        ]
+      },
+      "main": {
+        "0xe30": [
+          "0x64",
+          "0x4d"
+        ]
+      },
+      "baseline": {
+        "0xe30": [
+          "0x64",
+          "0x42"
+        ]
+      },
+      "fixed_qp_flag": {
+        "0xdc8": [
+          "0x54",
+          "0x14"
+        ]
+      },
+      "level52": {
+        "0xe34": [
+          "0x33",
+          "0x34"
+        ],
+        "0xc84": [
+          "0x4010",
+          "0x8722"
+        ]
+      },
+      "fps40": {
+        "0xe0c": [
+          "0x1d",
+          "0x28"
+        ],
+        "0xc84": [
+          "0x4010",
+          "0x3000"
+        ]
+      },
+      "fps40_level52": {
+        "0xe0c": [
+          "0x1d",
+          "0x28"
+        ],
+        "0xe34": [
+          "0x33",
+          "0x34"
+        ],
+        "0xc84": [
+          "0x4010",
+          "0x6540"
+        ]
+      }
+    }
+  },
+  "modes": [
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "fps": 40.0,
+      "rate_code": 40,
+      "level": 51,
+      "blocks": 32400,
+      "c80": 32400,
+      "c84": 12288,
+      "twice_c84": 24576,
+      "within_rate": false,
+      "within_level_frame_size": true
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "fps": 40.0,
+      "rate_code": 40,
+      "level": 52,
+      "blocks": 32400,
+      "c80": 32400,
+      "c84": 25920,
+      "twice_c84": 51840,
+      "within_rate": true,
+      "within_level_frame_size": true
+    },
+    {
+      "size": [
+        4176,
+        2784
+      ],
+      "fps": 25.0,
+      "rate_code": 25,
+      "level": 51,
+      "blocks": 45414,
+      "c80": 45414,
+      "c84": 19660,
+      "twice_c84": 39320,
+      "within_rate": false,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4176,
+        2784
+      ],
+      "fps": 25.0,
+      "rate_code": 25,
+      "level": 52,
+      "blocks": 45414,
+      "c80": 45414,
+      "c84": 41472,
+      "twice_c84": 82944,
+      "within_rate": true,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4176,
+        2784
+      ],
+      "fps": 30.0,
+      "rate_code": 30,
+      "level": 51,
+      "blocks": 45414,
+      "c80": 45414,
+      "c84": 16384,
+      "twice_c84": 32768,
+      "within_rate": false,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4176,
+        2784
+      ],
+      "fps": 30.0,
+      "rate_code": 30,
+      "level": 52,
+      "blocks": 45414,
+      "c80": 45414,
+      "c84": 34560,
+      "twice_c84": 69120,
+      "within_rate": true,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        3840,
+        2560
+      ],
+      "fps": 30.0,
+      "rate_code": 30,
+      "level": 51,
+      "blocks": 38400,
+      "c80": 38400,
+      "c84": 16384,
+      "twice_c84": 32768,
+      "within_rate": false,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        3840,
+        2560
+      ],
+      "fps": 30.0,
+      "rate_code": 30,
+      "level": 52,
+      "blocks": 38400,
+      "c80": 38400,
+      "c84": 34560,
+      "twice_c84": 69120,
+      "within_rate": true,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4176,
+        2784
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 51,
+      "blocks": 45414,
+      "c80": 45414,
+      "c84": 16400,
+      "twice_c84": 32800,
+      "within_rate": false,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4176,
+        2784
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 52,
+      "blocks": 45414,
+      "c80": 45414,
+      "c84": 34594,
+      "twice_c84": 69188,
+      "within_rate": true,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4096,
+        2736
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 51,
+      "blocks": 43776,
+      "c80": 43776,
+      "c84": 16400,
+      "twice_c84": 32800,
+      "within_rate": false,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4096,
+        2736
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 52,
+      "blocks": 43776,
+      "c80": 43776,
+      "c84": 34594,
+      "twice_c84": 69188,
+      "within_rate": true,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4080,
+        2720
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 51,
+      "blocks": 43350,
+      "c80": 43350,
+      "c84": 16400,
+      "twice_c84": 32800,
+      "within_rate": false,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        4080,
+        2720
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 52,
+      "blocks": 43350,
+      "c80": 43350,
+      "c84": 34594,
+      "twice_c84": 69188,
+      "within_rate": true,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        3840,
+        2560
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 51,
+      "blocks": 38400,
+      "c80": 38400,
+      "c84": 16400,
+      "twice_c84": 32800,
+      "within_rate": false,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        3840,
+        2560
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 52,
+      "blocks": 38400,
+      "c80": 38400,
+      "c84": 34594,
+      "twice_c84": 69188,
+      "within_rate": true,
+      "within_level_frame_size": false
+    },
+    {
+      "size": [
+        3744,
+        2496
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 51,
+      "blocks": 36504,
+      "c80": 36504,
+      "c84": 16400,
+      "twice_c84": 32800,
+      "within_rate": false,
+      "within_level_frame_size": true
+    },
+    {
+      "size": [
+        3744,
+        2496
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 52,
+      "blocks": 36504,
+      "c80": 36504,
+      "c84": 34594,
+      "twice_c84": 69188,
+      "within_rate": true,
+      "within_level_frame_size": true
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 51,
+      "blocks": 32400,
+      "c80": 32400,
+      "c84": 16400,
+      "twice_c84": 32800,
+      "within_rate": true,
+      "within_level_frame_size": true
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "fps": 29.97002997002997,
+      "rate_code": 29,
+      "level": 52,
+      "blocks": 32400,
+      "c80": 32400,
+      "c84": 34594,
+      "twice_c84": 69188,
+      "within_rate": true,
+      "within_level_frame_size": true
+    }
+  ],
+  "scope": "Final register values from WI setup only, no other codec functions, silicon or throughput model."
+}

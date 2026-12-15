@@ -1,0 +1,30 @@
+test_build_manifest_source_and_binary_match (test_s169_upgrades.S169UpgradesTests.test_build_manifest_source_and_binary_match) ... ok
+test_session_mipu_lut_defaults_off_and_manifest_matches (test_s170_mipu_lut.S170MipuLutTests.test_session_mipu_lut_defaults_off_and_manifest_matches) ... ok
+test_bad_shift_is_rejected_before_boot (test_s175_channels.ChannelTests.test_bad_shift_is_rejected_before_boot) ... ok
+test_route (test_s175_channels.ChannelTests.test_route) ... ok
+test_replay_disclosed_and_restricted (test_s175_stats.StatsReplay.test_replay_disclosed_and_restricted) ... ok
+test_replay_matches_camera_words (test_s175_stats.StatsReplay.test_replay_matches_camera_words) ... ok
+test_console_dial_retains_idle_profile (test_s174_selector.SelectorTest.test_console_dial_retains_idle_profile) ... ok
+test_diagnostic_interrupts_require_explicit_profile (test_s174_selector.SelectorTest.test_diagnostic_interrupts_require_explicit_profile) ... ok
+test_dial_and_lever_change_independently (test_s174_selector.SelectorTest.test_dial_and_lever_change_independently) ... ok
+test_invalid_dial_never_submits (test_s174_selector.SelectorTest.test_invalid_dial_never_submits) ... ok
+test_invalid_input_rejected (test_s174_selector.SelectorTest.test_invalid_input_rejected) ... ok
+test_live_dials_preserve_selector_and_held_keys (test_s174_selector.SelectorTest.test_live_dials_preserve_selector_and_held_keys) ... ok
+test_mode_dial_changes_only_exposure_byte (test_s174_selector.SelectorTest.test_mode_dial_changes_only_exposure_byte) ... ok
+test_mode_dial_matches_stock_control_tables (test_s174_selector.SelectorTest.test_mode_dial_matches_stock_control_tables) ... ok
+test_observe_separate_key_setting_and_capture_mode (test_s174_selector.SelectorTest.test_observe_separate_key_setting_and_capture_mode) ... ok
+test_original_boot_profile (test_s174_selector.SelectorTest.test_original_boot_profile) ... ok
+test_selector_edges_only_change_channel_two (test_s174_selector.SelectorTest.test_selector_edges_only_change_channel_two) ... ok
+test_virtual_lens_notice_preserves_boot_timeline (test_s174_selector.SelectorTest.test_virtual_lens_notice_preserves_boot_timeline) ... ok
+test_fee1_wire_params_captured (test_ptp_virtual_session.PtpVirtualSession.test_fee1_wire_params_captured) ... ok
+test_gate_value_photo_at_boot (test_ptp_virtual_session.PtpVirtualSession.test_gate_value_photo_at_boot) ... ok
+test_gated_commands_honest_status (test_ptp_virtual_session.PtpVirtualSession.test_gated_commands_honest_status) ... ok
+test_lookup (test_ptp_virtual_session.PtpVirtualSession.test_lookup) ... ok
+test_probe_passed (test_ptp_virtual_session.PtpVirtualSession.test_probe_passed) ... ok
+test_range_checker (test_ptp_virtual_session.PtpVirtualSession.test_range_checker) ... ok
+test_virtual_sender_return (test_ptp_virtual_session.PtpVirtualSession.test_virtual_sender_return) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 100.550s
+
+OK

@@ -1,0 +1,161 @@
+{
+  "input_path": {
+    "transfers": 0,
+    "wi_order": false,
+    "m3_handshake": true,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": null,
+    "grids": 0,
+    "distinct_slots": null,
+    "contiguous": false,
+    "input_frames": 0,
+    "windows": [],
+    "geometries": [],
+    "sensor_spans": [],
+    "submitted_only": 0,
+    "x264": false,
+    "errors": 2
+  },
+  "keys": [
+    50.938
+  ],
+  "return_to_live_view_s": 137.719,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": null,
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      19,
+      10,
+      5,
+      0,
+      243
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "drained_from": [],
+  "encoder_stops": [
+    0
+  ],
+  "encoder_timing": {
+    "frame_irqs": 0,
+    "stop_ms": 1810.781,
+    "bank_refills": []
+  },
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 1900552,
+      "fat_times": {
+        "created": "2026-12-12T19:10:04",
+        "modified": "2026-12-12T19:10:04",
+        "creation_10ms": 126
+      },
+      "created_matches_wi": true,
+      "creation_delta_ms": 17,
+      "error": "Stream map '' matches no streams.\nTo ignore this, add a trailing '?' to the map.\nFailed to set value '0:V:0' for option 'map': Invalid argument\nError parsing options for output file -.\nError opening output files: Invalid argument"
+    }
+  ],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "firmware_stopped_before_requested_irq",
+      "uhd_isp_window_unconfirmed",
+      "uhd_stream_geometry_or_rate_unconfirmed",
+      "uhd_audio_length_unconfirmed",
+      "uhd_chart_crop_unconfirmed",
+      "iip_to_x264_not_confirmed",
+      "wi_input_order_not_confirmed",
+      "recording_not_bracketed_by_rec",
+      "mov_decode_failed"
+    ],
+    "idle_frame_advance": 9,
+    "start_barrier": {
+      "completed": true,
+      "events": 5,
+      "signalled": true,
+      "frames": 2,
+      "wall_s": 0.688
+    },
+    "startup_last": {
+      "t": 50.938,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 73,
+      "sequence": 61
+    },
+    "startup_peak_queue": 14,
+    "observed_start_s": 56.875,
+    "rec_to_start_s": 5.937,
+    "last": {
+      "t": 137.719,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 39,
+      "sequence": 23
+    }
+  },
+  "attempt": 1,
+  "will_retry": false
+}

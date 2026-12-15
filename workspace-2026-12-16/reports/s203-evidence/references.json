@@ -1,0 +1,85 @@
+{
+  "reference_samples": 183,
+  "registers": {
+    "0x24070404": "0xf5553400",
+    "0x24070408": "0xf236b000",
+    "0x24070480": "0x400010e0"
+  },
+  "size_field_counts": {
+    "0": 3,
+    "18040320": 180
+  },
+  "uhd_partition_possible_writes": [],
+  "preview_class": [
+    {
+      "t": 331.25,
+      "kind": 1,
+      "dimensions": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "t": 331.265,
+      "kind": 1,
+      "dimensions": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "t": 331.359,
+      "kind": 1,
+      "dimensions": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "t": 331.453,
+      "kind": 1,
+      "dimensions": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "t": 331.515,
+      "kind": 1,
+      "dimensions": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "t": 331.515,
+      "kind": 1,
+      "dimensions": [
+        3840,
+        2160
+      ]
+    }
+  ],
+  "stop": [
+    {
+      "t": 267.234,
+      "output": [
+        3840,
+        2160
+      ],
+      "stride": 3840,
+      "index": 0,
+      "prm": [
+        0,
+        15,
+        275257504,
+        2816
+      ],
+      "y": "0xb8bc7000",
+      "uv": "0xb93b0000",
+      "margin420": 10811392,
+      "margin422": 6664192
+    }
+  ],
+  "scope": "WI table samples and programmed addresses. Host x264 manages its own reference frames."
+}

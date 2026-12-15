@@ -1,0 +1,472 @@
+{
+  "cpu": {
+    "cores": 2,
+    "chain_mhz": 399.9,
+    "pmu_mhz": 400.0,
+    "samples_core_mhz": [
+      [
+        0,
+        399.9
+      ],
+      [
+        0,
+        399.9
+      ],
+      [
+        1,
+        399.9
+      ],
+      [
+        1,
+        399.9
+      ],
+      [
+        0,
+        399.9
+      ],
+      [
+        0,
+        399.9
+      ],
+      [
+        0,
+        399.9
+      ],
+      [
+        0,
+        399.9
+      ]
+    ],
+    "spin_single": 156,
+    "parallel": [
+      158,
+      149
+    ],
+    "MBps_stock_prefetch_restored": {
+      "MEMCPY": [
+        139,
+        398,
+        139
+      ],
+      "READ": [
+        169,
+        562,
+        169
+      ]
+    },
+    "rec_cpu_busy_percent": null,
+    "scope": "Separate HWPROBE microbenchmark. No simultaneous REC idle time or DDR utilization.",
+    "spin_ratio": 1.968
+  },
+  "clips": [
+    {
+      "source": "s213-evidence/control",
+      "name": "DSC_0035.MOV",
+      "mov_sha256": "2c20dc240c2e8bd9774ed769b617991d251a19a5a9bc95150670a21d47ea28ad",
+      "log_sha256": "5604d5b7cfd15ac7d73f9bbcf371f13db6800c4ff688ca308484a452ed2cedff",
+      "frames": 285,
+      "seconds": 9.5095,
+      "mov_MBps": 16.969,
+      "avc": {
+        "profile": "High",
+        "level_idc": 51,
+        "pps": "68ce1f2c",
+        "entropy": "CAVLC",
+        "keyframes": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165,
+          180,
+          195,
+          210,
+          225,
+          240,
+          255,
+          270
+        ],
+        "video_mbps": 132.014
+      },
+      "queues": {
+        "capture": {
+          "n": 145,
+          "allocated_hz": 29.9732,
+          "retired_proxy_hz": 29.9655,
+          "growth_hz": 0.0077,
+          "pending": [
+            5,
+            6
+          ],
+          "seconds": 8.5622
+        },
+        "iip": [
+          5,
+          6
+        ],
+        "in_ring": [
+          2,
+          5
+        ],
+        "out_ring": [
+          0,
+          0
+        ],
+        "attempt_minus_done": [
+          9,
+          10
+        ],
+        "attempt_hz": 29.9808,
+        "done_hz": 29.9712,
+        "jobs_hz": 29.9682,
+        "mov_hz": 29.9154,
+        "mov_steps": [
+          0,
+          15
+        ],
+        "max_poll_span_ms": 93.44
+      }
+    },
+    {
+      "source": "s214-evidence/control",
+      "name": "DSC_0036.MOV",
+      "mov_sha256": "dfa63e5720eca2b27fbe344fbfed7b53db3d848440aa45d465305070d499ba3c",
+      "log_sha256": "9cbb444ce64ae9300d6410bc1b5014314873fbe76650d6d45a0e83cd80bc33f1",
+      "frames": 126,
+      "seconds": 4.2042,
+      "mov_MBps": 17.936,
+      "avc": {
+        "profile": "High",
+        "level_idc": 51,
+        "pps": "68ce1f2c",
+        "entropy": "CAVLC",
+        "keyframes": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120
+        ],
+        "video_mbps": 136.964
+      },
+      "queues": {
+        "capture": {
+          "n": 56,
+          "allocated_hz": 30.0349,
+          "retired_proxy_hz": 29.9297,
+          "growth_hz": 0.1052,
+          "pending": [
+            5,
+            6
+          ],
+          "seconds": 3.2862
+        },
+        "iip": [
+          5,
+          6
+        ],
+        "in_ring": [
+          2,
+          5
+        ],
+        "out_ring": [
+          0,
+          0
+        ],
+        "attempt_minus_done": [
+          9,
+          10
+        ],
+        "attempt_hz": 29.9827,
+        "done_hz": 29.992,
+        "jobs_hz": 29.9891,
+        "mov_hz": 30.2018,
+        "mov_steps": [
+          0,
+          15
+        ],
+        "max_poll_span_ms": 159.05
+      }
+    },
+    {
+      "source": "s219-evidence/stock30",
+      "name": "DSC_0321.MOV",
+      "mov_sha256": "e37a12d1ea08687594f07d5a9dba939800b6fcfca33f616d1ca907462f241397",
+      "log_sha256": "f8bab0ce98cb537065488446e26fe61bf01263e564a742bf0e42d4f907629405",
+      "frames": 285,
+      "seconds": 9.5095,
+      "mov_MBps": 16.649,
+      "avc": {
+        "profile": "High",
+        "level_idc": 51,
+        "pps": "68ce1f2c",
+        "entropy": "CAVLC",
+        "keyframes": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165,
+          180,
+          195,
+          210,
+          225,
+          240,
+          255,
+          270
+        ],
+        "video_mbps": 129.449
+      },
+      "queues": {
+        "capture": {
+          "n": 90,
+          "allocated_hz": 29.9837,
+          "retired_proxy_hz": 29.9697,
+          "growth_hz": 0.014,
+          "pending": [
+            5,
+            6
+          ],
+          "seconds": 8.5628
+        },
+        "iip": [
+          5,
+          6
+        ],
+        "in_ring": [
+          2,
+          5
+        ],
+        "out_ring": [
+          0,
+          0
+        ],
+        "attempt_minus_done": [
+          9,
+          10
+        ],
+        "attempt_hz": 29.9705,
+        "done_hz": 29.9588,
+        "jobs_hz": 29.9713,
+        "mov_hz": 30.0525,
+        "mov_steps": [
+          0,
+          15
+        ],
+        "max_poll_span_ms": 93.99
+      }
+    },
+    {
+      "source": "s219-evidence/burst30",
+      "name": "DSC_0322.MOV",
+      "mov_sha256": "0f692aa684e4e9816203b5ce8237aae1e827a763d8f6163f6c4c3f1da5150561",
+      "log_sha256": "8b4330bf06c42ba9691ff5351267a3bfe947abb2706b62fc2c68dcc5b7354192",
+      "frames": 285,
+      "seconds": 9.5095,
+      "mov_MBps": 16.647,
+      "avc": {
+        "profile": "High",
+        "level_idc": 51,
+        "pps": "68ce1f2c",
+        "entropy": "CAVLC",
+        "keyframes": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165,
+          180,
+          195,
+          210,
+          225,
+          240,
+          255,
+          270
+        ],
+        "video_mbps": 129.405
+      },
+      "queues": {
+        "capture": {
+          "n": 36,
+          "allocated_hz": 29.9731,
+          "retired_proxy_hz": 29.9642,
+          "growth_hz": 0.0089,
+          "pending": [
+            5,
+            6
+          ],
+          "seconds": 8.5609
+        },
+        "iip": [
+          5,
+          6
+        ],
+        "in_ring": [
+          2,
+          5
+        ],
+        "out_ring": [
+          0,
+          0
+        ],
+        "attempt_minus_done": [
+          9,
+          10
+        ],
+        "attempt_hz": 29.9667,
+        "done_hz": 29.9162,
+        "jobs_hz": 29.9656,
+        "mov_hz": 30.2382,
+        "mov_steps": [
+          0,
+          15
+        ],
+        "max_poll_span_ms": 55.72
+      }
+    },
+    {
+      "source": "s222-evidence/stock30",
+      "name": "DSC_0039.MOV",
+      "mov_sha256": "d9967ab7d171c2e21312d6a3448c3c430ba4f5d255dfad532e030a8e18b03424",
+      "log_sha256": "1b3d1dc0b2f0eca0036041cc89e7c1c55d2621aba91da8449d4cb843cae16fe6",
+      "frames": 291,
+      "seconds": 9.7097,
+      "mov_MBps": 16.836,
+      "avc": {
+        "profile": "High",
+        "level_idc": 51,
+        "pps": "68ce1f2c",
+        "entropy": "CAVLC",
+        "keyframes": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165,
+          180,
+          195,
+          210,
+          225,
+          240,
+          255,
+          270,
+          285
+        ],
+        "video_mbps": 130.884
+      },
+      "queues": {
+        "capture": {
+          "n": 47,
+          "allocated_hz": 29.9934,
+          "retired_proxy_hz": 29.9806,
+          "growth_hz": 0.0128,
+          "pending": [
+            5,
+            6
+          ],
+          "seconds": 8.5724
+        },
+        "iip": [
+          5,
+          6
+        ],
+        "in_ring": [
+          2,
+          5
+        ],
+        "out_ring": [
+          0,
+          0
+        ],
+        "attempt_minus_done": [
+          9,
+          10
+        ],
+        "attempt_hz": 29.9433,
+        "done_hz": 29.9612,
+        "jobs_hz": 29.979,
+        "mov_hz": 30.0889,
+        "mov_steps": [
+          0,
+          15
+        ],
+        "max_poll_span_ms": 242.12
+      }
+    }
+  ],
+  "histograms": {
+    "pending": {
+      "5": 54,
+      "6": 320
+    },
+    "iip": {
+      "5": 96,
+      "6": 278
+    },
+    "in_ring": {
+      "2": 42,
+      "3": 132,
+      "4": 120,
+      "5": 80
+    },
+    "out_ring": {
+      "0": 374
+    },
+    "gap": {
+      "-1": 48,
+      "0": 236,
+      "1": 90
+    }
+  },
+  "polls": 374,
+  "frames": 1272,
+  "seconds": 42.4424,
+  "separate_enctest2": [
+    {
+      "log": "20261115-021403-d0a0-0.json",
+      "event_ms": 25.239645833333334,
+      "spacing_ms": 33.36735416666667,
+      "interval_fraction": 0.75642
+    },
+    {
+      "log": "20261115-022055-calib-4k25.json",
+      "event_ms": 24.653104166666665,
+      "spacing_ms": 40.01560416666666,
+      "interval_fraction": 0.61609
+    }
+  ],
+  "visible_NV12_MBps_per_pass": 372.875,
+  "scope": "Stock settings on WI with USB instrumentation. Non-atomic samples. Per-pass payload excludes padding, rereads and other stages. ENCTEST2 event time is not a processor utilization counter."
+}

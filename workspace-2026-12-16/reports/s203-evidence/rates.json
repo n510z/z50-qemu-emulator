@@ -1,0 +1,179 @@
+{
+  "scope": "IRQ timing model only. Sensor, ISP, memory, codec compatibility and file output untested at projected rates.",
+  "calibration": {
+    "2160": {
+      "source": "20261115-022055-calib-4k25.json",
+      "samples": 18,
+      "median_ms": 24.653104166666665,
+      "max_ms": 24.92575,
+      "irq_overrun_count": 0,
+      "blocks_s": 1314236
+    },
+    "2560": {
+      "source": "20261115-022420-h2560-4k25.json",
+      "samples": 26,
+      "median_ms": 29.19863541666667,
+      "max_ms": 29.280729166666667,
+      "irq_overrun_count": 0,
+      "blocks_s": 1315130
+    },
+    "3200": {
+      "source": "20261115-031217-h3200-og25.json",
+      "samples": 26,
+      "median_ms": 36.65469791666666,
+      "max_ms": 36.826145833333335,
+      "irq_overrun_count": 0,
+      "blocks_s": 1309518
+    },
+    "3520": {
+      "source": "20261115-031235-h3520-og25.json",
+      "samples": 26,
+      "median_ms": 40.465281250000004,
+      "max_ms": 40.7410625,
+      "irq_overrun_count": 5,
+      "blocks_s": 1304822
+    }
+  },
+  "projections": [
+    {
+      "width": 3840,
+      "height": 2160,
+      "fps": 29.97,
+      "blocks_s": 971029,
+      "timing_source": "25p median",
+      "frame_ms": 24.6531,
+      "budget_ms": 33.3667,
+      "slack_ms": 8.7136
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "fps": 36,
+      "blocks_s": 1166400,
+      "timing_source": "25p median",
+      "frame_ms": 24.6531,
+      "budget_ms": 27.7778,
+      "slack_ms": 3.1247
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "fps": 40,
+      "blocks_s": 1296000,
+      "timing_source": "25p median",
+      "frame_ms": 24.6531,
+      "budget_ms": 25.0,
+      "slack_ms": 0.3469
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "fps": 50,
+      "blocks_s": 1620000,
+      "timing_source": "25p median",
+      "frame_ms": 24.6531,
+      "budget_ms": 20.0,
+      "slack_ms": -4.6531
+    },
+    {
+      "width": 3840,
+      "height": 2560,
+      "fps": 25,
+      "blocks_s": 960000,
+      "timing_source": "25p median",
+      "frame_ms": 29.1986,
+      "budget_ms": 40.0,
+      "slack_ms": 10.8014
+    },
+    {
+      "width": 3840,
+      "height": 2560,
+      "fps": 29.97,
+      "blocks_s": 1150849,
+      "timing_source": "25p median",
+      "frame_ms": 29.1986,
+      "budget_ms": 33.3667,
+      "slack_ms": 4.168
+    },
+    {
+      "width": 4032,
+      "height": 2688,
+      "fps": 25,
+      "blocks_s": 1058400,
+      "timing_source": "scaled from 3840x3200",
+      "frame_ms": 32.3295,
+      "budget_ms": 40.0,
+      "slack_ms": 7.6705
+    },
+    {
+      "width": 4032,
+      "height": 2688,
+      "fps": 29.97,
+      "blocks_s": 1268811,
+      "timing_source": "scaled from 3840x3200",
+      "frame_ms": 32.3295,
+      "budget_ms": 33.3667,
+      "slack_ms": 1.0372
+    },
+    {
+      "width": 4096,
+      "height": 2736,
+      "fps": 25,
+      "blocks_s": 1094400,
+      "timing_source": "scaled from 3840x3200",
+      "frame_ms": 33.4291,
+      "budget_ms": 40.0,
+      "slack_ms": 6.5709
+    },
+    {
+      "width": 4096,
+      "height": 2736,
+      "fps": 29.97,
+      "blocks_s": 1311968,
+      "timing_source": "scaled from 3840x3200",
+      "frame_ms": 33.4291,
+      "budget_ms": 33.3667,
+      "slack_ms": -0.0624
+    },
+    {
+      "width": 4176,
+      "height": 2784,
+      "fps": 25,
+      "blocks_s": 1135350,
+      "timing_source": "scaled from 3840x3200",
+      "frame_ms": 34.6799,
+      "budget_ms": 40.0,
+      "slack_ms": 5.3201
+    },
+    {
+      "width": 4176,
+      "height": 2784,
+      "fps": 29.97,
+      "blocks_s": 1361059,
+      "timing_source": "scaled from 3840x3200",
+      "frame_ms": 34.6799,
+      "budget_ms": 33.3667,
+      "slack_ms": -1.3133
+    },
+    {
+      "width": 4224,
+      "height": 2816,
+      "fps": 25,
+      "blocks_s": 1161600,
+      "timing_source": "scaled from 3840x3200",
+      "frame_ms": 35.4818,
+      "budget_ms": 40.0,
+      "slack_ms": 4.5182
+    },
+    {
+      "width": 4224,
+      "height": 2816,
+      "fps": 29.97,
+      "blocks_s": 1392527,
+      "timing_source": "scaled from 3840x3200",
+      "frame_ms": 35.4818,
+      "budget_ms": 33.3667,
+      "slack_ms": -2.1151
+    }
+  ]
+}

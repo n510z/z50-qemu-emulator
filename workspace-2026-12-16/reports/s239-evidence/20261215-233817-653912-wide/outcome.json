@@ -1,0 +1,246 @@
+{
+  "hold": 6,
+  "telemetry": "S230",
+  "order": [
+    "rec",
+    "error",
+    "pending",
+    "depth",
+    "avc"
+  ],
+  "gap": 2,
+  "samples": 3,
+  "elapsed": 6.0,
+  "telemetry_data": {
+    "rows": [
+      [
+        0.172,
+        {
+          "status": {
+            "rec": 1,
+            "error": 0
+          },
+          "pending": 6,
+          "depth": 6,
+          "avc": [
+            0,
+            0
+          ],
+          "times": [
+            0.156,
+            0.172,
+            0.172,
+            0.172,
+            0.172
+          ]
+        }
+      ],
+      [
+        2.203,
+        {
+          "status": {
+            "rec": 1,
+            "error": 0
+          },
+          "pending": 6,
+          "depth": 6,
+          "avc": [
+            48,
+            39
+          ],
+          "times": [
+            2.187,
+            2.187,
+            2.187,
+            2.187,
+            2.203
+          ]
+        }
+      ],
+      [
+        4.281,
+        {
+          "status": {
+            "rec": 1,
+            "error": 0
+          },
+          "pending": 6,
+          "depth": 6,
+          "avc": [
+            101,
+            91
+          ],
+          "times": [
+            4.281,
+            4.281,
+            4.281,
+            4.281,
+            4.281
+          ]
+        }
+      ]
+    ],
+    "early": {
+      "widths": [
+        1245218,
+        1245218,
+        138870784,
+        138870784,
+        138936322,
+        138936322
+      ]
+    },
+    "during": {
+      "regions_2d": [
+        [
+          "0x12d0000",
+          "0x8af00000",
+          "0x1fb7b000",
+          "0xe18c00",
+          "0x24",
+          "0x0"
+        ]
+      ],
+      "refs": [
+        "0xf5553400",
+        "0xf236b000",
+        "0x0",
+        "0xdf9800"
+      ],
+      "input3": [
+        "0x3",
+        "0xdf9800",
+        "0x94a10480",
+        "0x95376080",
+        "0xdf9800",
+        "0x95829080",
+        "0x9618ec80",
+        "0xdf9800",
+        "0x96641c80",
+        "0x96fa7880",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0xdf9800",
+        "0x1090",
+        "0x1"
+      ],
+      "input5": [
+        "0x3",
+        "0xdf9800",
+        "0x91fc6080",
+        "0x9292bc80",
+        "0xdf9800",
+        "0x92ddec80",
+        "0x93744880",
+        "0xdf9800",
+        "0x93bf7880",
+        "0x9455d480",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0xdf9800",
+        "0x1090",
+        "0x0"
+      ],
+      "coded": [
+        4096,
+        2304
+      ],
+      "size_probe_words": 4
+    }
+  },
+  "steps": {
+    "before_split": [
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 299,
+        "ms": 15
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 301,
+        "ms": 125
+      }
+    ],
+    "d0a0_before": 1,
+    "d0a0": 1,
+    "start": "0x2001",
+    "stop": "0x2001",
+    "revert_to_stop_ms": 16.0,
+    "adjacent_stop": true,
+    "disarm_ack_to_stop_ms": 0.0,
+    "split_stop": true,
+    "preview_return": [
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 1,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 1,
+        "ms": 31
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 1,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 4,
+        "ms": 125
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 7,
+        "ms": 234
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 9,
+        "ms": 328
+      }
+    ],
+    "revert": "words restored, PRM1 disarmed, journal closed after STOP"
+  }
+}

@@ -1,0 +1,97 @@
+﻿WI, FTZ=True, attempt 1, output Z:\proshivka\emulator\reports\s228-evidence\qemu-4096p\run2\run-1
+python : Traceback (most recent call last):
+At line:1 char:415
++ ... emu-4096p'; python -B s185_record.py "$env:TEMP\s174\s179-32k.img" "$ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\session_z50.py", line 177, in __init__
+    self.remote = Remote(port)
+                  ^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 11, in __init__
+    self.sock = socket.create_connection(('127.0.0.1',port),.2)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 865, in create_connection
+    raise exceptions[0]
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 850, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\s174-tools\s174_trace.py", line 1190, in <module>
+    main()
+  File "Z:\proshivka\open+lut\s174-tools\s174_trace.py", line 1142, in main
+    s = session_z50.Session('s174', firmware=fw, sd_image=card, sd_writable=writable_copy, sd_trace=args.sd_trace,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\session_z50.py", line 181, in __init__
+    raise RuntimeError(f'QEMU exited before opening its debugger. See {self.out / "devices.log"}')
+RuntimeError: QEMU exited before opening its debugger. See \\vmware-host\Shared Folders\proshivka\emulator\reports\s228
+-evidence\qemu-4096p\run2\run-1\tmp46xuweav\devices.log
+{
+  "input_path": {
+    "transfers": 0,
+    "wi_order": false,
+    "m3_handshake": false,
+    "phase_frames": 0,
+    "phase_order": false,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": null,
+    "grids": 0,
+    "distinct_slots": null,
+    "contiguous": false,
+    "input_frames": 0,
+    "windows": [],
+    "geometries": [],
+    "sensor_spans": [],
+    "submitted_only": 0,
+    "x264": false,
+    "errors": 0
+  },
+  "keys": [],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": null,
+  "timestamps": [],
+  "dcf_results": [],
+  "commands": [],
+  "drained_from": [],
+  "encoder_stops": [],
+  "encoder_timing": null,
+  "fat_error": null,
+  "movies": [],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "split_stop_unverified",
+      "pyramid_allocator_unconfirmed",
+      "uhd_isp_window_unconfirmed",
+      "uhd_live_view_unconfirmed",
+      "uhd_record_profile_unconfirmed",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed",
+      "trace_process_failed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "trace_exit": 1,
+  "attempt": 1,
+  "will_retry": false
+}

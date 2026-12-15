@@ -1,0 +1,1430 @@
+{
+  "scope": "Limited observations. Capped breakpoints and logs. No proof of photo or MOV recording.",
+  "runs": {
+    "queue175b": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "c724f57771b47f8d92870c5aac69a31492f5f818dfed07b8f006c966be438df3",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SDES_TRANSITIONS": "1"
+      },
+      "last": {
+        "t": 100.015,
+        "queue": 60,
+        "ready": 0,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 48.828,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 2,
+      "fe_waits": {},
+      "fe_returns": {},
+      "transition_counts": {},
+      "event10_attempts": 0,
+      "event10_queue_full": 0,
+      "event10_consumed": 0,
+      "first_lock_s": 58.953,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "sample": 20,
+        "submit": 16,
+        "consume": 16,
+        "svc15_event": 16,
+        "return": 16,
+        "message_source": 1,
+        "frame_source": 16,
+        "wait5_begin": 16,
+        "wait5_end": 16,
+        "processed": 16,
+        "bit2": 16,
+        "applv_lock": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_PPC_FRAME_START": 2,
+        "Z50_TRACE_UNMODELED": 2048
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=4 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1"
+        },
+        "Z50_TRACE_UNMODELED": {
+          "first": "Z50_TRACE_UNMODELED R 20068140 size=4 value=00000000 pc=11e15690 seq=1",
+          "last": "Z50_TRACE_UNMODELED R 20068140 size=4 value=00000000 pc=11e15690 seq=2048"
+        }
+      },
+      "faults": {
+        "R 20068140 11e15690": 1727,
+        "R 2006bf00 101160e0": 13,
+        "R 2006bf04 101160f2": 13,
+        "R 2006bf08 10116104": 13,
+        "R 2006bf0c 1011610e": 13,
+        "R 2006bf10 10116118": 13,
+        "R 2006bf14 10116122": 13,
+        "R 2006bf18 1011612c": 13,
+        "R 2006bf1c 1011613e": 13,
+        "R 2006bf20 10116150": 13,
+        "R 2006bf24 1011615a": 13,
+        "R 2006bf28 10116164": 13,
+        "R 2006bf2c 1011616e": 13,
+        "R 2006a3e0 10117094": 13,
+        "W 2006b400 10116552": 151,
+        "W 2006b400 1011654e": 1
+      }
+    },
+    "queue175c": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "c724f57771b47f8d92870c5aac69a31492f5f818dfed07b8f006c966be438df3",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SDES_TRANSITIONS": "1"
+      },
+      "last": {
+        "t": 85.016,
+        "queue": 60,
+        "ready": 0,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 41.625,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 2,
+      "fe_waits": {},
+      "fe_returns": {},
+      "transition_counts": {},
+      "event10_attempts": 16,
+      "event10_queue_full": 16,
+      "event10_consumed": 0,
+      "first_lock_s": 50.016,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "sample": 14,
+        "message_04190002": 16,
+        "post_ready_a": 1,
+        "applv_lock": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_PPC_FRAME_START": 2,
+        "Z50_TRACE_UNMODELED": 2048
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=3 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1"
+        },
+        "Z50_TRACE_UNMODELED": {
+          "first": "Z50_TRACE_UNMODELED R 20068140 size=4 value=00000000 pc=11e15690 seq=1",
+          "last": "Z50_TRACE_UNMODELED R 2006a3e0 size=4 value=00000000 pc=10117094 seq=2048"
+        }
+      },
+      "faults": {
+        "R 20068140 11e15690": 1640,
+        "R 2006bf00 101160e0": 16,
+        "R 2006bf04 101160f2": 16,
+        "R 2006bf08 10116104": 16,
+        "R 2006bf0c 1011610e": 16,
+        "R 2006bf10 10116118": 16,
+        "R 2006bf14 10116122": 16,
+        "R 2006bf18 1011612c": 15,
+        "R 2006bf1c 1011613e": 16,
+        "R 2006bf20 10116150": 16,
+        "R 2006bf24 1011615a": 16,
+        "R 2006bf28 10116164": 16,
+        "R 2006bf2c 1011616e": 16,
+        "R 2006a3e0 10117094": 16,
+        "W 2006b400 10116552": 197,
+        "R 2006bf18 10116126": 1,
+        "R 20068140 11e1567c": 3
+      }
+    },
+    "s175-tg100": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "c724f57771b47f8d92870c5aac69a31492f5f818dfed07b8f006c966be438df3",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "0",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_TG_PERIOD_NS": "100000000"
+      },
+      "last": {
+        "t": 120.016,
+        "queue": 60,
+        "ready": 0,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "keys": "0a00000000000100",
+        "lvsvc": "0201000001000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 46.391,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 2,
+      "fe_waits": {},
+      "fe_returns": {},
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/1/2": 1,
+        "2/18/2": 14
+      },
+      "event10_attempts": 0,
+      "event10_queue_full": 0,
+      "event10_consumed": 0,
+      "first_lock_s": 55.797,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 16,
+        "sample": 20,
+        "usb_read": 1,
+        "svc15_transition": 16,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "bit_write": 1,
+        "wait5_result": 2,
+        "frame_result": 2,
+        "applv_lock": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_TRACE_UNMODELED": 320
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=100000000 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=100000000 limit=0 diagnostic_only=1"
+        },
+        "Z50_TRACE_UNMODELED": {
+          "first": "Z50_TRACE_UNMODELED W 2c0a0300 size=4 value=00000055 pc=1006976a seq=1",
+          "last": "Z50_TRACE_UNMODELED W 2c0a0300 size=4 value=00003d00 pc=1006976a seq=320"
+        }
+      },
+      "faults": {
+        "W 2c0a0300 1006976a": 319,
+        "W 2c0a0300 10069766": 1
+      }
+    },
+    "s175-speed4": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "c801387e8062a1a639f879413b27cfc2735dc863ad067c530711408c870dbbcf",
+      "matched_build": true,
+      "timing": "shift=4,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_ISP_STATS_MODEL": "1",
+        "Z50_TG_PERIOD_NS": "100000000"
+      },
+      "last": {
+        "t": 270.016,
+        "queue": 0,
+        "ready": 0,
+        "lock": 0,
+        "mode": 0,
+        "setting": 0,
+        "keys": "0300000000000100",
+        "lvsvc": "0000000001000000",
+        "event1": 0
+      },
+      "peak_queue": 0,
+      "queue60_first_s": null,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 0,
+      "fe_waits": {},
+      "fe_returns": {},
+      "transition_counts": {},
+      "event10_attempts": 0,
+      "event10_queue_full": 0,
+      "event10_consumed": 0,
+      "first_lock_s": null,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 9,
+        "sample": 66
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=100000000 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=100000000 limit=0 diagnostic_only=1"
+        }
+      },
+      "faults": {}
+    },
+    "s175-clk2": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "c801387e8062a1a639f879413b27cfc2735dc863ad067c530711408c870dbbcf",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "2000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_ISP_STATS_MODEL": "1"
+      },
+      "last": {
+        "t": 150.0,
+        "queue": 60,
+        "ready": 0,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 21.984,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 2,
+      "fe_waits": {},
+      "fe_returns": {},
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/1/2": 1,
+        "2/18/2": 14
+      },
+      "event10_attempts": 16,
+      "event10_queue_full": 16,
+      "event10_consumed": 0,
+      "first_lock_s": 25.468,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 9,
+        "sample": 35,
+        "usb_read": 1,
+        "svc15_transition": 16,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 1,
+        "wait5_result": 2,
+        "frame_result": 2,
+        "enqueue_event10": 16,
+        "bit2": 16,
+        "edge2_direct": 16,
+        "msg_check": 16,
+        "enqueue_ready_a": 1,
+        "applv_lock": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_PPC_FRAME_START": 2,
+        "Z50_ISP_STATS": 70,
+        "Z50_TRACE_UNMODELED": 10
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=3 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1"
+        },
+        "Z50_ISP_STATS": {
+          "first": "Z50_ISP_STATS R addr=20068140 value=000001bb pc=11e15690 count=1 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1",
+          "last": "Z50_ISP_STATS R addr=20068140 value=000001bb pc=11e15690 count=16384 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1"
+        },
+        "Z50_TRACE_UNMODELED": {
+          "first": "Z50_TRACE_UNMODELED R 20068140 size=4 value=00000000 pc=11e1567c seq=1",
+          "last": "Z50_TRACE_UNMODELED R 20068140 size=4 value=00000000 pc=11e1567c seq=10"
+        }
+      },
+      "faults": {
+        "R 20068140 11e1567c": 10
+      }
+    },
+    "s175-wait": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "c801387e8062a1a639f879413b27cfc2735dc863ad067c530711408c870dbbcf",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_ISP_STATS_MODEL": "1"
+      },
+      "last": {
+        "t": 98.0,
+        "queue": 60,
+        "ready": 0,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 37.828,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 2,
+      "fe_waits": {
+        "0x5b00000": 16
+      },
+      "fe_returns": {
+        "0x0": 16
+      },
+      "transition_counts": {},
+      "event10_attempts": 16,
+      "event10_queue_full": 16,
+      "event10_consumed": 0,
+      "first_lock_s": 52.078,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "sample": 17,
+        "svc15_event": 16,
+        "wait5": 16,
+        "wait5_result": 2,
+        "fe_done": 16,
+        "fe_wait": 16,
+        "fe_result": 16,
+        "enqueue_event10": 16,
+        "send2": 16,
+        "enqueue_ready_a": 1,
+        "applv_lock": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_PPC_FRAME_START": 2,
+        "Z50_ISP_STATS": 50,
+        "Z50_TRACE_UNMODELED": 6
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=3 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1"
+        },
+        "Z50_ISP_STATS": {
+          "first": "Z50_ISP_STATS R addr=20068140 value=000001bb pc=11e15690 count=1 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1",
+          "last": "Z50_ISP_STATS R addr=20068140 value=000001bb pc=11e15690 count=2048 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1"
+        },
+        "Z50_TRACE_UNMODELED": {
+          "first": "Z50_TRACE_UNMODELED R 20068140 size=4 value=00000000 pc=11e1567c seq=1",
+          "last": "Z50_TRACE_UNMODELED R 20068140 size=4 value=00000000 pc=11e1567c seq=6"
+        }
+      },
+      "faults": {
+        "R 20068140 11e1567c": 6
+      }
+    },
+    "s175-channels": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "ee2695dbd17d6867115a4bdca7582ebb0a980ef34cf4d3a80404f956eb2623b7",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_PPC_FRAME_CHANNELS": "1",
+        "Z50_ISP_STATS_MODEL": "1"
+      },
+      "last": {
+        "t": 165.015,
+        "queue": 60,
+        "ready": 0,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 31.765,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 2,
+      "fe_waits": {
+        "0x5b00000": 16
+      },
+      "fe_returns": {
+        "0x0": 16
+      },
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/1/2": 1,
+        "2/18/2": 14
+      },
+      "event10_attempts": 16,
+      "event10_queue_full": 16,
+      "event10_consumed": 0,
+      "first_lock_s": 42.953,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "sample": 33,
+        "svc15_event": 16,
+        "transition": 16,
+        "wait5": 16,
+        "wait5_result": 2,
+        "fe_done": 16,
+        "fe_wait": 16,
+        "fe_result": 16,
+        "enqueue_event10": 16,
+        "send2": 16,
+        "enqueue_ready_a": 1,
+        "applv_lock": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_PPC_FRAME_START": 2,
+        "Z50_PPC_CHANNELS": 25,
+        "Z50_ISP_STATS": 36
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=3 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1"
+        },
+        "Z50_PPC_CHANNELS": {
+          "first": "Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1",
+          "last": "Z50_PPC_CHANNELS seq=1080 gates=0/2bf/2bf enable=a1/180 set=20/80 dma_completed=0 hypothesis=1"
+        },
+        "Z50_ISP_STATS": {
+          "first": "Z50_ISP_STATS R addr=2006bf00 value=000000ff pc=101160e0 count=1 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1",
+          "last": "Z50_ISP_STATS R addr=2006a3e0 value=000b6783 pc=10117094 count=12 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1"
+        }
+      },
+      "faults": {}
+    },
+    "s175-gates": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "48130610b4aa7e05e7a561d9bbf94be6a36d5ed79c65a866de834b77af916241",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_PPC_FRAME_CHANNELS": "1",
+        "Z50_ISP_STATS_MODEL": "1"
+      },
+      "last": {
+        "t": 145.0,
+        "queue": 0,
+        "ready": 0,
+        "lock": 0,
+        "mode": 0,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 40.906,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 4,
+      "fe_waits": {
+        "0x5b00000": 16
+      },
+      "fe_returns": {
+        "0x1": 16
+      },
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/1/2": 1,
+        "2/18/2": 14
+      },
+      "event10_attempts": 16,
+      "event10_queue_full": 14,
+      "event10_consumed": 2,
+      "first_lock_s": null,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "sample": 32,
+        "svc15_event": 16,
+        "transition": 16,
+        "wait5": 16,
+        "wait5_result": 2,
+        "fe_done": 16,
+        "fe_wait": 16,
+        "fe_result": 16,
+        "enqueue_event10": 16,
+        "send2": 16,
+        "enqueue_ready_a": 1,
+        "consume_event10": 2,
+        "mode_write": 3
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_PPC_FRAME_START": 3,
+        "Z50_PPC_CHANNELS": 32,
+        "Z50_ISP_STATS": 36
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=800 period_ns=16666667 enable0=0x10000060 enable7=0xff31 sdes_mode_written=0x0 hypothesis=1"
+        },
+        "Z50_PPC_CHANNELS": {
+          "first": "Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1",
+          "last": "Z50_PPC_CHANNELS seq=1500 gates=0/1d/1d enable=81/180 set=1/0 dma_completed=0 hypothesis=1"
+        },
+        "Z50_ISP_STATS": {
+          "first": "Z50_ISP_STATS R addr=2006bf00 value=000000ff pc=101160e0 count=1 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1",
+          "last": "Z50_ISP_STATS W addr=2006b400 value=00000001 pc=10116552 count=12 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1"
+        }
+      },
+      "faults": {}
+    },
+    "s175-c260": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "5dd1a4dc6e3c43cd8cb68c6bf8d6eccbac1ab2fc9270ade6a967e22ff298c700",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_PPC_FRAME_CHANNELS": "1",
+        "Z50_ISP_STATS_MODEL": "1",
+        "Z50_SPI3_IDLE_MODEL": "1"
+      },
+      "last": {
+        "t": 190.016,
+        "queue": 0,
+        "ready": 1,
+        "lock": 0,
+        "mode": 0,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 52.156,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 4,
+      "fe_waits": {
+        "0x5b00000": 16
+      },
+      "fe_returns": {
+        "0x1": 16
+      },
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/1/2": 1,
+        "2/18/2": 52,
+        "2/10/3": 1,
+        "3/15/4": 1,
+        "4/18/4": 39,
+        "4/10/4": 1
+      },
+      "event10_attempts": 16,
+      "event10_queue_full": 14,
+      "event10_consumed": 2,
+      "first_lock_s": null,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 10,
+        "sample": 36,
+        "usb_read": 1,
+        "svc15_transition": 96,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 2,
+        "wait5_result": 2,
+        "fe_done": 16,
+        "frame_result": 2,
+        "fe_begin": 16,
+        "fe_wait": 16,
+        "fe_result": 16,
+        "enqueue_event10": 16,
+        "bit2": 16,
+        "edge2_direct": 16,
+        "msg_check": 16,
+        "enqueue_ready_a": 1,
+        "consume_event10": 2,
+        "request_stop": 1,
+        "mode_write": 3,
+        "wait_return": 1,
+        "request_start": 1,
+        "sdes_result": 1,
+        "start_again": 1,
+        "ready_a": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_PPC_FRAME_START": 3,
+        "Z50_PPC_CHANNELS": 26,
+        "Z50_ISP_STATS": 36,
+        "Z50_PPC_FRAME_SDES": 14
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=731 period_ns=16666667 enable0=0x10000060 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1"
+        },
+        "Z50_PPC_CHANNELS": {
+          "first": "Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1",
+          "last": "Z50_PPC_CHANNELS seq=1140 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1"
+        },
+        "Z50_ISP_STATS": {
+          "first": "Z50_ISP_STATS R addr=2006bf00 value=000000ff pc=101160e0 count=1 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1",
+          "last": "Z50_ISP_STATS W addr=2006b400 value=00000001 pc=10116552 count=12 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1"
+        },
+        "Z50_PPC_FRAME_SDES": {
+          "first": "Z50_PPC_FRAME_SDES seq=750 n=19 status_set=0x0 enable=0x0 mode_written=0x8000 irq92 hypothesis=1",
+          "last": "Z50_PPC_FRAME_SDES seq=1140 n=409 status_set=0x0 enable=0x0 mode_written=0x8000 irq92 hypothesis=1"
+        }
+      },
+      "faults": {}
+    },
+    "s175-slow": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "5dd1a4dc6e3c43cd8cb68c6bf8d6eccbac1ab2fc9270ade6a967e22ff298c700",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_PPC_FRAME_CHANNELS": "1",
+        "Z50_ISP_STATS_MODEL": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_TG_PERIOD_NS": "100000000"
+      },
+      "last": {
+        "t": 200.0,
+        "queue": 0,
+        "ready": 1,
+        "lock": 0,
+        "mode": 2,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 0,
+      "queue60_first_s": null,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 0,
+      "fe_waits": {},
+      "fe_returns": {},
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/19/17": 1,
+        "17/4/10": 1,
+        "10/5/0": 1
+      },
+      "event10_attempts": 0,
+      "event10_queue_full": 0,
+      "event10_consumed": 0,
+      "first_lock_s": null,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 13,
+        "sample": 45,
+        "usb_read": 1,
+        "svc15_transition": 4,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 1,
+        "bit2": 16,
+        "edge2_direct": 16,
+        "enqueue_ready_a": 1,
+        "ready_a": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_PPC_FRAME_START": 2,
+        "Z50_PPC_CHANNELS": 9
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=100000000 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=100000000 limit=0 diagnostic_only=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=100000000 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=1 period_ns=100000000 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1"
+        },
+        "Z50_PPC_CHANNELS": {
+          "first": "Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1",
+          "last": "Z50_PPC_CHANNELS seq=120 gates=fffffd40/0/2be enable=0/0 set=0/0 dma_completed=0 hypothesis=1"
+        }
+      },
+      "faults": {}
+    },
+    "s175-prearm": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "db304481f8e23987be764156777ff695526f69d48c3dc4f17d1ab7897284e15c",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_PPC_FRAME_CHANNELS": "1",
+        "Z50_ISP_STATS_MODEL": "1",
+        "Z50_SPI3_IDLE_MODEL": "1"
+      },
+      "last": {
+        "t": 185.015,
+        "queue": 0,
+        "ready": 1,
+        "lock": 0,
+        "mode": 0,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0201000001000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 49.297,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 4,
+      "fe_waits": {
+        "0x5b00000": 16
+      },
+      "fe_returns": {
+        "0x1": 16
+      },
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/1/2": 1,
+        "2/18/2": 54,
+        "2/10/3": 1,
+        "3/15/4": 1,
+        "4/18/4": 37,
+        "4/10/4": 1
+      },
+      "event10_attempts": 16,
+      "event10_queue_full": 14,
+      "event10_consumed": 2,
+      "first_lock_s": null,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 16,
+        "sample": 37,
+        "usb_read": 1,
+        "svc15_transition": 96,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 2,
+        "wait5_result": 2,
+        "fe_done": 16,
+        "frame_result": 2,
+        "fe_begin": 16,
+        "fe_wait": 16,
+        "fe_result": 16,
+        "enqueue_event10": 16,
+        "bit2": 16,
+        "edge2_direct": 16,
+        "msg_check": 16,
+        "consume_event10": 2,
+        "0x1007cb32": 1,
+        "request_stop": 1,
+        "mode_write": 3,
+        "wait_return": 1,
+        "request_start": 1,
+        "sdes_result": 1,
+        "start_again": 1,
+        "irq92": 2,
+        "cb92": 2,
+        "enqueue_ready_a": 1,
+        "ready_a": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_TRACE_UNMODELED": 720,
+        "Z50_SDES_PREARM": 1,
+        "Z50_PPC_FRAME_START": 3,
+        "Z50_PPC_CHANNELS": 31,
+        "Z50_ISP_STATS": 36,
+        "Z50_PPC_FRAME_SDES": 25
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_TRACE_UNMODELED": {
+          "first": "Z50_TRACE_UNMODELED W 2c0a0300 size=4 value=00000055 pc=1006976a seq=1",
+          "last": "Z50_TRACE_UNMODELED W 2c0a0300 size=4 value=0000d900 pc=1006976a seq=720"
+        },
+        "Z50_SDES_PREARM": {
+          "first": "Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1",
+          "last": "Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=758 period_ns=16666667 enable0=0x10000060 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1"
+        },
+        "Z50_PPC_CHANNELS": {
+          "first": "Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1",
+          "last": "Z50_PPC_CHANNELS seq=1500 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1"
+        },
+        "Z50_ISP_STATS": {
+          "first": "Z50_ISP_STATS R addr=2006bf00 value=000000ff pc=101160e0 count=1 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1",
+          "last": "Z50_ISP_STATS W addr=2006b400 value=00000001 pc=10116552 count=12 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1"
+        },
+        "Z50_PPC_FRAME_SDES": {
+          "first": "Z50_PPC_FRAME_SDES seq=780 n=22 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1",
+          "last": "Z50_PPC_FRAME_SDES seq=1500 n=742 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1"
+        }
+      },
+      "faults": {
+        "W 2c0a0300 1006976a": 716,
+        "W 2c0a0300 10069766": 4
+      }
+    },
+    "s175-spi-stock": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "46ac665d6fb8117c3cf160a06a31dfbc5a5a31c454f267a434c9718a756da237",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_PPC_FRAME_CHANNELS": "1",
+        "Z50_ISP_STATS_MODEL": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SPI3_FIFO_MODEL": "1"
+      },
+      "last": {
+        "t": 155.109,
+        "queue": 0,
+        "ready": 0,
+        "lock": 0,
+        "mode": 0,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0000000001000000",
+        "event1": 0
+      },
+      "peak_queue": 0,
+      "queue60_first_s": null,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 0,
+      "fe_waits": {},
+      "fe_returns": {},
+      "transition_counts": {},
+      "event10_attempts": 0,
+      "event10_queue_full": 0,
+      "event10_consumed": 0,
+      "first_lock_s": null,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 11,
+        "sample": 37
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        }
+      },
+      "faults": {}
+    },
+    "s175-spi-wo": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "46ac665d6fb8117c3cf160a06a31dfbc5a5a31c454f267a434c9718a756da237",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_PPC_FRAME_CHANNELS": "1",
+        "Z50_ISP_STATS_MODEL": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SPI3_FIFO_MODEL": "1"
+      },
+      "last": {
+        "t": 165.0,
+        "queue": 0,
+        "ready": 1,
+        "lock": 0,
+        "mode": 0,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0201000001000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 52.594,
+      "spi3_tx": {
+        "bursts": 147,
+        "valid_probe_headers": 145,
+        "first_seq": 0,
+        "last_seq": 144,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 4,
+      "fe_waits": {
+        "0x5b00000": 16
+      },
+      "fe_returns": {
+        "0x1": 16
+      },
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/1/2": 1,
+        "2/18/2": 60,
+        "2/10/3": 1,
+        "3/15/4": 1,
+        "4/18/4": 32
+      },
+      "event10_attempts": 16,
+      "event10_queue_full": 15,
+      "event10_consumed": 3,
+      "first_lock_s": null,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 16,
+        "sample": 30,
+        "usb_read": 1,
+        "svc15_transition": 96,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 2,
+        "wait5_result": 2,
+        "fe_done": 16,
+        "frame_result": 2,
+        "fe_begin": 16,
+        "fe_wait": 16,
+        "fe_result": 16,
+        "enqueue_event10": 16,
+        "bit2": 16,
+        "edge2_direct": 16,
+        "msg_check": 16,
+        "consume_event10": 3,
+        "0x1007cb32": 1,
+        "request_stop": 1,
+        "mode_write": 3,
+        "wait_return": 1,
+        "request_start": 1,
+        "sdes_result": 1,
+        "start_again": 1,
+        "irq92": 2,
+        "cb92": 2,
+        "enqueue_ready_a": 1,
+        "ready_a": 1
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_SDES_PREARM": 1,
+        "Z50_PPC_FRAME_START": 3,
+        "Z50_ISP_STATS": 51,
+        "Z50_PPC_CHANNELS": 29,
+        "Z50_PPC_FRAME_SDES": 18
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_SDES_PREARM": {
+          "first": "Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1",
+          "last": "Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=784 period_ns=16666667 enable0=0x10000060 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1"
+        },
+        "Z50_ISP_STATS": {
+          "first": "Z50_ISP_STATS R addr=20068140 value=000001bb pc=11e15690 count=1 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1",
+          "last": "Z50_ISP_STATS R addr=20068140 value=000001bb pc=11e15690 count=3072 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1"
+        },
+        "Z50_PPC_CHANNELS": {
+          "first": "Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1",
+          "last": "Z50_PPC_CHANNELS seq=1320 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1"
+        },
+        "Z50_PPC_FRAME_SDES": {
+          "first": "Z50_PPC_FRAME_SDES seq=810 n=26 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1",
+          "last": "Z50_PPC_FRAME_SDES seq=1320 n=536 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1"
+        }
+      },
+      "faults": {}
+    },
+    "s175-stock-repeat": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "46ac665d6fb8117c3cf160a06a31dfbc5a5a31c454f267a434c9718a756da237",
+      "matched_build": true,
+      "timing": "shift=6,align=off,sleep=off",
+      "switches": {
+        "Z50_TG_PERIODIC_TEST": "1",
+        "Z50_TG_PAIRED_TEST": "1",
+        "Z50_SDES_MODEL": "1",
+        "Z50_TIMER_CLOCK0_HZ": "50000000",
+        "Z50_PPC_FRAME_MODEL": "1",
+        "Z50_PPC_FRAME_BANK7": "1",
+        "Z50_PPC_FRAME_SDES": "1",
+        "Z50_SDES_TRANSITIONS": "1",
+        "Z50_PPC_FRAME_CHANNELS": "1",
+        "Z50_ISP_STATS_MODEL": "1",
+        "Z50_SPI3_IDLE_MODEL": "1",
+        "Z50_SPI3_FIFO_MODEL": "1"
+      },
+      "last": {
+        "t": 200.0,
+        "queue": 0,
+        "ready": 0,
+        "lock": 0,
+        "mode": 0,
+        "setting": 1,
+        "keys": "0300000000000100",
+        "lvsvc": "0101000000000000",
+        "event1": 0
+      },
+      "peak_queue": 60,
+      "queue60_first_s": 33.157,
+      "spi3_tx": {
+        "bursts": 0,
+        "valid_probe_headers": 0,
+        "first_seq": null,
+        "last_seq": null,
+        "sequence_gaps": 0,
+        "stop": null,
+        "buffered_bytes": 0
+      },
+      "last_state": 4,
+      "fe_waits": {
+        "0x5b00000": 16
+      },
+      "fe_returns": {
+        "0x1": 16
+      },
+      "transition_counts": {
+        "0/0/1": 1,
+        "1/1/2": 1,
+        "2/18/2": 55,
+        "2/10/3": 1,
+        "3/15/4": 1,
+        "4/18/4": 36,
+        "4/10/4": 1
+      },
+      "event10_attempts": 16,
+      "event10_queue_full": 14,
+      "event10_consumed": 2,
+      "first_lock_s": null,
+      "observed_release_after_lock_s": null,
+      "hits": {
+        "checkpoint": 2,
+        "lv_publish": 10,
+        "sample": 43,
+        "usb_read": 1,
+        "svc15_transition": 96,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 2,
+        "wait5_result": 2,
+        "fe_done": 16,
+        "frame_result": 2,
+        "fe_begin": 16,
+        "fe_wait": 16,
+        "fe_result": 16,
+        "enqueue_event10": 16,
+        "bit2": 16,
+        "edge2_direct": 16,
+        "msg_check": 16,
+        "enqueue_ready_a": 1,
+        "consume_event10": 2,
+        "0x1007cb32": 1,
+        "request_stop": 1,
+        "mode_write": 3,
+        "wait_return": 1,
+        "request_start": 1,
+        "sdes_result": 1,
+        "start_again": 1,
+        "irq92": 2,
+        "cb92": 2
+      },
+      "log_counts": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": 1,
+        "Z50_SDES_PREARM": 1,
+        "Z50_PPC_FRAME_START": 3,
+        "Z50_PPC_CHANNELS": 36,
+        "Z50_ISP_STATS": 36,
+        "Z50_PPC_FRAME_SDES": 33
+      },
+      "samples": {
+        "Z50_TG_PERIODIC_TEST_SOURCE": {
+          "first": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1",
+          "last": "Z50_TG_PERIODIC_TEST_SOURCE paired=1 edge_period_ns=16666667 limit=0 diagnostic_only=1"
+        },
+        "Z50_SDES_PREARM": {
+          "first": "Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1",
+          "last": "Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1"
+        },
+        "Z50_PPC_FRAME_START": {
+          "first": "Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1",
+          "last": "Z50_PPC_FRAME_START seq=757 period_ns=16666667 enable0=0x10000060 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1"
+        },
+        "Z50_PPC_CHANNELS": {
+          "first": "Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1",
+          "last": "Z50_PPC_CHANNELS seq=1740 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1"
+        },
+        "Z50_ISP_STATS": {
+          "first": "Z50_ISP_STATS R addr=2006bf00 value=000000ff pc=101160e0 count=1 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1",
+          "last": "Z50_ISP_STATS W addr=2006b400 value=00000001 pc=10116552 count=12 replay=stdW1 measured_this_frame=0 completed=0 hypothesis=1"
+        },
+        "Z50_PPC_FRAME_SDES": {
+          "first": "Z50_PPC_FRAME_SDES seq=780 n=23 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1",
+          "last": "Z50_PPC_FRAME_SDES seq=1740 n=983 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1"
+        }
+      },
+      "faults": {}
+    }
+  }
+}

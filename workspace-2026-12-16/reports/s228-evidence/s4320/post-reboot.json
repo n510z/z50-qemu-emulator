@@ -1,0 +1,147 @@
+{
+ "identity": {
+  "version": 148,
+  "movie_gate": 1
+ },
+ "journal_words": [
+  {
+   "addr": "0x101247ac",
+   "cur": "0xcfa440",
+   "old": "0xcfa440",
+   "new": "0xf61800"
+  },
+  {
+   "addr": "0xc18fa854",
+   "cur": "0x8dc",
+   "old": "0x8dc",
+   "new": "0xa80"
+  },
+  {
+   "addr": "0xc18fa864",
+   "cur": "0x8bc",
+   "old": "0x8bc",
+   "new": "0xa60"
+  },
+  {
+   "addr": "0xc18fa86c",
+   "cur": "0x8bc",
+   "old": "0x8bc",
+   "new": "0xa60"
+  },
+  {
+   "addr": "0xc18fa858",
+   "cur": "0x6",
+   "old": "0x6",
+   "new": "0x3"
+  },
+  {
+   "addr": "0xc18fa860",
+   "cur": "0xf88",
+   "old": "0xf88",
+   "new": "0xf94"
+  },
+  {
+   "addr": "0xc18fa868",
+   "cur": "0xf88",
+   "old": "0xf88",
+   "new": "0xf94"
+  },
+  {
+   "addr": "0x10123098",
+   "cur": "0x1136941c",
+   "old": "0x1136941c",
+   "new": "0xd038e43c"
+  },
+  {
+   "addr": "0x10125408",
+   "cur": "0x1136941c",
+   "old": "0x1136941c",
+   "new": "0xd038e43c"
+  },
+  {
+   "addr": "0x101264e4",
+   "cur": "0x1136941c",
+   "old": "0x1136941c",
+   "new": "0xd038e43c"
+  },
+  {
+   "addr": "0x10293954",
+   "cur": "0xbdd800",
+   "old": "0xbdd800",
+   "new": "0xfce17c00"
+  },
+  {
+   "addr": "0x10125c4c",
+   "cur": "0x11369084",
+   "old": "0x11369084",
+   "new": "0xd038e800"
+  },
+  {
+   "addr": "0x10126068",
+   "cur": "0x11369084",
+   "old": "0x11369084",
+   "new": "0xd038e800"
+  }
+ ],
+ "undo_ram": [
+  {
+   "addr": "0xd038e200",
+   "stock": false
+  },
+  {
+   "addr": "0xd038e800",
+   "stock": false
+  },
+  {
+   "addr": "0xd038c000",
+   "stock": false
+  },
+  {
+   "addr": "0x100ae42c",
+   "stock": true
+  },
+  {
+   "addr": "0x1012721c",
+   "stock": true
+  },
+  {
+   "addr": "0x10127224",
+   "stock": true
+  },
+  {
+   "addr": "0x10127690",
+   "stock": true
+  }
+ ],
+ "prm_magic": "0x55555555",
+ "state": {
+  "mode": 25,
+  "service": 9,
+  "prep": 0,
+  "ready": 3,
+  "rec": 0,
+  "lock": 0,
+  "error": 0,
+  "sequence": 2665
+ },
+ "props": {
+  "0xd1a6": 1,
+  "0xd0a0": 0,
+  "0xd1f0": 0,
+  "0x5001": 100
+ },
+ "storage": [
+  {
+   "id": "0x10001",
+   "response": "0x2001",
+   "storage_type": 4,
+   "filesystem": 3,
+   "access": 2,
+   "capacity": 63831015424,
+   "free": 51255443456,
+   "images": 7109
+  }
+ ],
+ "objects": 45,
+ "undo_all_stock": false
+}

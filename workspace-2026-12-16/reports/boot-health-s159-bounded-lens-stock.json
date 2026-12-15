@@ -1,0 +1,12 @@
+{
+  "passed": false,
+  "guest_writes": false,
+  "internal_function_calls": false,
+  "live_view_verified": false,
+  "recording_verified": false,
+  "menu_input_verified": false,
+  "scope": "Autonomous boot milestones only; MCU frames include reconstructed camera data",
+  "samples": [],
+  "outcome": "emulation_error",
+  "error": "TimeoutError: timed out"
+}

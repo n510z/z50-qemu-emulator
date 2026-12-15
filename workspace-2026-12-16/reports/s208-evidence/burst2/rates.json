@@ -1,0 +1,32 @@
+{
+  "base": {
+    "hz": 29.996,
+    "seconds": 2.389,
+    "polls": 44,
+    "min_pending": 5,
+    "max_pending": 6,
+    "max_iip": 6,
+    "mov_delta": 75,
+    "sequence_delta": 71
+  },
+  "32": {
+    "hz": 31.998,
+    "seconds": 4.975,
+    "polls": 90,
+    "min_pending": 5,
+    "max_pending": 6,
+    "max_iip": 6,
+    "mov_delta": 165,
+    "sequence_delta": 159
+  },
+  "normal": {
+    "hz": 29.926,
+    "seconds": 2.499,
+    "polls": 48,
+    "min_pending": 6,
+    "max_pending": 6,
+    "max_iip": 6,
+    "mov_delta": 75,
+    "sequence_delta": 75
+  }
+}

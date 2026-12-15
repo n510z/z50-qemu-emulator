@@ -1,0 +1,58 @@
+{
+  "lviip": {
+    "source": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+    "observed_pc": "0x1012f33c",
+    "slot": "0xc2335478",
+    "chain": "r7 + 0x924 -> object[0] -> link[1] -> read [r1]",
+    "replay_pc": {
+      "missing_context_member": "0x1012f328",
+      "missing_first_link": "0x1012f338",
+      "missing_second_link": "0x1012f33c",
+      "valid_chain": "0x1012f33e"
+    },
+    "frame": 35,
+    "lock": 1,
+    "pre_rec": true,
+    "scope": "Only WI instructions and R7/SP are reproduced. Intermediate address contents are synthetic. The origin of the missing pointer remains unknown. No QEMU writes and no USB."
+  },
+  "boot": {
+    "25-boot-timeout": {
+      "tag": "s205-evidence/25-boot-timeout",
+      "key": false,
+      "return_s": null,
+      "timeout": true,
+      "nor": false,
+      "max_pending": 809,
+      "hit": 52.235
+    },
+    "25-boot-fault": {
+      "tag": "s205-evidence/25-boot-fault",
+      "key": false,
+      "return_s": null,
+      "timeout": false,
+      "nor": true,
+      "max_pending": 6,
+      "hit": null
+    },
+    "25-native/qemu": {
+      "tag": "25-native/qemu",
+      "key": true,
+      "return_s": 389.438,
+      "timeout": false,
+      "nor": false,
+      "max_pending": 4,
+      "hit": null
+    },
+    "40-native": {
+      "tag": "s205-evidence/40-native",
+      "key": true,
+      "return_s": 415.954,
+      "timeout": false,
+      "nor": false,
+      "max_pending": 48,
+      "hit": null
+    }
+  },
+  "reference": "https://github.com/abaeyens/qemu-expeed/blob/663416a2eebf9ea67c6e4fd3bfe5e05606525975/qemu/expeed6_iip.c#L157-L185",
+  "transfer": "IIP dispatch depends on active input and FE virtual timing. Different board. No register settings imported."
+}

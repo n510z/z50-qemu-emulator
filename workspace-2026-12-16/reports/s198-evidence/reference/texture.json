@@ -1,0 +1,66 @@
+{
+  "self_comparison": true,
+  "matches": 234,
+  "inliers": 234,
+  "cells": 24,
+  "support": [
+    [
+      0.0255,
+      0.0383
+    ],
+    [
+      0.9745,
+      0.9617
+    ]
+  ],
+  "support_per_edge": [
+    63,
+    40,
+    51,
+    20
+  ],
+  "extrapolated": [],
+  "rms": 0.0,
+  "displacement_affine": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "loss": [
+    0.0,
+    -0.0,
+    0.0,
+    -0.0
+  ],
+  "worst_endpoint_loss": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "overlap_percent": 100.0,
+  "polygon_percent": 100.0,
+  "spatial_bootstrap_2p5_97p5": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -0.0,
+      0.0,
+      -0.0
+    ]
+  ]
+}

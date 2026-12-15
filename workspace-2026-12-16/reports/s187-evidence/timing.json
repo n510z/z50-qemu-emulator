@@ -1,0 +1,47 @@
+{
+  "ftz": {
+    "frame_irqs": 60,
+    "stop_ms": 4008.684,
+    "refill_57_us": 14817.728
+  },
+  "utcftz/run-1": {
+    "frame_irqs": 60,
+    "stop_ms": 3980.768,
+    "refill_57_us": 726.688
+  },
+  "verify/run-2": {
+    "frame_irqs": 244,
+    "stop_ms": null,
+    "refill_57_us": 81252.928
+  },
+  "card": {
+    "frame_irqs": 241,
+    "stop_ms": null,
+    "refill_57_us": 66294.624
+  },
+  "meta2": {
+    "frame_irqs": 60,
+    "stop_ms": 4012.046,
+    "refill_57_us": 1557.856
+  },
+  "stop": {
+    "frame_irqs": 60,
+    "stop_ms": 3996.986,
+    "refill_57_us": 558.72
+  },
+  "control": {
+    "frame_irqs": 59,
+    "stop_ms": 4014.943,
+    "refill_57_us": 4414.624
+  },
+  "accelerate": {
+    "frame_irqs": 188,
+    "stop_ms": null,
+    "refill_57_us": 1234.784
+  },
+  "slower": {
+    "frame_irqs": 63,
+    "stop_ms": 4197.645,
+    "refill_57_us": 22990.368
+  }
+}

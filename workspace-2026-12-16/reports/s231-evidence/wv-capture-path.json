@@ -1,0 +1,110 @@
+{
+ "wt": {
+  "sha256": "966dd31db7cf4d93863477cdb3da2c784aa1e258298e9b797de8f08ed2a4d393",
+  "bytes": 31452234
+ },
+ "wv": {
+  "sha256": "a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8",
+  "bytes": 31455142
+ },
+ "source": "both built from mv10/apps/out/usbw/EG1630WO.BIN sha 39cbfe04\u2026",
+ "capture_ranges_equal_wi": [
+  [
+   "0x11e13000",
+   18808
+  ],
+  [
+   "0x101271c4",
+   112
+  ],
+  [
+   "0x100b2e3a",
+   64
+  ],
+  [
+   "0x100b2f40",
+   76
+  ],
+  [
+   "0x102939f0",
+   88
+  ],
+  [
+   "0x10645a04",
+   28
+  ],
+  [
+   "0x113691e0",
+   1312
+  ],
+  [
+   "0x11369084",
+   240
+  ]
+ ],
+ "signatures": {
+  "0x11387ff0": {
+   "wt": "018ee1117dd6531075d65310",
+   "wv": "018ee1117dd6531075d65310"
+  },
+  "0x100e1ce4": {
+   "wt": "dff800f081c2e111204631f0",
+   "wv": "dff800f0a9cce111204631f0"
+  },
+  "0x103543c8": {
+   "wt": "71cee11100bf9df800001c22",
+   "wv": "99d8e11100bf9df800001c22"
+  },
+  "0x1067cb30": {
+   "wt": "0dd5e111fde44310fdd04110",
+   "wv": "35dfe111fde44310fdd04110"
+  },
+  "0x11e1c000": {
+   "wt": "007ae11170b590b0064605a8",
+   "wv": "3ff4e6ad04f540530121d3f8"
+  },
+  "0x11e1dd00": {
+   "wt": "97f91da8fcf76afa4c4b1420",
+   "wv": "08937a4b0498d3f8bc309847"
+  },
+  "0x11e16714": {
+   "wt": "0fb4eff300824af60c60ccf2",
+   "wv": "0fb4eff300824af60c60ccf2"
+  },
+  "0x11e159e8": {
+   "wt": "10b50c4643f2390cc1f2e11c",
+   "wv": "10b50c4643f2390cc1f2e11c"
+  },
+  "0x11e18e00": {
+   "wt": "0cb40a68202a06d18a894ff6",
+   "wv": "0cb40a68202a06d18a894ff6"
+  }
+ },
+ "differing_bytes": 21356,
+ "before_append": 48,
+ "append_address": "0x11e1942c",
+ "differing_edit_sites": [
+  "0x100e19f2",
+  "0x100e1c98",
+  "0x100e1ce4",
+  "0x100e271e",
+  "0x1024b1aa",
+  "0x103543c4",
+  "0x1038449a",
+  "0x1067cb30",
+  "0x1067d878",
+  "0x1067d8b4",
+  "0x1067db70",
+  "0x1067e818",
+  "0x11117238",
+  "0x11d3f1c8",
+  "0x11e17978",
+  "0x11e179c8"
+ ],
+ "unexplained": [],
+ "extra_wv_hooks": {
+  "0x100e19f2": "sd_direct",
+  "0x100e1c98": "sd_g_entry"
+ },
+ "condition": "3D LUT disabled during capture experiments (test_direct --cost: 118 vs 44660 instructions per call)"
+}

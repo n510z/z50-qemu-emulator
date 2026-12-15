@@ -1,0 +1,206 @@
+Z50_SPI3_FIFO_MODEL disconnected_miso=high device_reply=0 hypothesis=1
+Z50_SDES_MODEL source=z6-qemu mode_ack=irq87 sequence_end=irq92 frames=0 hypothesis=1
+Z50_SPI3_TX words=4 data=0055,1fff,0100,8c00
+Z50_SPI3_TX words=4 data=0155,1fff,0100,8b00
+Z50_SPI3_TX words=4 data=0255,1fff,0100,8a00
+Z50_SPI3_TX words=4 data=0355,1fff,0100,8900
+Z50_SPI3_TX words=4 data=0455,1fff,0100,8800
+Z50_SPI3_TX words=4 data=0555,1fff,0100,8700
+Z50_SPI3_TX words=4 data=0655,1fff,0100,8600
+Z50_SPI3_TX words=4 data=0755,1fff,0100,8500
+Z50_SPI3_TX words=4 data=0855,1fff,0100,8400
+Z50_SPI3_TX words=4 data=0955,1fff,0100,8300
+Z50_SPI3_TX words=4 data=0a55,1fff,0100,8200
+Z50_SPI3_TX words=4 data=0b55,1fff,0100,8100
+Z50_SPI3_TX words=4 data=0c55,1fff,0100,8000
+Z50_SPI3_TX words=4 data=0d55,1fff,0100,7f00
+Z50_SPI3_TX words=4 data=0e55,1fff,0100,7e00
+Z50_SPI3_TX words=4 data=0f55,1fff,0100,7d00
+Z50_SPI3_TX words=4 data=1055,1fff,0100,7c00
+Z50_SPI3_TX words=4 data=1155,1fff,0100,7b00
+Z50_SPI3_TX words=4 data=1255,1fff,0100,7a00
+Z50_SPI3_TX words=4 data=1355,1fff,0100,7900
+Z50_SPI3_TX words=4 data=1455,1fff,0100,7800
+Z50_SPI3_TX words=4 data=1555,1fff,0100,7700
+Z50_SPI3_TX words=4 data=1655,1fff,0100,7600
+Z50_SPI3_TX words=4 data=1755,1fff,0100,7500
+Z50_SPI3_TX words=4 data=1855,1fff,0100,7400
+Z50_SPI3_TX words=4 data=1955,1fff,0100,7300
+Z50_SPI3_TX words=4 data=1a55,1fff,0100,7200
+Z50_SPI3_TX words=4 data=1b55,1fff,0100,7100
+Z50_SPI3_TX words=4 data=1c55,1fff,0100,7000
+Z50_SPI3_TX words=4 data=1d55,1fff,0100,6f00
+Z50_SPI3_TX words=2 data=1e55,1fff
+Z50_SPI3_TX words=2 data=0100,6e00
+Z50_SPI3_TX words=4 data=1f55,1fff,0100,6d00
+Z50_SPI3_TX words=4 data=2055,1fff,0100,6c00
+Z50_SPI3_TX words=4 data=2155,1fff,0100,6b00
+Z50_SPI3_TX words=4 data=2255,1fff,0100,6a00
+Z50_SPI3_TX words=4 data=2355,1fff,0100,6900
+Z50_SPI3_TX words=4 data=2455,1fff,0100,6800
+Z50_SPI3_TX words=4 data=2555,1fff,0100,6700
+Z50_SPI3_TX words=4 data=2655,1fff,0100,6600
+Z50_SPI3_TX words=4 data=2755,1fff,0100,6500
+Z50_SPI3_TX words=4 data=2855,1fff,0100,6400
+Z50_SPI3_TX words=4 data=2955,1fff,0100,6300
+Z50_SPI3_TX words=4 data=2a55,1fff,0100,6200
+Z50_SPI3_TX words=4 data=2b55,1fff,0100,6100
+Z50_SPI3_TX words=4 data=2c55,1fff,0100,6000
+Z50_SPI3_TX words=4 data=2d55,1fff,0100,5f00
+Z50_SPI3_TX words=4 data=2e55,1fff,0100,5e00
+Z50_SPI3_TX words=4 data=2f55,1fff,0100,5d00
+Z50_SPI3_TX words=4 data=3055,1fff,0100,5c00
+Z50_SPI3_TX words=4 data=3155,1fff,0100,5b00
+Z50_SPI3_TX words=4 data=3255,1fff,0100,5a00
+Z50_SPI3_TX words=4 data=3355,1fff,0100,5900
+Z50_SPI3_TX words=4 data=3455,1fff,0100,5800
+Z50_SPI3_TX words=4 data=3555,1fff,0100,5700
+Z50_SPI3_TX words=4 data=3655,1fff,0100,5600
+Z50_SPI3_TX words=4 data=3755,1fff,0100,5500
+Z50_SPI3_TX words=4 data=3855,1fff,0100,5400
+Z50_SPI3_TX words=4 data=3955,1fff,0100,5300
+Z50_SPI3_TX words=4 data=3a55,1fff,0100,5200
+Z50_SPI3_TX words=4 data=3b55,1fff,0100,5100
+Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1
+Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=2 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=3 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_SDES_ARMED at mode request
+Z50_SDES_CONFIG value=0 pc=100d9bd6 mode_unchanged=1 hypothesis=1
+Z50_PPC_CHANNELS seq=4 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=5 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=6 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=7 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=60 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=120 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=180 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=240 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=300 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=360 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=420 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=480 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=540 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=600 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=660 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=720 gates=0/2bf/2bf enable=a1/180 set=21/80 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=780 gates=632/0/0 enable=a1/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_SDES_MODE_REQUEST bank=1 mode=0 value=0
+Z50_SDES_MODE_COMPLETE irq87_status=400 new_frames=0
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8000
+Z50_SDES_MODE_COMPLETE irq87_status=40000 new_frames=0
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8000
+Z50_SDES_MODE_COMPLETE irq87_status=40000 new_frames=0
+Z50_SDES_CONFIG value=0 pc=100d9bd6 mode_unchanged=1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=810 n=26 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=840 n=56 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=840 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_SPI3_TX words=4 data=3c55,1fff,0100,5000
+Z50_SPI3_TX words=4 data=3d55,1fff,0100,4f00
+Z50_SPI3_TX words=4 data=3e55,1fff,0100,4e00
+Z50_SPI3_TX words=4 data=3f55,1fff,0100,4d00
+Z50_SPI3_TX words=4 data=4055,1fff,0100,4c00
+Z50_PPC_FRAME_SDES seq=870 n=86 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_SPI3_TX words=2 data=4155,1fff
+Z50_SPI3_TX words=2 data=0100,4b00
+Z50_SPI3_TX words=4 data=4255,1fff,0100,4a00
+Z50_SPI3_TX words=4 data=4355,1fff,0100,4900
+Z50_SPI3_TX words=4 data=4455,1fff,0100,4800
+Z50_SPI3_TX words=4 data=4555,1fff,0100,4700
+Z50_PPC_FRAME_SDES seq=900 n=116 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=900 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=930 n=146 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_SPI3_TX words=4 data=4655,1fff,0100,4600
+Z50_SPI3_TX words=4 data=4755,1fff,0100,4500
+Z50_SPI3_TX words=4 data=4855,1fff,0100,4400
+Z50_SPI3_TX words=4 data=4955,1fff,0100,4300
+Z50_SPI3_TX words=4 data=4a55,1fff,0100,4200
+Z50_SPI3_TX words=4 data=4b55,1fff,0100,4100
+Z50_SPI3_TX words=4 data=4c55,1fff,0100,4000
+Z50_SPI3_TX words=4 data=4d55,1fff,0100,3f00
+Z50_SPI3_TX words=4 data=4e55,1fff,0100,3e00
+Z50_SPI3_TX words=4 data=4f55,1fff,0100,3d00
+Z50_PPC_FRAME_SDES seq=960 n=176 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=960 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME_SDES seq=990 n=206 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_SPI3_TX words=4 data=5055,1fff,0100,3c00
+Z50_SPI3_TX words=4 data=5155,1fff,0100,3b00
+Z50_SPI3_TX words=4 data=5255,1fff,0100,3a00
+Z50_SPI3_TX words=4 data=5355,1fff,0100,3900
+Z50_SPI3_TX words=4 data=5455,1fff,0100,3800
+Z50_SPI3_TX words=4 data=5555,1fff,0100,3700
+Z50_SPI3_TX words=4 data=5655,1fff,0100,3600
+Z50_SPI3_TX words=4 data=5755,1fff,0100,3500
+Z50_SPI3_TX words=4 data=5855,1fff,0100,3400
+Z50_SPI3_TX words=4 data=5955,1fff,0100,3300
+Z50_PPC_FRAME_SDES seq=1020 n=236 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1020 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_SPI3_TX words=4 data=5a55,1fff,0100,3200
+Z50_SPI3_TX words=4 data=5b55,1fff,0100,3100
+Z50_SPI3_TX words=4 data=5c55,1fff,0100,3000
+Z50_SPI3_TX words=4 data=5d55,1fff,0100,2f00
+Z50_SPI3_TX words=4 data=5e55,1fff,0100,2e00
+Z50_PPC_FRAME_SDES seq=1050 n=266 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_SPI3_TX words=4 data=5f55,1fff,0100,2d00
+Z50_SPI3_TX words=4 data=6055,1fff,0100,2c00
+Z50_SPI3_TX words=4 data=6155,1fff,0100,2b00
+Z50_SPI3_TX words=4 data=6255,1fff,0100,2a00
+Z50_SPI3_TX words=4 data=6355,1fff,0100,2900
+Z50_PPC_FRAME_SDES seq=1080 n=296 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1080 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_SPI3_TX words=4 data=6455,1fff,0100,2800
+Z50_SPI3_TX words=4 data=6555,1fff,0100,2700
+Z50_SPI3_TX words=4 data=6655,1fff,0100,2600
+Z50_SPI3_TX words=4 data=6755,1fff,0100,2500
+Z50_SPI3_TX words=4 data=6855,1fff,0100,2400
+Z50_SPI3_TX words=4 data=6955,1fff,0100,2300
+Z50_SPI3_TX words=4 data=6a55,1fff,0100,2200
+Z50_SPI3_TX words=4 data=6b55,1fff,0100,2100
+Z50_SPI3_TX words=4 data=6c55,1fff,0100,2000
+Z50_SPI3_TX words=4 data=6d55,1fff,0100,1f00
+Z50_PPC_FRAME_SDES seq=1110 n=326 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1140 n=356 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1140 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_SPI3_TX words=4 data=6e55,1fff,0100,1e00
+Z50_SPI3_TX words=4 data=6f55,1fff,0100,1d00
+Z50_SPI3_TX words=4 data=7055,1fff,0100,1c00
+Z50_SPI3_TX words=4 data=7155,1fff,0100,1b00
+Z50_SPI3_TX words=4 data=7255,1fff,0100,1a00
+Z50_SPI3_TX words=4 data=7355,1fff,0100,1900
+Z50_SPI3_TX words=4 data=7455,1fff,0100,1800
+Z50_SPI3_TX words=4 data=7555,1fff,0100,1700
+Z50_SPI3_TX words=4 data=7655,1fff,0100,1600
+Z50_SPI3_TX words=4 data=7755,1fff,0100,1500
+Z50_PPC_FRAME_SDES seq=1170 n=386 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1200 n=416 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1200 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_SPI3_TX words=4 data=7855,1fff,0100,1400
+Z50_SPI3_TX words=4 data=7955,1fff,0100,1300
+Z50_SPI3_TX words=4 data=7a55,1fff,0100,1200
+Z50_SPI3_TX words=4 data=7b55,1fff,0100,1100
+Z50_SPI3_TX words=4 data=7c55,1fff,0100,1000
+Z50_SPI3_TX words=4 data=7d55,1fff,0100,0f00
+Z50_SPI3_TX words=4 data=7e55,1fff,0100,0e00
+Z50_SPI3_TX words=4 data=7f55,1fff,0100,0d00
+Z50_SPI3_TX words=4 data=8055,1fff,0100,0c00
+Z50_SPI3_TX words=4 data=8155,1fff,0100,0b00
+Z50_PPC_FRAME_SDES seq=1230 n=446 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1260 n=476 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1260 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_SPI3_TX words=4 data=8255,1fff,0100,0a00
+Z50_SPI3_TX words=4 data=8355,1fff,0100,0900
+Z50_SPI3_TX words=4 data=8455,1fff,0100,0800
+Z50_SPI3_TX words=4 data=8555,1fff,0100,0700
+Z50_SPI3_TX words=4 data=8655,1fff,0100,0600
+Z50_SPI3_TX words=4 data=8755,1fff,0100,0500
+Z50_SPI3_TX words=4 data=8855,1fff,0100,0400
+Z50_SPI3_TX words=4 data=8955,1fff,0100,0300
+Z50_SPI3_TX words=4 data=8a55,1fff,0100,0200
+Z50_SPI3_TX words=4 data=8b55,1fff,0100,0100
+Z50_PPC_FRAME_SDES seq=1290 n=506 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME_SDES seq=1320 n=536 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_CHANNELS seq=1320 gates=0/1d/1d enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_SPI3_TX words=4 data=8c55,1fff,0100,0000
+Z50_SPI3_TX words=4 data=8d55,1fff,0100,ff00
+Z50_SPI3_TX words=4 data=8e55,1fff,0100,fe00
+Z50_SPI3_TX words=4 data=8f55,1fff,0100,fd00
+Z50_SPI3_TX words=4 data=9055,1fff,0100,fc00

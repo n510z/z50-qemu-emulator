@@ -1,0 +1,187 @@
+[
+  {
+    "frame": 20,
+    "matches": 46,
+    "inliers": 45,
+    "rms_px": 0.205,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.0451,
+      "edge_loss_percent": [
+        0.0063,
+        -0.0515
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.0856,
+      "edge_loss_percent": [
+        -0.0093,
+        -0.0763
+      ]
+    },
+    "rectangular_overlap_percent": 99.9937
+  },
+  {
+    "frame": 375,
+    "matches": 45,
+    "inliers": 45,
+    "rms_px": 0.189,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.037,
+      "edge_loss_percent": [
+        0.0021,
+        -0.0391
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.0849,
+      "edge_loss_percent": [
+        0.0277,
+        -0.1127
+      ]
+    },
+    "rectangular_overlap_percent": 99.9702
+  },
+  {
+    "frame": 750,
+    "matches": 46,
+    "inliers": 45,
+    "rms_px": 0.173,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.0266,
+      "edge_loss_percent": [
+        0.0062,
+        -0.0328
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.0757,
+      "edge_loss_percent": [
+        0.0315,
+        -0.1072
+      ]
+    },
+    "rectangular_overlap_percent": 99.9623
+  },
+  {
+    "frame": 1125,
+    "matches": 46,
+    "inliers": 46,
+    "rms_px": 0.155,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.0369,
+      "edge_loss_percent": [
+        0.0025,
+        -0.0394
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.0818,
+      "edge_loss_percent": [
+        0.0296,
+        -0.1114
+      ]
+    },
+    "rectangular_overlap_percent": 99.9679
+  },
+  {
+    "frame": 1490,
+    "matches": 47,
+    "inliers": 46,
+    "rms_px": 0.232,
+    "sampling": [
+      1536,
+      1024
+    ],
+    "physical_sensor_verified": false,
+    "extrapolated_edges": [],
+    "matched_centres_xy": [
+      [
+        80.0,
+        80.0
+      ],
+      [
+        1456.0,
+        821.0
+      ]
+    ],
+    "x": {
+      "relative_span_percent": 100.039,
+      "edge_loss_percent": [
+        0.0096,
+        -0.0485
+      ]
+    },
+    "y": {
+      "relative_span_percent": 100.1137,
+      "edge_loss_percent": [
+        -0.002,
+        -0.1117
+      ]
+    },
+    "rectangular_overlap_percent": 99.9904
+  }
+]

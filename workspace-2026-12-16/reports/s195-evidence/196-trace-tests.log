@@ -1,0 +1,82 @@
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmplb5neg4r\output\run-1
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": true
+}
+WI, FTZ=True, attempt 2, output %USERPROFILE%\AppData\Local\Temp\tmplb5neg4r\output\run-2
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 2,
+  "will_retry": false
+}
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmpobr4x1u1\output\run-1
+{
+  "keys": [
+    60
+  ],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": false
+}
+.............s....................................s................................................................
+----------------------------------------------------------------------
+Ran 115 tests in 19.154s
+
+OK (skipped=2)

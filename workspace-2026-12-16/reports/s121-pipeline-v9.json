@@ -1,0 +1,319 @@
+{
+  "schema": 1,
+  "acceptance_complete": false,
+  "recording_verified": false,
+  "qemu": {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "bytes": 9970143,
+    "sha256": "3cf3878b8d375781aa77b86367c722365abcb7738af13f3b963558fc73075ff0"
+  },
+  "model": {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\models\\nikon-z50-v6-models.h",
+    "bytes": 97221,
+    "sha256": "b95d6e1c56c09f5aa2fc812f26207c5eb3aee02e4173667f10f4917d9fecfeb7"
+  },
+  "resizer_b_predicted": false,
+  "cases": [
+    {
+      "path": "output\\open-gate-s121\\EG1630VS.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "output\\open-gate-s121\\EG1630VS.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SD.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\install-safe\\EG1630SD.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s24\\EG1630SS.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s24\\EG1630SS.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s33\\EG1630T2.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s33\\EG1630T2.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s34\\EG1630T4.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s34\\EG1630T4.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s35\\EG1630T6.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s35\\EG1630T6.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s40\\EG1630TD.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s40\\EG1630TD.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s42\\EG1630TF.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s42\\EG1630TF.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s44\\EG1630TH.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s44\\EG1630TH.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s45\\EG1630TI.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s45\\EG1630TI.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s49\\EG1630TM.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s49\\EG1630TM.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s50\\EG1630TN.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s50\\EG1630TN.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s51\\EG1630TO.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s51\\EG1630TO.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s52\\EG1630TP.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s52\\EG1630TP.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s53\\EG1630TQ.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s53\\EG1630TQ.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s54\\EG1630TR.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s54\\EG1630TR.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s55\\EG1630TS.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s55\\EG1630TS.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s57\\EG1630TU.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s57\\EG1630TU.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s60\\EG1630TX.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s60\\EG1630TX.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s61\\EG1630TY.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s61\\EG1630TY.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s62\\EG1630TZ.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s62\\EG1630TZ.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s66\\EG1630U5.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s66\\EG1630U5.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s67\\EG1630U7.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s67\\EG1630U7.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s68\\EG1630U9.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s68\\EG1630U9.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s43\\EG1630TG.BIN",
+      "mode": "4k_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s43\\EG1630TG.BIN",
+      "mode": "fhd_record",
+      "outcome": "emulation_error",
+      "error": "FileNotFoundError(2, 'Не удается найти указанный файл', None, 2, None)"
+    }
+  ],
+  "execution_errors": true
+}

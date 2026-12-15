@@ -1,0 +1,9 @@
+14:33:04 S164_SHORTCUT skip_pmic precondition=0x0802E3E8 ret=1
+14:33:04 S164_BRIDGE listening 47150
+14:33:19 S164_BRIDGE connected
+14:33:36 S164_SHORTCUT wake PowMg post 0x10 r0=0 mcu_ms=200
+14:34:04 S164_BRIDGE mcu_ms=1000 qemu_vms=1001 frames_in=0 frames_out=0 usart2_cr1=0x0 pc=08020114
+14:34:11 SOC_FRAME ch=1 route=1 len=24 cmd=0x01 mcu_ms=1210
+14:34:31 S164_BRIDGE mcu_ms=2000 qemu_vms=2001 frames_in=1 frames_out=0 usart2_cr1=0x0 pc=08020114
+14:35:05 S164_BRIDGE mcu_ms=3000 qemu_vms=3001 frames_in=1 frames_out=0 usart2_cr1=0x0 pc=08020114
+14:35:37 S164_BRIDGE mcu_ms=4000 qemu_vms=4001 frames_in=1 frames_out=0 usart2_cr1=0x0 pc=08020114

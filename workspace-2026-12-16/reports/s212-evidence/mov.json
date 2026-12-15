@@ -1,0 +1,200 @@
+{
+  "camera_32_input": {
+    "file": "s208-evidence/burst2/camera.mov",
+    "tkhd": [
+      3840.0,
+      2160.0
+    ],
+    "avc1": [
+      3840,
+      2160
+    ],
+    "avc_decoded": [
+      3840,
+      2160
+    ],
+    "pasp": null,
+    "rate": "30000/1001",
+    "previews": {
+      "NCTH": [
+        160,
+        120
+      ],
+      "NCVW": [
+        3840,
+        2160
+      ],
+      "NCM1": [
+        640,
+        360
+      ]
+    },
+    "geometry_equal": true,
+    "level": 51
+  },
+  "camera_Guard": {
+    "file": "s199-evidence/minute/guard/video/DSC_0026.MOV",
+    "tkhd": [
+      3216.0,
+      2160.0
+    ],
+    "avc1": [
+      3216,
+      2160
+    ],
+    "avc_decoded": [
+      3840,
+      2560
+    ],
+    "pasp": null,
+    "rate": "25/1",
+    "previews": {
+      "NCTH": [
+        160,
+        120
+      ],
+      "NCVW": [
+        3840,
+        2160
+      ],
+      "NCM1": [
+        640,
+        360
+      ]
+    },
+    "geometry_equal": false,
+    "level": 51
+  },
+  "camera_Guard_low": {
+    "file": "s210-evidence/guard72/camera.mov",
+    "tkhd": [
+      3840.0,
+      2560.0
+    ],
+    "avc1": [
+      3840,
+      2560
+    ],
+    "avc_decoded": [
+      3840,
+      2560
+    ],
+    "pasp": null,
+    "rate": "25/1",
+    "previews": {
+      "NCTH": [
+        160,
+        120
+      ],
+      "NCVW": [
+        3840,
+        2160
+      ],
+      "NCM1": [
+        640,
+        360
+      ]
+    },
+    "geometry_equal": true,
+    "level": 51
+  },
+  "qemu_4176": {
+    "file": "s206-evidence/25-native/qemu/fat-001.mov",
+    "tkhd": [
+      3216.0,
+      2160.0
+    ],
+    "avc1": [
+      3216,
+      2160
+    ],
+    "avc_decoded": [
+      4176,
+      2784
+    ],
+    "pasp": null,
+    "rate": "25/1",
+    "previews": {
+      "NCTH": [
+        160,
+        120
+      ],
+      "NCVW": [
+        3840,
+        2160
+      ],
+      "NCM1": [
+        640,
+        360
+      ]
+    },
+    "geometry_equal": false,
+    "level": 60
+  },
+  "qemu_4176_corrected": {
+    "file": "s212-evidence/qemu/fat-001.mov",
+    "tkhd": [
+      4176.0,
+      2784.0
+    ],
+    "avc1": [
+      4176,
+      2784
+    ],
+    "avc_decoded": [
+      4176,
+      2784
+    ],
+    "pasp": null,
+    "rate": "25/1",
+    "previews": {
+      "NCTH": [
+        160,
+        120
+      ],
+      "NCVW": [
+        3840,
+        2160
+      ],
+      "NCM1": [
+        640,
+        360
+      ]
+    },
+    "geometry_equal": true,
+    "level": 60
+  },
+  "qemu_40": {
+    "file": "s206-evidence/40-fast/qemu/fat-001.mov",
+    "tkhd": [
+      3840.0,
+      2160.0
+    ],
+    "avc1": [
+      3840,
+      2160
+    ],
+    "avc_decoded": [
+      3840,
+      2160
+    ],
+    "pasp": null,
+    "rate": "40/1",
+    "previews": {
+      "NCTH": [
+        160,
+        120
+      ],
+      "NCVW": [
+        3840,
+        2160
+      ],
+      "NCM1": [
+        640,
+        360
+      ]
+    },
+    "geometry_equal": true,
+    "level": 52
+  }
+}

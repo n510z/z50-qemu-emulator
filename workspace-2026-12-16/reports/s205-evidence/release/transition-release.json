@@ -1,0 +1,103 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "guest": "0f605934a656d105aeaf8951376c8c711805df2af07432c7471fa116cbc42e88",
+  "idle_samples": [
+    364.203,
+    368.234
+  ],
+  "native_replay": {
+    "calls": [
+      [
+        "child_free",
+        3271557376
+      ],
+      [
+        "pool_drop",
+        27
+      ],
+      [
+        "pool_drop",
+        45
+      ],
+      [
+        "pool_drop",
+        46
+      ],
+      [
+        "pool_install",
+        27,
+        288792436
+      ],
+      [
+        "pool_install",
+        45,
+        288794692
+      ],
+      [
+        "pool_install",
+        46,
+        288794716
+      ],
+      [
+        "pool_drop",
+        27
+      ],
+      [
+        "pool_drop",
+        45
+      ],
+      [
+        "pool_drop",
+        46
+      ],
+      [
+        "pool_install",
+        27,
+        288792808
+      ],
+      [
+        "pool_install",
+        45,
+        288794956
+      ],
+      [
+        "pool_install",
+        46,
+        288794980
+      ],
+      [
+        "child_alloc",
+        24
+      ]
+    ],
+    "layouts": [
+      {
+        "layout": 2,
+        "bases": {
+          "27": "0xefc2c000",
+          "45": "0x8af00000",
+          "46": "0xbb4e8000"
+        }
+      },
+      {
+        "layout": 3,
+        "bases": {
+          "27": "0xf236ac00",
+          "45": "0x8af00000",
+          "46": "0xb987d000"
+        }
+      }
+    ],
+    "stock_child": [
+      19005440,
+      2278233088,
+      13920256,
+      3480064,
+      4,
+      0
+    ]
+  },
+  "release_samples": [],
+  "guest_released": false,
+  "scope": "WI child delete, pool availability gate, layout loops and stock child constructor in Unicorn. Parent live in QEMU. Assumed idle service returns, malloc/free and underlying pool backend; unrelated pools isolated. No USB."
+}

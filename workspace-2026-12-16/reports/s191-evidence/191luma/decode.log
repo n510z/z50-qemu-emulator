@@ -1,0 +1,37 @@
+[aist#0:1/pcm_s16le @ 00000225a6e33d40] Guessed Channel Layout: stereo
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '%USERPROFILE%\AppData\Local\Temp\s174\s190-191luma\run-1\fat-001.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    creation_time   : 2026-12-12T18:49:07.000000Z
+  Duration: 00:00:04.08, start: 0.000000, bitrate: 419098 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2560, 417048 kb/s, 25 fps, 25 tbr, 25k tbn (default)
+    Metadata:
+      creation_time   : 2026-12-12T18:49:07.000000Z
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](eng): Audio: pcm_s16le (sowt / 0x74776F73), 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      creation_time   : 2026-12-12T18:49:07.000000Z
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (pcm_s16le (native) -> pcm_s16le (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    encoder         : Lavf63.1.102
+  Stream #0:0(eng): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 3840x2560, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      creation_time   : 2026-12-12T18:49:07.000000Z
+      vendor_id       : [0][0][0][0]
+  Stream #0:1(eng): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      creation_time   : 2026-12-12T18:49:07.000000Z
+      vendor_id       : [0][0][0][0]
+frame=    1 fps=0.0 q=-0.0 size=N/A time=00:00:00.48 bitrate=N/A speed=0.897x elapsed=0:00:00.53    frame=    3 fps=2.8 q=-0.0 size=N/A time=00:00:00.48 bitrate=N/A speed=0.446x elapsed=0:00:01.07    frame=   15 fps=9.4 q=-0.0 size=N/A time=00:00:00.96 bitrate=N/A speed=0.602x elapsed=0:00:01.59    frame=   19 fps=9.0 q=-0.0 size=N/A time=00:00:01.00 bitrate=N/A speed=0.474x elapsed=0:00:02.11    frame=   26 fps=9.8 q=-0.0 size=N/A time=00:00:01.44 bitrate=N/A speed=0.545x elapsed=0:00:02.64    frame=   35 fps= 11 q=-0.0 size=N/A time=00:00:01.92 bitrate=N/A speed=0.599x elapsed=0:00:03.20    frame=   39 fps= 10 q=-0.0 size=N/A time=00:00:01.92 bitrate=N/A speed=0.513x elapsed=0:00:03.74    frame=   48 fps= 11 q=-0.0 size=N/A time=00:00:02.40 bitrate=N/A speed=0.561x elapsed=0:00:04.27    frame=   57 fps= 12 q=-0.0 size=N/A time=00:00:02.88 bitrate=N/A speed= 0.6x elapsed=0:00:04.79    frame=   64 fps= 12 q=-0.0 size=N/A time=00:00:02.88 bitrate=N/A speed=0.539x elapsed=0:00:05.34    frame=   72 fps= 12 q=-0.0 size=N/A time=00:00:03.36 bitrate=N/A speed=0.571x elapsed=0:00:05.88    frame=   82 fps= 13 q=-0.0 size=N/A time=00:00:03.84 bitrate=N/A speed=0.596x elapsed=0:00:06.44    frame=   91 fps= 13 q=-0.0 size=N/A time=00:00:00.04 bitrate=N/A speed=0.00571x elapsed=0:00:07.00    [out#0/null @ 00000225a6e27740] video:42KiB audio:765KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  102 fps= 14 q=-0.0 Lsize=N/A time=00:00:04.08 bitrate=N/A speed=0.547x elapsed=0:00:07.46    

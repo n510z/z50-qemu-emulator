@@ -1,0 +1,20 @@
+Enabling the Z50 JPEG encoder with C:\msys64\mingw64\lib\libjpeg.a
+Enabling the Z50 x264 encoder with C:\msys64\mingw64\lib\libx264.a
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\prepare_z50.py", line 3462, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\prepare_z50.py", line 3215, in main
+    shutil.copyfile(ROOT/'models'/name, header)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 260, in copyfile
+    with open(src, 'rb') as fsrc:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\models\\nikon-z50-iip-video.h'
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\rebuild_fast.py", line 91, in <module>
+    main()
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\rebuild_fast.py", line 39, in main
+    subprocess.run([sys.executable, str(HERE / 'prepare_z50.py')], check=True, env=env)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['%USERPROFILE%\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py']' returned non-zero exit status 1.

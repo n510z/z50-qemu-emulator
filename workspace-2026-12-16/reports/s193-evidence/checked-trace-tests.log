@@ -1,0 +1,189 @@
+test_split_bursts (test_s175_summary.ProbeTests.test_split_bursts) ... ok
+test_stop_on_bad_data (test_s175_summary.ProbeTests.test_stop_on_bad_data) ... ok
+test_wrap_and_missing_sequence (test_s175_summary.ProbeTests.test_wrap_and_missing_sequence) ... ok
+test_card_permission_is_independent_of_movie_and_menu (test_s179_check.LiveViewTraceTests.test_card_permission_is_independent_of_movie_and_menu) ... ok
+test_guest_output (test_s179_check.LiveViewTraceTests.test_guest_output) ... ok
+test_needs_callback_unlock_and_empty_queue (test_s179_check.LiveViewTraceTests.test_needs_callback_unlock_and_empty_queue) ... ok
+test_numbering_alone_is_insufficient (test_s179_check.LiveViewTraceTests.test_numbering_alone_is_insufficient) ... ok
+test_order_and_counter_progress (test_s179_check.LiveViewTraceTests.test_order_and_counter_progress) ... ok
+test_card_status_measured_with_and_without_media (test_s179_ui.UiCoverageTests.test_card_status_measured_with_and_without_media) ... ok
+test_empty_entry (test_s179_ui.UiCoverageTests.test_empty_entry) ... ok
+test_fat_creation_fraction_survives_extraction (test_s179_ui.UiCoverageTests.test_fat_creation_fraction_survives_extraction) ... ok
+test_preview_without_new_movie (test_s179_ui.UiCoverageTests.test_preview_without_new_movie) ... ok
+test_same_size_overwrite_without_decoder (test_s179_ui.UiCoverageTests.test_same_size_overwrite_without_decoder) ... ok
+test_synthetic_fat_mov_roundtrip (test_s179_ui.UiCoverageTests.test_synthetic_fat_mov_roundtrip) ... ok
+test_wi_movie_directory_dates (test_s179_ui.UiCoverageTests.test_wi_movie_directory_dates) ... ok
+test_first_job_is_not_a_skip (test_s180_buffers.BufferTests.test_first_job_is_not_a_skip) ... ok
+test_reference_and_leak (test_s180_buffers.BufferTests.test_reference_and_leak) ... ok
+test_release_and_restart_split (test_s180_buffers.BufferTests.test_release_and_restart_split) ... ok
+test_wrap_and_reset (test_s180_buffers.BufferTests.test_wrap_and_reset) ... ok
+test_replay_camera_layout (test_s181_ptp.PtpTests.test_replay_camera_layout) ... ok
+test_requires_complete_matching_payload (test_s181_ptp.PtpTests.test_requires_complete_matching_payload) ... ok
+test_wi_guest_dispatch_replay (test_s181_ptp.PtpTests.test_wi_guest_dispatch_replay) ... ok
+test_keep_raw_balances (test_s182_jobs.JobTests.test_keep_raw_balances) ... ok
+test_menu_does_not_imply_a_complete_stop (test_s182_jobs.JobTests.test_menu_does_not_imply_a_complete_stop) ... ok
+test_missing_measurements (test_s182_jobs.JobTests.test_missing_measurements) ... ok
+test_ring_and_job (test_s182_jobs.JobTests.test_ring_and_job) ... ok
+test_waits_and_arming (test_s182_jobs.JobTests.test_waits_and_arming) ... ok
+test_wi_queue_depths_are_list_lengths (test_s182_jobs.JobTests.test_wi_queue_depths_are_list_lengths) ... ok
+test_dispatch_without_movie (test_s183_rec.RecordTests.test_dispatch_without_movie) ... ok
+test_optional_usb_words (test_s183_rec.RecordTests.test_optional_usb_words) ... ok
+test_rec_matches_usb_without_passing_live_check (test_s183_rec.RecordTests.test_rec_matches_usb_without_passing_live_check) ... ok
+test_no_progress (test_s184_buffers.Samples.test_no_progress) ... ok
+test_restart (test_s184_buffers.Samples.test_restart) ... ok
+test_usb (test_s184_buffers.Samples.test_usb) ... ok
+test_wait (test_s184_buffers.Samples.test_wait) ... ok
+test_wi_recording_returns_to_preview (test_s184_buffers.Samples.test_wi_recording_returns_to_preview) ... ok
+test_invalid_evidence (test_s184_camera.CameraModes.test_invalid_evidence) ... ok
+test_record_stop_and_usb (test_s184_camera.CameraModes.test_record_stop_and_usb) ... ok
+test_verified_profiles (test_s184_camera.CameraModes.test_verified_profiles) ... ok
+test_measured_record_cycle (test_s184_mode.HardwareTest.test_measured_record_cycle) ... ok
+test_exceptions_not_all_size_two_modes_are_25 (test_s184_mode.SelectorTests.test_exceptions_not_all_size_two_modes_are_25) ... ok
+test_movie_date_bounds (test_s184_mode.SelectorTests.test_movie_date_bounds) ... ok
+test_one_selector_change (test_s184_mode.SelectorTests.test_one_selector_change) ... ok
+test_property_mapping (test_s184_mode.SelectorTests.test_property_mapping) ... ok
+test_rate_and_profile_change_result (test_s184_mode.SelectorTests.test_rate_and_profile_change_result) ... ok
+test_record_matches_s177_with_synthetic_descriptor (test_s184_mode.SelectorTests.test_record_matches_s177_with_synthetic_descriptor) ... ok
+test_usb_replay_and_controls (test_s184_mode.SelectorTests.test_usb_replay_and_controls) ... ok
+test_default_profile_and_optional_ftz (test_s185_movie.MovieTests.test_default_profile_and_optional_ftz) ... ok
+test_fat_creation_time_matches_wi (test_s185_movie.MovieTests.test_fat_creation_time_matches_wi) ... ok
+test_fat_fraction_at_rollover_keeps_strict_comparison (test_s185_movie.MovieTests.test_fat_fraction_at_rollover_keeps_strict_comparison) ... ok
+test_full_decode_and_truncation (test_s185_movie.MovieTests.test_full_decode_and_truncation) ... ok
+test_missing_or_changed_extraction (test_s185_movie.MovieTests.test_missing_or_changed_extraction) ... ok
+test_paced_ftz_is_opt_in (test_s185_movie.MovieTests.test_paced_ftz_is_opt_in) ... ok
+test_pcm_length_and_silence (test_s185_movie.MovieTests.test_pcm_length_and_silence) ... ok
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmpf_txfbrx\output\run-1
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": true
+}
+WI, FTZ=True, attempt 2, output %USERPROFILE%\AppData\Local\Temp\tmpf_txfbrx\output\run-2
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 2,
+  "will_retry": false
+}
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmpe7t2pqgg\output\run-1
+{
+  "keys": [
+    60
+  ],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": false
+}
+test_retry_only_before_first_rec (test_s185_movie.MovieTests.test_retry_only_before_first_rec) ... ok
+test_sd_trace_separates_close_from_input_stall (test_s185_movie.MovieTests.test_sd_trace_separates_close_from_input_stall) ... ok
+test_sensor_input_and_barrier (test_s185_movie.MovieTests.test_sensor_input_and_barrier) ... ok
+test_stop_after_40_irqs_and_two_idle_samples (test_s185_movie.MovieTests.test_stop_after_40_irqs_and_two_idle_samples) ... ok
+test_wi_irq_and_bank_refill_timing (test_s185_movie.MovieTests.test_wi_irq_and_bank_refill_timing) ... ok
+test_short_report_leaves_clock_uninitialized (test_s185_rtc.ClockTests.test_short_report_leaves_clock_uninitialized) ... ok
+test_unsolicited_clock_to_fat (test_s185_rtc.ClockTests.test_unsolicited_clock_to_fat) ... ok
+test_dates_roll_over_midnight_and_preserve_all_other_bytes (test_s186_date.DateTest.test_dates_roll_over_midnight_and_preserve_all_other_bytes) ... ok
+test_invalid_boxes (test_s186_date.DateTest.test_invalid_boxes) ... ok
+test_mismatch_or_ambiguous_evidence (test_s186_date.DateTest.test_mismatch_or_ambiguous_evidence) ... ok
+test_missing_offset_or_trace_and_existing_target (test_s186_date.DateTest.test_missing_offset_or_trace_and_existing_target) ... ok
+test_native_dates_must_agree_across_all_tracks_and_nikon_tags (test_s186_date.DateTest.test_native_dates_must_agree_across_all_tracks_and_nikon_tags) ... ok
+test_nikon_metadata_and_existing_dates_are_preserved (test_s186_date.DateTest.test_nikon_metadata_and_existing_dates_are_preserved) ... ok
+test_before_rec_timeout_keeps_peak_queue_and_last_blockers (test_s186_record.RecordTests.test_before_rec_timeout_keeps_peak_queue_and_last_blockers) ... ok
+test_complete_decode_and_fat_calendar_required (test_s186_record.RecordTests.test_complete_decode_and_fat_calendar_required) ... ok
+test_delayed_recording_and_forward_progress (test_s186_record.RecordTests.test_delayed_recording_and_forward_progress) ... ok
+test_early_stop_recovers_but_does_not_pass (test_s186_record.RecordTests.test_early_stop_recovers_but_does_not_pass) ... ok
+test_failed_trace_preserves_partial_report_without_retry (test_s186_record.RecordTests.test_failed_trace_preserves_partial_report_without_retry) ... ok
+test_frozen_or_restarted_live_view (test_s186_record.RecordTests.test_frozen_or_restarted_live_view) ... ok
+test_metadata_checks_are_independent_of_fat_and_decoding (test_s186_record.RecordTests.test_metadata_checks_are_independent_of_fat_and_decoding) ... ok
+test_not_enough_room_for_disposable_copy (test_s186_record.RecordTests.test_not_enough_room_for_disposable_copy) ... ok
+test_partial_cycle_is_not_success (test_s186_record.RecordTests.test_partial_cycle_is_not_success) ... ok
+test_saturated_boot_needs_no_progress_and_no_rec (test_s186_record.RecordTests.test_saturated_boot_needs_no_progress_and_no_rec) ... ok
+test_startup_backlog_is_sustained_and_before_rec_only (test_s186_record.RecordTests.test_startup_backlog_is_sustained_and_before_rec_only) ... ok
+test_stop_waiting_on_mux_is_visible (test_s186_record.RecordTests.test_stop_waiting_on_mux_is_visible) ... ok
+test_recovers_composition_times (test_s189_motion.MotionTest.test_recovers_composition_times) ... ok
+test_rejects_nonintegral_duplicate_and_missing_times (test_s189_motion.MotionTest.test_rejects_nonintegral_duplicate_and_missing_times) ... ok
+test_bad_source (test_s190_uhd.TestUhd.test_bad_source) ... ok
+test_decoded_chart_requires_both_axes (test_s190_uhd.TestUhd.test_decoded_chart_requires_both_axes) ... ok
+test_disposable_profiles_and_request (test_s190_uhd.TestUhd.test_disposable_profiles_and_request) ... ok
+test_equal_height_wrong_origin (test_s190_uhd.TestUhd.test_equal_height_wrong_origin) ... ok
+test_full_pyramid_slot (test_s190_uhd.TestUhd.test_full_pyramid_slot) ... ok
+test_noise_band_rejects_isolated_edges (test_s190_uhd.TestUhd.test_noise_band_rejects_isolated_edges) ... ok
+test_offset_tall_crop_can_miss_bottom_of_photo (test_s190_uhd.TestUhd.test_offset_tall_crop_can_miss_bottom_of_photo) ... ok
+test_uhd_order_checks_both_planes (test_s190_uhd.TestUhd.test_uhd_order_checks_both_planes) ... ok
+test_empty (test_s191_fov.FramingTest.test_empty) ... ok
+test_featureless_edge (test_s191_fov.FramingTest.test_featureless_edge) ... ok
+test_offset_and_scale (test_s191_fov.FramingTest.test_offset_and_scale) ... ok
+test_signed_edges_do_not_cancel (test_s191_fov.FramingTest.test_signed_edges_do_not_cancel) ... ok
+test_separate_band_transient_and_tail (test_s192_static.StaticTests.test_separate_band_transient_and_tail) ... ok
+test_stable (test_s192_static.StaticTests.test_stable) ... ok
+test_isolated_and_unrelated_changes (test_s193_band.TestBand.test_isolated_and_unrelated_changes) ... ok
+test_native_patches_and_limited_range (test_s193_band.TestBand.test_native_patches_and_limited_range) ... ok
+test_period_and_transfer (test_s193_band.TestBand.test_period_and_transfer) ... ok
+test_static_gradient_and_global_flicker (test_s193_band.TestBand.test_static_gradient_and_global_flicker) ... ok
+test_texture_ignores_smooth_brightness_and_gain (test_s193_band.TestBand.test_texture_ignores_smooth_brightness_and_gain) ... ok
+test_keeps_texture_and_unaffected_rows (test_s193_correct.Correction.test_keeps_texture_and_unaffected_rows) ... ok
+test_phase_map (test_s193_correct.Correction.test_phase_map) ... ok
+test_actual_thumb_arguments (test_s193_pool.Pyramid.test_actual_thumb_arguments) ... ok
+test_layout (test_s193_pool.Pyramid.test_layout) ... ok
+test_overlap_rejected (test_s193_pool.Pyramid.test_overlap_rejected) ... ok
+test_probe (test_s193_pool.Pyramid.test_probe) ... ok
+test_wide (test_s193_pool.Pyramid.test_wide) ... ok
+
+----------------------------------------------------------------------
+Ran 107 tests in 28.609s
+
+OK

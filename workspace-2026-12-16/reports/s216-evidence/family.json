@@ -1,0 +1,248 @@
+{
+  "d6": {
+    "source_gzip_sha256": "c81b89527c20a66cdfd0ae27f99f5ddd4e4cea5ac1df61cc5c2346c000516af4",
+    "function_markers": 33168,
+    "actlr_masks": 2,
+    "diagnostic_function": "FUN_00249f76"
+  },
+  "Z7II_MAS": {
+    "0x24070c28": "va_status",
+    "0x24070c30": "va_ack",
+    "0x24070e00": "va_config",
+    "0x24070438": "va_index",
+    "0x24070440": "va_count",
+    "0x24070e48": "encoder_E48_word",
+    "0x24070480": "encoder_480_word"
+  },
+  "Z50_observations": {
+    "base": {
+      "0x24070c28": 31,
+      "0x24070c30": 62,
+      "0x24070e00": 1,
+      "0x24070438": 72,
+      "0x24070440": 1,
+      "0x24070e48": 1,
+      "0x24070480": 1
+    },
+    "fast": {
+      "0x24070c28": 43,
+      "0x24070c30": 86,
+      "0x24070e00": 1,
+      "0x24070438": 96,
+      "0x24070440": 1,
+      "0x24070e48": 1,
+      "0x24070480": 1
+    },
+    "grid20": {
+      "0x24070c28": 31,
+      "0x24070c30": 62,
+      "0x24070e00": 1,
+      "0x24070438": 72,
+      "0x24070440": 1,
+      "0x24070e48": 1,
+      "0x24070480": 1
+    }
+  },
+  "Z50_images": {
+    "EG1630WI.BIN": {
+      "sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+      "diagnostic_address": "0xc295c50c"
+    },
+    "z50-eg-stock.bin": {
+      "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "diagnostic_address": "0xc295c50c"
+    }
+  },
+  "diagnostic": {
+    "samples": 39,
+    "unique": 1,
+    "first": {
+      "YCbCrFormat": 0,
+      "DataFormat": 0,
+      "LineBytesY": 0,
+      "LineBytesC": 0,
+      "GlobalSizeH": 0,
+      "GlobalSizeV": 0,
+      "SizeH": 0,
+      "SizeV": 0,
+      "OffsetH": 0,
+      "OffsetV": 0,
+      "AddressY": 0,
+      "AddressC": 0
+    },
+    "nonzero": 0,
+    "pitch_match": 0,
+    "stop_irq": 39,
+    "photo_exit": true,
+    "cycle": {
+      "passed": true,
+      "failures": [],
+      "idle_frame_advance": 11,
+      "start_barrier": {
+        "completed": true,
+        "events": 5,
+        "signalled": true,
+        "frames": 2,
+        "wall_s": 0.609
+      },
+      "startup_last": {
+        "t": 32.078,
+        "mode": 25,
+        "ready": 3,
+        "lock": 0,
+        "queue": 0,
+        "cap_sm": 2,
+        "prep": 0,
+        "rec_state": 0,
+        "input_balance": 1,
+        "output_balance": 3,
+        "card_allowed": 1,
+        "card_state": 0,
+        "lens_mount": "01010201",
+        "error_mask": 0,
+        "stop_count": 2,
+        "stop_acks": 0,
+        "service": "09",
+        "workers": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "allocated": 74,
+        "sequence": 67
+      },
+      "startup_peak_queue": 33,
+      "observed_start_s": 34.969,
+      "rec_to_start_s": 2.891,
+      "last": {
+        "t": 205.219,
+        "mode": 25,
+        "ready": 3,
+        "lock": 0,
+        "queue": 0,
+        "cap_sm": 2,
+        "prep": 0,
+        "rec_state": 0,
+        "input_balance": 1,
+        "output_balance": 3,
+        "card_allowed": 1,
+        "card_state": 0,
+        "lens_mount": "01010201",
+        "error_mask": 0,
+        "stop_count": 2,
+        "stop_acks": 0,
+        "service": "09",
+        "workers": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "allocated": 233,
+        "sequence": 208
+      }
+    },
+    "movie": {
+      "geometry": {
+        "file": "s216-evidence/diagnostic/fat-001.mov",
+        "tkhd": [
+          4176.0,
+          2784.0
+        ],
+        "avc1": [
+          4176,
+          2784
+        ],
+        "avc_decoded": [
+          4176,
+          2784
+        ],
+        "pasp": null,
+        "rate": "25/1",
+        "previews": {
+          "NCTH": [
+            160,
+            120
+          ],
+          "NCVW": [
+            3840,
+            2160
+          ],
+          "NCM1": [
+            640,
+            360
+          ]
+        },
+        "geometry_equal": true,
+        "level": 60
+      },
+      "frames": 54,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "distinct": 54,
+      "adjacent_repeats": 0
+    },
+    "fifo_counts": {
+      "uses": 49
+    }
+  }
+}

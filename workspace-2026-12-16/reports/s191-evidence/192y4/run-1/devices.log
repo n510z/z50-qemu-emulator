@@ -1,0 +1,1364 @@
+Z50_ISP_STATS_MODEL replay=stdW1 measured_this_frame=0 hypothesis=1
+Z50_EXMCU_TEST_DEVICE transport=spi0_spi1 capcom=2_4 no_lens=0 diagnostic_only=1
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=15.00 hypothesis=1
+Z50_AUDIO_UHD25_PACE frame_ns=66666666 hypothesis=1
+Z50_AUDIO_DMA enabled=1 rate=48000 stereo=1 silent=1 hypothesis=1
+Z50_IIP_VIDEO input=1400x932 frames=1 linear=1 deferred=1
+Z50_PPC_FRAME_MODEL source=camera_s92_bank0_cycle+z6ii_expeed6_sif bank0=21,08,10,40 slots=period/4 bank7=1 sdes=1 sdes_model=1 hypothesis=1
+Z50_SDES_MODEL source=z6-qemu mode_ack=irq87 sequence_end=irq92 frames=0 hypothesis=1
+Z50_CAPTURE_OBSERVER passive=1 final_values=1 limit=1000000
+Z50_IMP_CTRL unit=0 off=c value=1 mask=0 active=0 seq=0
+Z50_IMP_CTRL unit=1 off=c value=1 mask=0 active=0 seq=0
+Z50_IMP_CTRL unit=0 off=0 value=3 mask=0 active=0 seq=0
+Z50_IMP_CTRL unit=1 off=0 value=3 mask=0 active=0 seq=0
+Z50_EXMCU_SERIAL_IDLE_TEST reg=04282014 bit=6 value=1 hypothesis=1 native_rx=0x102f9a8d
+Z50_EXMCU_TEST_TX channel=1 length=24 command=1 checksum=ff valid=1 data=0101000030322e36302e3030000000005a20353000000000
+Z50_EXMCU_SYSTEM_MODEL family=1 source=eg_codec_0x1024331c mcu_version=02.10.00 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=1 reply=2 length=24 queued=1 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=1 reply=3 length=106 queued=2 pushed=1 hypothesis=1
+Z50_EXMCU_LENS_MODEL channel=13 reply=ack source=camera_ram_0xc18da914 hypothesis=1
+Z50_EXMCU_LV_START_MODEL channels=10,13 source=eg_codecs_0x10245845_0x10245342 hypothesis=1
+Z50_EXMCU_LV_VR_POLL_MODEL ops=b0,a0,a5,a6,e0 source=eg_table_0x11391fd0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=5 command=8 checksum=ff valid=1 data=0800000009
+Z50_EXMCU_SYSTEM_R8_REPLY mode=fixed value=0x00 hypothesis=1 decoder=0x1024437e
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=9 length=5 queued=1 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=3 length=106 queued=2 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=8 command=10 checksum=ff valid=1 data=0a000000010a0a01
+Z50_EXMCU_SYSTEM_RA_REPLY id=0xb empty=1 hypothesis=1 decoder=0x1024440e
+Z50_EXMCU_SYSTEM_REPLY request=10 reply=11 length=1 queued=2 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=10 reply=3 length=106 queued=3 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=1 command=12 checksum=ff valid=1 data=0c
+Z50_EXMCU_SYSTEM_R12_REPLY value=0x01 hypothesis=1 decoder=0x10244492
+Z50_EXMCU_SYSTEM_REPLY request=12 reply=13 length=5 queued=2 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=12 reply=3 length=106 queued=3 pushed=1 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=0 channel=16 route=2 length=100 queued=1 supplied=1
+Z50_EXMCU_BOOT_FRAME index=1 channel=4 route=2 length=96 queued=1 supplied=1
+Z50_EXMCU_BOOT_FRAME index=2 channel=4 route=2 length=40 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000010000000001000000000000
+Z50_EXMCU_LENS_ACK request=2 sequence=1 reply=0x82 queued=1
+Z50_M3_REPLY n=1 boot=1 mb=0 empty=1 af_model=0 hypothesis=1
+Z50_M3_IPCU R +084=00000480
+Z50_M3_IPCU R +4c0=00000000
+Z50_M3_IPCU R +4c4=00000000
+Z50_M3_IPCU R +4c8=00000000
+Z50_M3_IPCU R +4cc=00000000
+Z50_M3_IPCU R +4d0=00000000
+Z50_M3_IPCU R +4d4=00000000
+Z50_M3_IPCU R +4d8=00000000
+Z50_M3_IPCU R +4dc=00000000
+Z50_M3_IPCU R +4e0=00000000
+Z50_M3_IPCU W +494=00000002
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000020000000001000000000000
+Z50_EXMCU_LENS_ACK request=1 sequence=2 reply=0x81 queued=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011200000000000000a1000000000000000000000000000000
+Z50_EXMCU_TEST_REPLY command=2 queued=1 diagnostic_only=1 channel=10 sequence=0
+Z50_EXMCU_TEST_TX channel=10 length=1 command=84 checksum=ff valid=1 data=54
+Z50_EXMCU_LV_ACK channel=10 request=0x54 sub=0x00 rx_len=0 reply=0x55 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=3 channel=4 route=2 length=96 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011200000000000000a1000000000000000000000000000000
+Z50_EXMCU_TEST_REPLY command=2 queued=1 diagnostic_only=1 channel=10 sequence=0
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=010000000000050b0000000000000000b106056600030009240e610000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb1 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=4 channel=2 route=2 length=121 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=17 length=8 command=3 checksum=ff valid=1 data=0300000001000000
+Z50_EXMCU_BOOT_FRAME index=5 channel=13 route=2 length=16 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=2 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_RTC channel=7 period_ms=1000 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=6 channel=7 route=2 length=10 queued=1 supplied=1
+Z50_EXMCU_BOOT_FRAME index=7 channel=13 route=2 length=16 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=11 checksum=ff valid=1 data=0b000000020019020101000000000000e0010000000000000000000000000000
+Z50_EXMCU_LV_CH10_OTHER command=11 length=151 b16=0x01 b24=0xe0 b25=0x01
+Z50_EXMCU_LV_ACK channel=10 request=0x0b sub=0x00 rx_len=0 reply=0x0c seq=2 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000040000000001000000000000
+Z50_EXMCU_LENS_ACK request=2 sequence=4 reply=0x82 queued=2
+Z50_EXMCU_TEST_TX channel=10 length=1 command=84 checksum=ff valid=1 data=54
+Z50_EXMCU_LV_ACK channel=10 request=0x54 sub=0x00 rx_len=0 reply=0x55 seq=4 queued=2 hypothesis=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000050000000001000000000000
+Z50_EXMCU_LENS_ACK request=1 sequence=5 reply=0x81 queued=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=4 checksum=ff valid=1 data=04000000060000000001000000000000
+Z50_EXMCU_LV_ACK channel=13 request=0x04 sub=0x00 rx_len=0 reply=0x84 seq=6 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=5 command=8 checksum=ff valid=1 data=0800000003
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=9 length=5 queued=1 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=3 length=106 queued=2 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=11 checksum=ff valid=1 data=0b00000000000000000000000100000000000000000000000000000000000000
+Z50_EXMCU_LV_CH10_OTHER command=11 length=151 b16=0x00 b24=0x00 b25=0x00
+Z50_EXMCU_LV_ACK channel=10 request=0x0b sub=0x00 rx_len=0 reply=0x0c seq=0 queued=2 hypothesis=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000090000000001000002000000
+Z50_EXMCU_LV_ACK channel=13 request=0x01 sub=0x00 rx_len=0 reply=0x81 seq=9 queued=2 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011200000000000000a1000000000000000000000000000000
+Z50_EXMCU_TEST_REPLY command=2 queued=2 diagnostic_only=1 channel=10 sequence=0
+Z50_LENS_WAKE request=6d edge=96 hypothesis=1
+Z50_LENS_EDGE n=1 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=0 mode=01 cmd=10:00 len=28 packets=0 event=1 in=00000000 out=55050000
+Z50_LENS_EDGE n=2 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=0 mode=01 cmd=10:00 len=28 packets=1 event=2 in=55660002 out=55050000
+Z50_LENS_DMA bytes=28 src=c286adc0 dst=c286ae40 rx=55050000
+Z50_LENS_EDGE n=3 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=1 mode=01 cmd=11:00 len=74 packets=1 event=1 in=55660002 out=55000000
+Z50_EXMCU_TEST_TX channel=1 length=5 command=8 checksum=ff valid=1 data=0800000009
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=9 length=5 queued=2 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=3 length=106 queued=3 pushed=1 hypothesis=1
+Z50_LENS_EDGE n=4 mask=4082 mode=827d pol=7d pending=20c
+Z50_LENS_PACKET seq=1 mode=01 cmd=11:00 len=74 packets=2 event=2 in=55000000 out=55000000
+Z50_LENS_DMA bytes=74 src=c286ae80 dst=c286af80 rx=55000000
+Z50_LENS_EDGE n=5 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=2 mode=01 cmd=74:00 len=8 packets=2 event=1 in=55000000 out=55012300
+Z50_LENS_EDGE n=6 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=2 mode=01 cmd=74:00 len=8 packets=3 event=2 in=55000000 out=55012300
+Z50_LENS_DMA bytes=8 src=c28729c0 dst=c2872a40 rx=55012300
+Z50_LENS_EDGE n=7 mask=4082 mode=827d pol=7d pending=200
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=020000000d0000000001000001000000
+Z50_EXMCU_LENS_ACK request=2 sequence=13 reply=0x82 queued=3
+Z50_EXMCU_TEST_TX channel=10 length=1 command=84 checksum=ff valid=1 data=54
+Z50_EXMCU_LV_ACK channel=10 request=0x54 sub=0x00 rx_len=0 reply=0x55 seq=13 queued=3 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=8 command=10 checksum=ff valid=1 data=0a000000010a0a01
+Z50_EXMCU_SYSTEM_REPLY request=10 reply=11 length=1 queued=3 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=10 reply=3 length=106 queued=4 pushed=1 hypothesis=1
+Z50_LENS_HEADER seq=3 mode=01 cmd=70:40 len=12 packets=3 event=1 in=55000000 out=00000000
+Z50_LENS_EDGE n=8 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_REQUEST seq=3 mode=01 cmd=70:40 len=12 packets=3 event=6 in=55020700 out=55000f07
+Z50_LENS_DMA bytes=12 src=c2880f80 dst=c296f8c0 rx=00000000
+Z50_LENS_EDGE n=9 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=3 mode=01 cmd=70:40 len=12 packets=4 event=2 in=55000000 out=55000f07
+Z50_LENS_DMA bytes=14 src=c2970c80 dst=c2881f00 rx=55000f07
+Z50_LENS_EDGE n=10 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=4 mode=01 cmd=78:00 len=4 packets=4 event=1 in=55000000 out=550000ab
+Z50_LENS_EDGE n=11 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=4 mode=01 cmd=78:00 len=4 packets=5 event=2 in=550100aa out=550000ab
+Z50_LENS_DMA bytes=4 src=c2872c00 dst=c2872c80 rx=550000ab
+Z50_LENS_EDGE n=12 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=5 mode=01 cmd=70:41 len=6 packets=5 event=1 in=550100aa out=00000000
+Z50_LENS_EDGE n=13 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_REQUEST seq=5 mode=01 cmd=70:41 len=6 packets=5 event=6 in=55020200 out=55000502
+Z50_LENS_DMA bytes=6 src=c2880fc0 dst=c296f8c0 rx=00000000
+Z50_LENS_EDGE n=14 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=5 mode=01 cmd=70:41 len=6 packets=6 event=2 in=55000000 out=55000502
+Z50_LENS_DMA bytes=8 src=c2970c80 dst=c2881f40 rx=55000502
+Z50_LENS_EDGE n=15 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=6 mode=01 cmd=70:40 len=12 packets=6 event=1 in=55000000 out=00000000
+Z50_LENS_EDGE n=16 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_REQUEST seq=6 mode=01 cmd=70:40 len=12 packets=6 event=6 in=55020700 out=55000f07
+Z50_LENS_DMA bytes=12 src=c2880f80 dst=c296f8c0 rx=00000000
+Z50_LENS_EDGE n=17 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=6 mode=01 cmd=70:40 len=12 packets=7 event=2 in=55000000 out=55000f07
+Z50_LENS_DMA bytes=14 src=c2970c80 dst=c2881f00 rx=55000f07
+Z50_LENS_EDGE n=18 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=7 mode=01 cmd=70:28 len=6 packets=7 event=1 in=55000000 out=00000000
+Z50_SD_WRITE_BUSY delay_ns=3000000 model=card_programming_dat0_busy
+Z50_LENS_EDGE n=19 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_REQUEST seq=7 mode=01 cmd=70:28 len=6 packets=7 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_EDGE n=20 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=7 mode=01 cmd=70:28 len=6 packets=8 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_EDGE n=21 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=8 mode=01 cmd=70:c2 len=6 packets=8 event=1 in=55000000 out=00000000
+Z50_LENS_EDGE n=22 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_REQUEST seq=8 mode=01 cmd=70:c2 len=6 packets=8 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_EDGE n=23 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=8 mode=01 cmd=70:c2 len=6 packets=9 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_EDGE n=24 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=9 mode=01 cmd=75:00 len=8 packets=9 event=1 in=55000000 out=55000000
+Z50_LENS_EDGE n=25 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=9 mode=01 cmd=75:00 len=8 packets=10 event=2 in=5510088b out=55000000
+Z50_LENS_DMA bytes=8 src=c2872a80 dst=c2872b00 rx=55000000
+Z50_LENS_EDGE n=26 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=10 mode=01 cmd=7e:01 len=4 packets=10 event=1 in=5510088b out=550000ab
+Z50_LENS_EDGE n=27 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=10 mode=01 cmd=7e:01 len=4 packets=11 event=2 in=550100aa out=550000ab
+Z50_LENS_DMA bytes=4 src=c2872fc0 dst=c2873040 rx=550000ab
+Z50_LENS_EDGE n=28 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=11 mode=01 cmd=13:00 len=14 packets=11 event=1 in=550100aa out=55000000
+Z50_LENS_EDGE n=29 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=11 mode=01 cmd=13:00 len=14 packets=12 event=2 in=55000000 out=55000000
+Z50_LENS_DMA bytes=14 src=c286b180 dst=c286b200 rx=55000000
+Z50_LENS_EDGE n=30 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=12 mode=01 cmd=78:02 len=4 packets=12 event=1 in=55000000 out=550000ab
+Z50_LENS_EDGE n=31 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_PACKET seq=12 mode=01 cmd=78:02 len=4 packets=13 event=2 in=550100aa out=550000ab
+Z50_LENS_DMA bytes=4 src=c2872d80 dst=c2872e00 rx=550000ab
+Z50_LENS_EDGE n=32 mask=4082 mode=827d pol=7d pending=200
+Z50_LENS_HEADER seq=13 mode=01 cmd=76:00 len=12 packets=13 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=13 mode=01 cmd=76:00 len=12 packets=14 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=14 mode=01 cmd=15:00 len=6 packets=14 event=1 in=55000000 out=55000000
+Z50_LENS_PACKET seq=14 mode=01 cmd=15:00 len=6 packets=15 event=2 in=55000000 out=55000000
+Z50_LENS_DMA bytes=6 src=c286b240 dst=c286b2c0 rx=55000000
+Z50_LENS_HEADER seq=15 mode=01 cmd=70:e7 len=8 packets=15 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=15 mode=01 cmd=70:e7 len=8 packets=15 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=15 mode=01 cmd=70:e7 len=8 packets=16 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=16 mode=01 cmd=70:c2 len=6 packets=16 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=16 mode=01 cmd=70:c2 len=6 packets=16 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=16 mode=01 cmd=70:c2 len=6 packets=17 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=17 mode=01 cmd=70:ea len=8 packets=17 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=17 mode=01 cmd=70:ea len=8 packets=17 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=17 mode=01 cmd=70:ea len=8 packets=18 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=18 mode=01 cmd=16:00 len=4 packets=18 event=1 in=55000000 out=550000ab
+Z50_LENS_PACKET seq=18 mode=01 cmd=16:00 len=4 packets=19 event=2 in=550100aa out=550000ab
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=550000ab
+Z50_LENS_HISTORY frame=1 left=21000 focus=0 hypothesis=1
+Z50_LENS_HEADER seq=19 mode=01 cmd=7e:00 len=4 packets=19 event=1 in=550100aa out=550000ab
+Z50_LENS_PACKET seq=19 mode=01 cmd=7e:00 len=4 packets=20 event=2 in=550000ab out=550000ab
+Z50_LENS_DMA bytes=4 src=c2872f00 dst=c2872f80 rx=550000ab
+Z50_EXMCU_TEST_TX channel=1 length=1 command=12 checksum=ff valid=1 data=0c
+Z50_EXMCU_SYSTEM_REPLY request=12 reply=13 length=5 queued=3 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=12 reply=3 length=106 queued=4 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011200000000000000a1000000000000000000000000000000
+Z50_EXMCU_TEST_REPLY command=2 queued=4 diagnostic_only=1 channel=10 sequence=0
+Z50_LENS_HEADER seq=20 mode=01 cmd=76:00 len=12 packets=20 event=1 in=550000ab out=55020280
+Z50_LENS_PACKET seq=20 mode=01 cmd=76:00 len=12 packets=21 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=21 mode=01 cmd=70:28 len=6 packets=21 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=21 mode=01 cmd=70:28 len=6 packets=21 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=21 mode=01 cmd=70:28 len=6 packets=22 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=22 mode=01 cmd=16:00 len=4 packets=22 event=1 in=55000000 out=55680043
+Z50_LENS_PACKET seq=22 mode=01 cmd=16:00 len=4 packets=23 event=2 in=550100aa out=55680043
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55680043
+Z50_LENS_HEADER seq=23 mode=01 cmd=70:c2 len=6 packets=23 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=23 mode=01 cmd=70:c2 len=6 packets=23 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=23 mode=01 cmd=70:c2 len=6 packets=24 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=24 mode=01 cmd=70:e7 len=8 packets=24 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=24 mode=01 cmd=70:e7 len=8 packets=24 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=24 mode=01 cmd=70:e7 len=8 packets=25 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=25 mode=01 cmd=70:ea len=8 packets=25 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=25 mode=01 cmd=70:ea len=8 packets=25 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=25 mode=01 cmd=70:ea len=8 packets=26 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=26 mode=01 cmd=76:00 len=12 packets=26 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=26 mode=01 cmd=76:00 len=12 packets=27 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=27 mode=01 cmd=70:28 len=6 packets=27 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=27 mode=01 cmd=70:28 len=6 packets=27 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=27 mode=01 cmd=70:28 len=6 packets=28 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=28 mode=01 cmd=70:c2 len=6 packets=28 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=28 mode=01 cmd=70:c2 len=6 packets=28 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=28 mode=01 cmd=70:c2 len=6 packets=29 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=29 mode=01 cmd=70:e7 len=8 packets=29 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=29 mode=01 cmd=70:e7 len=8 packets=29 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=29 mode=01 cmd=70:e7 len=8 packets=30 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=30 mode=01 cmd=70:ea len=8 packets=30 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=30 mode=01 cmd=70:ea len=8 packets=30 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=30 mode=01 cmd=70:ea len=8 packets=31 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=31 mode=01 cmd=76:00 len=12 packets=31 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=31 mode=01 cmd=76:00 len=12 packets=32 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=32 mode=01 cmd=70:28 len=6 packets=32 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=32 mode=01 cmd=70:28 len=6 packets=32 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=32 mode=01 cmd=70:28 len=6 packets=33 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=33 mode=01 cmd=70:c2 len=6 packets=33 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=33 mode=01 cmd=70:c2 len=6 packets=33 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=33 mode=01 cmd=70:c2 len=6 packets=34 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=34 mode=01 cmd=70:e7 len=8 packets=34 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=34 mode=01 cmd=70:e7 len=8 packets=34 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=34 mode=01 cmd=70:e7 len=8 packets=35 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=35 mode=01 cmd=16:00 len=4 packets=35 event=1 in=55000000 out=55c800e3
+Z50_LENS_PACKET seq=35 mode=01 cmd=16:00 len=4 packets=36 event=2 in=550100aa out=55c800e3
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55c800e3
+Z50_LENS_HEADER seq=36 mode=01 cmd=70:ea len=8 packets=36 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=36 mode=01 cmd=70:ea len=8 packets=36 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=36 mode=01 cmd=70:ea len=8 packets=37 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=37 mode=01 cmd=76:00 len=12 packets=37 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=37 mode=01 cmd=76:00 len=12 packets=38 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=38 mode=01 cmd=70:28 len=6 packets=38 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=38 mode=01 cmd=70:28 len=6 packets=38 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=38 mode=01 cmd=70:28 len=6 packets=39 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=39 mode=01 cmd=70:c2 len=6 packets=39 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=39 mode=01 cmd=70:c2 len=6 packets=39 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=39 mode=01 cmd=70:c2 len=6 packets=40 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=40 mode=01 cmd=70:e7 len=8 packets=40 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=40 mode=01 cmd=70:e7 len=8 packets=40 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=40 mode=01 cmd=70:e7 len=8 packets=41 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=41 mode=01 cmd=70:ea len=8 packets=41 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=41 mode=01 cmd=70:ea len=8 packets=41 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=41 mode=01 cmd=70:ea len=8 packets=42 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=42 mode=01 cmd=76:00 len=12 packets=42 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=42 mode=01 cmd=76:00 len=12 packets=43 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=43 mode=01 cmd=70:28 len=6 packets=43 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=43 mode=01 cmd=70:28 len=6 packets=43 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=43 mode=01 cmd=70:28 len=6 packets=44 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=44 mode=01 cmd=70:c2 len=6 packets=44 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=44 mode=01 cmd=70:c2 len=6 packets=44 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=44 mode=01 cmd=70:c2 len=6 packets=45 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=45 mode=01 cmd=70:e7 len=8 packets=45 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=45 mode=01 cmd=70:e7 len=8 packets=45 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=45 mode=01 cmd=70:e7 len=8 packets=46 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=46 mode=01 cmd=70:ea len=8 packets=46 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=46 mode=01 cmd=70:ea len=8 packets=46 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=46 mode=01 cmd=70:ea len=8 packets=47 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=47 mode=01 cmd=16:00 len=4 packets=47 event=1 in=55000000 out=55260085
+Z50_LENS_PACKET seq=47 mode=01 cmd=16:00 len=4 packets=48 event=2 in=550100aa out=55260085
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55260085
+Z50_LENS_HEADER seq=48 mode=01 cmd=76:00 len=12 packets=48 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=48 mode=01 cmd=76:00 len=12 packets=49 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=49 mode=01 cmd=70:28 len=6 packets=49 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=49 mode=01 cmd=70:28 len=6 packets=49 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=49 mode=01 cmd=70:28 len=6 packets=50 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=50 mode=01 cmd=70:c2 len=6 packets=50 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=50 mode=01 cmd=70:c2 len=6 packets=50 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=50 mode=01 cmd=70:c2 len=6 packets=51 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=51 mode=01 cmd=70:e7 len=8 packets=51 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=51 mode=01 cmd=70:e7 len=8 packets=51 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=51 mode=01 cmd=70:e7 len=8 packets=52 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=52 mode=01 cmd=70:ea len=8 packets=52 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=52 mode=01 cmd=70:ea len=8 packets=52 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=52 mode=01 cmd=70:ea len=8 packets=53 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=53 mode=01 cmd=76:00 len=12 packets=53 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=53 mode=01 cmd=76:00 len=12 packets=54 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=54 mode=01 cmd=70:28 len=6 packets=54 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=54 mode=01 cmd=70:28 len=6 packets=54 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=54 mode=01 cmd=70:28 len=6 packets=55 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=55 mode=01 cmd=70:c2 len=6 packets=55 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=55 mode=01 cmd=70:c2 len=6 packets=55 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=55 mode=01 cmd=70:c2 len=6 packets=56 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=56 mode=01 cmd=70:e7 len=8 packets=56 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=56 mode=01 cmd=70:e7 len=8 packets=56 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=56 mode=01 cmd=70:e7 len=8 packets=57 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=57 mode=01 cmd=70:ea len=8 packets=57 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=57 mode=01 cmd=70:ea len=8 packets=57 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=57 mode=01 cmd=70:ea len=8 packets=58 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=58 mode=01 cmd=76:00 len=12 packets=58 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=58 mode=01 cmd=76:00 len=12 packets=59 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=59 mode=01 cmd=70:28 len=6 packets=59 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=59 mode=01 cmd=70:28 len=6 packets=59 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=59 mode=01 cmd=70:28 len=6 packets=60 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=60 mode=01 cmd=70:c2 len=6 packets=60 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=60 mode=01 cmd=70:c2 len=6 packets=60 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=60 mode=01 cmd=70:c2 len=6 packets=61 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=61 mode=01 cmd=16:00 len=4 packets=61 event=1 in=55000000 out=558d001e
+Z50_LENS_PACKET seq=61 mode=01 cmd=16:00 len=4 packets=62 event=2 in=550100aa out=558d001e
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=558d001e
+Z50_LENS_HEADER seq=62 mode=01 cmd=70:e7 len=8 packets=62 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=62 mode=01 cmd=70:e7 len=8 packets=62 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=62 mode=01 cmd=70:e7 len=8 packets=63 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=63 mode=01 cmd=70:ea len=8 packets=63 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=63 mode=01 cmd=70:ea len=8 packets=63 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=63 mode=01 cmd=70:ea len=8 packets=64 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=64 mode=01 cmd=76:00 len=12 packets=64 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=64 mode=01 cmd=76:00 len=12 packets=65 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=65 mode=01 cmd=70:28 len=6 packets=65 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=65 mode=01 cmd=70:28 len=6 packets=65 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=65 mode=01 cmd=70:28 len=6 packets=66 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=66 mode=01 cmd=70:c2 len=6 packets=66 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=66 mode=01 cmd=70:c2 len=6 packets=66 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=66 mode=01 cmd=70:c2 len=6 packets=67 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=67 mode=01 cmd=70:e7 len=8 packets=67 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=67 mode=01 cmd=70:e7 len=8 packets=67 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=67 mode=01 cmd=70:e7 len=8 packets=68 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=68 mode=01 cmd=70:ea len=8 packets=68 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=68 mode=01 cmd=70:ea len=8 packets=68 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=68 mode=01 cmd=70:ea len=8 packets=69 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=69 mode=01 cmd=76:00 len=12 packets=69 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=69 mode=01 cmd=76:00 len=12 packets=70 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=70 mode=01 cmd=70:28 len=6 packets=70 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=70 mode=01 cmd=70:28 len=6 packets=70 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=70 mode=01 cmd=70:28 len=6 packets=71 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=71 mode=01 cmd=70:c2 len=6 packets=71 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=71 mode=01 cmd=70:c2 len=6 packets=71 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=71 mode=01 cmd=70:c2 len=6 packets=72 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=72 mode=01 cmd=70:e7 len=8 packets=72 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=72 mode=01 cmd=70:e7 len=8 packets=72 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=72 mode=01 cmd=70:e7 len=8 packets=73 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=73 mode=01 cmd=70:ea len=8 packets=73 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=73 mode=01 cmd=70:ea len=8 packets=73 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=73 mode=01 cmd=70:ea len=8 packets=74 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=74 mode=01 cmd=16:00 len=4 packets=74 event=1 in=55000000 out=55e900c2
+Z50_LENS_PACKET seq=74 mode=01 cmd=16:00 len=4 packets=75 event=2 in=550100aa out=55e900c2
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55e900c2
+Z50_LENS_HEADER seq=75 mode=01 cmd=76:00 len=12 packets=75 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=75 mode=01 cmd=76:00 len=12 packets=76 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=76 mode=01 cmd=70:28 len=6 packets=76 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=76 mode=01 cmd=70:28 len=6 packets=76 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=76 mode=01 cmd=70:28 len=6 packets=77 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=77 mode=01 cmd=70:c2 len=6 packets=77 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=77 mode=01 cmd=70:c2 len=6 packets=77 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=77 mode=01 cmd=70:c2 len=6 packets=78 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=78 mode=01 cmd=70:e7 len=8 packets=78 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=78 mode=01 cmd=70:e7 len=8 packets=78 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=78 mode=01 cmd=70:e7 len=8 packets=79 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=79 mode=01 cmd=70:ea len=8 packets=79 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=79 mode=01 cmd=70:ea len=8 packets=79 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=79 mode=01 cmd=70:ea len=8 packets=80 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=80 mode=01 cmd=76:00 len=12 packets=80 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=80 mode=01 cmd=76:00 len=12 packets=81 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=81 mode=01 cmd=70:28 len=6 packets=81 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=81 mode=01 cmd=70:28 len=6 packets=81 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=81 mode=01 cmd=70:28 len=6 packets=82 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=82 mode=01 cmd=70:c2 len=6 packets=82 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=82 mode=01 cmd=70:c2 len=6 packets=82 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=82 mode=01 cmd=70:c2 len=6 packets=83 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=83 mode=01 cmd=70:e7 len=8 packets=83 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=83 mode=01 cmd=70:e7 len=8 packets=83 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=83 mode=01 cmd=70:e7 len=8 packets=84 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=84 mode=01 cmd=70:ea len=8 packets=84 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=84 mode=01 cmd=70:ea len=8 packets=84 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=84 mode=01 cmd=70:ea len=8 packets=85 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=85 mode=01 cmd=76:00 len=12 packets=85 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=85 mode=01 cmd=76:00 len=12 packets=86 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=86 mode=01 cmd=70:28 len=6 packets=86 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=86 mode=01 cmd=70:28 len=6 packets=86 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=86 mode=01 cmd=70:28 len=6 packets=87 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=87 mode=01 cmd=16:00 len=4 packets=87 event=1 in=55000000 out=554d005e
+Z50_LENS_PACKET seq=87 mode=01 cmd=16:00 len=4 packets=88 event=2 in=550100aa out=554d005e
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=554d005e
+Z50_LENS_HEADER seq=88 mode=01 cmd=70:c2 len=6 packets=88 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=88 mode=01 cmd=70:c2 len=6 packets=88 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=88 mode=01 cmd=70:c2 len=6 packets=89 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=89 mode=01 cmd=70:e7 len=8 packets=89 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=89 mode=01 cmd=70:e7 len=8 packets=89 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=89 mode=01 cmd=70:e7 len=8 packets=90 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=90 mode=01 cmd=70:ea len=8 packets=90 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=90 mode=01 cmd=70:ea len=8 packets=90 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=90 mode=01 cmd=70:ea len=8 packets=91 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=91 mode=01 cmd=76:00 len=12 packets=91 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=91 mode=01 cmd=76:00 len=12 packets=92 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=92 mode=01 cmd=70:28 len=6 packets=92 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=92 mode=01 cmd=70:28 len=6 packets=92 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=92 mode=01 cmd=70:28 len=6 packets=93 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=93 mode=01 cmd=70:c2 len=6 packets=93 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=93 mode=01 cmd=70:c2 len=6 packets=93 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=93 mode=01 cmd=70:c2 len=6 packets=94 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=94 mode=01 cmd=70:e7 len=8 packets=94 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=94 mode=01 cmd=70:e7 len=8 packets=94 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=94 mode=01 cmd=70:e7 len=8 packets=95 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=95 mode=01 cmd=70:ea len=8 packets=95 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=95 mode=01 cmd=70:ea len=8 packets=95 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=95 mode=01 cmd=70:ea len=8 packets=96 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=96 mode=01 cmd=76:00 len=12 packets=96 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=96 mode=01 cmd=76:00 len=12 packets=97 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=97 mode=01 cmd=70:28 len=6 packets=97 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=97 mode=01 cmd=70:28 len=6 packets=97 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=97 mode=01 cmd=70:28 len=6 packets=98 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=98 mode=01 cmd=70:c2 len=6 packets=98 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=98 mode=01 cmd=70:c2 len=6 packets=98 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=98 mode=01 cmd=70:c2 len=6 packets=99 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=99 mode=01 cmd=70:e7 len=8 packets=99 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=99 mode=01 cmd=70:e7 len=8 packets=99 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=99 mode=01 cmd=70:e7 len=8 packets=100 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=100 mode=01 cmd=16:00 len=4 packets=100 event=1 in=55000000 out=55ad00fe
+Z50_LENS_PACKET seq=100 mode=01 cmd=16:00 len=4 packets=101 event=2 in=550100aa out=55ad00fe
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55ad00fe
+Z50_LENS_HEADER seq=101 mode=01 cmd=70:ea len=8 packets=101 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=101 mode=01 cmd=70:ea len=8 packets=101 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=101 mode=01 cmd=70:ea len=8 packets=102 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=102 mode=01 cmd=76:00 len=12 packets=102 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=102 mode=01 cmd=76:00 len=12 packets=103 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=103 mode=01 cmd=70:28 len=6 packets=103 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=103 mode=01 cmd=70:28 len=6 packets=103 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=103 mode=01 cmd=70:28 len=6 packets=104 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=104 mode=01 cmd=70:c2 len=6 packets=104 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=104 mode=01 cmd=70:c2 len=6 packets=104 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=104 mode=01 cmd=70:c2 len=6 packets=105 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=105 mode=01 cmd=70:e7 len=8 packets=105 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=105 mode=01 cmd=70:e7 len=8 packets=105 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=105 mode=01 cmd=70:e7 len=8 packets=106 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=106 mode=01 cmd=70:ea len=8 packets=106 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=106 mode=01 cmd=70:ea len=8 packets=106 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=106 mode=01 cmd=70:ea len=8 packets=107 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=107 mode=01 cmd=76:00 len=12 packets=107 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=107 mode=01 cmd=76:00 len=12 packets=108 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=108 mode=01 cmd=70:28 len=6 packets=108 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=108 mode=01 cmd=70:28 len=6 packets=108 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=108 mode=01 cmd=70:28 len=6 packets=109 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=109 mode=01 cmd=70:c2 len=6 packets=109 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=109 mode=01 cmd=70:c2 len=6 packets=109 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=109 mode=01 cmd=70:c2 len=6 packets=110 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=110 mode=01 cmd=70:e7 len=8 packets=110 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=110 mode=01 cmd=70:e7 len=8 packets=110 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=110 mode=01 cmd=70:e7 len=8 packets=111 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=111 mode=01 cmd=70:ea len=8 packets=111 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=111 mode=01 cmd=70:ea len=8 packets=111 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=111 mode=01 cmd=70:ea len=8 packets=112 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=112 mode=01 cmd=16:00 len=4 packets=112 event=1 in=55000000 out=550500a6
+Z50_LENS_PACKET seq=112 mode=01 cmd=16:00 len=4 packets=113 event=2 in=550100aa out=550500a6
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=550500a6
+Z50_LENS_HEADER seq=113 mode=01 cmd=76:00 len=12 packets=113 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=113 mode=01 cmd=76:00 len=12 packets=114 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=114 mode=01 cmd=70:28 len=6 packets=114 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=114 mode=01 cmd=70:28 len=6 packets=114 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=114 mode=01 cmd=70:28 len=6 packets=115 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=115 mode=01 cmd=70:c2 len=6 packets=115 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=115 mode=01 cmd=70:c2 len=6 packets=115 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=115 mode=01 cmd=70:c2 len=6 packets=116 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=116 mode=01 cmd=70:e7 len=8 packets=116 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=116 mode=01 cmd=70:e7 len=8 packets=116 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=116 mode=01 cmd=70:e7 len=8 packets=117 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=117 mode=01 cmd=70:ea len=8 packets=117 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=117 mode=01 cmd=70:ea len=8 packets=117 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=117 mode=01 cmd=70:ea len=8 packets=118 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=118 mode=01 cmd=76:00 len=12 packets=118 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=118 mode=01 cmd=76:00 len=12 packets=119 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=119 mode=01 cmd=70:28 len=6 packets=119 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=119 mode=01 cmd=70:28 len=6 packets=119 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=119 mode=01 cmd=70:28 len=6 packets=120 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=120 mode=01 cmd=70:c2 len=6 packets=120 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=120 mode=01 cmd=70:c2 len=6 packets=120 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=120 mode=01 cmd=70:c2 len=6 packets=121 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=121 mode=01 cmd=70:e7 len=8 packets=121 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=121 mode=01 cmd=70:e7 len=8 packets=121 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=121 mode=01 cmd=70:e7 len=8 packets=122 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=122 mode=01 cmd=16:00 len=4 packets=122 event=1 in=55000000 out=554b0060
+Z50_LENS_PACKET seq=122 mode=01 cmd=16:00 len=4 packets=123 event=2 in=550000ab out=554b0060
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=554b0060
+Z50_LENS_HEADER seq=123 mode=01 cmd=16:00 len=4 packets=123 event=1 in=550000ab out=554b0060
+Z50_LENS_PACKET seq=123 mode=01 cmd=16:00 len=4 packets=124 event=2 in=550100aa out=554b0060
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=554b0060
+Z50_LENS_HEADER seq=124 mode=01 cmd=76:00 len=12 packets=124 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=124 mode=01 cmd=76:00 len=12 packets=125 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=125 mode=01 cmd=70:28 len=6 packets=125 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=125 mode=01 cmd=70:28 len=6 packets=125 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=125 mode=01 cmd=70:28 len=6 packets=126 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=126 mode=01 cmd=70:c2 len=6 packets=126 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=126 mode=01 cmd=70:c2 len=6 packets=126 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=126 mode=01 cmd=70:c2 len=6 packets=127 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=127 mode=01 cmd=70:e7 len=8 packets=127 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=127 mode=01 cmd=70:e7 len=8 packets=127 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=127 mode=01 cmd=70:e7 len=8 packets=128 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=128 mode=01 cmd=70:ea len=8 packets=128 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=128 mode=01 cmd=70:ea len=8 packets=128 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=128 mode=01 cmd=70:ea len=8 packets=129 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=129 mode=01 cmd=76:00 len=12 packets=129 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=129 mode=01 cmd=76:00 len=12 packets=130 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=130 mode=01 cmd=70:28 len=6 packets=130 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=130 mode=01 cmd=70:28 len=6 packets=130 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=130 mode=01 cmd=70:28 len=6 packets=131 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=131 mode=01 cmd=70:c2 len=6 packets=131 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=131 mode=01 cmd=70:c2 len=6 packets=131 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=131 mode=01 cmd=70:c2 len=6 packets=132 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=132 mode=01 cmd=16:00 len=4 packets=132 event=1 in=55000000 out=55af00fc
+Z50_LENS_PACKET seq=132 mode=01 cmd=16:00 len=4 packets=133 event=2 in=550100aa out=55af00fc
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55af00fc
+Z50_LENS_HEADER seq=133 mode=01 cmd=70:e7 len=8 packets=133 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=133 mode=01 cmd=70:e7 len=8 packets=133 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=133 mode=01 cmd=70:e7 len=8 packets=134 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=134 mode=01 cmd=70:ea len=8 packets=134 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=134 mode=01 cmd=70:ea len=8 packets=134 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=134 mode=01 cmd=70:ea len=8 packets=135 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=135 mode=01 cmd=76:00 len=12 packets=135 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=135 mode=01 cmd=76:00 len=12 packets=136 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=136 mode=01 cmd=70:28 len=6 packets=136 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=136 mode=01 cmd=70:28 len=6 packets=136 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=136 mode=01 cmd=70:28 len=6 packets=137 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=137 mode=01 cmd=70:c2 len=6 packets=137 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=137 mode=01 cmd=70:c2 len=6 packets=137 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=137 mode=01 cmd=70:c2 len=6 packets=138 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=138 mode=01 cmd=70:e7 len=8 packets=138 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=138 mode=01 cmd=70:e7 len=8 packets=138 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=138 mode=01 cmd=70:e7 len=8 packets=139 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=139 mode=01 cmd=70:ea len=8 packets=139 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=139 mode=01 cmd=70:ea len=8 packets=139 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=139 mode=01 cmd=70:ea len=8 packets=140 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HISTORY frame=1001 left=17703 focus=0 hypothesis=1
+Z50_LENS_HEADER seq=140 mode=01 cmd=76:00 len=12 packets=140 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=140 mode=01 cmd=76:00 len=12 packets=141 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=141 mode=01 cmd=70:28 len=6 packets=141 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=141 mode=01 cmd=70:28 len=6 packets=141 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=141 mode=01 cmd=70:28 len=6 packets=142 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=142 mode=01 cmd=70:c2 len=6 packets=142 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=142 mode=01 cmd=70:c2 len=6 packets=142 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=142 mode=01 cmd=70:c2 len=6 packets=143 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=143 mode=01 cmd=70:e7 len=8 packets=143 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=143 mode=01 cmd=70:e7 len=8 packets=143 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=143 mode=01 cmd=70:e7 len=8 packets=144 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=144 mode=01 cmd=70:ea len=8 packets=144 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=144 mode=01 cmd=70:ea len=8 packets=144 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=144 mode=01 cmd=70:ea len=8 packets=145 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=145 mode=01 cmd=16:00 len=4 packets=145 event=1 in=55000000 out=550c009f
+Z50_LENS_PACKET seq=145 mode=01 cmd=16:00 len=4 packets=146 event=2 in=550100aa out=550c009f
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=550c009f
+Z50_LENS_HEADER seq=146 mode=01 cmd=76:00 len=12 packets=146 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=146 mode=01 cmd=76:00 len=12 packets=147 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=147 mode=01 cmd=70:28 len=6 packets=147 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=147 mode=01 cmd=70:28 len=6 packets=147 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=147 mode=01 cmd=70:28 len=6 packets=148 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=148 mode=01 cmd=70:c2 len=6 packets=148 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=148 mode=01 cmd=70:c2 len=6 packets=148 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=148 mode=01 cmd=70:c2 len=6 packets=149 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=149 mode=01 cmd=70:e7 len=8 packets=149 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=149 mode=01 cmd=70:e7 len=8 packets=149 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=149 mode=01 cmd=70:e7 len=8 packets=150 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=150 mode=01 cmd=70:ea len=8 packets=150 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=150 mode=01 cmd=70:ea len=8 packets=150 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=150 mode=01 cmd=70:ea len=8 packets=151 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=151 mode=01 cmd=76:00 len=12 packets=151 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=151 mode=01 cmd=76:00 len=12 packets=152 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=010000000000050b0000000000000000b106056602030009240e630000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb1 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=152 mode=01 cmd=70:28 len=6 packets=152 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=152 mode=01 cmd=70:28 len=6 packets=152 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=152 mode=01 cmd=70:28 len=6 packets=153 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=153 mode=01 cmd=16:00 len=4 packets=153 event=1 in=55000000 out=556f003c
+Z50_LENS_PACKET seq=153 mode=01 cmd=16:00 len=4 packets=154 event=2 in=550100aa out=556f003c
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=556f003c
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000019012e00000000000000a2000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa2 rx_len=46 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=154 mode=01 cmd=76:00 len=12 packets=154 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=154 mode=01 cmd=76:00 len=12 packets=155 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=155 mode=01 cmd=76:00 len=12 packets=155 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=155 mode=01 cmd=76:00 len=12 packets=156 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=156 mode=01 cmd=70:28 len=6 packets=156 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=156 mode=01 cmd=70:28 len=6 packets=156 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=156 mode=01 cmd=70:28 len=6 packets=157 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=157 mode=01 cmd=70:c2 len=6 packets=157 event=1 in=55000000 out=00000000
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_REQUEST seq=157 mode=01 cmd=70:c2 len=6 packets=157 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=157 mode=01 cmd=70:c2 len=6 packets=158 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=158 mode=01 cmd=16:00 len=4 packets=158 event=1 in=55000000 out=55cc00df
+Z50_LENS_PACKET seq=158 mode=01 cmd=16:00 len=4 packets=159 event=2 in=550100aa out=55cc00df
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55cc00df
+Z50_LENS_HEADER seq=159 mode=01 cmd=76:00 len=12 packets=159 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=159 mode=01 cmd=76:00 len=12 packets=160 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=160 mode=01 cmd=76:00 len=12 packets=160 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=160 mode=01 cmd=76:00 len=12 packets=161 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=161 mode=01 cmd=70:28 len=6 packets=161 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=161 mode=01 cmd=70:28 len=6 packets=161 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=161 mode=01 cmd=70:28 len=6 packets=162 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=162 mode=01 cmd=16:00 len=4 packets=162 event=1 in=55000000 out=552d007e
+Z50_LENS_PACKET seq=162 mode=01 cmd=16:00 len=4 packets=163 event=2 in=550100aa out=552d007e
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=552d007e
+Z50_LENS_HEADER seq=163 mode=01 cmd=76:00 len=12 packets=163 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=163 mode=01 cmd=76:00 len=12 packets=164 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=164 mode=01 cmd=76:00 len=12 packets=164 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=164 mode=01 cmd=76:00 len=12 packets=165 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=165 mode=01 cmd=70:28 len=6 packets=165 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=165 mode=01 cmd=70:28 len=6 packets=165 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=165 mode=01 cmd=70:28 len=6 packets=166 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=166 mode=01 cmd=70:c2 len=6 packets=166 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=166 mode=01 cmd=70:c2 len=6 packets=166 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=166 mode=01 cmd=70:c2 len=6 packets=167 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=167 mode=01 cmd=76:00 len=12 packets=167 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=167 mode=01 cmd=76:00 len=12 packets=168 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=168 mode=01 cmd=16:00 len=4 packets=168 event=1 in=55000000 out=558e001d
+Z50_LENS_PACKET seq=168 mode=01 cmd=16:00 len=4 packets=169 event=2 in=550100aa out=558e001d
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=558e001d
+Z50_LENS_HEADER seq=169 mode=01 cmd=76:00 len=12 packets=169 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=169 mode=01 cmd=76:00 len=12 packets=170 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=170 mode=01 cmd=70:28 len=6 packets=170 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=170 mode=01 cmd=70:28 len=6 packets=170 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=170 mode=01 cmd=70:28 len=6 packets=171 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=171 mode=01 cmd=76:00 len=12 packets=171 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=171 mode=01 cmd=76:00 len=12 packets=172 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=172 mode=01 cmd=70:c2 len=6 packets=172 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=172 mode=01 cmd=70:c2 len=6 packets=172 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=172 mode=01 cmd=70:c2 len=6 packets=173 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=173 mode=01 cmd=16:00 len=4 packets=173 event=1 in=55000000 out=55f000bb
+Z50_LENS_PACKET seq=173 mode=01 cmd=16:00 len=4 packets=174 event=2 in=550100aa out=55f000bb
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55f000bb
+Z50_LENS_HEADER seq=174 mode=01 cmd=76:00 len=12 packets=174 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=174 mode=01 cmd=76:00 len=12 packets=175 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=175 mode=01 cmd=70:28 len=6 packets=175 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=175 mode=01 cmd=70:28 len=6 packets=175 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=175 mode=01 cmd=70:28 len=6 packets=176 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=176 mode=01 cmd=76:00 len=12 packets=176 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=176 mode=01 cmd=76:00 len=12 packets=177 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=177 mode=01 cmd=70:e7 len=8 packets=177 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=177 mode=01 cmd=70:e7 len=8 packets=177 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=177 mode=01 cmd=70:e7 len=8 packets=178 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=178 mode=01 cmd=76:00 len=12 packets=178 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=178 mode=01 cmd=76:00 len=12 packets=179 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=179 mode=01 cmd=16:00 len=4 packets=179 event=1 in=55000000 out=55520059
+Z50_LENS_PACKET seq=179 mode=01 cmd=16:00 len=4 packets=180 event=2 in=550100aa out=55520059
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55520059
+Z50_LENS_HEADER seq=180 mode=01 cmd=70:28 len=6 packets=180 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=180 mode=01 cmd=70:28 len=6 packets=180 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=180 mode=01 cmd=70:28 len=6 packets=181 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=181 mode=01 cmd=76:00 len=12 packets=181 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=181 mode=01 cmd=76:00 len=12 packets=182 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=182 mode=01 cmd=70:c2 len=6 packets=182 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=182 mode=01 cmd=70:c2 len=6 packets=182 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_PACKET seq=182 mode=01 cmd=70:c2 len=6 packets=183 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=183 mode=01 cmd=76:00 len=12 packets=183 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=183 mode=01 cmd=76:00 len=12 packets=184 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=184 mode=01 cmd=70:28 len=6 packets=184 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=184 mode=01 cmd=70:28 len=6 packets=184 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=184 mode=01 cmd=70:28 len=6 packets=185 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=185 mode=01 cmd=16:00 len=4 packets=185 event=1 in=55000000 out=55b200f9
+Z50_LENS_PACKET seq=185 mode=01 cmd=16:00 len=4 packets=186 event=2 in=550100aa out=55b200f9
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55b200f9
+Z50_LENS_HEADER seq=186 mode=01 cmd=76:00 len=12 packets=186 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=186 mode=01 cmd=76:00 len=12 packets=187 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=187 mode=01 cmd=76:00 len=12 packets=187 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=187 mode=01 cmd=76:00 len=12 packets=188 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=188 mode=01 cmd=70:28 len=6 packets=188 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=188 mode=01 cmd=70:28 len=6 packets=188 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=188 mode=01 cmd=70:28 len=6 packets=189 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=189 mode=01 cmd=16:00 len=4 packets=189 event=1 in=55000000 out=5511009a
+Z50_LENS_PACKET seq=189 mode=01 cmd=16:00 len=4 packets=190 event=2 in=550100aa out=5511009a
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=5511009a
+Z50_LENS_HEADER seq=190 mode=01 cmd=76:00 len=12 packets=190 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=190 mode=01 cmd=76:00 len=12 packets=191 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=191 mode=01 cmd=70:c2 len=6 packets=191 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=191 mode=01 cmd=70:c2 len=6 packets=191 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=191 mode=01 cmd=70:c2 len=6 packets=192 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=192 mode=01 cmd=76:00 len=12 packets=192 event=1 in=55000000 out=55020280
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_PACKET seq=192 mode=01 cmd=76:00 len=12 packets=193 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=193 mode=01 cmd=70:28 len=6 packets=193 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=193 mode=01 cmd=70:28 len=6 packets=193 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=193 mode=01 cmd=70:28 len=6 packets=194 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=194 mode=01 cmd=76:00 len=12 packets=194 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=194 mode=01 cmd=76:00 len=12 packets=195 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=195 mode=01 cmd=16:00 len=4 packets=195 event=1 in=55000000 out=55740037
+Z50_LENS_PACKET seq=195 mode=01 cmd=16:00 len=4 packets=196 event=2 in=550100aa out=55740037
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55740037
+Z50_LENS_HEADER seq=196 mode=01 cmd=76:00 len=12 packets=196 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=196 mode=01 cmd=76:00 len=12 packets=197 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=197 mode=01 cmd=70:28 len=6 packets=197 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=197 mode=01 cmd=70:28 len=6 packets=197 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=197 mode=01 cmd=70:28 len=6 packets=198 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=198 mode=01 cmd=70:c2 len=6 packets=198 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=198 mode=01 cmd=70:c2 len=6 packets=198 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=198 mode=01 cmd=70:c2 len=6 packets=199 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=199 mode=01 cmd=76:00 len=12 packets=199 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=199 mode=01 cmd=76:00 len=12 packets=200 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HISTORY frame=2001 left=17703 focus=0 hypothesis=1
+Z50_LENS_HEADER seq=200 mode=01 cmd=16:00 len=4 packets=200 event=1 in=55000000 out=55d300d8
+Z50_LENS_PACKET seq=200 mode=01 cmd=16:00 len=4 packets=201 event=2 in=550100aa out=55d300d8
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55d300d8
+Z50_LENS_HEADER seq=201 mode=01 cmd=76:00 len=12 packets=201 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=201 mode=01 cmd=76:00 len=12 packets=202 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=202 mode=01 cmd=70:28 len=6 packets=202 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=202 mode=01 cmd=70:28 len=6 packets=202 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=202 mode=01 cmd=70:28 len=6 packets=203 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=203 mode=01 cmd=76:00 len=12 packets=203 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=203 mode=01 cmd=76:00 len=12 packets=204 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=204 mode=01 cmd=70:ea len=8 packets=204 event=1 in=55000000 out=00000000
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_REQUEST seq=204 mode=01 cmd=70:ea len=8 packets=204 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=204 mode=01 cmd=70:ea len=8 packets=205 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=205 mode=01 cmd=76:00 len=12 packets=205 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=205 mode=01 cmd=76:00 len=12 packets=206 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=206 mode=01 cmd=16:00 len=4 packets=206 event=1 in=55000000 out=55390072
+Z50_LENS_PACKET seq=206 mode=01 cmd=16:00 len=4 packets=207 event=2 in=550100aa out=55390072
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55390072
+Z50_LENS_HEADER seq=207 mode=01 cmd=70:28 len=6 packets=207 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=207 mode=01 cmd=70:28 len=6 packets=207 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=207 mode=01 cmd=70:28 len=6 packets=208 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=208 mode=01 cmd=70:c2 len=6 packets=208 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=208 mode=01 cmd=70:c2 len=6 packets=208 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=208 mode=01 cmd=70:c2 len=6 packets=209 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=209 mode=01 cmd=70:e7 len=8 packets=209 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=209 mode=01 cmd=70:e7 len=8 packets=209 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=209 mode=01 cmd=70:e7 len=8 packets=210 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=210 mode=01 cmd=76:00 len=12 packets=210 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=210 mode=01 cmd=76:00 len=12 packets=211 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=211 mode=01 cmd=76:00 len=12 packets=211 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=211 mode=01 cmd=76:00 len=12 packets=212 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=212 mode=01 cmd=70:28 len=6 packets=212 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=212 mode=01 cmd=70:28 len=6 packets=212 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=212 mode=01 cmd=70:28 len=6 packets=213 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=213 mode=01 cmd=16:00 len=4 packets=213 event=1 in=55000000 out=55950016
+Z50_LENS_PACKET seq=213 mode=01 cmd=16:00 len=4 packets=214 event=2 in=550100aa out=55950016
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55950016
+Z50_LENS_HEADER seq=214 mode=01 cmd=76:00 len=12 packets=214 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=214 mode=01 cmd=76:00 len=12 packets=215 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=215 mode=01 cmd=76:00 len=12 packets=215 event=1 in=55000000 out=55020280
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_PACKET seq=215 mode=01 cmd=76:00 len=12 packets=216 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=216 mode=01 cmd=70:28 len=6 packets=216 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=216 mode=01 cmd=70:28 len=6 packets=216 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=216 mode=01 cmd=70:28 len=6 packets=217 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=217 mode=01 cmd=70:c2 len=6 packets=217 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=217 mode=01 cmd=70:c2 len=6 packets=217 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=217 mode=01 cmd=70:c2 len=6 packets=218 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=218 mode=01 cmd=16:00 len=4 packets=218 event=1 in=55000000 out=55f500b6
+Z50_LENS_PACKET seq=218 mode=01 cmd=16:00 len=4 packets=219 event=2 in=550100aa out=55f500b6
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55f500b6
+Z50_LENS_HEADER seq=219 mode=01 cmd=76:00 len=12 packets=219 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=219 mode=01 cmd=76:00 len=12 packets=220 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=220 mode=01 cmd=76:00 len=12 packets=220 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=220 mode=01 cmd=76:00 len=12 packets=221 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=221 mode=01 cmd=70:28 len=6 packets=221 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=221 mode=01 cmd=70:28 len=6 packets=221 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=221 mode=01 cmd=70:28 len=6 packets=222 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=222 mode=01 cmd=76:00 len=12 packets=222 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=222 mode=01 cmd=76:00 len=12 packets=223 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=223 mode=01 cmd=16:00 len=4 packets=223 event=1 in=55000000 out=55550056
+Z50_LENS_PACKET seq=223 mode=01 cmd=16:00 len=4 packets=224 event=2 in=550100aa out=55550056
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55550056
+Z50_LENS_HEADER seq=224 mode=01 cmd=76:00 len=12 packets=224 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=224 mode=01 cmd=76:00 len=12 packets=225 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=225 mode=01 cmd=70:28 len=6 packets=225 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=225 mode=01 cmd=70:28 len=6 packets=225 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=225 mode=01 cmd=70:28 len=6 packets=226 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=226 mode=01 cmd=70:c2 len=6 packets=226 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=226 mode=01 cmd=70:c2 len=6 packets=226 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=226 mode=01 cmd=70:c2 len=6 packets=227 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=227 mode=01 cmd=76:00 len=12 packets=227 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=227 mode=01 cmd=76:00 len=12 packets=228 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=228 mode=01 cmd=16:00 len=4 packets=228 event=1 in=55000000 out=55b400f7
+Z50_LENS_PACKET seq=228 mode=01 cmd=16:00 len=4 packets=229 event=2 in=550100aa out=55b400f7
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55b400f7
+Z50_LENS_HEADER seq=229 mode=01 cmd=76:00 len=12 packets=229 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=229 mode=01 cmd=76:00 len=12 packets=230 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=230 mode=01 cmd=70:28 len=6 packets=230 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=230 mode=01 cmd=70:28 len=6 packets=230 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=230 mode=01 cmd=70:28 len=6 packets=231 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=231 mode=01 cmd=76:00 len=12 packets=231 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=231 mode=01 cmd=76:00 len=12 packets=232 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=232 mode=01 cmd=16:00 len=4 packets=232 event=1 in=55000000 out=55150096
+Z50_LENS_PACKET seq=232 mode=01 cmd=16:00 len=4 packets=233 event=2 in=550100aa out=55150096
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55150096
+Z50_LENS_HEADER seq=233 mode=01 cmd=76:00 len=12 packets=233 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=233 mode=01 cmd=76:00 len=12 packets=234 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=234 mode=01 cmd=70:28 len=6 packets=234 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=234 mode=01 cmd=70:28 len=6 packets=234 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=234 mode=01 cmd=70:28 len=6 packets=235 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=235 mode=01 cmd=70:c2 len=6 packets=235 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=235 mode=01 cmd=70:c2 len=6 packets=235 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=235 mode=01 cmd=70:c2 len=6 packets=236 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=236 mode=01 cmd=76:00 len=12 packets=236 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=236 mode=01 cmd=76:00 len=12 packets=237 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=237 mode=01 cmd=70:e7 len=8 packets=237 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=237 mode=01 cmd=70:e7 len=8 packets=237 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=237 mode=01 cmd=70:e7 len=8 packets=238 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=238 mode=01 cmd=76:00 len=12 packets=238 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=238 mode=01 cmd=76:00 len=12 packets=239 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=239 mode=01 cmd=70:28 len=6 packets=239 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=239 mode=01 cmd=70:28 len=6 packets=239 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=239 mode=01 cmd=70:28 len=6 packets=240 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=240 mode=01 cmd=16:00 len=4 packets=240 event=1 in=55000000 out=55780033
+Z50_LENS_PACKET seq=240 mode=01 cmd=16:00 len=4 packets=241 event=2 in=550100aa out=55780033
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55780033
+Z50_LENS_HEADER seq=241 mode=01 cmd=76:00 len=12 packets=241 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=241 mode=01 cmd=76:00 len=12 packets=242 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=242 mode=01 cmd=76:00 len=12 packets=242 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=242 mode=01 cmd=76:00 len=12 packets=243 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=243 mode=01 cmd=70:28 len=6 packets=243 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=243 mode=01 cmd=70:28 len=6 packets=243 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=243 mode=01 cmd=70:28 len=6 packets=244 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=244 mode=01 cmd=70:c2 len=6 packets=244 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=244 mode=01 cmd=70:c2 len=6 packets=244 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=244 mode=01 cmd=70:c2 len=6 packets=245 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=245 mode=01 cmd=16:00 len=4 packets=245 event=1 in=55000000 out=55d600d5
+Z50_LENS_PACKET seq=245 mode=01 cmd=16:00 len=4 packets=246 event=2 in=550100aa out=55d600d5
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55d600d5
+Z50_LENS_HEADER seq=246 mode=01 cmd=76:00 len=12 packets=246 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=246 mode=01 cmd=76:00 len=12 packets=247 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=247 mode=01 cmd=76:00 len=12 packets=247 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=247 mode=01 cmd=76:00 len=12 packets=248 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=248 mode=01 cmd=70:28 len=6 packets=248 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=248 mode=01 cmd=70:28 len=6 packets=248 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=248 mode=01 cmd=70:28 len=6 packets=249 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=249 mode=01 cmd=76:00 len=12 packets=249 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=249 mode=01 cmd=76:00 len=12 packets=250 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=250 mode=01 cmd=16:00 len=4 packets=250 event=1 in=55000000 out=553b0070
+Z50_LENS_PACKET seq=250 mode=01 cmd=16:00 len=4 packets=251 event=2 in=550100aa out=553b0070
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=553b0070
+Z50_LENS_HEADER seq=251 mode=01 cmd=76:00 len=12 packets=251 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=251 mode=01 cmd=76:00 len=12 packets=252 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=252 mode=01 cmd=70:28 len=6 packets=252 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=252 mode=01 cmd=70:28 len=6 packets=252 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=252 mode=01 cmd=70:28 len=6 packets=253 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=253 mode=01 cmd=70:c2 len=6 packets=253 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=253 mode=01 cmd=70:c2 len=6 packets=253 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=253 mode=01 cmd=70:c2 len=6 packets=254 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=254 mode=01 cmd=76:00 len=12 packets=254 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=254 mode=01 cmd=76:00 len=12 packets=255 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=255 mode=01 cmd=16:00 len=4 packets=255 event=1 in=55000000 out=55960015
+Z50_LENS_PACKET seq=255 mode=01 cmd=16:00 len=4 packets=256 event=2 in=550100aa out=55960015
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=55960015
+Z50_LENS_HEADER seq=0 mode=01 cmd=76:00 len=12 packets=256 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=0 mode=01 cmd=76:00 len=12 packets=257 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=1 mode=01 cmd=70:28 len=6 packets=257 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=1 mode=01 cmd=70:28 len=6 packets=257 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=1 mode=01 cmd=70:28 len=6 packets=258 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HISTORY frame=3001 left=17703 focus=0 hypothesis=1
+Z50_LENS_HEADER seq=2 mode=01 cmd=76:00 len=12 packets=258 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=2 mode=01 cmd=76:00 len=12 packets=259 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48062d00004933061e1e6d
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_LENS_HEADER seq=3 mode=01 cmd=16:00 len=4 packets=259 event=1 in=55000000 out=55f600b5
+Z50_LENS_PACKET seq=3 mode=01 cmd=16:00 len=4 packets=260 event=2 in=550100aa out=55f600b5
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b340 rx=55f600b5
+Z50_LENS_HEADER seq=4 mode=01 cmd=76:00 len=12 packets=260 event=1 in=550100aa out=55020280
+Z50_LENS_PACKET seq=4 mode=01 cmd=76:00 len=12 packets=261 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=5 mode=01 cmd=70:28 len=6 packets=261 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=5 mode=01 cmd=70:28 len=6 packets=261 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=5 mode=01 cmd=70:28 len=6 packets=262 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=6 mode=01 cmd=70:c2 len=6 packets=262 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=6 mode=01 cmd=70:c2 len=6 packets=262 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=6 mode=01 cmd=70:c2 len=6 packets=263 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04
+Z50_LENS_HEADER seq=7 mode=01 cmd=76:00 len=12 packets=263 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=7 mode=01 cmd=76:00 len=12 packets=264 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=8 mode=01 cmd=70:ea len=8 packets=264 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=8 mode=01 cmd=70:ea len=8 packets=264 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881a40 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=8 mode=01 cmd=70:ea len=8 packets=265 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c28829c0 rx=55000400
+Z50_LENS_HEADER seq=9 mode=01 cmd=76:00 len=12 packets=265 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=9 mode=01 cmd=76:00 len=12 packets=266 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=10 mode=01 cmd=70:28 len=6 packets=266 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=10 mode=01 cmd=70:28 len=6 packets=266 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=10 mode=01 cmd=70:28 len=6 packets=267 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=11 mode=01 cmd=16:00 len=4 packets=267 event=1 in=55000000 out=555a0051
+Z50_LENS_PACKET seq=11 mode=01 cmd=16:00 len=4 packets=268 event=2 in=550100aa out=555a0051
+Z50_LENS_DMA bytes=4 src=c286b300 dst=c286b380 rx=555a0051
+Z50_LENS_HEADER seq=12 mode=01 cmd=70:e7 len=8 packets=268 event=1 in=550100aa out=00000000
+Z50_LENS_REQUEST seq=12 mode=01 cmd=70:e7 len=8 packets=268 event=6 in=55010100 out=55000400
+Z50_LENS_DMA bytes=8 src=c2881980 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=12 mode=01 cmd=70:e7 len=8 packets=269 event=2 in=55000000 out=55000400
+Z50_LENS_DMA bytes=6 src=c2970c80 dst=c2882900 rx=55000400
+Z50_LENS_HEADER seq=13 mode=01 cmd=76:00 len=12 packets=269 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=13 mode=01 cmd=76:00 len=12 packets=270 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872bc0 rx=55020280
+Z50_LENS_HEADER seq=14 mode=01 cmd=76:00 len=12 packets=270 event=1 in=55000000 out=55020280
+Z50_LENS_PACKET seq=14 mode=01 cmd=76:00 len=12 packets=271 event=2 in=55000000 out=55020280
+Z50_LENS_DMA bytes=12 src=c2872b40 dst=c2872b80 rx=55020280
+Z50_LENS_HEADER seq=15 mode=01 cmd=70:28 len=6 packets=271 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=15 mode=01 cmd=70:28 len=6 packets=271 event=6 in=55022c00 out=5500482c
+Z50_LENS_DMA bytes=6 src=c2880e00 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=15 mode=01 cmd=70:28 len=6 packets=272 event=2 in=55000000 out=5500482c
+Z50_LENS_DMA bytes=50 src=c2970c80 dst=c2881d80 rx=5500482c
+Z50_LENS_HEADER seq=16 mode=01 cmd=70:c2 len=6 packets=272 event=1 in=55000000 out=00000000
+Z50_LENS_REQUEST seq=16 mode=01 cmd=70:c2 len=6 packets=272 event=6 in=55020400 out=55000b04
+Z50_LENS_DMA bytes=6 src=c2881240 dst=c296f8c0 rx=00000000
+Z50_LENS_PACKET seq=16 mode=01 cmd=70:c2 len=6 packets=273 event=2 in=55000000 out=55000b04
+Z50_LENS_DMA bytes=10 src=c2970c80 dst=c28821c0 rx=55000b04

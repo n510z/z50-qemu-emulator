@@ -1,0 +1,33 @@
+{
+  "stock": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "candidate": "bff6d9721c43f5e5cdec0cd129d63880d3e787a4fb63057a3d6bd7f47482f45c",
+  "scope": "Only UHD30 recorder rows and GOP changed. Timing list, sensor, ISP and MOV clocks unmodified. No REC.",
+  "cases": [
+    {
+      "quality": 1,
+      "rate": [
+        40000,
+        1000
+      ],
+      "encoder_gop_n": 20,
+      "changed": [
+        "encoder_parameters_hex",
+        "mode_record_hex"
+      ],
+      "verdict": "unknown_after_start_gate"
+    },
+    {
+      "quality": 0,
+      "rate": [
+        40000,
+        1000
+      ],
+      "encoder_gop_n": 20,
+      "changed": [
+        "encoder_parameters_hex",
+        "mode_record_hex"
+      ],
+      "verdict": "unknown_after_start_gate"
+    }
+  ]
+}

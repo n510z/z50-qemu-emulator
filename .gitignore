@@ -1,0 +1,39 @@
+# Firmware and decoded EG containers — never publish (Nikon code, personal archive)
+*.BIN
+*.bin
+*.EG
+firmware/
+firmware-builds/
+output/
+backups/
+dist/
+
+# QEMU build tree and session data
+.build/
+.local/
+upstream/
+.toolchain/
+*.exe
+*.dll
+
+# Card images, sensor dumps, NOR partitions (hardware-derived)
+*.img
+*.raw
+hardware-evidence/nor-s159/*.bin
+
+# Session outputs
+*.ppm
+*.mp4
+*.mov
+frames/
+z50-build.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.tmp

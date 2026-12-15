@@ -1,0 +1,181 @@
+{
+  "stock_only": true,
+  "physical_40p_verified": false,
+  "restored": true,
+  "takes": [
+    {
+      "file": "DSC_0030.MOV",
+      "rate": "30000/1001",
+      "sequence": {
+        "hz": 29.984703,
+        "max_poll_ms": 22.918200000276556,
+        "max_residual_frames": 0.5271750897282175
+      },
+      "snapshots": 4,
+      "pairs": {
+        "0x20063000": [
+          32047593,
+          4901
+        ],
+        "0x20063040": [
+          32047593,
+          4901
+        ],
+        "0x20063080": [
+          0,
+          0
+        ]
+      },
+      "changed": [
+        "0x20063000",
+        "0x20063040"
+      ]
+    },
+    {
+      "file": "DSC_0031.MOV",
+      "rate": "25",
+      "sequence": {
+        "hz": 25.003129,
+        "max_poll_ms": 23.675799999182345,
+        "max_residual_frames": 0.6249376365989008
+      },
+      "snapshots": 4,
+      "pairs": {
+        "0x20063000": [
+          32047593,
+          5875
+        ],
+        "0x20063040": [
+          32047593,
+          5877
+        ],
+        "0x20063080": [
+          0,
+          0
+        ]
+      },
+      "changed": [
+        "0x20063000"
+      ]
+    }
+  ],
+  "channels": {
+    "0x20063000": {
+      "consistent": true,
+      "min": {
+        "h_period": [
+          490,
+          490
+        ],
+        "v_period": [
+          4902,
+          5876
+        ],
+        "implied_clock_hz": [
+          71987412.58741258,
+          71981000.0
+        ],
+        "consistent": true,
+        "matches_72mhz": true,
+        "required_period_40_in_clock_ticks": 1799605.1573426574
+      },
+      "max": {
+        "h_period": [
+          490,
+          490
+        ],
+        "v_period": [
+          4904,
+          5878
+        ],
+        "implied_clock_hz": [
+          72016783.21678321,
+          72005500.0
+        ],
+        "consistent": true,
+        "matches_72mhz": true,
+        "required_period_40_in_clock_ticks": 1800278.5402097902
+      },
+      "conditional_40_lines": 3673.469387755102,
+      "conditional_40_spare_over_3174": 499.46938775510216
+    },
+    "0x20063040": {
+      "consistent": true,
+      "min": {
+        "h_period": [
+          490,
+          490
+        ],
+        "v_period": [
+          4902,
+          5878
+        ],
+        "implied_clock_hz": [
+          71987412.58741258,
+          72005500.0
+        ],
+        "consistent": true,
+        "matches_72mhz": true,
+        "required_period_40_in_clock_ticks": 1799911.4073426574
+      },
+      "max": {
+        "h_period": [
+          490,
+          490
+        ],
+        "v_period": [
+          4904,
+          5878
+        ],
+        "implied_clock_hz": [
+          72016783.21678321,
+          72005500.0
+        ],
+        "consistent": true,
+        "matches_72mhz": true,
+        "required_period_40_in_clock_ticks": 1800278.5402097902
+      },
+      "conditional_40_lines": 3673.469387755102,
+      "conditional_40_spare_over_3174": 499.46938775510216
+    },
+    "0x20063080": {
+      "consistent": false,
+      "min": {
+        "h_period": [
+          1,
+          1
+        ],
+        "v_period": [
+          1,
+          1
+        ],
+        "implied_clock_hz": [
+          29.97002997002997,
+          25.0
+        ],
+        "consistent": false,
+        "matches_72mhz": false,
+        "required_period_40_in_clock_ticks": null
+      },
+      "max": {
+        "h_period": [
+          1,
+          1
+        ],
+        "v_period": [
+          1,
+          1
+        ],
+        "implied_clock_hz": [
+          29.97002997002997,
+          25.0
+        ],
+        "consistent": false,
+        "matches_72mhz": false,
+        "required_period_40_in_clock_ticks": null
+      },
+      "conditional_40_lines": null,
+      "conditional_40_spare_over_3174": null
+    }
+  }
+}

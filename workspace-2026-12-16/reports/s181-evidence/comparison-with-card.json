@@ -1,0 +1,326 @@
+{
+  "status": "all_blocks_matched",
+  "matched_blocks": 30,
+  "total_blocks": 30,
+  "verified": true,
+  "scope": "Each FEE2 block is compared at its own SEND_RESP halt. Both PTP series are sequential. Changing counters need not equal camera values. No physical USB transport in QEMU.",
+  "fields": {
+    "input_balance": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 257,
+      "qemu_fee2": 258
+    },
+    "output_balance": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 768,
+      "qemu_fee2": 771
+    },
+    "output_live": {
+      "camera": [
+        25
+      ],
+      "qemu_before_call": 24,
+      "qemu_fee2": 24
+    },
+    "allocated": {
+      "camera": [
+        60953,
+        60960,
+        60969,
+        60977,
+        60985,
+        60994,
+        61005,
+        61016,
+        61024,
+        61034,
+        61043,
+        61052
+      ],
+      "qemu_before_call": 589,
+      "qemu_fee2": 589
+    },
+    "submitted": {
+      "camera": [
+        60960,
+        60967,
+        60976,
+        60984,
+        60992,
+        61001,
+        61012,
+        61023,
+        61031,
+        61041,
+        61050,
+        61059
+      ],
+      "qemu_before_call": 661,
+      "qemu_fee2": 661
+    },
+    "retained": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "mode": {
+      "camera": [
+        25
+      ],
+      "qemu_before_call": 24,
+      "qemu_fee2": 24
+    },
+    "app_submode": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "app_filter": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "rec_mode": {
+      "camera": [
+        1
+      ],
+      "qemu_before_call": 1,
+      "qemu_fee2": 1
+    },
+    "rec_control": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "app_key": {
+      "camera": [
+        271521745
+      ],
+      "qemu_before_call": 271521745,
+      "qemu_fee2": 271521745
+    },
+    "previous": {
+      "camera": [
+        1
+      ],
+      "qemu_before_call": 1,
+      "qemu_fee2": 1
+    },
+    "stop_count": {
+      "camera": [
+        5
+      ],
+      "qemu_before_call": 306,
+      "qemu_fee2": 306
+    },
+    "stop_acks": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "card_allowed": {
+      "camera": [
+        1
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "card_state": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 2048,
+      "qemu_fee2": 2048
+    },
+    "prep": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "frame_sequence": {
+      "camera": [
+        60315,
+        60322,
+        60331,
+        60339,
+        60348,
+        60357,
+        60368,
+        60378,
+        60387,
+        60397,
+        60405,
+        60414
+      ],
+      "qemu_before_call": 297,
+      "qemu_fee2": 297
+    },
+    "svc15": {
+      "camera": [
+        9
+      ],
+      "qemu_before_call": 9,
+      "qemu_fee2": 9
+    },
+    "cap_sm": {
+      "camera": [
+        2
+      ],
+      "qemu_before_call": 2,
+      "qemu_fee2": 2
+    },
+    "ready": {
+      "camera": [
+        3
+      ],
+      "qemu_before_call": 3,
+      "qemu_fee2": 3
+    },
+    "queue": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "lock": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "error_mask": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "output_mode": {
+      "camera": [
+        2
+      ],
+      "qemu_before_call": 2,
+      "qemu_fee2": 2
+    },
+    "output_request": {
+      "camera": [
+        1
+      ],
+      "qemu_before_call": 1,
+      "qemu_fee2": 1
+    },
+    "display_block": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "display_mask": {
+      "camera": [
+        1
+      ],
+      "qemu_before_call": 1,
+      "qemu_fee2": 1
+    },
+    "display_width": {
+      "camera": [
+        720
+      ],
+      "qemu_before_call": 720,
+      "qemu_fee2": 720
+    },
+    "display_height": {
+      "camera": [
+        480
+      ],
+      "qemu_before_call": 480,
+      "qemu_fee2": 480
+    },
+    "display_video": {
+      "camera": [
+        1
+      ],
+      "qemu_before_call": 1,
+      "qemu_fee2": 1
+    },
+    "display_active": {
+      "camera": [
+        2
+      ],
+      "qemu_before_call": 1,
+      "qemu_fee2": 1
+    },
+    "controller": {
+      "camera": [
+        2
+      ],
+      "qemu_before_call": 2,
+      "qemu_fee2": 2
+    },
+    "frame_counter": {
+      "camera": [
+        60955,
+        60963,
+        60972,
+        60980,
+        60989,
+        60999,
+        61010,
+        61019,
+        61029,
+        61038,
+        61047,
+        61056
+      ],
+      "qemu_before_call": 297,
+      "qemu_fee2": 297
+    },
+    "fe_flags": {
+      "camera": [
+        2
+      ],
+      "qemu_before_call": 2,
+      "qemu_fee2": 2
+    },
+    "fe_drain": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    },
+    "wait_mask": {
+      "camera": [
+        751
+      ],
+      "qemu_before_call": 747,
+      "qemu_fee2": 747
+    },
+    "display_queue": {
+      "camera": [
+        0
+      ],
+      "qemu_before_call": 0,
+      "qemu_fee2": 0
+    }
+  }
+}

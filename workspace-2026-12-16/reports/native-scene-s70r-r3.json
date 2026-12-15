@@ -1,0 +1,199 @@
+{
+  "provenance": {
+    "firmware": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+      "bytes": 31407562,
+      "sha256": "1c3f76fbbc65246ccae8aebc7fbdbeaa65b1385f985e51ede5394838c0fc70db"
+    },
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\frame-scene\\qemu-system-arm-frame-scene.exe",
+      "bytes": 9987644,
+      "sha256": "734f8e716d51eac12e51be29032347eb1d0d16aba556431c2f3be289977f8537"
+    },
+    "generator": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+      "bytes": 116499,
+      "sha256": "4ee520dfca02e41d8bc557c0e5482c460a36126f4bbaaab51f6d3748c2f8107b"
+    },
+    "overlay": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 241198,
+      "sha256": "841bb1081edb3064623007781108c3f7e1f383deba20f35ebc9777d77acda272"
+    },
+    "python": "3.12.14",
+    "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+    "overlays": [
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+        "bytes": 11928,
+        "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+        "bytes": 241198,
+        "sha256": "841bb1081edb3064623007781108c3f7e1f383deba20f35ebc9777d77acda272"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+        "bytes": 12341,
+        "sha256": "b5654f9cea735747384a3ecb41f8d1ef13af3efacd1d48bfa6e9146b6b105229"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+        "bytes": 28417,
+        "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+        "bytes": 4723,
+        "sha256": "f6fed66f7fca56adfe5a133d347371c73020e56424cd195d89ecdb8f38e9376f"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+        "bytes": 9295,
+        "sha256": "c35288829453e627b7a460e1fd6768ef909b203fdee2be8bc618da40e24d5bdd"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-orientation.h",
+        "bytes": 4798,
+        "sha256": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+        "bytes": 97542,
+        "sha256": "0d0fab30dce2b7083149a7e2816e618aa47dcd81fa823f39c8dd3450c0e23bbd"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+        "bytes": 1708,
+        "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+      }
+    ],
+    "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\frame-scene\\z50-build.json",
+    "binary_matches_build_manifest": true,
+    "source_matches_build_manifest": false,
+    "command": [
+      "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\frame-scene\\qemu-system-arm-frame-scene.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\native-scene-s70r-r3\\uart.log",
+      "-bios",
+      "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:52774",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors"
+    ],
+    "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\native-scene-s70r-r3\\graphics",
+      "Z50_RESEARCH_SHA256": "1c3f76fbbc65246ccae8aebc7fbdbeaa65b1385f985e51ede5394838c0fc70db",
+      "Z50_RESEARCH_LENGTH": "31407562",
+      "Z50_FRAME_SCENE": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\native-scene-s70r-r3\\frame-scene.le16",
+      "Z50_SENSOR_MODEL": "1",
+      "Z50_FRAME_MODEL": "1",
+      "Z50_RESIZER_MODEL": "1",
+      "Z50_FRAME_PERIOD_NS": "100000000",
+      "Z50_CAPTURE_TRACE": "1"
+    },
+    "sensor_image": {
+      "image": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\hardware-evidence\\open-gate\\preview-compare-strict-stock-0.jpg",
+      "image_sha256": "8aed7f7034ac552e024609e68874bf550dfe8d4619007620329f79e8567f4602",
+      "raw_sha256": "82910896c3c6103c54e2f49f4d02034a86c33bd6a5a5493ea05868d9ada3896d",
+      "width": 5600,
+      "height": 3728,
+      "stride": 11200,
+      "content_box": [
+        0,
+        289,
+        5600,
+        3439
+      ],
+      "packing": "synthetic RGGB12 in LE16",
+      "z50_validated": false
+    }
+  },
+  "directory": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\native-scene-s70r-r3",
+  "passed": false,
+  "fixtures": [
+    "4K request type 5 / readout type 8",
+    "saved-stack native calls",
+    "S22/S48 hardware-input records",
+    "DMA buffers/IRQ masks",
+    "explicit 100ms cadence (not a measured camera rate)"
+  ],
+  "live_view_verified": false,
+  "recording_verified": false,
+  "sensor_mode": 21,
+  "raw_size": [
+    5600,
+    3728
+  ],
+  "resizer_size": [
+    4000,
+    2268
+  ],
+  "line_count": 2268,
+  "status": {
+    "0x20068210": "0x0",
+    "0x20068270": "0x80000000",
+    "0x200682f4": "0x0"
+  },
+  "samples": [
+    {
+      "slot": 0,
+      "nonzero": true,
+      "sha256": "ffa4063707308c05a2f89ff120d3967921a7c686cb1a8cbf65ce08adbfe9ffec"
+    },
+    {
+      "slot": 1,
+      "nonzero": true,
+      "sha256": "ffa4063707308c05a2f89ff120d3967921a7c686cb1a8cbf65ce08adbfe9ffec"
+    }
+  ],
+  "resizer_readback": {
+    "raw": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\native-scene-s70r-r3\\graphics\\resizer.raw12",
+    "sha256": "58f88fbb127b2a5a72354c83fd0e95177be16be9f95ed59485860f743741327b",
+    "preview": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\native-scene-s70r-r3\\graphics\\resizer-preview.png",
+    "preview_width": 2000,
+    "preview_height": 1134
+  },
+  "outcome": "completed",
+  "sensor_packets": [
+    "Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1",
+    "Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=open_gate_3728 win_y0=32 win_rows=3728 active_rows=3728 dec=1 hypothesis=1"
+  ],
+  "dma_frames": [
+    "Z50_FRAME_DMA seq=1 slot=0 raw=0x82800000 bytes=31315200 size=5600x3728 raw_origin=56,190 origin_units_verified=0 packing=RAW12 resized=1 output=0x8a800000 hypothesis=1",
+    "Z50_FRAME_DMA seq=2 slot=1 raw=0x84800000 bytes=31315200 size=5600x3728 raw_origin=56,190 origin_units_verified=0 packing=RAW12 resized=1 output=0x8b800000 hypothesis=1"
+  ],
+  "blocked": [],
+  "guest_faults": {
+    "source": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\native-scene-s70r-r3\\uart.log",
+    "exceptions": [],
+    "scope": "native UART exception markers only; absence is not proof of successful execution"
+  },
+  "device_outcome": "frames_transferred"
+}

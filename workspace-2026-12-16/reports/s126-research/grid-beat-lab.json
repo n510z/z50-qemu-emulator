@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "rule": "coded_period = 12*den/num * 2160/2236",
+  "scope": "beat geometry of the camera-measured 12-row residue; the cause of the residue is unknown and not modeled",
+  "stock_reference": {
+    "period_present": false,
+    "evidence": "S99 stock 4K: no 7.14, no 8.27"
+  },
+  "horizontal": {
+    "period_28_at_t1_3446": true,
+    "period_28_at_t1_4000": false,
+    "unit": "rows",
+    "evidence": "S96 filter sweep + S98"
+  },
+  "pyramid": {
+    "rule": "level * Sr/(Sr-Sd) * 2160/2236, Sr/Sd = produced/declared pitch",
+    "cases": [
+      {
+        "t1": 3446,
+        "t2": 4000,
+        "quarter": 861,
+        "eighth": 430,
+        "camera_period": 27.9407,
+        "camera_amp": "0.7-2.0",
+        "evidence": "S122 DSC_0138, 10 fits + 2026-11-09 refit",
+        "model": {
+          "present": true,
+          "strong": true,
+          "produced": {
+            "quarter": [
+              1000,
+              4512
+            ],
+            "eighth": [
+              500,
+              1504
+            ]
+          },
+          "hazards": [
+            "pyramid_quarter_declared_861_produced_1000",
+            "pyramid_eighth_declared_430_produced_500"
+          ],
+          "beat_rows": {
+            "quarter": 27.940003,
+            "eighth": 55.880006
+          }
+        }
+      },
+      {
+        "t1": 3440,
+        "t2": 4000,
+        "quarter": 861,
+        "eighth": 430,
+        "camera_period": 27.94,
+        "camera_amp": "0.9-1.4",
+        "evidence": "S122 DSC_0137 (S89 hook skipped 860: table 861 != 1000)",
+        "model": {
+          "present": true,
+          "strong": true,
+          "produced": {
+            "quarter": [
+              1000,
+              4512
+            ],
+            "eighth": [
+              500,
+              1504
+            ]
+          },
+          "hazards": [
+            "pyramid_quarter_declared_861_produced_1000",
+            "pyramid_eighth_declared_430_produced_500"
+          ],
+          "beat_rows": {
+            "quarter": 27.940003,
+            "eighth": 55.880006
+          }
+        }
+      },
+      {
+        "t1": 3446,
+        "t2": 4000,
+        "quarter": 861,
+        "eighth": 430,
+        "camera_period": 27.944,
+        "camera_amp": "0.5-1.3",
+        "evidence": "S108 DSC_0081",
+        "model": {
+          "present": true,
+          "strong": true,
+          "produced": {
+            "quarter": [
+              1000,
+              4512
+            ],
+            "eighth": [
+              500,
+              1504
+            ]
+          },
+          "hazards": [
+            "pyramid_quarter_declared_861_produced_1000",
+            "pyramid_eighth_declared_430_produced_500"
+          ],
+          "beat_rows": {
+            "quarter": 27.940003,
+            "eighth": 55.880006
+          }
+        }
+      },
+      {
+        "t1": 4000,
+        "t2": 4000,
+        "quarter": 861,
+        "eighth": 430,
+        "camera_period": 28.0,
+        "camera_amp": "0.13-0.44",
+        "evidence": "S108 grid sweep DSC_0084, weak: no unwritten band",
+        "model": {
+          "present": true,
+          "strong": false,
+          "produced": {
+            "quarter": [
+              1000,
+              4512
+            ],
+            "eighth": [
+              500,
+              1504
+            ]
+          },
+          "hazards": [
+            "pyramid_quarter_declared_861_produced_1000",
+            "pyramid_eighth_declared_430_produced_500"
+          ],
+          "beat_rows": {
+            "quarter": 27.940003,
+            "eighth": 55.880006
+          }
+        }
+      },
+      {
+        "t1": 4000,
+        "t2": 4000,
+        "quarter": 1000,
+        "eighth": 500,
+        "camera_period": null,
+        "camera_amp": "floor 0.02-0.04",
+        "evidence": "S96 filter sweep t1-75 DSC_0049",
+        "model": {
+          "present": false,
+          "produced": {
+            "quarter": [
+              1000,
+              4512
+            ],
+            "eighth": [
+              500,
+              1504
+            ]
+          },
+          "hazards": [],
+          "beat_rows": {}
+        }
+      },
+      {
+        "t1": 3446,
+        "t2": 4000,
+        "quarter": 1000,
+        "eighth": 500,
+        "camera_period": null,
+        "camera_amp": "not visible (not measured)",
+        "evidence": "S126 camera 2026-11-09, owner visual report",
+        "model": {
+          "present": false,
+          "produced": {
+            "quarter": [
+              1000,
+              4512
+            ],
+            "eighth": [
+              500,
+              1504
+            ]
+          },
+          "hazards": [],
+          "beat_rows": {}
+        }
+      }
+    ],
+    "s122": {
+      "present": true,
+      "strong": true,
+      "produced": {
+        "quarter": [
+          1000,
+          4512
+        ],
+        "eighth": [
+          500,
+          1504
+        ]
+      },
+      "hazards": [
+        "pyramid_quarter_declared_861_produced_1000",
+        "pyramid_eighth_declared_430_produced_500"
+      ],
+      "beat_rows": {
+        "quarter": 27.940003,
+        "eighth": 55.880006
+      }
+    },
+    "s126": {
+      "present": false,
+      "produced": {
+        "quarter": [
+          1000,
+          4512
+        ],
+        "eighth": [
+          500,
+          1504
+        ]
+      },
+      "hazards": [],
+      "beat_rows": {}
+    }
+  },
+  "cases": [
+    {
+      "step": "13/8",
+      "model_period": 7.13,
+      "camera_period": 7.14,
+      "abs_error": 0.01,
+      "evidence": "S94..S108 T2 13/8, residue 0.37-0.55"
+    },
+    {
+      "step": "3/2",
+      "model_period": 7.73,
+      "camera_period": 7.71,
+      "abs_error": 0.02,
+      "evidence": "S96 filter sweep, Z6 3/2 T2"
+    },
+    {
+      "step": "7/5",
+      "model_period": 8.28,
+      "camera_period": 8.27,
+      "abs_error": 0.01,
+      "evidence": "S96/S98/S108, Nikon 7/5 T2; separate fixed-8.27 residue shares the value"
+    }
+  ],
+  "max_abs_error": 0.02
+}

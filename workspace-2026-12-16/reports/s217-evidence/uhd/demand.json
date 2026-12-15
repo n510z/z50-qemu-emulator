@@ -1,0 +1,218 @@
+{
+  "source": "28159b33a2581f82ae6aac11c8317f9cdad4e177964c0ef41c1f49ccc0aa6b37",
+  "stop": {
+    "drain_pending": 17,
+    "drain_iip": 17,
+    "preview_start_pending": 0,
+    "preview_start_allocated": 0,
+    "last_allocated": 67,
+    "last_pending": 34,
+    "last_prep": 7,
+    "last_ready": 1,
+    "return_sample_host_seconds": null
+  },
+  "groups": [
+    {
+      "queued_before": 0,
+      "pushed": 3,
+      "done": 0,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 3
+    },
+    {
+      "queued_before": 3,
+      "pushed": 6,
+      "done": 0,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 3
+    },
+    {
+      "queued_before": 6,
+      "pushed": 10,
+      "done": 2,
+      "available": 4,
+      "expected_cached": [],
+      "reserve_after": 1,
+      "iip": 2
+    },
+    {
+      "queued_before": 9,
+      "pushed": 13,
+      "done": 5,
+      "available": 4,
+      "expected_cached": [],
+      "reserve_after": 1,
+      "iip": 2
+    },
+    {
+      "queued_before": 12,
+      "pushed": 15,
+      "done": 8,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 3
+    },
+    {
+      "queued_before": 15,
+      "pushed": 17,
+      "done": 11,
+      "available": 2,
+      "expected_cached": [
+        18
+      ],
+      "reserve_after": -1,
+      "iip": 5
+    },
+    {
+      "queued_before": 18,
+      "pushed": 19,
+      "done": 14,
+      "available": 2,
+      "expected_cached": [
+        21
+      ],
+      "reserve_after": -1,
+      "iip": 7
+    },
+    {
+      "queued_before": 21,
+      "pushed": 20,
+      "done": 17,
+      "available": 1,
+      "expected_cached": [
+        23,
+        24
+      ],
+      "reserve_after": -2,
+      "iip": 8
+    },
+    {
+      "queued_before": 24,
+      "pushed": 21,
+      "done": 20,
+      "available": 1,
+      "expected_cached": [
+        26,
+        27
+      ],
+      "reserve_after": -2,
+      "iip": 10
+    },
+    {
+      "queued_before": 27,
+      "pushed": 23,
+      "done": 23,
+      "available": 2,
+      "expected_cached": [
+        30
+      ],
+      "reserve_after": -1,
+      "iip": 12
+    },
+    {
+      "queued_before": 30,
+      "pushed": 25,
+      "done": 26,
+      "available": 2,
+      "expected_cached": [
+        33
+      ],
+      "reserve_after": -1,
+      "iip": 12
+    },
+    {
+      "queued_before": 33,
+      "pushed": 26,
+      "done": 29,
+      "available": 1,
+      "expected_cached": [
+        35,
+        36
+      ],
+      "reserve_after": -2,
+      "iip": 14
+    },
+    {
+      "queued_before": 36,
+      "pushed": 27,
+      "done": 32,
+      "available": 1,
+      "expected_cached": [
+        38,
+        39
+      ],
+      "reserve_after": -2,
+      "iip": 15
+    },
+    {
+      "queued_before": 39,
+      "pushed": 29,
+      "done": 35,
+      "available": 2,
+      "expected_cached": [
+        42
+      ],
+      "reserve_after": -1,
+      "iip": 17
+    },
+    {
+      "queued_before": 42,
+      "pushed": 33,
+      "done": 38,
+      "available": 4,
+      "expected_cached": [],
+      "reserve_after": 1,
+      "iip": 16
+    },
+    {
+      "queued_before": 45,
+      "pushed": 35,
+      "done": 41,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 17
+    },
+    {
+      "queued_before": 48,
+      "pushed": 38,
+      "done": 44,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    },
+    {
+      "queued_before": 51,
+      "pushed": 41,
+      "done": 47,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    }
+  ],
+  "predicted": [
+    18,
+    21,
+    23,
+    24,
+    26,
+    27,
+    30,
+    33,
+    35,
+    36,
+    38,
+    39,
+    42
+  ],
+  "frames": 48,
+  "choices": 54,
+  "scope": "Only at WI bank boundaries with a verified zero baseline. Predicts from attempted submissions. Excludes actual DMA readiness. Last six positions were programmed but not consumed."
+}

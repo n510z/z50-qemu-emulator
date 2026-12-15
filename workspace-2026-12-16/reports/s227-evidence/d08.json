@@ -1,0 +1,409 @@
+{
+  "rows": [
+    {
+      "width": 3840,
+      "height": 2160,
+      "assumed_d08": "0x86ef",
+      "visible420": 12441600,
+      "irq": {
+        "size": 12441600,
+        "events": [
+          2
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      },
+      "restart": {
+        "size": 12441600,
+        "events": [
+          2,
+          7
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      }
+    },
+    {
+      "width": 4096,
+      "height": 2176,
+      "assumed_d08": "0x87ff",
+      "visible420": 13369344,
+      "irq": {
+        "size": 13369344,
+        "events": [
+          2
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      },
+      "restart": {
+        "size": 13369344,
+        "events": [
+          2,
+          7
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      }
+    },
+    {
+      "width": 4112,
+      "height": 2176,
+      "assumed_d08": "0x8700",
+      "visible420": 13421568,
+      "irq": {
+        "size": 52224,
+        "events": [
+          2
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      },
+      "restart": {
+        "size": 52224,
+        "events": [
+          2,
+          7
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      }
+    },
+    {
+      "width": 4176,
+      "height": 2176,
+      "assumed_d08": "0x8704",
+      "visible420": 13630464,
+      "irq": {
+        "size": 261120,
+        "events": [
+          2
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      },
+      "restart": {
+        "size": 261120,
+        "events": [
+          2,
+          7
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      }
+    },
+    {
+      "width": 4176,
+      "height": 2784,
+      "assumed_d08": "0xad04",
+      "visible420": 17438976,
+      "irq": {
+        "size": 334080,
+        "events": [
+          2
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      },
+      "restart": {
+        "size": 334080,
+        "events": [
+          2,
+          7
+        ],
+        "callback_reads": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "signals": [
+          128
+        ],
+        "mmio_reads": [
+          "0xfc0",
+          "0xd08",
+          "0x4d4"
+        ]
+      }
+    }
+  ],
+  "controls": {
+    "high_bits": {
+      "size": 334080,
+      "events": [
+        2
+      ],
+      "callback_reads": [
+        [
+          0,
+          1
+        ]
+      ],
+      "signals": [
+        128
+      ],
+      "mmio_reads": [
+        "0xfc0",
+        "0xd08",
+        "0x4d4"
+      ]
+    },
+    "saturated": {
+      "size": 17104896,
+      "events": [
+        2
+      ],
+      "callback_reads": [
+        [
+          0,
+          1
+        ]
+      ],
+      "signals": [
+        128
+      ],
+      "mmio_reads": [
+        "0xfc0",
+        "0xd08",
+        "0x4d4"
+      ]
+    },
+    "suppressed": {
+      "size": 0,
+      "events": [
+        2
+      ],
+      "callback_reads": [
+        [
+          0,
+          1
+        ]
+      ],
+      "signals": [
+        128
+      ],
+      "mmio_reads": [
+        "0xfc0"
+      ]
+    },
+    "busy": {
+      "size": 334080,
+      "events": [
+        2
+      ],
+      "callback_reads": [
+        [
+          0,
+          1
+        ]
+      ],
+      "signals": [
+        512,
+        128
+      ],
+      "mmio_reads": [
+        "0xfc0",
+        "0xd08",
+        "0x4d4"
+      ]
+    },
+    "type4": {
+      "reads": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "signals": [
+        64
+      ],
+      "queue_after": 9
+    }
+  },
+  "native_callback": "0x10293553",
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "physical": false,
+  "hardware_width_limit_known": false,
+  "archived_qemu": {
+    "s225-evidence/fixed2176": {
+      "logged_d08_mentions": 0,
+      "observed_writes": {
+        "e00": {
+          "00009050": 2
+        },
+        "e04": {
+          "00000880": 2
+        },
+        "c80": {
+          "00008aa8": 2
+        }
+      }
+    },
+    "s221-evidence/minute25": {
+      "logged_d08_mentions": 0,
+      "observed_writes": {
+        "e00": {
+          "00009050": 1
+        },
+        "e04": {
+          "00000ae0": 1
+        },
+        "c80": {
+          "0000b166": 1
+        }
+      }
+    },
+    "s221-evidence/minute40": {
+      "logged_d08_mentions": 0,
+      "observed_writes": {
+        "e00": {
+          "00008f00": 1
+        },
+        "e04": {
+          "00000870": 1
+        },
+        "c80": {
+          "00007e90": 1
+        }
+      }
+    }
+  },
+  "scope": "Synthetic MMIO, channel, allocation, private data, reference lookup, RTOS and release stubs. MOV constructor 102936AA..10293704, IRQ selector 0x800, restart and callback run natively. D08 packing is a hypothesis. Absence in filtered QEMU logs does not exclude real accesses."
+}

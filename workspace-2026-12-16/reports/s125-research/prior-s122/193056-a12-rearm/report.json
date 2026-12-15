@@ -1,0 +1,221 @@
+{
+ "label": "a12-rearm",
+ "arm": "self",
+ "steps": [
+  [
+   1794155456.36,
+   "identify",
+   {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 1,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+   }
+  ],
+  [
+   1794155456.37,
+   "D1A6/D0A0/D0A4",
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   1794155456.55,
+   "rom_s122",
+   {
+    "S122": true,
+    "S123": false,
+    "S124": false
+   }
+  ],
+  [
+   1794155456.55,
+   "events_flush",
+   [
+    [
+     "0x4006",
+     "0xd1a2"
+    ],
+    [
+     "0x4006",
+     "0xd1bb"
+    ]
+   ]
+  ],
+  [
+   1794155456.57,
+   "size_1080p",
+   "0x2001"
+  ],
+  [
+   1794155458.57,
+   "D0A0",
+   7
+  ],
+  [
+   1794155459.62,
+   "arm",
+   {
+    "width": 3446,
+    "t1_out_w": 3446,
+    "t1_in_w": 5600,
+    "t2_b": 492,
+    "predicted_b": 738,
+    "stride": 5184,
+    "height": 2268,
+    "flags": 1,
+    "tiles": null,
+    "source": "Z:\\proshivka\\emulator\\output\\open-gate-s122\\EG1630VW.BIN",
+    "writes": 165
+   }
+  ],
+  [
+   1794155459.74,
+   "prm",
+   {
+    "magic": "0x314d5250",
+    "flags": 1,
+    "stride": 5184,
+    "width": 3446,
+    "height": 2268,
+    "hit_t1": 0,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 3446,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xd62000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1ae035d",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794155459.74,
+   "EndLiveView_rearm",
+   "0x2001"
+  ],
+  [
+   1794155460.76,
+   "size_4k",
+   "0x2001"
+  ],
+  [
+   1794155462.77,
+   "D0A0",
+   0
+  ],
+  [
+   1794155462.78,
+   "StartLiveView",
+   "0x2001"
+  ],
+  [
+   1794155464.79,
+   "D0A4_before",
+   0
+  ],
+  [
+   1794155464.8,
+   "lv_preview",
+   36594
+  ],
+  [
+   1794155475.84,
+   "StartMovieRecord",
+   "0xa004"
+  ],
+  [
+   1794155475.85,
+   "refused_state",
+   {
+    "D0A4": 0,
+    "events": [
+     [
+      "0x400c",
+      "0x10001"
+     ],
+     [
+      "0x4006",
+      "0x5003"
+     ],
+     [
+      "0x4006",
+      "0xd1b4"
+     ],
+     [
+      "0x4006",
+      "0xd1f1"
+     ],
+     [
+      "0x4006",
+      "0xd1a2"
+     ],
+     [
+      "0x4006",
+      "0xd1bb"
+     ]
+    ]
+   }
+  ],
+  [
+   1794155476.1,
+   "disarm",
+   {
+    "magic": "0x0",
+    "flags": 1,
+    "stride": 5184,
+    "width": 3446,
+    "height": 2268,
+    "hit_t1": 0,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 3446,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xd62000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1ae035d",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794155476.11,
+   "D0A4_after",
+   0
+  ],
+  [
+   1794155476.13,
+   "EndLiveView",
+   "0x2001"
+  ]
+ ],
+ "t1_file": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\t1v\\v4_a12.bin"
+}

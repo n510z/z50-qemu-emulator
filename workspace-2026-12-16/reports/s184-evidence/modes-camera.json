@@ -1,0 +1,349 @@
+{
+  "scope": "Archived camera observations only. No D0A0=5 (1080p60) sample in this set. TG values vary across sessions. Prep and mode alone do not verify a saved movie.",
+  "addresses": {
+    "mode": "0xc18c05fb",
+    "adjacent": "0xc18c05fc",
+    "prep": "0xc18c0609"
+  },
+  "profiles": [
+    {
+      "d0a0": 0,
+      "label": "4K30",
+      "samples": 24,
+      "prep0_modes": [
+        25
+      ],
+      "prep3_modes": [
+        16
+      ]
+    },
+    {
+      "d0a0": 7,
+      "label": "1080p30",
+      "samples": 5,
+      "prep0_modes": [
+        24
+      ],
+      "prep3_modes": [
+        10
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "source": "emulator/reports/usb-captures/s112-lv-4kprev",
+      "prior_d0a0": 2,
+      "d0a0": 0,
+      "verified_sha256_blocks": 2,
+      "samples": [
+        {
+          "stage": "preview",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 25,
+          "prep": 0,
+          "tg_2006123c": 3728
+        }
+      ]
+    },
+    {
+      "source": "emulator/reports/usb-captures/s112-lv-1080prev",
+      "prior_d0a0": 0,
+      "d0a0": 7,
+      "verified_sha256_blocks": 2,
+      "samples": [
+        {
+          "stage": "preview",
+          "svc15": 9,
+          "mode": 24,
+          "adjacent": 24,
+          "prep": 0,
+          "tg_2006123c": 1058
+        }
+      ]
+    },
+    {
+      "source": "emulator/reports/usb-captures/s112-lv-4k30rec",
+      "prior_d0a0": 7,
+      "d0a0": 0,
+      "verified_sha256_blocks": 10,
+      "samples": [
+        {
+          "stage": "preview",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 25,
+          "prep": 0,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec0-2s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec1-4s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec2-7s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "after-stop",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 16,
+          "prep": 0,
+          "tg_2006123c": 3728
+        }
+      ]
+    },
+    {
+      "source": "emulator/reports/usb-captures/s112-p1-1080p30",
+      "prior_d0a0": 0,
+      "d0a0": 7,
+      "verified_sha256_blocks": 8,
+      "samples": [
+        {
+          "stage": "preview",
+          "svc15": 9,
+          "mode": 24,
+          "adjacent": 24,
+          "prep": 0,
+          "tg_2006123c": 1058
+        },
+        {
+          "stage": "rec0-3s",
+          "svc15": 9,
+          "mode": 10,
+          "adjacent": 10,
+          "prep": 3,
+          "tg_2006123c": 1058
+        },
+        {
+          "stage": "rec1-6s",
+          "svc15": 9,
+          "mode": 10,
+          "adjacent": 10,
+          "prep": 3,
+          "tg_2006123c": 1058
+        },
+        {
+          "stage": "after-stop",
+          "svc15": 9,
+          "mode": 24,
+          "adjacent": 10,
+          "prep": 0,
+          "tg_2006123c": 1058
+        }
+      ]
+    },
+    {
+      "source": "emulator/reports/usb-captures/s112-p1-4k30",
+      "prior_d0a0": 0,
+      "d0a0": 0,
+      "verified_sha256_blocks": 6,
+      "samples": [
+        {
+          "stage": "preview",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 16,
+          "prep": 0,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec0-3s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec1-6s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        }
+      ]
+    },
+    {
+      "source": "emulator/reports/usb-captures/s112-p1-4k30b",
+      "prior_d0a0": 0,
+      "d0a0": 0,
+      "verified_sha256_blocks": 8,
+      "samples": [
+        {
+          "stage": "preview",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 16,
+          "prep": 0,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec0-3s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec1-6s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "after-stop",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 16,
+          "prep": 0,
+          "tg_2006123c": 3728
+        }
+      ]
+    },
+    {
+      "source": "emulator/reports/usb-captures/s112-p1-4k30w",
+      "prior_d0a0": 0,
+      "d0a0": 0,
+      "verified_sha256_blocks": 6,
+      "samples": [
+        {
+          "stage": "preview",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 16,
+          "prep": 0,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec0-3s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        },
+        {
+          "stage": "rec1-6s",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3728
+        }
+      ]
+    },
+    {
+      "source": "emulator/hardware-evidence/camera/s177-usb/rec-061525",
+      "d0a0": 0,
+      "verified_fee2_states": 8,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "samples": [
+        {
+          "stage": "before",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 25,
+          "prep": 0,
+          "tg_2006123c": 3174,
+          "d1f0": 0,
+          "d1a2": 0
+        },
+        {
+          "stage": "remote",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 25,
+          "prep": 0,
+          "tg_2006123c": 3174,
+          "d1f0": 1,
+          "d1a2": 1
+        },
+        {
+          "stage": "starting",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": null,
+          "d1f0": 1,
+          "d1a2": 1
+        },
+        {
+          "stage": "record",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": 3174,
+          "d1f0": 1,
+          "d1a2": 1
+        },
+        {
+          "stage": "running",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": null,
+          "d1f0": 1,
+          "d1a2": 1
+        },
+        {
+          "stage": "last",
+          "svc15": 9,
+          "mode": 16,
+          "adjacent": 16,
+          "prep": 3,
+          "tg_2006123c": null,
+          "d1f0": 1,
+          "d1a2": 1
+        },
+        {
+          "stage": "stopped",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 16,
+          "prep": 0,
+          "tg_2006123c": 3174,
+          "d1f0": 1,
+          "d1a2": 1
+        },
+        {
+          "stage": "final",
+          "svc15": 9,
+          "mode": 25,
+          "adjacent": 16,
+          "prep": 0,
+          "tg_2006123c": null,
+          "d1f0": 1,
+          "d1a2": 0
+        }
+      ]
+    }
+  ]
+}

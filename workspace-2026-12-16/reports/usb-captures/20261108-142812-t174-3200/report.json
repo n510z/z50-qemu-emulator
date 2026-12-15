@@ -1,0 +1,72 @@
+{
+  "schema": 2,
+  "kind": "record_capture",
+  "outcome": "error",
+  "snapshots": [],
+  "steps": [],
+  "memory_read_only": false,
+  "snapshot_atomic": false,
+  "recording_verified": false,
+  "firmware_written": false,
+  "restoration": [],
+  "host_started_utc": "2026-11-08T11:28:12.821320+00:00",
+  "camera": {
+    "model": "Z 50",
+    "version": "V2.60"
+  },
+  "debugger": {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 0,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+  },
+  "error": "PtpError('PTP response 0x200F, params=[]')",
+  "settings_restored": false,
+  "final_properties_error": "PtpError('PTP response 0x200F, params=[]')",
+  "transactions": [
+    {
+      "utc": "2026-11-08T11:28:12.831515+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65249,
+        0,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1396125778,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-11-08T11:28:12.834016+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8207,
+      "response_params": [],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-11-08T11:28:12.837717+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8207,
+      "response_params": [],
+      "bytes": 0,
+      "sha256": null
+    }
+  ]
+}

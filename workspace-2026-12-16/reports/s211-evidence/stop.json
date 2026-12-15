@@ -1,0 +1,650 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "lab": "f133e472b152d3ac9b10e5a64b175b52bf69105160cd7342f47aabef9f62d52d",
+  "models": {
+    "guard72": [
+      {
+        "case": "active",
+        "slot_index": 0,
+        "slot_bytes": 25165824,
+        "caller": [
+          3840,
+          2560
+        ],
+        "prm": true,
+        "downstream_class_if_unmodified": 1,
+        "index": 2,
+        "visible": [
+          3840,
+          2560
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2560,
+        "base": "0xb8821000",
+        "luma": "0xb8821000",
+        "chroma": "0xb9181000",
+        "chroma_offset": 9830400,
+        "end_exclusive": "0xba021000",
+        "margin_if_420": 10420224,
+        "margin_if_422": 5505024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f000a000f000a000000000000001082b8001018b900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "active",
+        "slot_index": 1,
+        "slot_bytes": 25165824,
+        "caller": [
+          3840,
+          2560
+        ],
+        "prm": true,
+        "downstream_class_if_unmodified": 1,
+        "index": 2,
+        "visible": [
+          3840,
+          2560
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2560,
+        "base": "0xba021000",
+        "luma": "0xba021000",
+        "chroma": "0xba981000",
+        "chroma_offset": 9830400,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 10420224,
+        "margin_if_422": 5505024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f000a000f000a000000000000001002ba001098ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split",
+        "slot_index": 0,
+        "slot_bytes": 25165824,
+        "caller": [
+          3840,
+          2560
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xb8821000",
+        "luma": "0xb8821000",
+        "chroma": "0xb900a000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xba021000",
+        "margin_if_420": 12724224,
+        "margin_if_422": 8577024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f7008000000000000001082b800a000b900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split",
+        "slot_index": 1,
+        "slot_bytes": 25165824,
+        "caller": [
+          3840,
+          2560
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xba021000",
+        "luma": "0xba021000",
+        "chroma": "0xba80a000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 12724224,
+        "margin_if_422": 8577024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f7008000000000000001002ba00a080ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split-UHD-input",
+        "slot_index": 0,
+        "slot_bytes": 25165824,
+        "caller": [
+          3840,
+          2160
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xb8821000",
+        "luma": "0xb8821000",
+        "chroma": "0xb900a000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xba021000",
+        "margin_if_420": 12724224,
+        "margin_if_422": 8577024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f7008000000000000001082b800a000b900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split-UHD-input",
+        "slot_index": 1,
+        "slot_bytes": 25165824,
+        "caller": [
+          3840,
+          2160
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xba021000",
+        "luma": "0xba021000",
+        "chroma": "0xba80a000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 12724224,
+        "margin_if_422": 8577024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f7008000000000000001002ba00a080ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      }
+    ],
+    "mid": [
+      {
+        "case": "active",
+        "slot_index": 0,
+        "slot_bytes": 25165824,
+        "caller": [
+          3936,
+          2624
+        ],
+        "prm": true,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3936,
+          2624
+        ],
+        "pitch_y_uv": [
+          3936,
+          3936
+        ],
+        "plane_rows": 2624,
+        "base": "0xb8821000",
+        "luma": "0xb8821000",
+        "chroma": "0xb91fa800",
+        "chroma_offset": 10328064,
+        "end_exclusive": "0xba021000",
+        "margin_if_420": 9673728,
+        "margin_if_422": 4509696,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100600f600f600f400a600f400a000000000000001082b800a81fb900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "active",
+        "slot_index": 1,
+        "slot_bytes": 25165824,
+        "caller": [
+          3936,
+          2624
+        ],
+        "prm": true,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3936,
+          2624
+        ],
+        "pitch_y_uv": [
+          3936,
+          3936
+        ],
+        "plane_rows": 2624,
+        "base": "0xba021000",
+        "luma": "0xba021000",
+        "chroma": "0xba9fa800",
+        "chroma_offset": 10328064,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 9673728,
+        "margin_if_422": 4509696,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100600f600f600f400a600f400a000000000000001002ba00a89fba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split",
+        "slot_index": 0,
+        "slot_bytes": 25165824,
+        "caller": [
+          3936,
+          2624
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xb8821000",
+        "luma": "0xb8821000",
+        "chroma": "0xb900a000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xba021000",
+        "margin_if_420": 12724224,
+        "margin_if_422": 8577024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f7008000000000000001082b800a000b900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split",
+        "slot_index": 1,
+        "slot_bytes": 25165824,
+        "caller": [
+          3936,
+          2624
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xba021000",
+        "luma": "0xba021000",
+        "chroma": "0xba80a000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 12724224,
+        "margin_if_422": 8577024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f7008000000000000001002ba00a080ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split-UHD-input",
+        "slot_index": 0,
+        "slot_bytes": 25165824,
+        "caller": [
+          3840,
+          2160
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 1,
+        "visible": [
+          1920,
+          1080
+        ],
+        "pitch_y_uv": [
+          1920,
+          1920
+        ],
+        "plane_rows": 1080,
+        "base": "0xb8821000",
+        "luma": "0xb8821000",
+        "chroma": "0xb8a1b400",
+        "chroma_offset": 2073600,
+        "end_exclusive": "0xba021000",
+        "margin_if_420": 22055424,
+        "margin_if_422": 21018624,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100800780078007380480073804000000000000001082b800b4a1b800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split-UHD-input",
+        "slot_index": 1,
+        "slot_bytes": 25165824,
+        "caller": [
+          3840,
+          2160
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 1,
+        "visible": [
+          1920,
+          1080
+        ],
+        "pitch_y_uv": [
+          1920,
+          1920
+        ],
+        "plane_rows": 1080,
+        "base": "0xba021000",
+        "luma": "0xba021000",
+        "chroma": "0xba21b400",
+        "chroma_offset": 2073600,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 22055424,
+        "margin_if_422": 21018624,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100800780078007380480073804000000000000001002ba00b421ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split-copy-stock",
+        "slot_index": 0,
+        "slot_bytes": 25165824,
+        "caller": [
+          3936,
+          2624
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xb8821000",
+        "luma": "0xb8821000",
+        "chroma": "0xb900a000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xba021000",
+        "margin_if_420": 12724224,
+        "margin_if_422": 8577024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f7008000000000000001082b800a000b900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "split-copy-stock",
+        "slot_index": 1,
+        "slot_bytes": 25165824,
+        "caller": [
+          3936,
+          2624
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xba021000",
+        "luma": "0xba021000",
+        "chroma": "0xba80a000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 12724224,
+        "margin_if_422": 8577024,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f7008000000000000001002ba00a080ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      }
+    ],
+    "lab4176": [
+      {
+        "case": "lab",
+        "slot_index": 0,
+        "slot_bytes": 17440768,
+        "caller": [
+          4176,
+          2784
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xb96dd000",
+        "luma": "0xb96dd000",
+        "chroma": "0xb9ec6000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xba77f000",
+        "margin_if_420": 4999168,
+        "margin_if_422": 851968,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000d06db90060ecb900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "lab",
+        "slot_index": 0,
+        "slot_bytes": 17440768,
+        "caller": [
+          3840,
+          2160
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 1,
+        "visible": [
+          1920,
+          1080
+        ],
+        "pitch_y_uv": [
+          1920,
+          1920
+        ],
+        "plane_rows": 1080,
+        "base": "0xb96dd000",
+        "luma": "0xb96dd000",
+        "chroma": "0xb98d7400",
+        "chroma_offset": 2073600,
+        "end_exclusive": "0xba77f000",
+        "margin_if_420": 14330368,
+        "margin_if_422": 13293568,
+        "descriptor_hex": "000000000051005000000000000000000000000000000000010080078007800738048007380400000000000000d06db900748db900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "lab",
+        "slot_index": 1,
+        "slot_bytes": 17440768,
+        "caller": [
+          4176,
+          2784
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xba77f000",
+        "luma": "0xba77f000",
+        "chroma": "0xbaf68000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 4999168,
+        "margin_if_422": 851968,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000f077ba0080f6ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "lab",
+        "slot_index": 1,
+        "slot_bytes": 17440768,
+        "caller": [
+          3840,
+          2160
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 1,
+        "visible": [
+          1920,
+          1080
+        ],
+        "pitch_y_uv": [
+          1920,
+          1920
+        ],
+        "plane_rows": 1080,
+        "base": "0xba77f000",
+        "luma": "0xba77f000",
+        "chroma": "0xba979400",
+        "chroma_offset": 2073600,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 14330368,
+        "margin_if_422": 13293568,
+        "descriptor_hex": "000000000051005000000000000000000000000000000000010080078007800738048007380400000000000000f077ba009497ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "copy-stock",
+        "slot_index": 0,
+        "slot_bytes": 17440768,
+        "caller": [
+          4176,
+          2784
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xb96dd000",
+        "luma": "0xb96dd000",
+        "chroma": "0xb9ec6000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xba77f000",
+        "margin_if_420": 4999168,
+        "margin_if_422": 851968,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000d06db90060ecb900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "copy-stock",
+        "slot_index": 0,
+        "slot_bytes": 17440768,
+        "caller": [
+          3840,
+          2160
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 1,
+        "visible": [
+          1920,
+          1080
+        ],
+        "pitch_y_uv": [
+          1920,
+          1920
+        ],
+        "plane_rows": 1080,
+        "base": "0xb96dd000",
+        "luma": "0xb96dd000",
+        "chroma": "0xb98d7400",
+        "chroma_offset": 2073600,
+        "end_exclusive": "0xba77f000",
+        "margin_if_420": 14330368,
+        "margin_if_422": 13293568,
+        "descriptor_hex": "000000000051005000000000000000000000000000000000010080078007800738048007380400000000000000d06db900748db900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "copy-stock",
+        "slot_index": 1,
+        "slot_bytes": 17440768,
+        "caller": [
+          4176,
+          2784
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 2,
+        "index": 2,
+        "visible": [
+          3840,
+          2160
+        ],
+        "pitch_y_uv": [
+          3840,
+          3840
+        ],
+        "plane_rows": 2160,
+        "base": "0xba77f000",
+        "luma": "0xba77f000",
+        "chroma": "0xbaf68000",
+        "chroma_offset": 8294400,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 4999168,
+        "margin_if_422": 851968,
+        "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000f077ba0080f6ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      },
+      {
+        "case": "copy-stock",
+        "slot_index": 1,
+        "slot_bytes": 17440768,
+        "caller": [
+          3840,
+          2160
+        ],
+        "prm": false,
+        "downstream_class_if_unmodified": 1,
+        "index": 1,
+        "visible": [
+          1920,
+          1080
+        ],
+        "pitch_y_uv": [
+          1920,
+          1920
+        ],
+        "plane_rows": 1080,
+        "base": "0xba77f000",
+        "luma": "0xba77f000",
+        "chroma": "0xba979400",
+        "chroma_offset": 2073600,
+        "end_exclusive": "0xbb821000",
+        "margin_if_420": 14330368,
+        "margin_if_422": 13293568,
+        "descriptor_hex": "000000000051005000000000000000000000000000000000010080078007800738048007380400000000000000f077ba009497ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      }
+    ]
+  }
+}

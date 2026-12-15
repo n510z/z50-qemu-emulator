@@ -1,0 +1,160 @@
+{
+  "input_path": {
+    "transfers": 18,
+    "wi_order": false,
+    "m3_handshake": true,
+    "phase_frames": 0,
+    "phase_order": false,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": 0,
+    "grids": 0,
+    "distinct_slots": 18,
+    "contiguous": true,
+    "input_frames": 18,
+    "windows": [
+      1
+    ],
+    "geometries": [
+      "4176x2176"
+    ],
+    "sensor_spans": [
+      [
+        2,
+        3723
+      ]
+    ],
+    "submitted_only": 15,
+    "x264": true,
+    "errors": 0
+  },
+  "keys": [
+    113.328
+  ],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": null,
+  "timestamps": [
+    [
+      2026,
+      12,
+      14,
+      19,
+      2,
+      23,
+      0,
+      138
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3
+  ],
+  "drained_from": [],
+  "encoder_stops": [],
+  "encoder_timing": {
+    "frame_irqs": 18,
+    "stop_ms": null,
+    "bank_refills": [
+      {
+        "irq": 3,
+        "bank": 0,
+        "delay_us": 183.432
+      },
+      {
+        "irq": 6,
+        "bank": 32,
+        "delay_us": 206.64
+      },
+      {
+        "irq": 9,
+        "bank": 0,
+        "delay_us": 280.72
+      },
+      {
+        "irq": 12,
+        "bank": 32,
+        "delay_us": 204.816
+      },
+      {
+        "irq": 15,
+        "bank": 0,
+        "delay_us": 238.304
+      },
+      {
+        "irq": 18,
+        "bank": 32,
+        "delay_us": 184.864
+      }
+    ]
+  },
+  "fat_error": null,
+  "movies": [],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "cycle": {
+    "passed": false,
+    "delivery_verified": false,
+    "failures": [
+      "Two LV returns required",
+      "photo_memory_not_restored",
+      "trace_process_failed"
+    ],
+    "clips": []
+  },
+  "iip_experiment": "Z50_IIP_REC_HOLD=1",
+  "avc_wait_iip": true,
+  "iip_schedule": "baseline",
+  "photo_exit": {
+    "states": [],
+    "expected_layouts": {
+      "0": {
+        "34": [
+          2278233088,
+          13920256,
+          3480064
+        ],
+        "27": [
+          4263454720,
+          24087552,
+          12043776
+        ],
+        "45": null,
+        "46": null
+      },
+      "2": {
+        "34": [
+          2278233088,
+          13920256,
+          3480064
+        ],
+        "27": [
+          4022517760,
+          35696640,
+          17848320
+        ],
+        "45": [
+          2330984448,
+          811499520,
+          27049984
+        ],
+        "46": [
+          3142483968,
+          8294400,
+          4147200
+        ]
+      }
+    },
+    "confirmed": false
+  },
+  "trace_exit": 1,
+  "attempt": 1,
+  "will_retry": false
+}

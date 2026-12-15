@@ -1,0 +1,88 @@
+{
+  "qemu_only": true,
+  "fps": 25,
+  "original_failures": [
+    "diagnostic_fault_injection"
+  ],
+  "clips": [
+    {
+      "frames": 264,
+      "seconds": 10.56,
+      "pcm_pairs": 506880,
+      "clock": {
+        "frames": 264,
+        "min_ns": 40000000,
+        "max_ns": 40000000,
+        "max_read_delay_ns": 997720,
+        "outside_1pct": 0,
+        "draining": [
+          263,
+          264
+        ]
+      },
+      "ordered_inputs": [
+        0,
+        263
+      ],
+      "pre_roll": [],
+      "preload": [],
+      "grid": {
+        "submits": 284,
+        "releases": 264,
+        "blocks": 20,
+        "without_grid": 1,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 259,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 19,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 264,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 273,
+        "fresh": 270,
+        "max_delay_ticks": 4
+      }
+    }
+  ],
+  "schedule": {
+    "extra_control_ticks": 0,
+    "ticks": 30,
+    "skipped": 15,
+    "complete": true,
+    "divisor": 2
+  },
+  "recovery": {
+    "scheduled": 15,
+    "events": {
+      "4": 15
+    },
+    "outputs": {
+      "f1": 15
+    },
+    "completed_both": 0
+  },
+  "guest_reads": {
+    "events": 264,
+    "min_ns": 39016192,
+    "median_ns": 39991816,
+    "max_ns": 40957256,
+    "mean_ns": 39999968.42585551,
+    "intervals_outside_1pct": 6,
+    "cadence_25p_within_1pct": false
+  },
+  "guest_within_1pct": false
+}

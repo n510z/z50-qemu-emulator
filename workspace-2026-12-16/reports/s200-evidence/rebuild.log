@@ -1,0 +1,30 @@
+Enabling the Z50 JPEG encoder with C:\msys64\mingw64\lib\libjpeg.a
+Enabling the Z50 x264 encoder with C:\msys64\mingw64\lib\libx264.a
+Prepared experimental Z50 QEMU overlay
+Compiling nikon-z50-display.c ...
+In file included from ../qemu-10.2.4/hw/arm/nikon-z50-display.c:448:
+../qemu-10.2.4/hw/arm/nikon-z50-h264.h: In function 'z50_h264_mmio_access':
+../qemu-10.2.4/hw/arm/nikon-z50-h264.h:824:80: warning: format '%u' expects argument of type 'unsigned int', but argument 5 has type 'uint64_t' {aka 'long long unsigned int'} [-Wformat=]
+  824 |                 fprintf(stderr, "Z50_H264_RESTART_READ width=%u mb=%u encoded=%u\n",
+      |                                                                               ~^
+      |                                                                                |
+      |                                                                                unsigned int
+      |                                                                               %llu
+  825 |                         h->coded_w, h->w_mb, (*value & 255u) + 1u);
+      |                                              ~~~~~~~~~~~~~~~~~~~~               
+      |                                                              |
+      |                                                              uint64_t {aka long long unsigned int}
+../qemu-10.2.4/hw/arm/nikon-z50-display.c: At top level:
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6508:13: warning: 'z50_drivers64_class_init' defined but not used [-Wunused-function]
+ 6508 | static void z50_drivers64_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6482:13: warning: 'z50_platform_no_heap_machine_class_init' defined but not used [-Wunused-function]
+ 6482 | static void z50_platform_no_heap_machine_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6469:13: warning: 'z50_platform_pattern_machine_class_init' defined but not used [-Wunused-function]
+ 6469 | static void z50_platform_pattern_machine_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linking qemu-system-arm.exe (471 objects) ...
+QEMU emulator version 10.2.4
+Copyright (c) 2003-2025 Fabrice Bellard and the QEMU Project developers
+Build evidence: \\vmware-host\Shared Folders\proshivka\emulator\emulator\.build\build\z50-build.json; QEMU SHA256 29b834659e3ce3073543c0bf99c9b0a9de710912071a00aa258f9fbeb97cc2b8

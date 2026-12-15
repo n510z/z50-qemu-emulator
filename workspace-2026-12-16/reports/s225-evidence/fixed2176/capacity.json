@@ -1,0 +1,76 @@
+{
+  "qemu_height": 2176,
+  "input_bytes": 14100480,
+  "input_reduction_vs_guard": 1198080,
+  "references": [
+    "0xf5553400",
+    "0xf236b000"
+  ],
+  "estimated_bytes_422_plus20": 18973440,
+  "estimated_slack": [
+    5909760,
+    16722176
+  ],
+  "hardware_dma_extent_measured": false,
+  "archive": {
+    "s208-evidence/guard1": {
+      "imp_conflict": {
+        "before": true,
+        "expanded": false,
+        "after": true
+      },
+      "ref1_offset_before": 1024,
+      "frames": 150,
+      "input_bytes": 15298560
+    },
+    "s209-evidence/guard3": {
+      "imp_conflict": {
+        "before": true,
+        "expanded": false,
+        "after": true
+      },
+      "ref1_offset_before": 1024,
+      "frames": 150,
+      "input_bytes": 15298560
+    },
+    "s210-evidence/guard-rate": {
+      "imp_conflict": {
+        "before": true,
+        "expanded": false,
+        "after": true
+      },
+      "ref1_offset_before": 1024,
+      "frames": 150,
+      "input_bytes": 15298560
+    },
+    "s210-evidence/guard72": {
+      "imp_conflict": {
+        "before": true,
+        "expanded": false,
+        "after": true
+      },
+      "ref1_offset_before": 1024,
+      "frames": 150,
+      "input_bytes": 15298560
+    },
+    "s214-evidence/take25": {
+      "imp_conflict": {
+        "before": true,
+        "expanded": false
+      },
+      "ref1_offset_before": 1024
+    }
+  },
+  "qemu": [
+    {
+      "samples": 73,
+      "initializing": 3,
+      "valid_size": 70
+    },
+    {
+      "samples": 67,
+      "initializing": 3,
+      "valid_size": 64
+    }
+  ]
+}

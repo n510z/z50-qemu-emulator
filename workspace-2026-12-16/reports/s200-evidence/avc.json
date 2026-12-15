@@ -1,0 +1,1553 @@
+{
+  "sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "reference": "20261213-111049-c2b-2688-2656-3840x2560-s26-i2-p670-x3.json",
+  "fixtures": [
+    "RAM shadow MMIO, synthetic constructor values, real Guard context pattern with rebased pointers and synthetic Y/UV addresses.",
+    "RTOS semaphore, allocation/free and signal calls substituted. Empty registry with one driver. NAL record, sync and stop interrupts injected.",
+    "Type 1 control injects a matching typed slot, packed D08 as QEMU does and terminates at callback.",
+    "Type 2 event 8 terminates at the STOP notification before RTOS cleanup.",
+    "A register budget mismatch is not a measured frame loss. Codec throughput, reference DMA, stream quality, restart, filesystem and hardware not tested."
+  ],
+  "cases": [
+    {
+      "output": [
+        3840,
+        2160
+      ],
+      "driver_type": 2,
+      "step": 3984,
+      "slot": 13028352,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x8f00",
+        "0xe04": "0x870",
+        "0x480": "0x40000f90",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x7e90",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 32400,
+      "blocks": 32400,
+      "difference": 0,
+      "exact_3_2": false,
+      "aligned": true,
+      "budget": {
+        "blocks": 32400,
+        "per_second": 810000,
+        "exceeds_51_frame": false,
+        "exceeds_51_rate": false,
+        "exceeds_52_frame": false
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0x86ef",
+        "returned_bytes": 12441600,
+        "expected_padded_bytes": 12441600,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        3840,
+        2560
+      ],
+      "driver_type": 2,
+      "step": 3984,
+      "slot": 15418368,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x8f00",
+        "0xe04": "0xa00",
+        "0x480": "0x40000f90",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x9600",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 38400,
+      "blocks": 38400,
+      "difference": 0,
+      "exact_3_2": true,
+      "aligned": true,
+      "budget": {
+        "blocks": 38400,
+        "per_second": 960000,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": false,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0x9fef",
+        "returned_bytes": 14745600,
+        "expected_padded_bytes": 14745600,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4080,
+        2720
+      ],
+      "driver_type": 2,
+      "step": 4224,
+      "slot": 17360896,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x8ff0",
+        "0xe04": "0xaa0",
+        "0x480": "0x40001080",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xa956",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 43350,
+      "blocks": 43350,
+      "difference": 0,
+      "exact_3_2": true,
+      "aligned": true,
+      "budget": {
+        "blocks": 43350,
+        "per_second": 1083750,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xa9fe",
+        "returned_bytes": 16646400,
+        "expected_padded_bytes": 16646400,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4096,
+        2730
+      ],
+      "driver_type": 2,
+      "step": 4240,
+      "slot": 17528832,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9000",
+        "0xe04": "0xaaa",
+        "0x480": "0x40001090",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xaaa0",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 43680,
+      "blocks": 43776,
+      "difference": -96,
+      "exact_3_2": false,
+      "aligned": false,
+      "budget": {
+        "blocks": 43776,
+        "per_second": 1094400,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xaaff",
+        "returned_bytes": 16809984,
+        "expected_padded_bytes": 16809984,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4096,
+        2736
+      ],
+      "driver_type": 2,
+      "step": 4240,
+      "slot": 17528832,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9000",
+        "0xe04": "0xab0",
+        "0x480": "0x40001090",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xab00",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 43776,
+      "blocks": 43776,
+      "difference": 0,
+      "exact_3_2": false,
+      "aligned": true,
+      "budget": {
+        "blocks": 43776,
+        "per_second": 1094400,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xaaff",
+        "returned_bytes": 16809984,
+        "expected_padded_bytes": 16809984,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4112,
+        2736
+      ],
+      "driver_type": 2,
+      "step": 4256,
+      "slot": 17595392,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9010",
+        "0xe04": "0xab0",
+        "0x480": "0x400010a0",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xabaa",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 43946,
+      "blocks": 43947,
+      "difference": -1,
+      "exact_3_2": false,
+      "aligned": true,
+      "budget": {
+        "blocks": 43947,
+        "per_second": 1098675,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xaa00",
+        "returned_bytes": 65664,
+        "expected_padded_bytes": 16875648,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4128,
+        2752
+      ],
+      "driver_type": 2,
+      "step": 4272,
+      "slot": 17763328,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9020",
+        "0xe04": "0xac0",
+        "0x480": "0x400010b0",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xad58",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 44376,
+      "blocks": 44376,
+      "difference": 0,
+      "exact_3_2": true,
+      "aligned": true,
+      "budget": {
+        "blocks": 44376,
+        "per_second": 1109400,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xab01",
+        "returned_bytes": 132096,
+        "expected_padded_bytes": 17040384,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4176,
+        2784
+      ],
+      "driver_type": 2,
+      "step": 4320,
+      "slot": 18170880,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9050",
+        "0xe04": "0xae0",
+        "0x480": "0x400010e0",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xb166",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 45414,
+      "blocks": 45414,
+      "difference": 0,
+      "exact_3_2": true,
+      "aligned": true,
+      "budget": {
+        "blocks": 45414,
+        "per_second": 1135350,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xad04",
+        "returned_bytes": 334080,
+        "expected_padded_bytes": 17438976,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4200,
+        2800
+      ],
+      "driver_type": 2,
+      "step": 4352,
+      "slot": 18409472,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9068",
+        "0xe04": "0xaf0",
+        "0x480": "0x40001100",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xb31a",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 45850,
+      "blocks": 46025,
+      "difference": -175,
+      "exact_3_2": true,
+      "aligned": false,
+      "budget": {
+        "blocks": 46025,
+        "per_second": 1150625,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xae06",
+        "returned_bytes": 470400,
+        "expected_padded_bytes": 17673600,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4200,
+        2816
+      ],
+      "driver_type": 2,
+      "step": 4352,
+      "slot": 18513920,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9068",
+        "0xe04": "0xb00",
+        "0x480": "0x40001100",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xb420",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 46112,
+      "blocks": 46288,
+      "difference": -176,
+      "exact_3_2": false,
+      "aligned": false,
+      "budget": {
+        "blocks": 46288,
+        "per_second": 1157200,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xaf06",
+        "returned_bytes": 473088,
+        "expected_padded_bytes": 17774592,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4224,
+        2816
+      ],
+      "driver_type": 2,
+      "step": 4368,
+      "slot": 18582528,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9080",
+        "0xe04": "0xb00",
+        "0x480": "0x40001110",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xb580",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 46464,
+      "blocks": 46464,
+      "difference": 0,
+      "exact_3_2": true,
+      "aligned": true,
+      "budget": {
+        "blocks": 46464,
+        "per_second": 1161600,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xaf07",
+        "returned_bytes": 540672,
+        "expected_padded_bytes": 17842176,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4320,
+        2880
+      ],
+      "driver_type": 2,
+      "step": 4464,
+      "slot": 19419136,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x90e0",
+        "0xe04": "0xb40",
+        "0x480": "0x40001170",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xbdd8",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 48600,
+      "blocks": 48600,
+      "difference": 0,
+      "exact_3_2": true,
+      "aligned": true,
+      "budget": {
+        "blocks": 48600,
+        "per_second": 1215000,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xb30d",
+        "returned_bytes": 967680,
+        "expected_padded_bytes": 18662400,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        4608,
+        3072
+      ],
+      "driver_type": 2,
+      "step": 4752,
+      "slot": 22040576,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x9200",
+        "0xe04": "0xc00",
+        "0x480": "0x40001290",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xd800",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 55296,
+      "blocks": 55296,
+      "difference": 0,
+      "exact_3_2": true,
+      "aligned": true,
+      "budget": {
+        "blocks": 55296,
+        "per_second": 1382400,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xbf1f",
+        "returned_bytes": 2359296,
+        "expected_padded_bytes": 21233664,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    },
+    {
+      "output": [
+        5568,
+        3712
+      ],
+      "driver_type": 2,
+      "step": 5712,
+      "slot": 31976448,
+      "reads": [
+        [
+          "start",
+          "0x4f0"
+        ],
+        [
+          "start",
+          "0x490"
+        ],
+        [
+          "start",
+          "0x498"
+        ],
+        [
+          "nal",
+          "0xea4"
+        ],
+        [
+          "stop",
+          "0x4ac"
+        ],
+        [
+          "stop",
+          "0x4a4"
+        ]
+      ],
+      "hits": [
+        "0x102ab4c0",
+        "0x102aac10",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356",
+        "0x10293552",
+        "0x104d5356"
+      ],
+      "regs": {
+        "0xe00": "0x95c0",
+        "0xe04": "0xe80",
+        "0x480": "0x40001650",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x13b60",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      },
+      "callbacks": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "signals": [
+        "0x40"
+      ],
+      "nal": [
+        1,
+        5,
+        74565,
+        "0x8af00080"
+      ],
+      "level": 51,
+      "c80": 80736,
+      "blocks": 80736,
+      "difference": 0,
+      "exact_3_2": true,
+      "aligned": true,
+      "budget": {
+        "blocks": 80736,
+        "per_second": 2018400,
+        "exceeds_51_frame": true,
+        "exceeds_51_rate": true,
+        "exceeds_52_frame": true
+      },
+      "type1_control": {
+        "reads": [
+          [
+            "type1_irq_800",
+            "0xfc0"
+          ],
+          [
+            "type1_irq_800",
+            "0xd08"
+          ],
+          [
+            "type1_irq_800",
+            "0x4d4"
+          ]
+        ],
+        "packed": "0xe75b",
+        "returned_bytes": 8196096,
+        "expected_padded_bytes": 31002624,
+        "callback": 2,
+        "hits": [
+          "0x104d5842"
+        ]
+      }
+    }
+  ]
+}

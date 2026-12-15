@@ -1,0 +1,45 @@
+{
+  "ages": {
+    "6": 5,
+    "7": 31,
+    "8": 32,
+    "9": 32,
+    "10": 31,
+    "11": 1
+  },
+  "frames": 132,
+  "anomalies": [],
+  "unused_preloads": [],
+  "wi_inputs": {
+    "matched": 132,
+    "unused_after_stop": 6,
+    "duplicates": []
+  },
+  "guest_reads": {
+    "max_phase_ns": 65192,
+    "end_phase_ns": 8744,
+    "outliers": []
+  },
+  "stop": {
+    "rec_pending": 3,
+    "reset_pending": 0,
+    "first_encoder_gap": 0,
+    "drain_pending": 2,
+    "drain_jobs": 2,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 74.875
+  },
+  "released": true,
+  "attempts": 1,
+  "fps": 25,
+  "seconds": 5.28,
+  "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+  "guest": "0f605934a656d105aeaf8951376c8c711805df2af07432c7471fa116cbc42e88",
+  "mov": "3ad8b17fa0cd44fcba89502657003101a2c54f20fbbcafd485139495a03c86cc",
+  "preview_ns": "66666668",
+  "cpu_shift": "3",
+  "movie_and_input_verified": true,
+  "failures": [],
+  "passed": true
+}

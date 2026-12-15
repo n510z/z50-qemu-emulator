@@ -1,0 +1,118 @@
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 352, in record
+    rep['during'] = during(c)                      # extra reads of the running take (caller's own)
+                    ^^^^^^^^^
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 403, in during
+    v = telemetry(c)
+        ^^^^^^^^^^^^
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 268, in telemetry
+    v = sample(c.words)
+        ^^^^^^^^^^^^^^^
+  File "Z:\proshivka\open+lut\s174-tools\s214_stop.py", line 43, in sample
+    v = events(words)
+        ^^^^^^^^^^^^^
+  File "Z:\proshivka\open+lut\s174-tools\s214_stop.py", line 32, in events
+    event = words(addr, 1)[0]
+            ^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 84, in words
+    p = self._ok(self.cam.send(0x94FD, (FEE2, addr + 4 * i, 0, 0, 0)), f'FEE2 {addr + 4 * i:#x}')
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 196, in send
+    return self._response(self._execute(self._command_values(CMD_EXEC_NO_DATA, opcode, params)))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 186, in _execute
+    raise OSError(f"WPD command HRESULT 0x{hr & 0xffffffff:08X}")
+OSError: WPD command HRESULT 0x800703E3
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 384, in record
+    c.write(P, bytes(4))
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 102, in write
+    self._ok(self.cam.write(0x94FE, (FEE3, addr + off, len(part), 0, 0), part), f'FEE3 {addr + off:#x}')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 237, in write
+    begin = self._execute(v)
+            ^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 168, in _execute
+    result_values = self.dev.SendCommand(0, values)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ctypes.COMError: (-2147023901, 'Операция ввода/вывода была прервана из-за завершения потока команд или по запросу приложения.', (None, None, None, 0, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 443, in take
+    res = lc.record(mode, p, seconds=0, at=(), d0a0=1, during=during,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 393, in record
+    c.write(P, bytes(4))
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 102, in write
+    self._ok(self.cam.write(0x94FE, (FEE3, addr + off, len(part), 0, 0), part), f'FEE3 {addr + off:#x}')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 237, in write
+    begin = self._execute(v)
+            ^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 168, in _execute
+    result_values = self.dev.SendCommand(0, values)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ctypes.COMError: (-2144731134, 'Завершение работы уже вызвано для этого объекта или объекта, являющегося владельцем данного объекта.', (None, None, None, 0, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\s174-tools\s201_capacity.py", line 337, in run
+    gate_probe(c, live)
+  File "Z:\proshivka\open+lut\s174-tools\s208_gate.py", line 66, in gate
+    save("gate", probe(c, state))
+                 ^^^^^^^^^^^^^^^
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 450, in take
+    wait_idle(c)
+  File "Z:\proshivka\open+lut\s174-tools\s208_wi.py", line 113, in wait_idle
+    if c.word(0xC1816A40) == 0 and not c.word(0xC18C0608) & 0xFF00:
+       ^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 89, in word
+    return self.words(addr, 1)[0]
+           ^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 84, in words
+    p = self._ok(self.cam.send(0x94FD, (FEE2, addr + 4 * i, 0, 0, 0)), f'FEE2 {addr + 4 * i:#x}')
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 196, in send
+    return self._response(self._execute(self._command_values(CMD_EXEC_NO_DATA, opcode, params)))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 168, in _execute
+    result_values = self.dev.SendCommand(0, values)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ctypes.COMError: (-2144731134, 'Завершение работы уже вызвано для этого объекта или объекта, являющегося владельцем данного объекта.', (None, None, None, 0, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 536, in <module>
+    capture(a.camera, a.step, a.hold)
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 466, in capture
+    trial(folder, take, padded=True, before_probe=before)
+  File "Z:\proshivka\open+lut\s174-tools\s208_gate.py", line 86, in trial
+    run(c, lc, save, True, reserve=True, gate_probe=gate, padded=padded)
+  File "Z:\proshivka\open+lut\s174-tools\s201_capacity.py", line 339, in run
+    idle()
+  File "Z:\proshivka\open+lut\s174-tools\s201_capacity.py", line 224, in idle
+    st = lc.preview_state(c)
+         ^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 277, in preview_state
+    svc = c.word(0xC18C05F8)
+          ^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 89, in word
+    return self.words(addr, 1)[0]
+           ^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 84, in words
+    p = self._ok(self.cam.send(0x94FD, (FEE2, addr + 4 * i, 0, 0, 0)), f'FEE2 {addr + 4 * i:#x}')
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 196, in send
+    return self._response(self._execute(self._command_values(CMD_EXEC_NO_DATA, opcode, params)))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka/emulator/tools/z50_usb\z50_ptp.py", line 168, in _execute
+    result_values = self.dev.SendCommand(0, values)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ctypes.COMError: (-2144731134, 'Завершение работы уже вызвано для этого объекта или объекта, являющегося владельцем данного объекта.', (None, None, None, 0, None))

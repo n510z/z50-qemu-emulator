@@ -1,0 +1,288 @@
+[
+  {
+    "run": "206long",
+    "attempt": 1,
+    "qemu": "6dbac8d9185feea48799d125d4fd6e8e0f9637e47f07a7bfd77df9c0cf165db3",
+    "profile": "lab-uhd-40",
+    "keys": [],
+    "fault_task": null,
+    "pc": null,
+    "timeout": true,
+    "preview": null,
+    "stop": [],
+    "returned": null,
+    "failed": [
+      "uhd_isp_window_unconfirmed",
+      "uhd_live_view_unconfirmed",
+      "uhd_record_profile_unconfirmed",
+      "rec_barrier_not_confirmed",
+      "iip_to_x264_not_confirmed",
+      "wi_input_order_not_confirmed",
+      "m3_handshake_not_confirmed",
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ]
+  },
+  {
+    "run": "206a",
+    "attempt": 1,
+    "qemu": "6dbac8d9185feea48799d125d4fd6e8e0f9637e47f07a7bfd77df9c0cf165db3",
+    "profile": "lab-uhd-40",
+    "keys": [],
+    "fault_task": "LVIIP",
+    "pc": "1012F33C",
+    "timeout": false,
+    "preview": null,
+    "stop": [],
+    "returned": null,
+    "failed": [
+      "uhd_isp_window_unconfirmed",
+      "uhd_record_profile_unconfirmed",
+      "rec_barrier_not_confirmed",
+      "iip_to_x264_not_confirmed",
+      "wi_input_order_not_confirmed",
+      "m3_handshake_not_confirmed",
+      "firmware_fault",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ]
+  },
+  {
+    "run": "206b",
+    "attempt": 1,
+    "qemu": "6dbac8d9185feea48799d125d4fd6e8e0f9637e47f07a7bfd77df9c0cf165db3",
+    "profile": "lab-uhd-40",
+    "keys": [],
+    "fault_task": "APPLV",
+    "pc": "10411C88",
+    "timeout": false,
+    "preview": null,
+    "stop": [],
+    "returned": null,
+    "failed": [
+      "uhd_isp_window_unconfirmed",
+      "uhd_live_view_unconfirmed",
+      "uhd_record_profile_unconfirmed",
+      "iip_to_x264_not_confirmed",
+      "wi_input_order_not_confirmed",
+      "m3_handshake_not_confirmed",
+      "firmware_fault",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ]
+  },
+  {
+    "run": "206c",
+    "attempt": 1,
+    "qemu": "6dbac8d9185feea48799d125d4fd6e8e0f9637e47f07a7bfd77df9c0cf165db3",
+    "profile": "lab-uhd-40",
+    "keys": [],
+    "fault_task": "LVIIP",
+    "pc": "1012F33C",
+    "timeout": false,
+    "preview": null,
+    "stop": [],
+    "returned": null,
+    "failed": [
+      "uhd_isp_window_unconfirmed",
+      "uhd_record_profile_unconfirmed",
+      "rec_barrier_not_confirmed",
+      "iip_to_x264_not_confirmed",
+      "wi_input_order_not_confirmed",
+      "m3_handshake_not_confirmed",
+      "firmware_fault",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ]
+  },
+  {
+    "run": "206d",
+    "attempt": 1,
+    "qemu": "6dbac8d9185feea48799d125d4fd6e8e0f9637e47f07a7bfd77df9c0cf165db3",
+    "profile": "lab-shadow-4176",
+    "keys": [],
+    "fault_task": "LVIIP",
+    "pc": "1012F33C",
+    "timeout": false,
+    "preview": null,
+    "stop": [],
+    "returned": null,
+    "failed": [
+      "split_stop_unverified",
+      "shadow_layout_unconfirmed",
+      "uhd_isp_window_unconfirmed",
+      "uhd_record_profile_unconfirmed",
+      "rec_barrier_not_confirmed",
+      "iip_to_x264_not_confirmed",
+      "wi_input_order_not_confirmed",
+      "m3_handshake_not_confirmed",
+      "firmware_fault",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed",
+      "photo_memory_not_restored"
+    ]
+  },
+  {
+    "run": "206imp",
+    "attempt": 1,
+    "qemu": "6dbac8d9185feea48799d125d4fd6e8e0f9637e47f07a7bfd77df9c0cf165db3",
+    "profile": "lab-shadow-4176",
+    "keys": [],
+    "fault_task": null,
+    "pc": null,
+    "timeout": true,
+    "preview": null,
+    "stop": [],
+    "returned": null,
+    "failed": [
+      "split_stop_unverified",
+      "shadow_layout_unconfirmed",
+      "uhd_isp_window_unconfirmed",
+      "uhd_record_profile_unconfirmed",
+      "rec_barrier_not_confirmed",
+      "iip_to_x264_not_confirmed",
+      "wi_input_order_not_confirmed",
+      "m3_handshake_not_confirmed",
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed",
+      "photo_memory_not_restored"
+    ]
+  },
+  {
+    "run": "206imp",
+    "attempt": 2,
+    "qemu": "6dbac8d9185feea48799d125d4fd6e8e0f9637e47f07a7bfd77df9c0cf165db3",
+    "profile": "lab-shadow-4176",
+    "keys": [
+      135.578,
+      188.141
+    ],
+    "fault_task": null,
+    "pc": null,
+    "timeout": false,
+    "preview": null,
+    "stop": [
+      36
+    ],
+    "returned": 295.375,
+    "failed": []
+  },
+  {
+    "run": "206e",
+    "attempt": 1,
+    "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+    "profile": "lab-uhd-40",
+    "keys": [
+      45.031,
+      354.0
+    ],
+    "fault_task": null,
+    "pc": null,
+    "timeout": false,
+    "preview": "66666668",
+    "stop": [
+      606
+    ],
+    "returned": 441.563,
+    "failed": [
+      "repeated_iip_buffers",
+      "wi_input_order_not_confirmed"
+    ]
+  },
+  {
+    "run": "206f",
+    "attempt": 1,
+    "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+    "profile": "lab-shadow-4176",
+    "keys": [
+      49.328,
+      142.828
+    ],
+    "fault_task": null,
+    "pc": null,
+    "timeout": false,
+    "preview": "66666668",
+    "stop": [
+      132
+    ],
+    "returned": 228.188,
+    "failed": []
+  },
+  {
+    "run": "206again",
+    "attempt": 1,
+    "qemu": "ea068aadcc8f0dbafb63b9ed026f07d6a2e973df82edf6c3bf12aaed201e2214",
+    "profile": "lab-shadow-4176",
+    "keys": [
+      156.703,
+      268.235
+    ],
+    "fault_task": null,
+    "pc": null,
+    "timeout": false,
+    "preview": "66666668",
+    "stop": [
+      54
+    ],
+    "returned": 424.703,
+    "failed": []
+  },
+  {
+    "run": "206minute",
+    "attempt": 1,
+    "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+    "profile": "lab-shadow-4176",
+    "keys": [
+      88.718,
+      1486.953
+    ],
+    "fault_task": null,
+    "pc": null,
+    "timeout": false,
+    "preview": "66666668",
+    "stop": [
+      1506
+    ],
+    "returned": 1585.39,
+    "failed": []
+  },
+  {
+    "run": "206fast",
+    "attempt": 1,
+    "qemu": "ea068aadcc8f0dbafb63b9ed026f07d6a2e973df82edf6c3bf12aaed201e2214",
+    "profile": "lab-uhd-40",
+    "keys": [
+      149.687,
+      910.375
+    ],
+    "fault_task": null,
+    "pc": null,
+    "timeout": false,
+    "preview": "66666668",
+    "stop": [
+      606
+    ],
+    "returned": 1053.531,
+    "failed": []
+  }
+]

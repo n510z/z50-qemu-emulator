@@ -1,0 +1,45 @@
+test_record_cleanup (unittest.loader._FailedTest.test_record_cleanup) ... ERROR
+test_adjacent_stop (unittest.loader._FailedTest.test_adjacent_stop) ... ERROR
+
+======================================================================
+ERROR: test_record_cleanup (unittest.loader._FailedTest.test_record_cleanup)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_record_cleanup
+Traceback (most recent call last):
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 141, in loadTestsFromName
+    module = __import__(module_name)
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\test_record_cleanup.py", line 6, in <module>
+    import livecore as lc
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 30, in <module>
+    import encprobe as ep                              # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\enctest2\encprobe.py", line 22, in <module>
+    from video_profiles_lab import assemble, constant
+  File "Z:\proshivka/emulator/tools\video_profiles_lab.py", line 5, in <module>
+    from keystone import Ks, KS_ARCH_ARM, KS_MODE_THUMB
+ModuleNotFoundError: No module named 'keystone'
+
+
+======================================================================
+ERROR: test_adjacent_stop (unittest.loader._FailedTest.test_adjacent_stop)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_adjacent_stop
+Traceback (most recent call last):
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 141, in loadTestsFromName
+    module = __import__(module_name)
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\test_adjacent_stop.py", line 9, in <module>
+    import livecore as lc
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\live\livecore.py", line 30, in <module>
+    import encprobe as ep                              # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\mv10\apps\enctest2\encprobe.py", line 22, in <module>
+    from video_profiles_lab import assemble, constant
+  File "Z:\proshivka/emulator/tools\video_profiles_lab.py", line 5, in <module>
+    from keystone import Ks, KS_ARCH_ARM, KS_MODE_THUMB
+ModuleNotFoundError: No module named 'keystone'
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+FAILED (errors=2)

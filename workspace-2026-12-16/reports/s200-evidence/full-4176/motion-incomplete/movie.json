@@ -1,0 +1,226 @@
+{
+  "input_path": {
+    "transfers": 27,
+    "wi_order": true,
+    "m3_handshake": true,
+    "phase_frames": 0,
+    "phase_order": false,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": 0,
+    "grids": 0,
+    "distinct_slots": 27,
+    "contiguous": true,
+    "input_frames": 4,
+    "windows": [
+      1
+    ],
+    "geometries": [
+      "4176x2784"
+    ],
+    "sensor_spans": [
+      [
+        2,
+        3723
+      ]
+    ],
+    "submitted_only": 23,
+    "x264": true,
+    "errors": 0
+  },
+  "keys": [
+    95.75,
+    152.719
+  ],
+  "return_to_live_view_s": 292.375,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": 12,
+  "timestamps": [
+    [
+      2026,
+      12,
+      13,
+      8,
+      29,
+      24,
+      0,
+      522
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "drained_from": [],
+  "encoder_stops": [
+    27
+  ],
+  "encoder_timing": {
+    "frame_irqs": 27,
+    "stop_ms": 1817.055,
+    "bank_refills": [
+      {
+        "irq": 3,
+        "bank": 0,
+        "delay_us": 4008.432
+      },
+      {
+        "irq": 6,
+        "bank": 32,
+        "delay_us": 3827.608
+      },
+      {
+        "irq": 9,
+        "bank": 0,
+        "delay_us": 3719.584
+      },
+      {
+        "irq": 12,
+        "bank": 32,
+        "delay_us": 3647.016
+      },
+      {
+        "irq": 15,
+        "bank": 0,
+        "delay_us": 3790.496
+      },
+      {
+        "irq": 18,
+        "bank": 32,
+        "delay_us": 3767.984
+      },
+      {
+        "irq": 21,
+        "bank": 0,
+        "delay_us": 3477.432
+      },
+      {
+        "irq": 24,
+        "bank": 32,
+        "delay_us": 3614.416
+      },
+      {
+        "irq": 27,
+        "bank": 0,
+        "delay_us": 3402.648
+      }
+    ]
+  },
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 1819403,
+      "fat_times": {
+        "created": "2026-12-13T08:29:24",
+        "modified": "2026-12-13T08:29:24",
+        "creation_10ms": 54
+      },
+      "created_matches_wi": true,
+      "creation_delta_ms": 18,
+      "decoded_frames": 27,
+      "distinct_frames": 27,
+      "decode_time_base": "1/25",
+      "dimensions": "4176x2784",
+      "audio": {
+        "decoded_stereo_samples_48k": 51840,
+        "silent": true,
+        "duration_s": 1.08,
+        "video_s": 1.08,
+        "delta_samples": 0.0,
+        "expected_wi_samples": 51840,
+        "length_match": true
+      }
+    }
+  ],
+  "multiple_frames": true,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "native_dates_match": false,
+  "previews": {},
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "native_mov_date_not_confirmed",
+      "missing_wi_previews"
+    ],
+    "idle_frame_advance": 5,
+    "start_barrier": {
+      "completed": true,
+      "events": 5,
+      "signalled": true,
+      "frames": 2,
+      "wall_s": 1.968
+    },
+    "startup_last": {
+      "t": 95.75,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 0,
+      "output_balance": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 73,
+      "sequence": 60
+    },
+    "startup_peak_queue": 15,
+    "observed_start_s": 109.453,
+    "rec_to_start_s": 13.703,
+    "last": {
+      "t": 292.375,
+      "mode": 25,
+      "ready": 3,
+      "lock": 0,
+      "queue": 0,
+      "cap_sm": 2,
+      "prep": 0,
+      "rec_state": 0,
+      "input_balance": 1,
+      "output_balance": 3,
+      "card_allowed": 1,
+      "card_state": 0,
+      "lens_mount": "01010201",
+      "error_mask": 0,
+      "service": "09",
+      "workers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "allocated": 29,
+      "sequence": 13
+    }
+  },
+  "attempt": 1,
+  "will_retry": false
+}

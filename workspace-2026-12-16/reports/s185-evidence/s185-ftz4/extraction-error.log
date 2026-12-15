@@ -1,0 +1,12 @@
+{"t": 320.015, "name": "sample", "pc": "0x10456dde", "error_mask": 0, "error_1814": 0, "wait_mask": 747, "fe_flags": 2, "fe_drain": 0, "fe_pending": 0, "fe_context": "05050502050200010000000097810710e9900710", "svc15": "00090518062000000414020000020202230000000000000000000000010000020206000000000000", "cap_sm": 2, "allocated": 799, "submitted": 1446, "stop_count": 9, "stop_acks": 0, "retained_count": 0, "output_balance": 3, "input_balance": 1, "output_live": 24, "ready": 3, "lvsub": "0200", "lock": 0, "mode": 24, "prep": 0, "movie_buffer": 0, "setting": 1, "remaining_ms": 1036000, "card_allowed": 1, "card_state": 0, "volume_event": 1, "media_state": 5, "media_second": 1, "media_index": 0, "output_request": 1, "output_mode": 2, "display_block": 0, "display_mask": 1, "display_config": "d002e00100002600d002ba018007380408011c007806bc0301000000", "frame_control": "0102180000000000d873aac24871aac243231410df6b1410237614105576141000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000e0300000e03000001000000000000001200000000000000", "lens_service": "0012", "lens_mount": "01010201", "op": 18, "callback": "0x1006547b", "event1": 0, "lvsvc": "0303000001038b00", "obj": [0, 0, 0], "capture": "07040400", "queue": 0, "callbacks": "b74006107b540610", "keys": "0300000000000100", "rec_state": 0, "rec_result": 1, "rec_words": [0, 0, 0]}
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\s174-tools\s174_trace.py", line 672, in <module>
+    from s178_ui import inspect_card
+
+  File "Z:\proshivka\open+lut\s174-tools\s174_trace.py", line 656, in main
+    s.close()
+             
+  File "Z:\proshivka\open+lut\s174-tools\s178_ui.py", line 61, in inspect_card
+    after = fat_list.entries(card, timestamps=timestamps if og_chart else None)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: entries() got an unexpected keyword argument 'timestamps'

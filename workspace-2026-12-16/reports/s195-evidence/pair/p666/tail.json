@@ -1,0 +1,122 @@
+{
+  "name": "DSC_0015.MOV",
+  "frames": 153,
+  "previews": {
+    "NCTH": [
+      160,
+      120
+    ],
+    "NCVW": [
+      3840,
+      2160
+    ],
+    "NCM1": [
+      640,
+      360
+    ]
+  },
+  "created": "2019-01-16T20:27:03+00:00",
+  "jumps": [],
+  "bad_tail": 3,
+  "last": {
+    "149": {
+      "Y": {
+        "rows": 0,
+        "zero_mae": 0.8677,
+        "best_mae": 0.8677,
+        "at400_mae": 50.3041,
+        "corr": 0.99982
+      },
+      "Cb": {
+        "rows": 0,
+        "zero_mae": 0.3363,
+        "best_mae": 0.3363,
+        "at400_mae": 11.1251,
+        "corr": 0.99946
+      },
+      "Cr": {
+        "rows": 0,
+        "zero_mae": 0.2696,
+        "best_mae": 0.2696,
+        "at400_mae": 8.3444,
+        "corr": 0.99964
+      }
+    },
+    "150": {
+      "Y": {
+        "rows": 0,
+        "zero_mae": 1.4836,
+        "best_mae": 1.4836,
+        "at400_mae": 50.1054,
+        "corr": 0.99906
+      },
+      "Cb": {
+        "rows": 402,
+        "zero_mae": 9.3658,
+        "best_mae": 2.1567,
+        "at400_mae": 2.3127,
+        "corr": 0.88092
+      },
+      "Cr": {
+        "rows": 402,
+        "zero_mae": 7.16,
+        "best_mae": 1.5021,
+        "at400_mae": 1.5447,
+        "corr": 0.55981
+      }
+    },
+    "151": {
+      "Y": {
+        "rows": 0,
+        "zero_mae": 1.4984,
+        "best_mae": 1.4984,
+        "at400_mae": 50.1057,
+        "corr": 0.99905
+      },
+      "Cb": {
+        "rows": 402,
+        "zero_mae": 9.5295,
+        "best_mae": 2.0142,
+        "at400_mae": 2.1886,
+        "corr": 0.88452
+      },
+      "Cr": {
+        "rows": 402,
+        "zero_mae": 7.2612,
+        "best_mae": 1.4198,
+        "at400_mae": 1.4687,
+        "corr": 0.56996
+      }
+    },
+    "152": {
+      "Y": {
+        "rows": 0,
+        "zero_mae": 34.377,
+        "best_mae": 34.377,
+        "at400_mae": 60.6204,
+        "corr": 0.56947
+      },
+      "Cb": {
+        "rows": 314,
+        "zero_mae": 10.2976,
+        "best_mae": 2.6659,
+        "at400_mae": 4.8926,
+        "corr": 0.92843
+      },
+      "Cr": {
+        "rows": 345,
+        "zero_mae": 7.8172,
+        "best_mae": 1.5118,
+        "at400_mae": 2.1701,
+        "corr": 0.81302
+      }
+    }
+  },
+  "audio_samples": 293760,
+  "audio_rate": 48000,
+  "channels": 2,
+  "audio_matches": true,
+  "seconds": 6.12,
+  "video": "h264",
+  "audio": "pcm_s16le"
+}

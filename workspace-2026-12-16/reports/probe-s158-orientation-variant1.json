@@ -1,0 +1,213 @@
+[
+ {
+  "t": 1.8,
+  "name": "orientation_subscribe",
+  "pc": "0x101b055c",
+  "lr": "0x102038eb",
+  "r0": "0x101fbc43",
+  "r1": "0x00000000",
+  "packet": "T05thread:02;",
+  "r2": "0x60000013",
+  "bus": null,
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 3.7,
+  "name": "bus_transfer",
+  "pc": "0x10118a60",
+  "lr": "0x101187cd",
+  "r0": "0x00020010",
+  "r1": "0xc507e7d0",
+  "packet": "T05thread:02;",
+  "r2": "0x00000049",
+  "bus": "01004900f8e707c500000000030000000000000001000000",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 4.2,
+  "name": "bus_transfer",
+  "pc": "0x10118a60",
+  "lr": "0x1021aa0d",
+  "r0": "0x00020004",
+  "r1": "0xc5065bb0",
+  "packet": "T05thread:01;",
+  "r2": "0x00000002",
+  "bus": "01003800c45b06c500000000020000000000000040000310",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.8,
+  "name": "orientation_init",
+  "pc": "0x101b0a42",
+  "lr": "0x101b011f",
+  "r0": "0x00000001",
+  "r1": "0x00000000",
+  "packet": "T05thread:02;",
+  "r2": "0x000003e8",
+  "bus": null,
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.8,
+  "name": "orientation_reg",
+  "pc": "0x101afb8c",
+  "lr": "0x101b0a5f",
+  "r0": "0x0000002a",
+  "r1": "0xc507b7d0",
+  "packet": "T05thread:02;",
+  "r2": "0x00000001",
+  "bus": null,
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.9,
+  "name": "bus_transfer",
+  "pc": "0x10118a60",
+  "lr": "0x101afbef",
+  "r0": "0x00020020",
+  "r1": "0xc507b798",
+  "packet": "T05thread:02;",
+  "r2": "0x00000001",
+  "bus": "01001d0098b607c50000000002000000000000003080ffff",
+  "ctx28": "0000000f"
+ },
+ {
+  "final": {
+   "p00": "00000000",
+   "p08": "00000105",
+   "p28": "0000000a"
+  },
+  "power": [
+   0,
+   255,
+   3246504804
+  ],
+  "d75c": "010000000a060600000200000000000000000000",
+  "e508": "0000000001000000000000000100000000000000000000000000000000000000",
+  "screen": "d10000018b8c20101c00000000200000010000000000000041505049444c45008301000147756949644576319f8d051000000000000000006f9827107d982710899a2710c39a2710d39a2710d59a27105f9b2710799b27107b9b27107d9b2710819b2710859b2710899b27108d9b2710919b27100100000069a6271051aa27100fab27100fab27103bab27100000000000000000000000000000000000000000000000001700000000000000ae00ad00",
+  "orientation": "01007700589bd4c1000000000000000001000000000000000000000000000000143d80c143bc1f1041cd1f1020000200ffffffff",
+  "orientation_data": "0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000001000000000000000000010000000000000000000000000000000000000000000100000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000807f1dcb",
+  "lcd": {
+   "live_on": "0x0",
+   "live_format": "0x0",
+   "live_size": "0x0",
+   "live_position": "0x0",
+   "osd_on": "0x0",
+   "osd_format": "0x0",
+   "osd_size": "0x0",
+   "osd_color": "0x0",
+   "osd_alpha": "0x0"
+  },
+  "provenance": {
+   "firmware": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\mv10\\apps\\out\\usbw\\EG1630WO.BIN",
+    "bytes": 31429678,
+    "sha256": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac"
+   },
+   "qemu": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "bytes": 9974438,
+    "sha256": "412d74e0d14cabc88b1bd5e7fe8e3df16e0fbf5f4dcadb05ec3865e8d24a11ba"
+   },
+   "generator": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+    "bytes": 94049,
+    "sha256": "40835a7e04b4339eedfc24fb6b92ef719525af737c01eea7bdaf53d37e4a1ad5"
+   },
+   "overlay": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 220350,
+    "sha256": "f475b5a931e0098e00e0e830333a17164a69ca708e6043b5fdd2f39d1dfab194"
+   },
+   "python": "3.12.14",
+   "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+   "overlays": [
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+     "bytes": 11928,
+     "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+     "bytes": 220350,
+     "sha256": "f475b5a931e0098e00e0e830333a17164a69ca708e6043b5fdd2f39d1dfab194"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+     "bytes": 10755,
+     "sha256": "c644ab48e170d3ec85247a53a8e0c0fcba4b38545094434cebb0f2e553c06f4f"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+     "bytes": 28417,
+     "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+     "bytes": 4246,
+     "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+     "bytes": 8104,
+     "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+     "bytes": 97360,
+     "sha256": "7e1de3f3aacfdbeb06d60a62aef12a9ba093a0e421c23cbe6eb3985f568a6612"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+     "bytes": 1708,
+     "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+    }
+   ],
+   "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+   "binary_matches_build_manifest": false,
+   "source_matches_build_manifest": false,
+   "command": [
+    "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "-M",
+    "nikon-z50-display",
+    "-smp",
+    "2",
+    "-accel",
+    "tcg,thread=single",
+    "-display",
+    "none",
+    "-serial",
+    "none",
+    "-monitor",
+    "none",
+    "-chardev",
+    "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\probe-s158-orientation-variant1\\uart.log",
+    "-bios",
+    "\\\\vmware-host\\Shared Folders\\proshivka\\mv10\\apps\\out\\usbw\\EG1630WO.BIN",
+    "-device",
+    "loader,addr=0x10020000,cpu-num=0",
+    "-device",
+    "loader,addr=0x10020000,cpu-num=1",
+    "-gdb",
+    "tcp:127.0.0.1:61095",
+    "-S",
+    "-icount",
+    "shift=6,align=off,sleep=off",
+    "-d",
+    "guest_errors"
+   ],
+   "device_options": {
+    "Z50_MMIO_QUIET": "1",
+    "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\probe-s158-orientation-variant1\\graphics",
+    "Z50_RESEARCH_SHA256": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+    "Z50_RESEARCH_LENGTH": "31429678",
+    "Z50_EXMCU_TEST_DEVICE": "1",
+    "Z50_EXMCU_SYSTEM": "1",
+    "Z50_EXMCU_SYSTEM_STATUS": "0",
+    "Z50_EXMCU_SYSTEM_PUSH": "03000000000000000000000000000001000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100",
+    "Z50_EXMCU_BOOT_FRAMES": "500:16:2:01000000010000000000000034000000340000001800000000000000de150000ac1e00000000000060000000db8ec4230000000000000000000000000000000000000000000000000000000000000000010c0c0c0c0c0c0c0c0c0c0c50042003cb5500f4;200:4:2:13000000f1000000dd0b000000000000110b110b110b110b000000000000000000000000000000001e00000000001307d20544058307000000000000000000000000000000000000000000000000000000000000000000000000000000000000;200:4:2:03000000000000000100000000000000000000000000000000000000000000000000000000100000;800:4:2:130000000000000000000000000000000000000000000000000000000000000000000000000000000f0000009b09b205b905a0040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;1300:2:2:01000000010000000000000000000003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000",
+    "Z50_ORIENTATION_VARIANT": "1"
+   }
+  }
+ }
+]

@@ -1,0 +1,15 @@
+Prepared experimental Z50 QEMU overlay
+Compiling nikon-z50-display.c ...
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6199:13: warning: 'z50_drivers64_class_init' defined but not used [-Wunused-function]
+ 6199 | static void z50_drivers64_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6173:13: warning: 'z50_platform_no_heap_machine_class_init' defined but not used [-Wunused-function]
+ 6173 | static void z50_platform_no_heap_machine_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6160:13: warning: 'z50_platform_pattern_machine_class_init' defined but not used [-Wunused-function]
+ 6160 | static void z50_platform_pattern_machine_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linking qemu-system-arm.exe (471 objects) ...
+QEMU emulator version 10.2.4
+Copyright (c) 2003-2025 Fabrice Bellard and the QEMU Project developers
+Build evidence: \\vmware-host\Shared Folders\proshivka\emulator\emulator\.build\build\z50-build.json; QEMU SHA256 81c753beb545b6090e6051f49ab80ca7e18e8cfddd7308fd6c17c2da4974eaad

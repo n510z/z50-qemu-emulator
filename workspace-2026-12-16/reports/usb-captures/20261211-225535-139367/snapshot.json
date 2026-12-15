@@ -1,0 +1,4151 @@
+{
+  "schema": 1,
+  "kind": "hardware_input_capture",
+  "profile": "lv-state",
+  "label": "movie-lv-s173",
+  "outcome": "captured",
+  "read_only": true,
+  "model_validation": false,
+  "transactions": [
+    {
+      "utc": "2026-12-11T20:55:36.019164+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65249,
+        0,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1396125778,
+        1,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.028997+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.035927+00:00",
+      "operation": "0x1015",
+      "params": [
+        53666
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.042134+00:00",
+      "operation": "0x1015",
+      "params": [
+        53408
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.048186+00:00",
+      "operation": "0x1015",
+      "params": [
+        53412
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 4,
+      "sha256": "c9a41c78ed4170c1826be3b5da55e87f4ba32107a5595dd34baeb0cba2570eb1"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.078982+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.082073+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3246573776,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        768,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.087840+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.108403+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3246573792,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        5,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.178000+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.180063+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258481056,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        67175171,
+        9110272,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.184164+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.195960+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258481072,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        2,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.272178+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.274771+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258480832,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1735149172,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.290509+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.301795+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258480848,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.308411+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.311529+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258480864,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.318297+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.330105+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258480880,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.335903+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.339060+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258480896,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.444620+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.447215+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258484320,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.467644+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.479168+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258484336,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.495917+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.507788+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258484352,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        257,
+        33,
+        1,
+        3
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.523141+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.533266+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258484368,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.550556+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.562334+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258484384,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.572777+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.576001+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258484400,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.582190+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.584317+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258484416,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.603380+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.607258+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258484432,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        33554433,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.704469+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.706553+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247288912,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        25,
+        66050
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.709619+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.712713+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247288928,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        16843776,
+        768,
+        33620224,
+        132641
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.716783+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.718423+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247288944,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        162463746,
+        243,
+        7700,
+        4129
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.728631+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.732880+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247288960,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        3282685104,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.735365+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.737827+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247288976,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1,
+        751,
+        751,
+        60
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.743065+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.745160+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247288992,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        2269937152,
+        1,
+        1
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.748946+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.750927+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247289008,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.752873+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.772268+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247289024,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        6553635,
+        512,
+        10173
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.778677+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.781011+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247289040,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        3,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.836823+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.837951+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3260387376,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        9109507,
+        9109507,
+        16777357
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.844994+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.847284+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3260387392,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        269954581,
+        10,
+        4096,
+        2
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.850885+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.853009+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3260387408,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        1313821254,
+        1145980244,
+        16777453
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.862253+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.867330+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3260387424,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1313821254,
+        1145980244,
+        268938805,
+        4130815
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.872135+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.874646+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3260387440,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        16777454,
+        1414419014,
+        1414939973,
+        16777566
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.933494+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.935485+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179248,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        3000,
+        6400,
+        419760384,
+        8473
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.937882+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.939132+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179264,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        136196,
+        50528768,
+        35,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.943605+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.946180+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179280,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        33554433,
+        1538,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.949321+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.951142+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179296,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        768,
+        0,
+        0,
+        4294901760
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.954348+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.968057+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179312,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        17039361,
+        513,
+        270535517,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.970640+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.973049+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179328,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        1,
+        6545,
+        6552
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.976661+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.979718+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179344,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        5,
+        0,
+        3,
+        1
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.982396+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.984798+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179360,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        3282673680,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:36.987233+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:36.997274+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179376,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        1,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.001898+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.004141+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179392,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.007268+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.009081+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179408,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        3247182960,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.011461+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.014771+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179424,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.017111+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.020988+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179440,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.042814+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.045775+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179456,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.048172+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.050496+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179472,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.051871+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.064000+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179488,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.068507+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.069129+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247179504,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.131460+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.134859+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479856,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.138840+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.141868+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479872,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.147133+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.149264+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479888,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.152687+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.171505+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479904,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.174917+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.177397+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479920,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.180554+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.182821+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479936,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.186018+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.197265+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479952,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.203372+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.205907+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479968,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.208901+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.210343+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258479984,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.269954+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.272084+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482288,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1952662644,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.276629+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.277762+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482304,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.282473+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.285532+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482320,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.308214+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.311253+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482336,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.314182+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.315299+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482352,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        272696747,
+        272696835,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.319390+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.330152+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482368,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.335921+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.338416+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482384,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.342414+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.344497+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482400,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.348134+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.349295+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258482416,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.408989+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.411496+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258447648,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1,
+        3258447684,
+        76,
+        60
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.415732+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.417697+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258447664,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        49,
+        16777573,
+        1399873859
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.420705+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.439118+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258447680,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1702187382,
+        269769823,
+        0,
+        218475929
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.503462+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.506005+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247298800,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        68420519,
+        4718666,
+        4864,
+        7
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.509596+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.513153+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247298816,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        2
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.516137+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.517655+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247298832,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        220179740,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.521220+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.533138+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247298848,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.537277+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.539175+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3247298864,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        268845239,
+        0,
+        268845691,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.603634+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.606763+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258481792,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.609892+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.611875+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258481808,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.614991+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.617307+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258481824,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.618948+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.634322+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258481840,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.638273+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.640319+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258481856,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        3258481896,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.708438+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.710395+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258476832,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.713946+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.715543+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3258476848,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.773818+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.775128+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3254340480,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        512,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.779256+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.782818+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3254340496,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.786798+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.794882+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3254340512,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        10,
+        65536,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.802074+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.805284+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3254340528,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        512,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.867210+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.870301+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297408,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        268435577,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.897250+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.903671+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297424,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.931466+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.935103+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297440,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        4369,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:37.975872+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:37.979269+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297456,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.003692+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.005120+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297472,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.039592+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.041809+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297488,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        33029931,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.063299+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.068298+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297504,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        161,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.107719+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.110435+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297520,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.135716+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.138845+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297536,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        196992,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.165341+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.170319+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297552,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.197283+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.201923+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297568,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1023406271,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.241444+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.244564+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297584,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.271363+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.273558+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297600,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        27,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.297718+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.305981+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297616,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.331283+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.335131+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297632,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        65337,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.376057+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.379193+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537297648,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.453350+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.464007+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3246418912,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        284,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.472143+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.475015+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        3246418928,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        269521667,
+        269521667,
+        3246419060,
+        3246419396
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.557181+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.572072+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537280528,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        1024
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.644899+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.647385+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537284640,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.710051+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.713742+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537284864,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.736874+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.738935+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537284880,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.804030+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.806571+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537285664,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1572888,
+        0,
+        16777215,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.867874+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.869966+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537285888,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        49152,
+        0,
+        243
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.908298+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.908752+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65250,
+        537285904,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        0,
+        1023,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-12-11T20:55:38.949840+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.954322+00:00",
+      "operation": "0x1015",
+      "params": [
+        53666
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.965364+00:00",
+      "operation": "0x1015",
+      "params": [
+        53408
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "utc": "2026-12-11T20:55:38.972508+00:00",
+      "operation": "0x1015",
+      "params": [
+        53412
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 4,
+      "sha256": "c9a41c78ed4170c1826be3b5da55e87f4ba32107a5595dd34baeb0cba2570eb1"
+    }
+  ],
+  "camera": {
+    "standard_version": 100,
+    "vendor_extension_id": 4294967295,
+    "vendor_extension_version": 110,
+    "operations": [
+      4097,
+      4098,
+      4099,
+      4100,
+      4101,
+      4102,
+      4103,
+      4104,
+      4105,
+      4106,
+      4107,
+      4110,
+      4111,
+      4116,
+      4117,
+      4118,
+      4123,
+      37056,
+      37057,
+      37058,
+      37059,
+      37060,
+      37063,
+      37064,
+      37065,
+      37066,
+      37067,
+      37068,
+      37069,
+      37070,
+      37071,
+      37377,
+      37378,
+      37379,
+      37380,
+      37381,
+      37382,
+      37383,
+      37385,
+      37386,
+      37387,
+      37388,
+      37391,
+      37888,
+      37890,
+      37891,
+      37892,
+      37893,
+      37894,
+      37900,
+      37916,
+      37920,
+      37921,
+      37923,
+      37924,
+      37925,
+      37926,
+      37928,
+      37937,
+      37938,
+      37988,
+      38176,
+      38177,
+      38178,
+      38179,
+      38186,
+      38193,
+      38194,
+      38195,
+      38913,
+      38914,
+      38915,
+      38917
+    ],
+    "events": [
+      16385,
+      16386,
+      16387,
+      16388,
+      16389,
+      16390,
+      16391,
+      16392,
+      16393,
+      16394,
+      16396,
+      16397,
+      49409,
+      49410,
+      49413,
+      49416,
+      49418,
+      49419,
+      49420,
+      49422,
+      50944
+    ],
+    "device_props": [
+      20481,
+      20483,
+      20484,
+      20485,
+      20487,
+      20488,
+      20490,
+      20491,
+      20492,
+      20493,
+      20494,
+      20495,
+      20496,
+      20497,
+      20499,
+      20504,
+      20508,
+      20510,
+      20511,
+      54019,
+      54278,
+      54279
+    ],
+    "manufacturer": "Nikon Corporation",
+    "model": "Z 50",
+    "version": "V2.60",
+    "serial": "00000000000000000000000008027770"
+  },
+  "memory_transport": "FEE2",
+  "debugger": {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 1,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+  },
+  "properties_before": {
+    "0xd1a6": 1,
+    "0xd1a2": 0,
+    "0xd0a0": 0,
+    "0xd0a4": 16384
+  },
+  "measurements": [
+    {
+      "name": "lv_lock",
+      "address": "0xc182c8d8",
+      "length": 16,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:36.048186+00:00",
+      "complete": true,
+      "bytes_received": 16,
+      "sha256": "e63e1b682e2f5002178a73ce703c98de1c793b00b64f712526104126291323c2",
+      "finished_utc": "2026-12-11T20:55:36.128914+00:00",
+      "file": "lv_lock.bin"
+    },
+    {
+      "name": "lv_service",
+      "address": "0xc23879a0",
+      "length": 32,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:36.148204+00:00",
+      "complete": true,
+      "bytes_received": 32,
+      "sha256": "b111e4b3ccd6536ca8683cec1cc2da56d1e661e526e6946136d487521500d64a",
+      "finished_utc": "2026-12-11T20:55:36.214111+00:00",
+      "file": "lv_service.bin"
+    },
+    {
+      "name": "lv_request",
+      "address": "0xc23878c8",
+      "length": 64,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:36.233015+00:00",
+      "complete": true,
+      "bytes_received": 64,
+      "sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+      "finished_utc": "2026-12-11T20:55:36.364127+00:00",
+      "file": "lv_request.bin"
+    },
+    {
+      "name": "release_ctl",
+      "address": "0xc2388660",
+      "length": 128,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:36.387087+00:00",
+      "complete": true,
+      "bytes_received": 128,
+      "sha256": "3c9a985f853cdccb34a7260378640f0450f1a98f74caa46112a212083698835b",
+      "finished_utc": "2026-12-11T20:55:36.654201+00:00",
+      "file": "release_ctl.bin"
+    },
+    {
+      "name": "capture_module",
+      "address": "0xc18db258",
+      "length": 128,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:36.678682+00:00",
+      "complete": true,
+      "bytes_received": 128,
+      "sha256": "c144f61a5442dad1fe67528d0efb3ca43d6213c26e5890c34bceaa890906ff0a",
+      "finished_utc": "2026-12-11T20:55:36.797553+00:00",
+      "file": "capture_module.bin"
+    },
+    {
+      "name": "capture_flags",
+      "address": "0xc255903c",
+      "length": 64,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:36.812522+00:00",
+      "complete": true,
+      "bytes_received": 64,
+      "sha256": "9dff5fec749474879e27698ebe65d96c7248c8dfe62d11ed7585f88f20b4d934",
+      "finished_utc": "2026-12-11T20:55:36.889251+00:00",
+      "file": "capture_flags.bin"
+    },
+    {
+      "name": "svc15_object",
+      "address": "0xc18c05f8",
+      "length": 256,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:36.902876+00:00",
+      "complete": true,
+      "bytes_received": 256,
+      "sha256": "0e2dedef0c25fe1544599301faf941261f582a1c768d6336a1a29b33357ea1f4",
+      "finished_utc": "2026-12-11T20:55:37.090853+00:00",
+      "file": "svc15_object.bin"
+    },
+    {
+      "name": "svc15_slots",
+      "address": "0xc23874fc",
+      "length": 128,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:37.106217+00:00",
+      "complete": true,
+      "bytes_received": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "finished_utc": "2026-12-11T20:55:37.229380+00:00",
+      "file": "svc15_slots.bin"
+    },
+    {
+      "name": "svc10_slots",
+      "address": "0xc2387e74",
+      "length": 128,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:37.245504+00:00",
+      "complete": true,
+      "bytes_received": 128,
+      "sha256": "da2b1e086bb8bfc2e1daead2dede5d995a24582abf21b22192ef1f4475a4bfde",
+      "finished_utc": "2026-12-11T20:55:37.365985+00:00",
+      "file": "svc10_slots.bin"
+    },
+    {
+      "name": "svc15_queue",
+      "address": "0xc237f724",
+      "length": 32,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:37.384322+00:00",
+      "complete": true,
+      "bytes_received": 32,
+      "sha256": "2ac09a5438c2f64b74c7ddbb71102552bfb0e2e102852c50db5ac17a93fdfdb3",
+      "finished_utc": "2026-12-11T20:55:37.457006+00:00",
+      "file": "svc15_queue.bin"
+    },
+    {
+      "name": "startlv_pipeline",
+      "address": "0xc18dd8f8",
+      "length": 64,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:37.472767+00:00",
+      "complete": true,
+      "bytes_received": 64,
+      "sha256": "ba57f9ddcbbfcf16dbbfe30143aaa0ec6b323fd2f450a1962fc42093edc98cc7",
+      "finished_utc": "2026-12-11T20:55:37.556290+00:00",
+      "file": "startlv_pipeline.bin"
+    },
+    {
+      "name": "app_lv_object",
+      "address": "0xc2387c80",
+      "length": 80,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:37.573593+00:00",
+      "complete": true,
+      "bytes_received": 80,
+      "sha256": "b46ed06571510a82bb1d27d6901e1d7bf9cc22e428d4310c393b58a6c03380af",
+      "finished_utc": "2026-12-11T20:55:37.657599+00:00",
+      "file": "app_lv_object.bin"
+    },
+    {
+      "name": "settings_snap",
+      "address": "0xc238692c",
+      "length": 16,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:37.676894+00:00",
+      "complete": true,
+      "bytes_received": 16,
+      "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "finished_utc": "2026-12-11T20:55:37.734859+00:00",
+      "file": "settings_snap.bin"
+    },
+    {
+      "name": "key_store",
+      "address": "0xc1f94b84",
+      "length": 48,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:37.752042+00:00",
+      "complete": true,
+      "bytes_received": 48,
+      "sha256": "b165133b0f3b4897d4ebafd7cccd0543e1fd07d226ed945a415dfdad61b712e3",
+      "finished_utc": "2026-12-11T20:55:37.821755+00:00",
+      "file": "key_store.bin"
+    },
+    {
+      "name": "isp_irq",
+      "address": "0x20068200",
+      "length": 256,
+      "access": "words",
+      "started_utc": "2026-12-11T20:55:37.839657+00:00",
+      "complete": true,
+      "bytes_received": 256,
+      "sha256": "110caf99e6422fc5ea307513c0acb77d30d3a49a28f6f5a03332895996acdaec",
+      "finished_utc": "2026-12-11T20:55:38.402318+00:00",
+      "file": "isp_irq.bin",
+      "words": {
+        "0x20068200": "0x10000079",
+        "0x20068204": "0x0",
+        "0x20068208": "0x0",
+        "0x2006820c": "0x0",
+        "0x20068210": "0x0",
+        "0x20068214": "0x0",
+        "0x20068218": "0x0",
+        "0x2006821c": "0x0",
+        "0x20068220": "0x1111",
+        "0x20068224": "0x0",
+        "0x20068228": "0x0",
+        "0x2006822c": "0x0",
+        "0x20068230": "0x0",
+        "0x20068234": "0x0",
+        "0x20068238": "0x0",
+        "0x2006823c": "0x0",
+        "0x20068240": "0x0",
+        "0x20068244": "0x0",
+        "0x20068248": "0x0",
+        "0x2006824c": "0x0",
+        "0x20068250": "0x1f7ff2b",
+        "0x20068254": "0x0",
+        "0x20068258": "0x0",
+        "0x2006825c": "0x0",
+        "0x20068260": "0xa1",
+        "0x20068264": "0x0",
+        "0x20068268": "0x0",
+        "0x2006826c": "0x0",
+        "0x20068270": "0x0",
+        "0x20068274": "0x0",
+        "0x20068278": "0x0",
+        "0x2006827c": "0x0",
+        "0x20068280": "0x30180",
+        "0x20068284": "0x0",
+        "0x20068288": "0x0",
+        "0x2006828c": "0x0",
+        "0x20068290": "0x0",
+        "0x20068294": "0x0",
+        "0x20068298": "0x0",
+        "0x2006829c": "0x0",
+        "0x200682a0": "0x3cfff0bf",
+        "0x200682a4": "0x0",
+        "0x200682a8": "0x0",
+        "0x200682ac": "0x0",
+        "0x200682b0": "0x0",
+        "0x200682b4": "0x0",
+        "0x200682b8": "0x0",
+        "0x200682bc": "0x0",
+        "0x200682c0": "0x1b",
+        "0x200682c4": "0x0",
+        "0x200682c8": "0x0",
+        "0x200682cc": "0x0",
+        "0x200682d0": "0x0",
+        "0x200682d4": "0x0",
+        "0x200682d8": "0x0",
+        "0x200682dc": "0x0",
+        "0x200682e0": "0xff39",
+        "0x200682e4": "0x0",
+        "0x200682e8": "0x0",
+        "0x200682ec": "0x0",
+        "0x200682f0": "0x0",
+        "0x200682f4": "0x0",
+        "0x200682f8": "0x0",
+        "0x200682fc": "0x0"
+      }
+    },
+    {
+      "name": "sdes_cb_registry",
+      "address": "0xc1806be0",
+      "length": 32,
+      "access": "ram",
+      "started_utc": "2026-12-11T20:55:38.422534+00:00",
+      "complete": true,
+      "bytes_received": 32,
+      "sha256": "a42f8296159ebac2843a102f7e15dc520dad2da17bce86e1a11717e0cdf62d21",
+      "finished_utc": "2026-12-11T20:55:38.494488+00:00",
+      "file": "sdes_cb_registry.bin"
+    },
+    {
+      "name": "sdes_irq89",
+      "address": "0x20064010",
+      "length": 16,
+      "access": "words",
+      "started_utc": "2026-12-11T20:55:38.517749+00:00",
+      "complete": true,
+      "bytes_received": 16,
+      "sha256": "cfa8e1bd66f66d85f38d9d46bfc1dfc0827e5d81d7d0d489b73c354fedd5bbf8",
+      "finished_utc": "2026-12-11T20:55:38.595031+00:00",
+      "file": "sdes_irq89.bin",
+      "words": {
+        "0x20064010": "0x0",
+        "0x20064014": "0x0",
+        "0x20064018": "0x0",
+        "0x2006401c": "0x400"
+      }
+    },
+    {
+      "name": "sdes_b0_status",
+      "address": "0x20065020",
+      "length": 16,
+      "access": "words",
+      "started_utc": "2026-12-11T20:55:38.616139+00:00",
+      "complete": true,
+      "bytes_received": 16,
+      "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "finished_utc": "2026-12-11T20:55:38.667218+00:00",
+      "file": "sdes_b0_status.bin",
+      "words": {
+        "0x20065020": "0x0",
+        "0x20065024": "0x0",
+        "0x20065028": "0x0",
+        "0x2006502c": "0x0"
+      }
+    },
+    {
+      "name": "sdes_b0_seq",
+      "address": "0x20065100",
+      "length": 32,
+      "access": "words",
+      "started_utc": "2026-12-11T20:55:38.683953+00:00",
+      "complete": true,
+      "bytes_received": 32,
+      "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925",
+      "finished_utc": "2026-12-11T20:55:38.757239+00:00",
+      "file": "sdes_b0_seq.bin",
+      "words": {
+        "0x20065100": "0x0",
+        "0x20065104": "0x0",
+        "0x20065108": "0x0",
+        "0x2006510c": "0x0",
+        "0x20065110": "0x0",
+        "0x20065114": "0x0",
+        "0x20065118": "0x0",
+        "0x2006511c": "0x0"
+      }
+    },
+    {
+      "name": "sdes_b1_status",
+      "address": "0x20065420",
+      "length": 16,
+      "access": "words",
+      "started_utc": "2026-12-11T20:55:38.772838+00:00",
+      "complete": true,
+      "bytes_received": 16,
+      "sha256": "021d4aa8d7bbb450f209d853684dc4f5cf07ec6af37cbd482eefeca94bd229a5",
+      "finished_utc": "2026-12-11T20:55:38.823047+00:00",
+      "file": "sdes_b1_status.bin",
+      "words": {
+        "0x20065420": "0x180018",
+        "0x20065424": "0x0",
+        "0x20065428": "0xffffff",
+        "0x2006542c": "0x0"
+      }
+    },
+    {
+      "name": "sdes_b1_seq",
+      "address": "0x20065500",
+      "length": 32,
+      "access": "words",
+      "started_utc": "2026-12-11T20:55:38.838703+00:00",
+      "complete": true,
+      "bytes_received": 32,
+      "sha256": "6f7a194f40cd6ccc33f0a20eaf6a8c3653b6b9287c9b74ece7b9ba6852ff0655",
+      "finished_utc": "2026-12-11T20:55:38.929761+00:00",
+      "file": "sdes_b1_seq.bin",
+      "words": {
+        "0x20065500": "0x0",
+        "0x20065504": "0xc000",
+        "0x20065508": "0x0",
+        "0x2006550c": "0xf3",
+        "0x20065510": "0x0",
+        "0x20065514": "0x3ff",
+        "0x20065518": "0x0",
+        "0x2006551c": "0x0"
+      }
+    }
+  ],
+  "properties_after": {
+    "0xd1a6": 1,
+    "0xd1a2": 0,
+    "0xd0a0": 0,
+    "0xd0a4": 16384
+  },
+  "mode_stable": true,
+  "snapshot_atomic": false
+}

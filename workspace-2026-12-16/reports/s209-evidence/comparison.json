@@ -1,0 +1,79 @@
+{
+  "slot": 25165824,
+  "padded_margin": 939264,
+  "clips_MBps": {
+    "DSC_0030.MOV": 16.92937774725275,
+    "DSC_0031.MOV": 16.80282810945274,
+    "DSC_0032.MOV": 17.512361959028627,
+    "DSC_0033.MOV": 16.971713410556386,
+    "DSC_0034.MOV": 17.313915666666666
+  },
+  "reader_MBps": 77.04397216215597,
+  "worst_block_MBps": 34.52191558875806,
+  "burst_slots": 60,
+  "pending": [
+    6,
+    7,
+    7,
+    18,
+    22
+  ],
+  "iip": [
+    6,
+    7,
+    7,
+    17,
+    22
+  ],
+  "mov": [
+    90,
+    90,
+    105,
+    120,
+    120
+  ],
+  "offline_ring": {
+    "camera_tested": false,
+    "proposed_ranges": {
+      "2D": [
+        "0x8af00000",
+        "0xb1c3d800"
+      ],
+      "pyramid": [
+        "0xb3100000",
+        "0xb3fd9000"
+      ],
+      "1B": [
+        "0xb4000000",
+        "0xb6d9c000"
+      ],
+      "2E": [
+        "0xb8821000",
+        "0xbb821000"
+      ]
+    },
+    "capacities": [
+      {
+        "width": 3840,
+        "height": 2560,
+        "slot": 15418368,
+        "old_max": 40,
+        "new_max": 42
+      },
+      {
+        "width": 4080,
+        "height": 2720,
+        "slot": 17360896,
+        "old_max": 36,
+        "new_max": 37
+      },
+      {
+        "width": 4176,
+        "height": 2784,
+        "slot": 18170880,
+        "old_max": 34,
+        "new_max": 35
+      }
+    ]
+  }
+}

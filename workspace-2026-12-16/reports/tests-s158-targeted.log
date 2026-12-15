@@ -1,0 +1,81 @@
+test_native_decoder_matches_camera (test_boot_battery.BatteryBootFrame.test_native_decoder_matches_camera) ... ok
+test_profile_includes_battery_before_periodic_status (test_boot_battery.BatteryBootFrame.test_profile_includes_battery_before_periodic_status) ... ok
+test_absent_observations_are_not_success (test_boot_health.BootMilestones.test_absent_observations_are_not_success) ... ok
+test_battery_error_result_is_not_ready (test_boot_health.BootMilestones.test_battery_error_result_is_not_ready) ... ok
+test_battery_fix_does_not_claim_power_or_display (test_boot_health.BootMilestones.test_battery_fix_does_not_claim_power_or_display) ... ok
+test_console_passed (test_camera_console.CameraConsole.test_console_passed) ... ok
+test_dial_submit_accepted (test_camera_console.CameraConsole.test_dial_submit_accepted) ... ok
+test_manager_flags_readable (test_camera_console.CameraConsole.test_manager_flags_readable) ... ok
+test_setting_read_native (test_camera_console.CameraConsole.test_setting_read_native) ... ok
+test_central_and_pyramid_stock (test_open_gate_s130.Geometry.test_central_and_pyramid_stock) ... ok
+test_only_declared_bytes_changed (test_open_gate_s130.Geometry.test_only_declared_bytes_changed) ... ok
+test_row5_full_crop (test_open_gate_s130.Geometry.test_row5_full_crop) ... ok
+test_t1_stock_7_5_full_width (test_open_gate_s130.Geometry.test_t1_stock_7_5_full_width) ... ok
+test_t2_5_3_clean_vertical (test_open_gate_s130.Geometry.test_t2_5_3_clean_vertical) ... ok
+test_coefficients_anisotropic_square (test_open_gate_s130.Hooks.test_coefficients_anisotropic_square) ... ok
+test_h1_4k_movie_gets_private_size (test_open_gate_s130.Hooks.test_h1_4k_movie_gets_private_size) ... ERROR
+test_h1_not_movie_request_keeps_stock (test_open_gate_s130.Hooks.test_h1_not_movie_request_keeps_stock) ... ERROR
+test_h1_photo_size_code_keeps_stock (test_open_gate_s130.Hooks.test_h1_photo_size_code_keeps_stock) ... ERROR
+test_h2_second_entry_gated (test_open_gate_s130.Hooks.test_h2_second_entry_gated) ... ok
+test_h3_forces_aspect0_only_for_3248 (test_open_gate_s130.Hooks.test_h3_forces_aspect0_only_for_3248) ... FAIL
+
+======================================================================
+ERROR: test_h1_4k_movie_gets_private_size (test_open_gate_s130.Hooks.test_h1_4k_movie_gets_private_size)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Z:\proshivka\emulator\emulator\test_open_gate_s130.py", line 57, in test_h1_4k_movie_gets_private_size
+    size, central_ok = descriptor(5, 2)
+                       ^^^^^^^^^^^^^^^^
+  File "Z:\proshivka\emulator\emulator\test_open_gate_s130.py", line 50, in descriptor
+    c.call(entry, (desc, state, 0, 0))
+  File "\\vmware-host\Shared Folders\proshivka\emulator\tools\z50_native.py", line 55, in call
+    u.emu_start(address|1,STOP,timeout=3000000,count=limit)
+  File "%USERPROFILE%\Desktop\emulator\python-libs\unicorn\unicorn_py3\unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+
+======================================================================
+ERROR: test_h1_not_movie_request_keeps_stock (test_open_gate_s130.Hooks.test_h1_not_movie_request_keeps_stock)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Z:\proshivka\emulator\emulator\test_open_gate_s130.py", line 62, in test_h1_not_movie_request_keeps_stock
+    size, central_ok = descriptor(6, 2)
+                       ^^^^^^^^^^^^^^^^
+  File "Z:\proshivka\emulator\emulator\test_open_gate_s130.py", line 50, in descriptor
+    c.call(entry, (desc, state, 0, 0))
+  File "\\vmware-host\Shared Folders\proshivka\emulator\tools\z50_native.py", line 55, in call
+    u.emu_start(address|1,STOP,timeout=3000000,count=limit)
+  File "%USERPROFILE%\Desktop\emulator\python-libs\unicorn\unicorn_py3\unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+
+======================================================================
+ERROR: test_h1_photo_size_code_keeps_stock (test_open_gate_s130.Hooks.test_h1_photo_size_code_keeps_stock)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Z:\proshivka\emulator\emulator\test_open_gate_s130.py", line 68, in test_h1_photo_size_code_keeps_stock
+    size, central_ok = descriptor(5, code)
+                       ^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka\emulator\emulator\test_open_gate_s130.py", line 50, in descriptor
+    c.call(entry, (desc, state, 0, 0))
+  File "\\vmware-host\Shared Folders\proshivka\emulator\tools\z50_native.py", line 55, in call
+    u.emu_start(address|1,STOP,timeout=3000000,count=limit)
+  File "%USERPROFILE%\Desktop\emulator\python-libs\unicorn\unicorn_py3\unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+
+======================================================================
+FAIL: test_h3_forces_aspect0_only_for_3248 (test_open_gate_s130.Hooks.test_h3_forces_aspect0_only_for_3248)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Z:\proshivka\emulator\emulator\test_open_gate_s130.py", line 90, in test_h3_forces_aspect0_only_for_3248
+    self.assertEqual(ours['outcome'], 'native_return')
+AssertionError: 'emulation_error' != 'native_return'
+- emulation_error
++ native_return
+
+
+----------------------------------------------------------------------
+Ran 20 tests in 33.718s
+
+FAILED (failures=1, errors=3)

@@ -1,0 +1,199 @@
+{
+ "firmware": "output\\open-gate-s135\\EG1630W7.BIN",
+ "firmware_sha256": "5c1205d09178067a86da00abc3aae9f1d252beb4d512cd0781cea9bd948064cf",
+ "patch_only": true,
+ "static": {
+  "changed": [
+   "0x10069910",
+   "0x10069911",
+   "0x100bc218",
+   "0x100bc219",
+   "0x100bc220",
+   "0x100bc221",
+   "0x100bc228",
+   "0x100bc229",
+   "0x100bc230",
+   "0x100bc231",
+   "0x100bc238",
+   "0x100bc239",
+   "0x100bc240",
+   "0x100bc241",
+   "0x100bc248",
+   "0x100bc249",
+   "0x10100f00",
+   "0x10100f01",
+   "0x10100f28",
+   "0x10100f29",
+   "0x101159dc",
+   "0x101159dd",
+   "0x1011b8e6",
+   "0x1011b8e7",
+   "0x1011b8e8",
+   "0x1011b8e9",
+   "0x1011b8ea",
+   "0x1011b8eb",
+   "0x1011b8ec",
+   "0x1011b8ed",
+   "0x1011b8ee",
+   "0x1011b8ef",
+   "0x10168364",
+   "0x10168365",
+   "0x1024b82c",
+   "0x1024b82d",
+   "0x1024d44c",
+   "0x1024d44d",
+   "0x103543c8",
+   "0x103543c9",
+   "0x1067d8c8",
+   "0x1067d8c9",
+   "0x119a9f3a",
+   "0x119a9f3b",
+   "0x119a9f52",
+   "0x119a9f53",
+   "0x119a9f6a",
+   "0x119a9f6b",
+   "0x11d89390",
+   "0x11d89391",
+   "0x11d89394",
+   "0x11d89395",
+   "0x11d89398",
+   "0x11e13178",
+   "0x11e13179",
+   "0x11e1317a",
+   "0x11e1317b",
+   "0x11e1317c",
+   "0x11e1317d",
+   "0x11e1317e",
+   "0x11e1317f"
+  ],
+  "undeclared": [],
+  "photo_columns_touched": [],
+  "appended_bytes": 4968,
+  "gate_before_logger": true,
+  "changed_outside_wrapper": [],
+  "method": "Exact rebuild; RAM trace gated by PRM1/FIN0; native unarmed equivalence tested separately"
+ },
+ "directory": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\photo-safety-20261111-154346-176920",
+ "provenance": {
+  "firmware": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\open-gate-s135\\EG1630W7.BIN",
+   "bytes": 31422054,
+   "sha256": "5c1205d09178067a86da00abc3aae9f1d252beb4d512cd0781cea9bd948064cf"
+  },
+  "qemu": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 9970143,
+   "sha256": "3cf3878b8d375781aa77b86367c722365abcb7738af13f3b963558fc73075ff0"
+  },
+  "generator": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 80296,
+   "sha256": "82e903462d6db66a5908a8ac35ab8ba9c0eb601c4a6b1b746ce02423d0c107a0"
+  },
+  "overlay": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 210882,
+   "sha256": "165e4dd6e923191e9cee076cda7ca7280276323ca57920f2bd04e70119ede262"
+  },
+  "python": "3.12.14",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+    "bytes": 11928,
+    "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 210882,
+    "sha256": "165e4dd6e923191e9cee076cda7ca7280276323ca57920f2bd04e70119ede262"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 10755,
+    "sha256": "c644ab48e170d3ec85247a53a8e0c0fcba4b38545094434cebb0f2e553c06f4f"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4246,
+    "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 8104,
+    "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 97360,
+    "sha256": "7e1de3f3aacfdbeb06d60a62aef12a9ba093a0e421c23cbe6eb3985f568a6612"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": true,
+  "source_matches_build_manifest": false,
+  "command": [
+   "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\photo-safety-20261111-154346-176920\\uart.log",
+   "-bios",
+   "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\open-gate-s135\\EG1630W7.BIN",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:58683",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\sd-lab.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\photo-safety-20261111-154346-176920\\graphics",
+   "Z50_RESEARCH_SHA256": "5c1205d09178067a86da00abc3aae9f1d252beb4d512cd0781cea9bd948064cf",
+   "Z50_RESEARCH_LENGTH": "31422054"
+  }
+ },
+ "scope": "Static declared edits and QEMU boot observation only; no photo exposure, photo LV or physical rollback",
+ "camera_photo_verified": false,
+ "boot_checkpoint_reached": true,
+ "finish_trace_header": "00000000000000000000000000000000",
+ "finish_trace_inactive": true,
+ "outcome": "completed",
+ "guest_faults": {
+  "source": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\photo-safety-20261111-154346-176920\\uart.log",
+  "exceptions": [],
+  "scope": "native UART exception markers only; absence is not proof of successful execution"
+ },
+ "hits": [],
+ "wrapper_hits": 0,
+ "logger_hits": 0,
+ "photo_safe": true
+}

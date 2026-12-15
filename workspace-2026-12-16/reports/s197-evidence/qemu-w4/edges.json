@@ -1,0 +1,139 @@
+{
+  "run": "qemu-w4",
+  "profile": "c2-live-w4",
+  "frames": [
+    {
+      "index": 0,
+      "x": {
+        "scene_missing": [
+          13.98,
+          13.92
+        ],
+        "tolerance": 3.67,
+        "centred_photo_missing": [
+          0,
+          0
+        ],
+        "centred_photo_percent": 100.0
+      },
+      "y": {
+        "scene_missing": [
+          1.86,
+          13.02
+        ],
+        "tolerance": 3.72,
+        "centred_photo_missing": [
+          0,
+          5.02
+        ],
+        "centred_photo_percent": 99.8648
+      },
+      "area": 99.1047,
+      "area_range": [
+        98.7756,
+        99.4343
+      ],
+      "width": 99.5018,
+      "height": 99.6009,
+      "max_chroma_bias_by_row": 12.778125
+    },
+    {
+      "index": 13,
+      "x": {
+        "scene_missing": [
+          13.98,
+          13.92
+        ],
+        "tolerance": 3.66,
+        "centred_photo_missing": [
+          0,
+          0
+        ],
+        "centred_photo_percent": 100.0
+      },
+      "y": {
+        "scene_missing": [
+          1.86,
+          13.02
+        ],
+        "tolerance": 3.72,
+        "centred_photo_missing": [
+          0,
+          5.02
+        ],
+        "centred_photo_percent": 99.8648
+      },
+      "area": 99.1044,
+      "area_range": [
+        98.7756,
+        99.4338
+      ],
+      "width": 99.5018,
+      "height": 99.6007,
+      "max_chroma_bias_by_row": 13.11875
+    },
+    {
+      "index": 26,
+      "x": {
+        "scene_missing": [
+          13.98,
+          13.92
+        ],
+        "tolerance": 3.66,
+        "centred_photo_missing": [
+          0,
+          0
+        ],
+        "centred_photo_percent": 100.0
+      },
+      "y": {
+        "scene_missing": [
+          1.86,
+          13.02
+        ],
+        "tolerance": 3.72,
+        "centred_photo_missing": [
+          0,
+          5.02
+        ],
+        "centred_photo_percent": 99.8648
+      },
+      "area": 99.1045,
+      "area_range": [
+        98.7759,
+        99.4336
+      ],
+      "width": 99.5017,
+      "height": 99.6008,
+      "max_chroma_bias_by_row": 13.132291666666667
+    }
+  ],
+  "isp_margins_xy": [
+    [
+      10,
+      10
+    ],
+    [
+      16,
+      20
+    ]
+  ],
+  "full_pyramid": {
+    "crop": 2652,
+    "quarter": 663,
+    "eighth": 332,
+    "needed": 3490784,
+    "slot": 3507200,
+    "free": 16416,
+    "programmed": [
+      666,
+      333
+    ],
+    "aligned_bytes": 3507200,
+    "aligned_free": 0,
+    "measured_slot": true
+  },
+  "cycle_failures": [],
+  "physical_sensor_verified": false,
+  "reference": "OG1 on 5600x3728. Centred 5568x3712 still is a hypothesis only."
+}

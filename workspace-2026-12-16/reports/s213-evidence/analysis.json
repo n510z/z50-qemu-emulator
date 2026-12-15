@@ -1,0 +1,186 @@
+{
+  "control": {
+    "capture": {
+      "n": 145,
+      "allocated_hz": 29.9732,
+      "retired_proxy_hz": 29.9655,
+      "growth_hz": 0.0077,
+      "pending": [
+        5,
+        6
+      ],
+      "seconds": 8.5622
+    },
+    "iip": [
+      5,
+      6
+    ],
+    "in_ring": [
+      2,
+      5
+    ],
+    "out_ring": [
+      0,
+      0
+    ],
+    "attempt_minus_done": [
+      9,
+      10
+    ],
+    "attempt_hz": 29.9808,
+    "done_hz": 29.9712,
+    "jobs_hz": 29.9682,
+    "mov_hz": 29.9154,
+    "mov_steps": [
+      0,
+      15
+    ],
+    "max_poll_span_ms": 93.44
+  },
+  "movie": {
+    "profile": "High",
+    "level_idc": 51,
+    "pps": "68ce1f2c",
+    "entropy": "CAVLC",
+    "keyframes": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180,
+      195,
+      210,
+      225,
+      240,
+      255,
+      270
+    ],
+    "video_mbps": 132.014
+  },
+  "bursts": {
+    "32": {
+      "n": 90,
+      "allocated_hz": 31.9944,
+      "retired_proxy_hz": 32.0076,
+      "growth_hz": -0.0132,
+      "pending": [
+        5,
+        6
+      ],
+      "seconds": 4.9733,
+      "depth": [
+        5,
+        6
+      ]
+    },
+    "35": {
+      "n": 22,
+      "allocated_hz": 34.9556,
+      "retired_proxy_hz": 31.4217,
+      "growth_hz": 3.5339,
+      "pending": [
+        6,
+        11
+      ],
+      "seconds": 1.5191,
+      "onset_s": 0.6867,
+      "tail": [
+        {
+          "n": 13,
+          "allocated_hz": 35.1311,
+          "retired_proxy_hz": 30.1638,
+          "growth_hz": 4.9673,
+          "pending": [
+            6,
+            11
+          ],
+          "seconds": 0.9203
+        },
+        {
+          "n": 12,
+          "allocated_hz": 34.999,
+          "retired_proxy_hz": 30.2498,
+          "growth_hz": 4.7492,
+          "pending": [
+            7,
+            11
+          ],
+          "seconds": 0.8526
+        }
+      ]
+    },
+    "40": {
+      "n": 4,
+      "pending": [
+        6,
+        7,
+        7,
+        18
+      ],
+      "depth": [
+        6,
+        7,
+        7,
+        17
+      ],
+      "max_gap_s": 0.576,
+      "rate": null
+    }
+  },
+  "qemu": {
+    "s206-evidence/40-fast": {
+      "n": 594,
+      "in_ring": [
+        1,
+        4
+      ],
+      "out_ring": [
+        0,
+        0
+      ],
+      "iip": [
+        2,
+        3
+      ]
+    },
+    "s206-evidence/40-long": {
+      "n": 593,
+      "in_ring": [
+        0,
+        5
+      ],
+      "out_ring": [
+        0,
+        0
+      ],
+      "iip": [
+        2,
+        3
+      ]
+    },
+    "s212-evidence": {
+      "n": 39,
+      "in_ring": [
+        2,
+        5
+      ],
+      "out_ring": [
+        0,
+        0
+      ],
+      "iip": [
+        2,
+        2
+      ]
+    }
+  },
+  "scope": "Host USB read midpoints. A - pending is a retirement proxy, not encoded frames. QEMU sampled only at PC 102bed12 with prep 3."
+}

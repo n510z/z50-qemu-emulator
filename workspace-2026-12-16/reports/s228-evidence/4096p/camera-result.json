@@ -1,0 +1,7 @@
+{
+ "result": "crash",
+ "telemetry": "t=0.14 s queue 17 pending 18 avc 0; t=0.41 s queue 23 pending 25 avc 0 (record.jsonl)",
+ "usb": "c2.during read 0xC920B200 failed with HRESULT 0x800703E3, disarm write failed, then WPD object shut down; camera absent from USB for >90 s",
+ "user_report_ru": "на экране камеры много разных квадратиков, как глюки окна в Windows XP при перемещении",
+ "interpretation": "IIP jobs stalled as in 3984p, then memory corruption visible on the LCD. Not predicted by the FRECT-128 rule alone; candidate: 0x1000 does not fit a 12-bit hardware width/pitch field (3984p used 0xF90 and only stalled)"
+}

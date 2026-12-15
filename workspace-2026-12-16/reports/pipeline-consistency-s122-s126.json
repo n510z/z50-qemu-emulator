@@ -1,0 +1,726 @@
+{
+ "schema": 1,
+ "images": [
+  {
+   "schema": 1,
+   "firmware": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\open-gate-s122\\EG1630VW.BIN",
+   "sha256": "0965c8fb51582e23751b6f3c5189348825a9bdc136aba55253a03d244e386d52",
+   "scope": "native configuration agreement only; no pixels, DMA, IRQ or codec",
+   "cases": [
+    {
+     "case": "fhd_record",
+     "fields": {
+      "mode": 1,
+      "size": 1
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 9,
+     "packet_types_areas": [
+      [
+       9,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      1856,
+      1044
+     ],
+     "packet_full_size": [
+      5600,
+      1058
+     ],
+     "isp_row": 6,
+     "isp_output": [
+      1856,
+      1044
+     ],
+     "statistics_index": 8,
+     "statistics_dimensions": [
+      5600,
+      1058
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      5600,
+      1058
+     ],
+     "isp_input": [
+      1866,
+      1058
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 1872,
+      "size": [
+       1862,
+       1050
+      ],
+      "offset": [
+       2,
+       4
+      ],
+      "bytes": 1965600
+     },
+     "sensor_request": 6,
+     "sensor_column": 15,
+     "sensor_mode": 15,
+     "quarter_buffer_0x22": [
+      467,
+      265
+     ],
+     "sensor_output": [
+      5600,
+      1058
+     ],
+     "conflicts": [],
+     "verdict": "consistent"
+    },
+    {
+     "case": "fhd_field4",
+     "fields": {
+      "mode": 1,
+      "size": 1,
+      "f4": 1
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 5,
+     "packet_types_areas": [
+      [
+       5,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      1392,
+      782
+     ],
+     "packet_full_size": [
+      5600,
+      1058
+     ],
+     "isp_row": 4,
+     "isp_output": [
+      1392,
+      782
+     ],
+     "statistics_index": 8,
+     "statistics_dimensions": [
+      5600,
+      1058
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      5600,
+      1058
+     ],
+     "isp_input": [
+      1400,
+      794
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 1392,
+      "size": [
+       1392,
+       782
+      ],
+      "offset": [
+       4,
+       6
+      ],
+      "bytes": 1088544
+     },
+     "sensor_request": 6,
+     "sensor_column": 15,
+     "sensor_mode": 15,
+     "quarter_buffer_0x22": [
+      350,
+      199
+     ],
+     "sensor_output": [
+      5600,
+      1058
+     ],
+     "conflicts": [],
+     "verdict": "consistent"
+    },
+    {
+     "case": "4k_record",
+     "fields": {
+      "mode": 1,
+      "size": 2
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 8,
+     "packet_types_areas": [
+      [
+       8,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      3976,
+      2236
+     ],
+     "packet_full_size": [
+      5600,
+      3174
+     ],
+     "isp_row": 5,
+     "isp_output": [
+      3976,
+      2236
+     ],
+     "statistics_index": 6,
+     "statistics_dimensions": [
+      5600,
+      3174
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      5600,
+      3174
+     ],
+     "isp_input": [
+      4000,
+      2268
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 3984,
+      "size": [
+       3980,
+       2240
+      ],
+      "offset": [
+       10,
+       14
+      ],
+      "bytes": 8924160
+     },
+     "sensor_request": 5,
+     "sensor_column": 13,
+     "sensor_mode": 21,
+     "quarter_buffer_0x22": [
+      861,
+      567
+     ],
+     "sensor_mode_native_request": 9,
+     "sensor_output": [
+      5600,
+      3728
+     ],
+     "conflicts": [
+      "sensor mode 21 output [5600, 3728] != packet full size [5600, 3174]",
+      "quarter buffer 0x22 [861, 567] != ISP output [3976, 2236] / 4"
+     ],
+     "verdict": "conflict"
+    },
+    {
+     "case": "4k_field4",
+     "fields": {
+      "mode": 1,
+      "size": 2,
+      "f4": 1
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 4,
+     "packet_types_areas": [
+      [
+       4,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      1390,
+      782
+     ],
+     "packet_full_size": [
+      5600,
+      3174
+     ],
+     "isp_row": 3,
+     "isp_output": [
+      1390,
+      782
+     ],
+     "statistics_index": 6,
+     "statistics_dimensions": [
+      5600,
+      3174
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      5600,
+      3174
+     ],
+     "isp_input": [
+      1400,
+      794
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 1392,
+      "size": [
+       1392,
+       782
+      ],
+      "offset": [
+       4,
+       6
+      ],
+      "bytes": 1088544
+     },
+     "sensor_request": 5,
+     "sensor_column": 13,
+     "sensor_mode": 21,
+     "quarter_buffer_0x22": [
+      350,
+      199
+     ],
+     "sensor_mode_native_request": 9,
+     "sensor_output": [
+      5600,
+      3728
+     ],
+     "conflicts": [
+      "sensor mode 21 output [5600, 3728] != packet full size [5600, 3174]"
+     ],
+     "verdict": "conflict"
+    },
+    {
+     "case": "photo_lv",
+     "fields": {
+      "mode": 0
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 3,
+     "packet_types_areas": [
+      [
+       3,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      1388,
+      780
+     ],
+     "packet_full_size": [
+      1864,
+      1242
+     ],
+     "isp_row": 2,
+     "isp_output": [
+      1388,
+      780
+     ],
+     "statistics_index": 2,
+     "statistics_dimensions": [
+      1864,
+      1242
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      1864,
+      1242
+     ],
+     "isp_input": [
+      1398,
+      932
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 1392,
+      "size": [
+       1390,
+       780
+      ],
+      "offset": [
+       4,
+       76
+      ],
+      "bytes": 1085760
+     },
+     "sensor_request": 8,
+     "sensor_column": 19,
+     "sensor_mode": 19,
+     "quarter_buffer_0x22": [
+      350,
+      233
+     ],
+     "sensor_output": [
+      1864,
+      1242
+     ],
+     "conflicts": [],
+     "verdict": "consistent"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "firmware": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\open-gate-s126\\EG1630VZ.BIN",
+   "sha256": "ac5ba1bb6cda119440c46f893ba6e7ad4def029bf90f5cd442d3a8430c774d05",
+   "scope": "native configuration agreement only; no pixels, DMA, IRQ or codec",
+   "cases": [
+    {
+     "case": "fhd_record",
+     "fields": {
+      "mode": 1,
+      "size": 1
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 9,
+     "packet_types_areas": [
+      [
+       9,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      1856,
+      1044
+     ],
+     "packet_full_size": [
+      5600,
+      1058
+     ],
+     "isp_row": 6,
+     "isp_output": [
+      1856,
+      1044
+     ],
+     "statistics_index": 8,
+     "statistics_dimensions": [
+      5600,
+      1058
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      5600,
+      1058
+     ],
+     "isp_input": [
+      1866,
+      1058
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 1872,
+      "size": [
+       1862,
+       1050
+      ],
+      "offset": [
+       2,
+       4
+      ],
+      "bytes": 1965600
+     },
+     "sensor_request": 6,
+     "sensor_column": 15,
+     "sensor_mode": 15,
+     "quarter_buffer_0x22": [
+      467,
+      265
+     ],
+     "sensor_output": [
+      5600,
+      1058
+     ],
+     "conflicts": [],
+     "verdict": "consistent"
+    },
+    {
+     "case": "fhd_field4",
+     "fields": {
+      "mode": 1,
+      "size": 1,
+      "f4": 1
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 5,
+     "packet_types_areas": [
+      [
+       5,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      1392,
+      782
+     ],
+     "packet_full_size": [
+      5600,
+      1058
+     ],
+     "isp_row": 4,
+     "isp_output": [
+      1392,
+      782
+     ],
+     "statistics_index": 8,
+     "statistics_dimensions": [
+      5600,
+      1058
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      5600,
+      1058
+     ],
+     "isp_input": [
+      1400,
+      794
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 1392,
+      "size": [
+       1392,
+       782
+      ],
+      "offset": [
+       4,
+       6
+      ],
+      "bytes": 1088544
+     },
+     "sensor_request": 6,
+     "sensor_column": 15,
+     "sensor_mode": 15,
+     "quarter_buffer_0x22": [
+      350,
+      199
+     ],
+     "sensor_output": [
+      5600,
+      1058
+     ],
+     "conflicts": [],
+     "verdict": "consistent"
+    },
+    {
+     "case": "4k_record",
+     "fields": {
+      "mode": 1,
+      "size": 2
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 8,
+     "packet_types_areas": [
+      [
+       8,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      3976,
+      2236
+     ],
+     "packet_full_size": [
+      5600,
+      3174
+     ],
+     "isp_row": 5,
+     "isp_output": [
+      3976,
+      2236
+     ],
+     "statistics_index": 6,
+     "statistics_dimensions": [
+      5600,
+      3174
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      5600,
+      3174
+     ],
+     "isp_input": [
+      4000,
+      2268
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 3984,
+      "size": [
+       3980,
+       2240
+      ],
+      "offset": [
+       10,
+       14
+      ],
+      "bytes": 8924160
+     },
+     "sensor_request": 5,
+     "sensor_column": 13,
+     "sensor_mode": 21,
+     "quarter_buffer_0x22": [
+      1000,
+      567
+     ],
+     "sensor_mode_native_request": 9,
+     "sensor_output": [
+      5600,
+      3728
+     ],
+     "conflicts": [
+      "sensor mode 21 output [5600, 3728] != packet full size [5600, 3174]"
+     ],
+     "verdict": "conflict"
+    },
+    {
+     "case": "4k_field4",
+     "fields": {
+      "mode": 1,
+      "size": 2,
+      "f4": 1
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 4,
+     "packet_types_areas": [
+      [
+       4,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      1390,
+      782
+     ],
+     "packet_full_size": [
+      5600,
+      3174
+     ],
+     "isp_row": 3,
+     "isp_output": [
+      1390,
+      782
+     ],
+     "statistics_index": 6,
+     "statistics_dimensions": [
+      5600,
+      3174
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      5600,
+      3174
+     ],
+     "isp_input": [
+      1400,
+      794
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 1392,
+      "size": [
+       1392,
+       782
+      ],
+      "offset": [
+       4,
+       6
+      ],
+      "bytes": 1088544
+     },
+     "sensor_request": 5,
+     "sensor_column": 13,
+     "sensor_mode": 21,
+     "quarter_buffer_0x22": [
+      350,
+      199
+     ],
+     "sensor_mode_native_request": 9,
+     "sensor_output": [
+      5600,
+      3728
+     ],
+     "conflicts": [
+      "sensor mode 21 output [5600, 3728] != packet full size [5600, 3174]"
+     ],
+     "verdict": "conflict"
+    },
+    {
+     "case": "photo_lv",
+     "fields": {
+      "mode": 0
+     },
+     "sensor_emulated": false,
+     "isp_emulated": false,
+     "movie_written": false,
+     "readout_type": 3,
+     "packet_types_areas": [
+      [
+       3,
+       2
+      ]
+     ],
+     "packet_image_size": [
+      1388,
+      780
+     ],
+     "packet_full_size": [
+      1864,
+      1242
+     ],
+     "isp_row": 2,
+     "isp_output": [
+      1388,
+      780
+     ],
+     "statistics_index": 2,
+     "statistics_dimensions": [
+      1864,
+      1242
+     ],
+     "statistics_fps_fixture": 2,
+     "direct_selector_statistics": [
+      1864,
+      1242
+     ],
+     "isp_input": [
+      1398,
+      932
+     ],
+     "frame_buffer_0x1b": {
+      "stride": 1392,
+      "size": [
+       1390,
+       780
+      ],
+      "offset": [
+       4,
+       76
+      ],
+      "bytes": 1085760
+     },
+     "sensor_request": 8,
+     "sensor_column": 19,
+     "sensor_mode": 19,
+     "quarter_buffer_0x22": [
+      350,
+      233
+     ],
+     "sensor_output": [
+      1864,
+      1242
+     ],
+     "conflicts": [],
+     "verdict": "consistent"
+    }
+   ]
+  }
+ ]
+}

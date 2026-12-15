@@ -1,0 +1,900 @@
+{
+  "image": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\open-gate-s122\\EG1630VW.BIN",
+  "sha256": "0965c8fb51582e23751b6f3c5189348825a9bdc136aba55253a03d244e386d52",
+  "evidence": "Native Unicorn helpers; not full recording or hardware evidence",
+  "quarter": [
+    {
+      "requested": [
+        860,
+        430
+      ],
+      "buffer22": [
+        861,
+        567,
+        3888
+      ],
+      "hit22": 0,
+      "buffer24": [
+        861,
+        567,
+        3888
+      ],
+      "eighth24": [
+        430,
+        284,
+        1296
+      ],
+      "hit24": 0
+    },
+    {
+      "requested": [
+        1000,
+        500
+      ],
+      "buffer22": [
+        861,
+        567,
+        3888
+      ],
+      "hit22": 0,
+      "buffer24": [
+        861,
+        567,
+        3888
+      ],
+      "eighth24": [
+        430,
+        284,
+        1296
+      ],
+      "hit24": 0
+    }
+  ],
+  "mode": {
+    "entry": "0x11e15e88",
+    "upstream_call_bypassed": "0x11e15e94",
+    "cases": [
+      {
+        "original": [
+          3840,
+          2160
+        ],
+        "requested": [
+          3200,
+          2000
+        ],
+        "actual": [
+          3200,
+          2000
+        ]
+      },
+      {
+        "original": [
+          3248,
+          2160
+        ],
+        "requested": [
+          3200,
+          2000
+        ],
+        "actual": [
+          3248,
+          2160
+        ]
+      }
+    ]
+  },
+  "archived_runs": [
+    {
+      "run": "184353-base",
+      "arm": "none",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": {
+        "name": "DSC_0131.MOV",
+        "size": 116421552,
+        "fetched": 110000000,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\184353-base\\DSC_0131.MOV"
+      },
+      "regs": {
+        "0x20069540": "00000000000000003f04000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f013000059220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "184456-pathA-3248",
+      "arm": "pathA",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "184719-e1-noop",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 407,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": {
+        "name": "DSC_0132.MOV",
+        "size": 133392725,
+        "fetched": 110000000,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\184719-e1-noop\\DSC_0132.MOV"
+      },
+      "regs": {
+        "0x20069540": "00000000000000004905000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f013000022220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "184836-e1-clean",
+      "arm": "self",
+      "start": null,
+      "after_disarm": {},
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "184918-base2",
+      "arm": "none",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": {
+        "name": "DSC_0133.MOV",
+        "size": 97357694,
+        "fetched": 97357694,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\184918-base2\\DSC_0133.MOV"
+      },
+      "regs": {
+        "0x20069540": "00000000000000002a03000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f013000034220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "184945-e1-clean2",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 351,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": {
+        "name": "DSC_0134.MOV",
+        "size": 97388066,
+        "fetched": 97388066,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\184945-e1-clean2\\DSC_0134.MOV"
+      },
+      "regs": {
+        "0x20069540": "00000000000000008604000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f013000034220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "185112-v1_nikon75_4000",
+      "arm": "self",
+      "start": "0xa004",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 0,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "185148-v1_nikon75_4000-r",
+      "arm": "self",
+      "start": "0xa004",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 0,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "185208-base3",
+      "arm": "none",
+      "start": null,
+      "after_disarm": {},
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "185324-v1_nikon75_4000-b",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 291,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": null,
+      "regs": {
+        "0x20069540": "0000000000000000d903000000000000",
+        "0x20069e70": "e015a00f0e080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f013000022220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00400466000000000000000000000000"
+      }
+    },
+    {
+      "run": "190216-s123-base",
+      "arm": "none",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "190531-s123-nolv",
+      "arm": "none",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": null,
+      "regs": {
+        "0x20069540": "0000000000000000dc08000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f01300007e220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a00620d000000000000000000000000",
+        "0x203c040c": "0a00620d000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "191245-s124-nolv",
+      "arm": "none",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": null,
+      "regs": {
+        "0x20069540": "0000000000000000dc08000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f0130000b6220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a00600d000000000000000000000000",
+        "0x203c040c": "0a00600d000000000000000000000000",
+        "0x20068210": "00000400000000000000000000000000"
+      }
+    },
+    {
+      "run": "191501-v2_swap",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 247,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": {
+        "error": "0x200f"
+      },
+      "regs": {
+        "0x20069540": "00000000000000000000000000000000",
+        "0x20069e70": "0000900e0000900e0000900e0000900e",
+        "0x20069ed0": "0000900e0000900e0000900e0000900e",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a00600d000000000000000000000000",
+        "0x203c040c": "0a00600d000000000000000000000000",
+        "0x20068210": "00000006000000000000000000000000"
+      }
+    },
+    {
+      "run": "191910-v2_swap",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 271,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": null,
+      "regs": {
+        "0x20069540": "00000000000000000000000000000000",
+        "0x20069e70": "0000900e0000900e0000900e0000900e",
+        "0x20069ed0": "0000900e0000900e0000900e0000900e",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00010006000000000000000000000000"
+      }
+    },
+    {
+      "run": "192043-v4_a12",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 267,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": null,
+      "regs": {
+        "0x20069540": "00000000000000000400000000000000",
+        "0x20069e70": "0000900e0000900e0000900e0000900e",
+        "0x20069ed0": "0000900e0000900e0000900e0000900e",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "192337-pathA-clean",
+      "arm": "pathA",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "192531-noop-rearm",
+      "arm": "self",
+      "start": null,
+      "after_disarm": {},
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "192538-noop-rearm2",
+      "arm": "self",
+      "start": null,
+      "after_disarm": {},
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "192604-noop-rearm3",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 351,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": {
+        "name": "DSC_0131.MOV",
+        "size": 97594800,
+        "fetched": 97594800,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\192604-noop-rearm3\\DSC_0131.MOV"
+      },
+      "regs": {
+        "0x20069540": "0000000000000000dc08000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f013000059220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "192639-pathA-rearm",
+      "arm": "pathA",
+      "start": "0xa004",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 239,
+        "stride": 6000,
+        "width": 4000,
+        "height": 2268,
+        "hit_t1": 0,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 4000,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xf8c000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1f403e8",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "192828-plain-boot",
+      "arm": "none",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": {
+        "name": "DSC_0132.MOV",
+        "size": 97508561,
+        "fetched": 97508561,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\192828-plain-boot\\DSC_0132.MOV"
+      },
+      "regs": {
+        "0x20069540": "0000000000000000dc08000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f0130000dc220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "192857-plain-toggle",
+      "arm": "none",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": {
+        "name": "DSC_0133.MOV",
+        "size": 97501431,
+        "fetched": 97501431,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\192857-plain-toggle\\DSC_0133.MOV"
+      },
+      "regs": {
+        "0x20069540": "0000000000000000dc08000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f0130000b6220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000406000000000000000000000000"
+      }
+    },
+    {
+      "run": "192930-plain-noToggle2",
+      "arm": "none",
+      "start": "0x2001",
+      "after_disarm": {},
+      "fetch": {
+        "name": "DSC_0134.MOV",
+        "size": 95768175,
+        "fetched": 95768175,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\192930-plain-noToggle2\\DSC_0134.MOV"
+      },
+      "regs": {
+        "0x20069540": "0000000000000000dc08000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f0130000dc220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "run": "193011-noop-rearm4",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 351,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": {
+        "name": "DSC_0135.MOV",
+        "size": 97403734,
+        "fetched": 97403734,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\193011-noop-rearm4\\DSC_0135.MOV"
+      },
+      "regs": {
+        "0x20069540": "0000000000000000dc08000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f0130000dc220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000406000000000000000000000000"
+      }
+    },
+    {
+      "run": "193056-a12-rearm",
+      "arm": "self",
+      "start": "0xa004",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 0,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": null,
+      "regs": null
+    },
+    {
+      "run": "193543-v6mid-rearm",
+      "arm": "self",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 1,
+        "stride": 5184,
+        "width": 3446,
+        "height": 2268,
+        "hit_t1": 355,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 3446,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xd62000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035d",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": {
+        "name": "DSC_0136.MOV",
+        "size": 97432667,
+        "fetched": 97432667,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\193543-v6mid-rearm\\DSC_0136.MOV"
+      },
+      "regs": {
+        "0x20069540": "0000000000000000dc08000000000000",
+        "0x20069e70": "e015760d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f013000090220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00400466000000000000000000000000"
+      }
+    },
+    {
+      "run": "194401-t1w3440",
+      "arm": "width",
+      "start": "0x2001",
+      "after_disarm": {
+        "magic": "0x0",
+        "flags": 129,
+        "stride": 6000,
+        "width": 4000,
+        "height": 2268,
+        "hit_t1": 351,
+        "hit_t2": 0,
+        "hit_size": 0,
+        "hit_buf": 0,
+        "tiles": 0,
+        "tile_width": 4000,
+        "hit_tiles": 0,
+        "hit_unit": 0,
+        "imp_rect": "0xf8c000a",
+        "hit_imp_rect": 0,
+        "quarter": "0x1ae035c",
+        "hit_quarter": 0,
+        "isp_row5": [
+          4000,
+          2268,
+          6,
+          8,
+          3976,
+          2236,
+          3976,
+          2236
+        ]
+      },
+      "fetch": {
+        "name": "DSC_0137.MOV",
+        "size": 97486365,
+        "fetched": 97486365,
+        "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\194401-t1w3440\\DSC_0137.MOV"
+      },
+      "regs": {
+        "0x20069540": "00000000000000005104000000000000",
+        "0x20069e00": "00000000000000000c3f340132410d22",
+        "0x20069e10": "46181745240000000000000000000000",
+        "0x20069e70": "e015700d0d080a000000900e0000a00f",
+        "0x20069ed0": "00000000dc080000f01300006b220000",
+        "0x20380040": "0500000000000000dc08a00f00000000",
+        "0x2038040c": "0a008c0f000000000000000000000000",
+        "0x203c040c": "0a008c0f000000000000000000000000",
+        "0x20068210": "00000000000000000000000000000000"
+      }
+    }
+  ]
+}

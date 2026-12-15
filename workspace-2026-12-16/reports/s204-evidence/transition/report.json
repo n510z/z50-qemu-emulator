@@ -1,0 +1,117 @@
+{
+  "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "guest_sha256": "0f605934a656d105aeaf8951376c8c711805df2af07432c7471fa116cbc42e88",
+  "physical_child": {
+    "runtime": [
+      17,
+      2278233088,
+      13920256,
+      3480064,
+      7,
+      4,
+      0,
+      3480
+    ],
+    "tag": 19005440,
+    "region": [
+      19005440,
+      3004170240,
+      15568896,
+      3892224,
+      4,
+      0
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layout": 3,
+    "slot": 3892224,
+    "base": 2278233088,
+    "active": 1
+  },
+  "guest_child": {
+    "runtime": [
+      32,
+      3004170240,
+      15568896,
+      3892224,
+      7,
+      4,
+      0,
+      3480
+    ],
+    "tag": 19005440,
+    "region": [
+      19005440,
+      3004170240,
+      15568896,
+      3892224,
+      4,
+      0
+    ],
+    "flags": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "layout": 3,
+    "slot": 3892224,
+    "base": 3004170240,
+    "active": 1
+  },
+  "scratch_alias": {
+    "address": "0xd038e190",
+    "physical": "pool 0x2E",
+    "guest": "pool 0x22"
+  },
+  "physical_idle_ring_instruction": "0x213cb929",
+  "guest_ring_instruction": "0x2122b929",
+  "ring_count": 34,
+  "ring_spare": 7550976,
+  "stock_count_shortfall_if_resized": 464891904,
+  "checked_inputs": 171,
+  "reference_samples": 183,
+  "registers": {
+    "0x24070404": "0xf5553400",
+    "0x24070408": "0xf236b000",
+    "0x24070480": "0x400010e0"
+  },
+  "stock_step": "0xbdd800",
+  "guest_step": "0xfce17c00",
+  "reference_overlap_if_stock_pitch420": 5598720,
+  "ref1_in_old_imp": 1024,
+  "stop": [
+    {
+      "t": 267.234,
+      "output": [
+        3840,
+        2160
+      ],
+      "stride": 3840,
+      "index": 0,
+      "prm": [
+        0,
+        15,
+        275257504,
+        2816
+      ],
+      "y": "0xb8bc7000",
+      "uv": "0xb93b0000",
+      "margin420": 10811392,
+      "margin422": 6664192
+    }
+  ],
+  "required_order": [
+    "Retire old IMP first",
+    "Validate expanded pools and child",
+    "Use reduced ring count and separate reference regions before AVC construction",
+    "Split preview and retain memory while draining AVC",
+    "Only release temporary pools once all clients are idle"
+  ],
+  "limits": "Joined captures, not a continuous live transition. Physical parent lifetime, reference DMA spans, controller state, T2 timing and STOP release ordering unmeasured.",
+  "physical_rec_verified": false
+}

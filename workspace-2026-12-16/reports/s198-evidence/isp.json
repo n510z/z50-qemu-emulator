@@ -1,0 +1,211 @@
+{
+  "WI": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "STOCK": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+  "reference": "20261213-092327-c2b-2688-2656-3840x2560-s26-i2-p668-x5.json",
+  "writer_addresses": [
+    "0x10115578",
+    "0x10115704"
+  ],
+  "scaler": "0x10127c8e",
+  "stock_filters": [
+    "0x1136c87c",
+    "0x1136dd50"
+  ],
+  "old_ratio_max_output": [
+    4000,
+    2700
+  ],
+  "old_ratio_min_input_for_4116x2768": [
+    5763,
+    3876
+  ],
+  "w2": {
+    "serialized": {
+      "horizontal": [
+        "0xfa015e0",
+        "0xa080e",
+        "0xec40000",
+        "0xfa00000"
+      ],
+      "vertical": [
+        "0x0",
+        "0xa80",
+        "0x13f0",
+        "0x4000",
+        "0x4000",
+        "0x4000",
+        "0x110007",
+        "0x1ec000b"
+      ]
+    },
+    "camera": {
+      "horizontal": [
+        "0xfa015e0",
+        "0xa080e",
+        "0xec40000",
+        "0xfa00000"
+      ],
+      "vertical": [
+        "0x0",
+        "0xa80",
+        "0x13f0",
+        "0x2552",
+        "0x4000",
+        "0x2526",
+        "0x110007",
+        "0x1ec000b"
+      ]
+    },
+    "different_word_indices": {
+      "horizontal": [],
+      "vertical": [
+        3,
+        5
+      ]
+    },
+    "memory": {
+      "t1_t2_output": [
+        4000,
+        2688
+      ],
+      "ratio": [
+        7,
+        5
+      ],
+      "visible": [
+        3980,
+        2656
+      ],
+      "raw_pitch": 6000,
+      "raw_bytes": 16128000,
+      "raw_slot": 18513920,
+      "raw_slot_left": 2385920,
+      "imp_pitch": 3984,
+      "imp_slot_min": 21195776,
+      "imp_excess_per_slot": 0,
+      "pyramid_shape": [
+        [
+          1000,
+          668
+        ],
+        [
+          500,
+          334
+        ]
+      ],
+      "pyramid_pitch_estimate": [
+        4512,
+        1504
+      ],
+      "pyramid_slot_estimate": 3517440,
+      "pyramid_excess_per_slot_estimate": 0,
+      "s149_free_after_repacking_estimate": 99878912,
+      "input_y_edges_at_imp_y2": [
+        31.6,
+        3750.0
+      ],
+      "input_x_span": 5572.0,
+      "below_qemu_top_tolerance": false
+    },
+    "final_scaler": {
+      "origin": [
+        7.948455810546875,
+        4.0304718017578125
+      ],
+      "step": [
+        1.03753662109375,
+        1.0374908447265625
+      ],
+      "end_exclusive": [
+        3992.089080810547,
+        2660.007034301758
+      ]
+    }
+  },
+  "wide": {
+    "serialized": {
+      "horizontal": [
+        "0x106815e0",
+        "0x90810",
+        "0xec40000",
+        "0x10680000"
+      ],
+      "vertical": [
+        "0x0",
+        "0xb00",
+        "0x13f0",
+        "0x4000",
+        "0x4000",
+        "0x4000",
+        "0x120004",
+        "0x6660007"
+      ]
+    },
+    "memory": {
+      "t1_t2_output": [
+        4200,
+        2816
+      ],
+      "ratio": [
+        4,
+        3
+      ],
+      "visible": [
+        4180,
+        2792
+      ],
+      "raw_pitch": 6304,
+      "raw_bytes": 17752064,
+      "raw_slot": 18513920,
+      "raw_slot_left": 761856,
+      "imp_pitch": 4192,
+      "imp_slot_min": 23442432,
+      "imp_excess_per_slot": 2024448,
+      "pyramid_shape": [
+        [
+          1050,
+          702
+        ],
+        [
+          525,
+          351
+        ]
+      ],
+      "pyramid_pitch_estimate": [
+        4736,
+        1584
+      ],
+      "pyramid_slot_estimate": 3880960,
+      "pyramid_excess_per_slot_estimate": 363520,
+      "s149_free_after_repacking_estimate": 93931520,
+      "input_y_edges_at_imp_y2": [
+        31.333333333333332,
+        3754.0
+      ],
+      "input_x_span": 5573.333333333333,
+      "below_qemu_top_tolerance": true
+    },
+    "final_scaler": {
+      "origin": [
+        10.01025390625,
+        4.0277862548828125
+      ],
+      "step": [
+        1.0205078125,
+        1.0208282470703125
+      ],
+      "end_exclusive": [
+        4190.01025390625,
+        2797.013870239258
+      ]
+    }
+  },
+  "limitations": [
+    "Unicorn runs WI register writers with RAM MMIO. No device behavior or frame completion.",
+    "T2 b=1638 belongs to the 1398-wide donor. Timing, vertical words 3/5 and ISP bit 6 unresolved.",
+    "S90-S93 found lost frame-end with non-4000 T2 width. Do not send this fixture to hardware.",
+    "Packed Bayer and pyramid strides extrapolated. IMP and pyramid buffers would need relocation.",
+    "IMP Y=2 violates the S197 QEMU scene boundary on 4/3. Sensor crop not calibrated.",
+    "Does not test encoder, image quality, slot ownership, throughput or Live View."
+  ]
+}

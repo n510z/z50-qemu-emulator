@@ -1,0 +1,62 @@
+{
+  "run": "s179-keys",
+  "wall_seconds": 235,
+  "sha256": {
+    "qemu": "d3247ed1f04e0d43a90ff32404eb17989f9c978f4351d71dbf263bdca9b71f15",
+    "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac"
+  },
+  "manifest": {
+    "binary": true,
+    "source": true
+  },
+  "packets": 0,
+  "commands": {},
+  "rejected": {},
+  "errors": {},
+  "history_last_logged": 0,
+  "first_packet": {},
+  "spi3_check": {
+    "valid": 0,
+    "observed": 0
+  },
+  "spi2_check": {
+    "valid": 0,
+    "observed": 0
+  },
+  "svc15_states": [
+    0
+  ],
+  "ready_hits": [
+    0,
+    0
+  ],
+  "last": {
+    "t": 235.016,
+    "lens_service": "0012",
+    "lens_mount": "01000201",
+    "ready": 0,
+    "queue": 0,
+    "lock": 0,
+    "mode": 0,
+    "cap_sm": 0,
+    "setting": 1,
+    "lvsvc": "0000000001000000"
+  },
+  "hits": {
+    "checkpoint": 2,
+    "lv_publish": 11,
+    "key_decoded": 9,
+    "lens_notice": 2,
+    "sample": 56
+  },
+  "sdes": {
+    "first_end": null,
+    "first_stop": null,
+    "wait_return": [],
+    "driver_return": [],
+    "masks": [],
+    "err_reads": 0,
+    "sequence_pass": false,
+    "first_reference_state": null
+  }
+}

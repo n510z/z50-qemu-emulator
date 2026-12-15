@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "rule": "coded_period = 12*den/num * 2160/2236",
+  "scope": "beat geometry of the camera-measured 12-row residue; the cause of the residue is unknown and not modeled",
+  "stock_reference": {
+    "period_present": false,
+    "evidence": "S99 stock 4K: no 7.14, no 8.27"
+  },
+  "horizontal": {
+    "period_28_at_t1_3446": true,
+    "period_28_at_t1_4000": false,
+    "evidence": "S96 filter sweep + S98"
+  },
+  "cases": [
+    {
+      "step": "13/8",
+      "model_period": 7.13,
+      "camera_period": 7.14,
+      "abs_error": 0.01,
+      "evidence": "S94..S108 T2 13/8, residue 0.37-0.55"
+    },
+    {
+      "step": "3/2",
+      "model_period": 7.73,
+      "camera_period": 7.71,
+      "abs_error": 0.02,
+      "evidence": "S96 filter sweep, Z6 3/2 T2"
+    },
+    {
+      "step": "7/5",
+      "model_period": 8.28,
+      "camera_period": 8.27,
+      "abs_error": 0.01,
+      "evidence": "S96/S98/S108, Nikon 7/5 T2; separate fixed-8.27 residue shares the value"
+    }
+  ],
+  "max_abs_error": 0.02
+}

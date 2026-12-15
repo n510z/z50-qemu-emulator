@@ -1,0 +1,169 @@
+{
+  "ages": {
+    "6": 23,
+    "7": 126,
+    "8": 150,
+    "9": 150,
+    "10": 131,
+    "11": 26
+  },
+  "frames": 606,
+  "anomalies": [
+    {
+      "frame": 489,
+      "marker": 15,
+      "step": 0,
+      "same_descriptor": true,
+      "previous_reads": 1,
+      "overwrote_unread": false,
+      "context": [
+        {
+          "n": "487",
+          "seq": "685",
+          "input": "14",
+          "win": "1",
+          "y": "b4df0880",
+          "uv": "b5638f80",
+          "size": "3840x2160",
+          "pitch": "3984",
+          "top": "298",
+          "rows": "3131",
+          "sensor": "3174",
+          "raw": "00ba0038/0c6615e0",
+          "deferred": "1",
+          "submitted": "1",
+          "order": "486",
+          "age": "9",
+          "repeat": "0",
+          "replaced_unread": "0"
+        },
+        {
+          "n": "488",
+          "seq": "685",
+          "input": "15",
+          "win": "1",
+          "y": "b5a5d480",
+          "uv": "b62a5b80",
+          "size": "3840x2160",
+          "pitch": "3984",
+          "top": "298",
+          "rows": "3131",
+          "sensor": "3174",
+          "raw": "00ba0038/0c6615e0",
+          "deferred": "1",
+          "submitted": "1",
+          "order": "487",
+          "age": "10",
+          "repeat": "0",
+          "replaced_unread": "0"
+        },
+        {
+          "n": "489",
+          "seq": "685",
+          "input": "15",
+          "win": "1",
+          "y": "b5a5d480",
+          "uv": "b62a5b80",
+          "size": "3840x2160",
+          "pitch": "3984",
+          "top": "298",
+          "rows": "3131",
+          "sensor": "3174",
+          "raw": "00ba0038/0c6615e0",
+          "deferred": "1",
+          "submitted": "1",
+          "order": "487",
+          "age": "11",
+          "repeat": "1",
+          "replaced_unread": "0"
+        },
+        {
+          "n": "490",
+          "seq": "689",
+          "input": "16",
+          "win": "1",
+          "y": "b66ca080",
+          "uv": "b6f12780",
+          "size": "3840x2160",
+          "pitch": "3984",
+          "top": "298",
+          "rows": "3131",
+          "sensor": "3174",
+          "raw": "00ba0038/0c6615e0",
+          "deferred": "1",
+          "submitted": "1",
+          "order": "488",
+          "age": "8",
+          "repeat": "0",
+          "replaced_unread": "0"
+        },
+        {
+          "n": "491",
+          "seq": "689",
+          "input": "17",
+          "win": "1",
+          "y": "b7336c80",
+          "uv": "b7b7f380",
+          "size": "3840x2160",
+          "pitch": "3984",
+          "top": "298",
+          "rows": "3131",
+          "sensor": "3174",
+          "raw": "00ba0038/0c6615e0",
+          "deferred": "1",
+          "submitted": "1",
+          "order": "489",
+          "age": "9",
+          "repeat": "0",
+          "replaced_unread": "0"
+        }
+      ]
+    }
+  ],
+  "unused_preloads": [],
+  "wi_inputs": {
+    "matched": 606,
+    "unused_after_stop": 6,
+    "duplicates": [
+      {
+        "frame": 489,
+        "writes": [
+          {
+            "slot": 4,
+            "y": "b5a5d480",
+            "uv": "b62a5b80",
+            "ns": 30950549424
+          },
+          {
+            "slot": 8,
+            "y": "b5a5d480",
+            "uv": "b62a5b80",
+            "ns": 30950549776
+          }
+        ]
+      }
+    ]
+  },
+  "guest_reads": {
+    "max_phase_ns": 205640,
+    "end_phase_ns": 1864,
+    "outliers": []
+  },
+  "attempts": 1,
+  "fps": 40,
+  "seconds": 15.15,
+  "qemu": "4a4c1598cb04b2ea839ed59dee781e7aca010d7dc3d39e85eaaa94f506b14306",
+  "guest": "4971bab395960040b1fcf56fbf6979ec35f600e758c5d96daa05bc533d579806",
+  "mov": "15fd24e864827902058c832a34783a00d4946a206ecb9139ab9a7bbb966ad33d",
+  "preview_ns": "66666668",
+  "cpu_shift": "3",
+  "movie_and_input_verified": false,
+  "failures": [
+    "repeated_iip_buffers",
+    "wi_input_order_not_confirmed",
+    "input_sequence",
+    "dma_discontinuity",
+    "duplicate_wi_inputs"
+  ],
+  "passed": false
+}

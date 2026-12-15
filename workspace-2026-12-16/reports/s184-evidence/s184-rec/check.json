@@ -1,0 +1,569 @@
+{
+  "requests": [
+    {
+      "t": 156.141,
+      "key": "rec",
+      "queue": 0,
+      "ready": 3,
+      "lock": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "decisions": [
+        {
+          "t": 156.672,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x0000001e",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 0,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {}
+        },
+        {
+          "t": 156.734,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 156.766,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 156.812,
+          "pc": "0x10337d96",
+          "r0": "0x00000001",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 156.844,
+          "pc": "0x10337940",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 156.859,
+          "pc": "0x10337db4",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 156.891,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 158.391,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x00000000",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 0,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {}
+        },
+        {
+          "t": 158.406,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 158.422,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 158.422,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        }
+      ]
+    },
+    {
+      "t": 176.766,
+      "key": "rec",
+      "queue": 0,
+      "ready": 3,
+      "lock": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "decisions": [
+        {
+          "t": 184.422,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x0000001e",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 0,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {}
+        },
+        {
+          "t": 184.422,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 184.422,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 184.437,
+          "pc": "0x10337d96",
+          "r0": "0x00000001",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 184.453,
+          "pc": "0x10337940",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 184.469,
+          "pc": "0x10337db4",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 184.469,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 184.484,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x00000000",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 0,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {}
+        },
+        {
+          "t": 184.5,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 184.5,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 184.516,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        }
+      ]
+    },
+    {
+      "t": 197.094,
+      "key": "menu",
+      "queue": 0,
+      "ready": 3,
+      "lock": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "decisions": [
+        {
+          "t": 199.078,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x00000000",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 1,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {
+            "rec_control": {
+              "qemu": 1,
+              "camera": [
+                0
+              ]
+            }
+          }
+        },
+        {
+          "t": 199.094,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 199.109,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 199.125,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        }
+      ]
+    }
+  ],
+  "queue_limit": 0,
+  "rec_presses": 2,
+  "prep": [
+    0,
+    1,
+    6,
+    7
+  ],
+  "encoder": 0,
+  "dma": 0,
+  "fat": {
+    "changed": [
+      {
+        "path": "/NIKON001.DSC",
+        "directory": false,
+        "size": 512,
+        "cluster": 3
+      },
+      {
+        "path": "/DCIM",
+        "directory": true,
+        "size": 0,
+        "cluster": 4
+      },
+      {
+        "path": "/NIKON",
+        "directory": true,
+        "size": 0,
+        "cluster": 5
+      },
+      {
+        "path": "/NIKON/Z_50",
+        "directory": true,
+        "size": 0,
+        "cluster": 6
+      }
+    ],
+    "removed": [],
+    "movies": [],
+    "unchanged_movies": []
+  },
+  "fat_error": null,
+  "jobs": {
+    "waits": {
+      "start_final": {
+        "ok": 3,
+        "failed": 0,
+        "first_s": 48.922
+      },
+      "input": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 50.672
+      },
+      "output": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 50.797
+      },
+      "mipu_frame": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 51.656
+      }
+    },
+    "first": {
+      "0x10209b46": {
+        "t": 45.5,
+        "iip_frame": 108,
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 6,
+        "job_seq": 5,
+        "job_flag": 1
+      },
+      "0x100ad5ea": {
+        "t": 48.922,
+        "iip_frame": 109,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 6
+      },
+      "0x102098b8": {
+        "t": 49.609,
+        "iip_frame": 111,
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 6
+      },
+      "0x100b1fa8": {
+        "t": 50.641,
+        "iip_frame": 113,
+        "input_balance": 1,
+        "output_balance": 3,
+        "stop_count": 4
+      },
+      "0x1020a432": {
+        "t": 50.734,
+        "iip_frame": 113,
+        "input_balance": 0,
+        "output_balance": 3,
+        "stop_count": 4
+      },
+      "0x100b226a": {
+        "t": 50.75,
+        "iip_frame": 113,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 3,
+        "stop_count": 4
+      },
+      "ready_b": {
+        "t": 50.828,
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 4
+      }
+    },
+    "high_bit": {},
+    "unarmed": [],
+    "last": {
+      "t": 200.0,
+      "ready": 3,
+      "cap_sm": 2,
+      "lock": 0,
+      "queue": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 0,
+      "output_balance": 3,
+      "stop_count": 3
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds."
+  },
+  "live": {
+    "live_view_observed": false,
+    "pending_stop": null,
+    "target": {
+      "cap_sm": 2,
+      "ready": 3,
+      "queue": 0,
+      "lock": 0,
+      "service": 9
+    },
+    "sdes": {
+      "first_end": 24.531,
+      "first_stop": 27.687,
+      "wait_return": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "driver_return": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "masks": [],
+      "err_reads": null,
+      "sequence_pass": true,
+      "first_reference_state": 65.781
+    },
+    "first_verified_s": null,
+    "card_allowed_times_s": [],
+    "times_s": [
+      65.781,
+      66.641,
+      69.062,
+      71.328,
+      73.781,
+      76.641,
+      79.437,
+      79.516,
+      79.672,
+      80.125,
+      80.219,
+      80.641,
+      82.047,
+      82.766,
+      83.516,
+      84.062,
+      84.906,
+      89.0,
+      93.078,
+      97.125,
+      100.547,
+      103.641,
+      107.656,
+      111.672,
+      115.734,
+      119.797,
+      123.875,
+      127.891,
+      131.906,
+      136.016,
+      140.031,
+      144.062,
+      148.094,
+      152.125,
+      156.141,
+      156.406,
+      156.531,
+      156.672,
+      156.734,
+      156.766,
+      156.812,
+      156.844,
+      156.859,
+      156.891,
+      158.016,
+      158.172,
+      158.391,
+      158.406,
+      158.422,
+      158.422,
+      159.062,
+      164.219,
+      164.984,
+      166.953,
+      167.016,
+      167.922,
+      168.703,
+      168.719,
+      168.734,
+      168.734,
+      172.75,
+      176.766,
+      177.312,
+      177.406,
+      178.516,
+      178.609,
+      182.656,
+      184.422,
+      184.422,
+      184.422,
+      184.437,
+      184.453,
+      184.469,
+      184.469,
+      184.484,
+      184.5,
+      184.5,
+      184.516,
+      184.812,
+      197.094,
+      197.156,
+      197.234,
+      198.562,
+      199.078,
+      199.094,
+      199.109,
+      199.125,
+      199.375,
+      199.547,
+      200.0
+    ],
+    "output_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "first_callback": null,
+    "release_times": [
+      65.172,
+      103.641,
+      167.922,
+      198.562
+    ],
+    "coverage_verified": false,
+    "recording_verified": false,
+    "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+  },
+  "scope": "Decisions grouped by request time. Missing breakpoints or FAT evidence are inconclusive."
+}

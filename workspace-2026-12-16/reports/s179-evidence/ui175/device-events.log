@@ -1,0 +1,158 @@
+Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=1 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_PPC_FRAME_START seq=2 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=3 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=4 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=5 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=30 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=60 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_PPC_FRAME_START seq=87 period_ns=66666668 enable0=0x10000060 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1
+Z50_IIP_CLOCK seq=90 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_PPC_FRAME_START seq=94 period_ns=66666668 enable0=0x10000079 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1
+Z50_PPC_FRAME_START seq=94 period_ns=66666668 enable0=0x10000079 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1
+Z50_IIP_CLOCK seq=120 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=150 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=180 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=210 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_MMIO R 20102044 value=00000000 n=1
+Z50_IIP_MMIO R 20102048 value=00000000 n=2
+Z50_IIP_MMIO W 20102660 value=00000000 n=3
+Z50_IIP_MMIO W 20102640 value=00000202 n=4
+Z50_IIP_MMIO W 20102644 value=00000022 n=5
+Z50_IIP_MMIO W 2010264c value=00000002 n=6
+Z50_IIP_MMIO W 20102650 value=00000000 n=7
+Z50_IIP_MMIO W 20102658 value=00000003 n=8
+Z50_IIP_MMIO W 201020a4 value=00000000 n=9
+Z50_IIP_MMIO W 20102000 value=00000130 n=10
+Z50_IIP_MMIO W 20102004 value=000000c2 n=11
+Z50_IIP_MMIO W 20102008 value=00000000 n=12
+Z50_IIP_MMIO W 20102010 value=00074011 n=13
+Z50_IIP_MMIO W 20102014 value=00004100 n=14
+Z50_IIP_MMIO W 20102018 value=00000007 n=15
+Z50_IIP_MMIO R 20102004 value=000000c2 n=16
+Z50_IIP_MMIO W 20102004 value=000000c2 n=17
+Z50_IIP_MMIO R 20102060 value=00000000 n=18
+Z50_IIP_MMIO R 2010204c value=00000000 n=19
+Z50_IIP_MMIO R 20102050 value=00000000 n=20
+Z50_IIP_MMIO R 20102054 value=00000000 n=21
+Z50_IIP_MMIO R 20102058 value=00000000 n=22
+Z50_IIP_MMIO W 20102620 value=00000000 n=23
+Z50_IIP_MMIO W 20102600 value=00000300 n=24
+Z50_IIP_MMIO W 20102604 value=0000030e n=25
+Z50_IIP_MMIO W 2010260c value=00000000 n=26
+Z50_IIP_MMIO W 20102610 value=00000004 n=27
+Z50_IIP_MMIO W 20102618 value=00000003 n=28
+Z50_IIP_MMIO W 201020a4 value=00000000 n=29
+Z50_IIP_MMIO W 20102100 value=00000120 n=30
+Z50_IIP_MMIO W 20102104 value=000000c2 n=31
+Z50_IIP_MMIO W 20102108 value=00000000 n=32
+Z50_IIP_MMIO W 20102110 value=604087e0 n=33
+Z50_IIP_MMIO W 20102114 value=00088000 n=34
+Z50_IIP_MMIO W 20102118 value=00000179 n=35
+Z50_IIP_MMIO R 20102104 value=000000c2 n=36
+Z50_IIP_MMIO W 20102104 value=000000c2 n=37
+Z50_IIP_MMIO R 20102100 value=00000120 n=38
+Z50_IIP_MMIO W 20102100 value=00000121 n=39
+Z50_IIP_MMIO W 20102608 value=00000003 n=40
+Z50_IIP_MMIO R 20102000 value=00000130 n=41
+Z50_IIP_MMIO W 20102000 value=00000131 n=42
+Z50_IIP_MMIO W 20102648 value=00000003 n=43
+Z50_IIP_MMIO R 20102004 value=000000c2 n=44
+Z50_IIP_MMIO W 20102004 value=000000c3 n=45
+Z50_IIP_MMIO R 20102004 value=000000c3 n=46
+Z50_IIP_MMIO W 20102004 value=000000c2 n=47
+Z50_IIP_MMIO R 20102004 value=000000c2 n=48
+Z50_IIP_MMIO W 20102004 value=000000c3 n=49
+Z50_IIP_MMIO R 20102004 value=000000c3 n=50
+Z50_IIP_MMIO W 20102004 value=000000c2 n=51
+Z50_IIP_MMIO R 20102004 value=000000c2 n=52
+Z50_IIP_MMIO W 20102004 value=000000c3 n=53
+Z50_IIP_MMIO R 20102104 value=000000c2 n=54
+Z50_IIP_MMIO W 20102104 value=000000c3 n=55
+Z50_IIP_CLOCK seq=240 start=133/123 mode=3/3 irq_en=1/71/3ff7ffc status20=33c status1c=71 pixel_dma=0
+Z50_IIP_MMIO R 20102004 value=000000c3 n=56
+Z50_IIP_MMIO W 20102004 value=000000c2 n=57
+Z50_IIP_MMIO R 20102104 value=000000c3 n=58
+Z50_IIP_MMIO W 20102104 value=000000c2 n=59
+Z50_IIP_MMIO R 20102104 value=000000c2 n=60
+Z50_IIP_MMIO W 20102104 value=000000c3 n=61
+Z50_IIP_MMIO R 20102004 value=000000c2 n=62
+Z50_IIP_MMIO W 20102004 value=000000c3 n=63
+Z50_IIP_MMIO R 20102104 value=000000c3 n=64
+Z50_IIP_MMIO W 20102104 value=000000c2 n=65
+Z50_IIP_MMIO R 20102004 value=000000c3 n=66
+Z50_IIP_MMIO W 20102004 value=000000c2 n=67
+Z50_IIP_MMIO R 20102104 value=000000c2 n=68
+Z50_IIP_MMIO W 20102104 value=000000c3 n=69
+Z50_IIP_MMIO R 20102004 value=000000c2 n=70
+Z50_IIP_MMIO W 20102004 value=000000c3 n=71
+Z50_IIP_MMIO R 20102004 value=000000c3 n=72
+Z50_IIP_MMIO W 20102004 value=000000c2 n=73
+Z50_IIP_MMIO R 20102104 value=000000c3 n=74
+Z50_IIP_MMIO W 20102104 value=000000c2 n=75
+Z50_IIP_MMIO R 20102004 value=000000c2 n=76
+Z50_IIP_MMIO W 20102004 value=000000c3 n=77
+Z50_IIP_MMIO R 20102104 value=000000c2 n=78
+Z50_IIP_MMIO W 20102104 value=000000c3 n=79
+Z50_IIP_CLOCK seq=270 start=133/123 mode=3/3 irq_en=1/71/3ff7ffc status20=33c status1c=71 pixel_dma=0
+Z50_IIP_MMIO R 20102104 value=000000c3 n=80
+Z50_IIP_MMIO W 20102104 value=000000c2 n=81
+Z50_IIP_MMIO R 20102004 value=000000c3 n=82
+Z50_IIP_MMIO W 20102004 value=000000c2 n=83
+Z50_IIP_MMIO R 20102004 value=000000c2 n=84
+Z50_IIP_MMIO W 20102004 value=000000c3 n=85
+Z50_IIP_MMIO R 20102004 value=000000c3 n=86
+Z50_IIP_MMIO W 20102004 value=000000c2 n=87
+Z50_IIP_MMIO R 20102104 value=000000c2 n=88
+Z50_IIP_MMIO W 20102104 value=000000c3 n=89
+Z50_IIP_MMIO R 20102104 value=000000c3 n=90
+Z50_IIP_MMIO W 20102104 value=000000c2 n=91
+Z50_IIP_MMIO R 20102004 value=000000c2 n=92
+Z50_IIP_MMIO W 20102004 value=000000c3 n=93
+Z50_IIP_MMIO R 20102004 value=000000c3 n=94
+Z50_IIP_MMIO W 20102004 value=000000c2 n=95
+Z50_IIP_MMIO R 20102104 value=000000c2 n=96
+Z50_IIP_MMIO W 20102104 value=000000c3 n=97
+Z50_IIP_CLOCK seq=300 start=133/123 mode=3/3 irq_en=1/71/3ff7ffc status20=33c status1c=71 pixel_dma=0
+Z50_IIP_CLOCK seq=330 start=133/123 mode=3/3 irq_en=1/71/3ff7ffc status20=33c status1c=71 pixel_dma=0
+Z50_IIP_CLOCK seq=360 start=133/123 mode=3/3 irq_en=1/71/3ff7ffc status20=33c status1c=71 pixel_dma=0
+Z50_PPC_FRAME_START seq=363 period_ns=66666668 enable0=0x10000079 enable7=0xff39 sdes_mode_written=0x8000 hypothesis=1
+Z50_PPC_FRAME_START seq=363 period_ns=66666668 enable0=0x10000079 enable7=0xff39 sdes_mode_written=0x8000 hypothesis=1
+Z50_IIP_MMIO R 20102100 value=00000123 n=98
+Z50_IIP_MMIO W 20102100 value=00000120 n=99
+Z50_IIP_MMIO W 20102608 value=00000000 n=100
+Z50_IIP_MMIO W 20102620 value=00000001 n=101
+Z50_IIP_MMIO W 20102620 value=00000000 n=102
+Z50_IIP_MMIO R 20102000 value=00000133 n=103
+Z50_IIP_MMIO W 20102000 value=00000130 n=104
+Z50_IIP_MMIO W 20102648 value=00000000 n=105
+Z50_IIP_MMIO W 20102660 value=00000001 n=106
+Z50_IIP_MMIO W 20102660 value=00000000 n=107
+Z50_IIP_MMIO W 201020a4 value=00000001 n=108
+Z50_IIP_MMIO W 201020a4 value=00000000 n=109
+Z50_IIP_CLOCK seq=390 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=420 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=450 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=480 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=510 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=540 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=570 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=600 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=630 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=660 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=690 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=720 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=750 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=780 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=810 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=840 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=870 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=900 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=930 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=960 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=990 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=1020 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=1050 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=1080 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=1110 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0
+Z50_IIP_CLOCK seq=1140 start=130/120 mode=0/0 irq_en=1/f1/3ff7ffc status20=0 status1c=0 pixel_dma=0

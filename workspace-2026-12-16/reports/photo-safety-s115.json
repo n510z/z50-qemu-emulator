@@ -1,0 +1,190 @@
+{
+ "firmware": "output\\open-gate-s115\\EG1630VM.BIN",
+ "firmware_sha256": "8858a7f234706eba8f129ca2087d41a20a2b45aa409729b7944e613858e50da0",
+ "patch_only": true,
+ "static": {
+  "changed": [
+   "0x10111050",
+   "0x10111051",
+   "0x10111052",
+   "0x10111053",
+   "0x10111054",
+   "0x10111055",
+   "0x10111056",
+   "0x10111057",
+   "0x10115578",
+   "0x10115579",
+   "0x1011557a",
+   "0x1011557b",
+   "0x1011557c",
+   "0x1011557d",
+   "0x1011557e",
+   "0x1011557f",
+   "0x101244aa",
+   "0x101244ab",
+   "0x101244ac",
+   "0x101244ad",
+   "0x101244ae",
+   "0x101244af",
+   "0x101244b0",
+   "0x101244b1",
+   "0x101244b2",
+   "0x101244b3",
+   "0x101247ac",
+   "0x101247ad",
+   "0x101247ae",
+   "0x113690e8",
+   "0x113690ec",
+   "0x113690f0",
+   "0x113690f4",
+   "0x113690f8",
+   "0x11369160",
+   "0x11369164",
+   "0x11369168",
+   "0x1136916c",
+   "0x11369170",
+   "0x1136d2bc",
+   "0x1136d2bd",
+   "0x1136d2be",
+   "0x1136d2bf",
+   "0x1136e0e2",
+   "0x1136e0e3",
+   "0x1136e144",
+   "0x1136e145",
+   "0x11e07e64",
+   "0x11e07e65",
+   "0x11e07e74",
+   "0x11e07e75",
+   "0x11e07e7c",
+   "0x11e07e7d",
+   "0x11e147c4",
+   "0x11e147c5",
+   "0x11e147c8",
+   "0x11e147c9"
+  ],
+  "undeclared": [],
+  "photo_columns_touched": [],
+  "appended_bytes": 308,
+  "gate_before_logger": true,
+  "changed_outside_wrapper": [],
+  "method": "Exact rebuild; RAM trace gated by PRM1/FIN0; native unarmed equivalence tested separately"
+ },
+ "directory": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s115-20261107-232009-279724",
+ "provenance": {
+  "firmware": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s115\\EG1630VM.BIN",
+   "bytes": 31416582,
+   "sha256": "8858a7f234706eba8f129ca2087d41a20a2b45aa409729b7944e613858e50da0"
+  },
+  "qemu": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 9962853,
+   "sha256": "85ddd5eae3d6521e0ea2d6abf849a12fa6e4e44e3bd21ef8b5eb6efc589712f9"
+  },
+  "generator": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 70974,
+   "sha256": "f1990ea68940fb6bc333c7dd1eedbc0abbd8b6c4d77b862e2a285d8db6fa886d"
+  },
+  "overlay": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 209208,
+   "sha256": "af23e003562a15cd3aa31c5663a489b72f949c3d01e38d5769a7cd8509fe9b0e"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 209208,
+    "sha256": "af23e003562a15cd3aa31c5663a489b72f949c3d01e38d5769a7cd8509fe9b0e"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 10785,
+    "sha256": "027a4065662c1c46425dd33cc3487bdf71fce3d8e13b52796d6214fd2923cdca"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4246,
+    "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 8104,
+    "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 91799,
+    "sha256": "5acd3b8f761ceeb30d6efe18f2fa03b0afaa6cd226f2c1938ba9c63abf0a7a15"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": true,
+  "source_matches_build_manifest": true,
+  "command": [
+   "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s115-20261107-232009-279724\\uart.log",
+   "-bios",
+   "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s115\\EG1630VM.BIN",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:58878",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\sd-lab.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s115-20261107-232009-279724\\graphics",
+   "Z50_RESEARCH_SHA256": "8858a7f234706eba8f129ca2087d41a20a2b45aa409729b7944e613858e50da0",
+   "Z50_RESEARCH_LENGTH": "31416582"
+  }
+ },
+ "scope": "Static declared edits and QEMU boot observation only; no photo exposure, photo LV or physical rollback",
+ "camera_photo_verified": false,
+ "boot_checkpoint_reached": true,
+ "finish_trace_header": "00000000000000000000000000000000",
+ "finish_trace_inactive": true,
+ "outcome": "completed",
+ "guest_faults": {
+  "source": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s115-20261107-232009-279724\\uart.log",
+  "exceptions": [],
+  "scope": "native UART exception markers only; absence is not proof of successful execution"
+ },
+ "hits": [],
+ "wrapper_hits": 0,
+ "logger_hits": 0,
+ "photo_safe": true
+}

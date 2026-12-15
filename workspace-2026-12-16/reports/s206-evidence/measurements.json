@@ -1,0 +1,376 @@
+{
+  "physical": [
+    {
+      "clip": "DSC_0028.MOV",
+      "frames": 1860,
+      "duration": 62.062,
+      "rate": "30000/1001",
+      "tg_rows": 3174,
+      "sample_count": 679,
+      "sequence": {
+        "hz": 29.971887,
+        "max_poll_ms": 77.21550000132993,
+        "max_residual_frames": 0.7580547119523544
+      },
+      "allocated": {
+        "hz": 29.970531,
+        "max_poll_ms": 35.28349999942293,
+        "max_residual_frames": 0.5761496895804612
+      },
+      "submitted": {
+        "hz": 29.970531,
+        "max_poll_ms": 35.28349999942293,
+        "max_residual_frames": 0.5761496895820528
+      },
+      "recorder": {
+        "hz": 29.971878,
+        "max_poll_ms": 60.98720000045432,
+        "max_residual_frames": 8.291637319741767
+      },
+      "file_mbit_s": 123.898
+    },
+    {
+      "clip": "DSC_0029.MOV",
+      "frames": 198,
+      "duration": 7.92,
+      "rate": "25",
+      "tg_rows": 3174,
+      "sample_count": 83,
+      "sequence": {
+        "hz": 24.989364,
+        "max_poll_ms": 7.58750000022701,
+        "max_residual_frames": 0.9488643180690985
+      },
+      "allocated": {
+        "hz": 24.977869,
+        "max_poll_ms": 17.671099998551654,
+        "max_residual_frames": 0.7304884193960959
+      },
+      "submitted": {
+        "hz": 24.977869,
+        "max_poll_ms": 17.671099998551654,
+        "max_residual_frames": 0.7304884193954422
+      },
+      "recorder": {
+        "hz": 25.058124,
+        "max_poll_ms": 29.054300001007505,
+        "max_residual_frames": 6.354659193770004
+      },
+      "file_mbit_s": 136.096
+    }
+  ],
+  "archived_open_gate": [
+    {
+      "folder": "s197-evidence/minute/w2",
+      "profile": "c2b-2688-2656-3840x2560-s26-i2-p668-x5",
+      "name": "DSC_0313.MOV",
+      "sha256": "fa7fbe1dddc1bfd36dffc960092ef3ec9de5b7f64867c669360ce369bf13d1b0",
+      "tg_rows": 3780,
+      "intermediate": [
+        4000,
+        2688
+      ],
+      "coded": [
+        3840,
+        2560
+      ],
+      "frames": 1503,
+      "seconds": 60.12,
+      "pcm_pairs": 2885760
+    },
+    {
+      "folder": "s199-evidence/minute/guard",
+      "profile": "c2b-2688-2656-3840x2560-s26-i2-p670-x3",
+      "name": "DSC_0026.MOV",
+      "sha256": "6dcd3552baea7b583f0202007c6d529816e6ef6085fe84c32539c670ef8259b3",
+      "tg_rows": 3780,
+      "intermediate": [
+        4000,
+        2688
+      ],
+      "coded": [
+        3840,
+        2560
+      ],
+      "frames": 1503,
+      "seconds": 60.12,
+      "pcm_pairs": 2885760
+    }
+  ],
+  "estimates_only": [
+    {
+      "coded": [
+        3840,
+        2160
+      ],
+      "fps": 29.97002997002997,
+      "macroblocks_s": 971028.971028971,
+      "tg_rows_assumed": 3174,
+      "maximum_line_us_without_blanking": 10.512497374501155
+    },
+    {
+      "coded": [
+        3840,
+        2560
+      ],
+      "fps": 25,
+      "macroblocks_s": 960000,
+      "tg_rows_assumed": 3780,
+      "maximum_line_us_without_blanking": 10.582010582010582
+    },
+    {
+      "coded": [
+        4176,
+        2784
+      ],
+      "fps": 25,
+      "macroblocks_s": 1135350,
+      "tg_rows_assumed": 3780,
+      "maximum_line_us_without_blanking": 10.582010582010582
+    },
+    {
+      "coded": [
+        3840,
+        2160
+      ],
+      "fps": 40,
+      "macroblocks_s": 1296000,
+      "tg_rows_assumed": 3174,
+      "maximum_line_us_without_blanking": 7.876496534341525
+    }
+  ],
+  "owner": {
+    "before": [
+      18546688,
+      4063669248,
+      35696640,
+      17848320,
+      2,
+      0
+    ],
+    "expanded": [
+      18546688,
+      2956345344,
+      47824896,
+      23912448,
+      2,
+      0
+    ],
+    "after": [
+      18546688,
+      4063669248,
+      35696640,
+      17848320,
+      2,
+      0
+    ],
+    "reopened": [
+      18546688,
+      4063669248,
+      35696640,
+      17848320,
+      2,
+      0
+    ]
+  },
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "codec_strings": {
+    "hevc": 0,
+    "h265": 0,
+    "h.265": 0,
+    "hvc1": 0,
+    "hev1": 0,
+    "h264": 8,
+    "avc1": 2
+  },
+  "archived": [
+    {
+      "name": "20261115-021116-d0a0-1.json",
+      "width": 3840,
+      "height": 2160,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 48000450.0,
+      "completions": 77,
+      "nominal": 25,
+      "events": 26,
+      "min_ms": 24.5224375,
+      "median_ms": 24.657729166666666,
+      "max_ms": 24.7935625,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 0,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-021203-d0a0-1-r2.json",
+      "width": 3840,
+      "height": 2160,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 48000618.83116883,
+      "completions": 78,
+      "nominal": 25,
+      "events": 26,
+      "min_ms": 24.508270833333334,
+      "median_ms": 24.653010416666667,
+      "max_ms": 24.807854166666665,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 0,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-021403-d0a0-0.json",
+      "width": 3840,
+      "height": 2160,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 48000948.29083959,
+      "completions": 93,
+      "nominal": 29.97002997002997,
+      "events": 31,
+      "min_ms": 25.156479166666667,
+      "median_ms": 25.239645833333334,
+      "max_ms": 25.371958333333332,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 31,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-021424-d0a0-7.json",
+      "width": 1920,
+      "height": 1080,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 47999799.982626066,
+      "completions": 93,
+      "nominal": 29.97002997002997,
+      "events": 31,
+      "min_ms": 12.2006875,
+      "median_ms": 12.2216875,
+      "max_ms": 12.322979166666666,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 0,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-021521-d0a0-3.json",
+      "width": 1920,
+      "height": 1080,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 47997813.57104433,
+      "completions": 391,
+      "nominal": 119.88011988011988,
+      "events": 130,
+      "min_ms": 6.039,
+      "median_ms": 6.1174375,
+      "max_ms": 6.4550625,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 0,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-021533-d0a0-5.json",
+      "width": 1920,
+      "height": 1080,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 48000053.24462771,
+      "completions": 189,
+      "nominal": 59.94005994005994,
+      "events": 63,
+      "min_ms": 12.182604166666666,
+      "median_ms": 12.231041666666666,
+      "max_ms": 12.376125,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 0,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-022055-calib-4k25.json",
+      "width": 3840,
+      "height": 2160,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 47994391.34615385,
+      "completions": 53,
+      "nominal": 25,
+      "events": 18,
+      "min_ms": 24.595041666666667,
+      "median_ms": 24.653104166666665,
+      "max_ms": 24.92575,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 0,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-022420-h2560-4k25.json",
+      "width": 3840,
+      "height": 2560,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 47992476.92307692,
+      "completions": 79,
+      "nominal": 25,
+      "events": 26,
+      "min_ms": 29.1096875,
+      "median_ms": 29.19863541666667,
+      "max_ms": 29.280729166666667,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 26,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-031217-h3200-og25.json",
+      "width": 3840,
+      "height": 3200,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 47998898.07692308,
+      "completions": 79,
+      "nominal": 25,
+      "events": 26,
+      "min_ms": 36.569208333333336,
+      "median_ms": 36.65469791666666,
+      "max_ms": 36.826145833333335,
+      "combined_done_and_bank": 0,
+      "outside_25ms": 26,
+      "overruns": 0
+    },
+    {
+      "name": "20261115-031235-h3520-og25.json",
+      "width": 3840,
+      "height": 3520,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 48580555.84415584,
+      "completions": 78,
+      "nominal": 25,
+      "events": 26,
+      "min_ms": 40.3648125,
+      "median_ms": 40.465281250000004,
+      "max_ms": 40.7410625,
+      "combined_done_and_bank": 26,
+      "outside_25ms": 26,
+      "overruns": 5
+    },
+    {
+      "name": "20261115-031328-h3776-og25.json",
+      "width": 3840,
+      "height": 3776,
+      "frq": 0,
+      "assumed_hz": 48000000,
+      "estimated_hz_at_nominal": 52416131.25,
+      "completions": 9,
+      "nominal": 25,
+      "events": 3,
+      "min_ms": 42.72422916666667,
+      "median_ms": 43.329479166666665,
+      "max_ms": 43.52883333333333,
+      "combined_done_and_bank": 3,
+      "outside_25ms": 3,
+      "overruns": 5
+    }
+  ],
+  "scope": "Stock USB counters vs host monotonic clock. Event to completion is not the minimum possible frame period. No direct TG line time, physical 4176 REC, 40p REC or HEVC support inferred."
+}

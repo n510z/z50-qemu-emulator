@@ -1,0 +1,342 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "snapshots": {
+    "s208-evidence/guard1": {
+      "ring": [
+        2330984448,
+        625360896
+      ],
+      "secondary_slot": 23252992
+    },
+    "s209-evidence/guard3": {
+      "ring": [
+        2330984448,
+        625360896
+      ],
+      "secondary_slot": 25165824
+    },
+    "s210-evidence/mid": {
+      "ring": [
+        2330984448,
+        625360896
+      ],
+      "secondary_slot": 25165824
+    },
+    "s214-evidence/take25": {
+      "ring": [
+        2330984448,
+        625360896
+      ],
+      "secondary_slot": 25165824
+    }
+  },
+  "cases": [
+    {
+      "width": 3840,
+      "height": 2560,
+      "pitch": 3984,
+      "x": 128,
+      "slot": 15418368,
+      "ring_capacity_slots": 40,
+      "ring_slack_40": 8626176,
+      "row_margin": 16,
+      "unchanged_qemu_x128_row_margin": 16,
+      "y_tail": 79888,
+      "uv_tail": 39952,
+      "ratio_3_2": true,
+      "maxfs_52_fit": false,
+      "input_bytes": 15298560,
+      "reg480": "0x40000f90",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "reg43c": [
+        "0x8cc68880",
+        "0x8d636080",
+        "0x8af00080",
+        "0x8b8cd880",
+        "0x8bdb4480",
+        "0x8c781c80"
+      ],
+      "archive": "s208-evidence/guard1/during.json",
+      "slot_indices": {
+        "input3": [
+          5,
+          6,
+          7
+        ],
+        "input5": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "width": 3936,
+      "height": 2624,
+      "pitch": 4080,
+      "x": 128,
+      "slot": 16182272,
+      "ring_capacity_slots": 38,
+      "ring_slack_40": -21929984,
+      "row_margin": 16,
+      "unchanged_qemu_x128_row_margin": 16,
+      "y_tail": 81680,
+      "uv_tail": 41744,
+      "ratio_3_2": true,
+      "maxfs_52_fit": false,
+      "input_bytes": 16058880,
+      "reg480": "0x40000ff0",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "reg43c": [
+        "0x8cddd880",
+        "0x8d827380",
+        "0x8af00080",
+        "0x8b949b80",
+        "0x8be6ec80",
+        "0x8c8b8780"
+      ],
+      "archive": "s210-evidence/mid/stop-avc.json",
+      "slot_indices": {
+        "input3": [
+          17,
+          17,
+          17
+        ],
+        "input5": [
+          18,
+          18,
+          18
+        ]
+      },
+      "single_input_reg43c": [
+        "0x9b55ac80",
+        "0x9bfa4780",
+        "0x9b55ac80",
+        "0x9bfa4780",
+        "0x9b55ac80",
+        "0x9bfa4780"
+      ]
+    },
+    {
+      "width": 3984,
+      "height": 2656,
+      "pitch": 3984,
+      "x": 0,
+      "slot": 15992832,
+      "ring_capacity_slots": 39,
+      "ring_slack_40": -14352384,
+      "row_margin": 0,
+      "unchanged_qemu_x128_row_margin": -128,
+      "y_tail": 79872,
+      "uv_tail": 40704,
+      "ratio_3_2": true,
+      "maxfs_52_fit": false,
+      "input_bytes": 15872256,
+      "reg480": "0x40000f90",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "reg43c": [
+        "0x8cd81000",
+        "0x8d7abe00",
+        "0x8af00000",
+        "0x8b92ae00",
+        "0x8be40800",
+        "0x8c86b600"
+      ],
+      "invalid_plus128_still_forwarded": [
+        "0x8cd81080",
+        "0x8d7abe80",
+        "0x8af00080",
+        "0x8b92ae80",
+        "0x8be40880",
+        "0x8c86b680"
+      ]
+    },
+    {
+      "width": 4096,
+      "height": 2176,
+      "pitch": 4096,
+      "x": 0,
+      "slot": 13492224,
+      "ring_capacity_slots": 46,
+      "ring_slack_40": 85671936,
+      "row_margin": 0,
+      "unchanged_qemu_x128_row_margin": -128,
+      "y_tail": 81920,
+      "uv_tail": 40960,
+      "ratio_3_2": false,
+      "maxfs_52_fit": true,
+      "input_bytes": 13369344,
+      "reg480": "0x40001000",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "reg43c": [
+        "0x8c8bc000",
+        "0x8d150000",
+        "0x8af00000",
+        "0x8b794000",
+        "0x8bbde000",
+        "0x8c472000"
+      ],
+      "invalid_plus128_still_forwarded": [
+        "0x8c8bc080",
+        "0x8d150080",
+        "0x8af00080",
+        "0x8b794080",
+        "0x8bbde080",
+        "0x8c472080"
+      ]
+    },
+    {
+      "width": 4096,
+      "height": 2704,
+      "pitch": 4096,
+      "x": 0,
+      "slot": 16736256,
+      "ring_capacity_slots": 37,
+      "ring_slack_40": -44089344,
+      "row_margin": 0,
+      "unchanged_qemu_x128_row_margin": -128,
+      "y_tail": 81920,
+      "uv_tail": 40960,
+      "ratio_3_2": false,
+      "maxfs_52_fit": false,
+      "input_bytes": 16613376,
+      "reg480": "0x40001000",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "reg43c": [
+        "0x8ceec000",
+        "0x8d990000",
+        "0x8af00000",
+        "0x8b9a4000",
+        "0x8bef6000",
+        "0x8c99a000"
+      ],
+      "invalid_plus128_still_forwarded": [
+        "0x8ceec080",
+        "0x8d990080",
+        "0x8af00080",
+        "0x8b9a4080",
+        "0x8bef6080",
+        "0x8c99a080"
+      ]
+    },
+    {
+      "width": 4096,
+      "height": 2736,
+      "pitch": 4096,
+      "x": 0,
+      "slot": 16932864,
+      "ring_capacity_slots": 36,
+      "ring_slack_40": -51953664,
+      "row_margin": 0,
+      "unchanged_qemu_x128_row_margin": -128,
+      "y_tail": 81920,
+      "uv_tail": 40960,
+      "ratio_3_2": false,
+      "maxfs_52_fit": false,
+      "input_bytes": 16809984,
+      "reg480": "0x40001000",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "reg43c": [
+        "0x8cf4c000",
+        "0x8da10000",
+        "0x8af00000",
+        "0x8b9c4000",
+        "0x8bf26000",
+        "0x8c9ea000"
+      ],
+      "invalid_plus128_still_forwarded": [
+        "0x8cf4c080",
+        "0x8da10080",
+        "0x8af00080",
+        "0x8b9c4080",
+        "0x8bf26080",
+        "0x8c9ea080"
+      ]
+    },
+    {
+      "width": 4176,
+      "height": 2176,
+      "pitch": 4320,
+      "x": 128,
+      "slot": 14230528,
+      "ring_capacity_slots": 43,
+      "ring_slack_40": 56139776,
+      "row_margin": 16,
+      "unchanged_qemu_x128_row_margin": 16,
+      "y_tail": 86544,
+      "uv_tail": 43536,
+      "ratio_3_2": false,
+      "maxfs_52_fit": true,
+      "input_bytes": 14100480,
+      "reg480": "0x400010e0",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "reg43c": [
+        "0x8ca24880",
+        "0x8d330a80",
+        "0x8af00080",
+        "0x8b80c280",
+        "0x8bc92480",
+        "0x8c59e680"
+      ]
+    },
+    {
+      "width": 4176,
+      "height": 2784,
+      "pitch": 4320,
+      "x": 128,
+      "slot": 18170880,
+      "ring_capacity_slots": 34,
+      "ring_slack_40": -101474304,
+      "row_margin": 16,
+      "unchanged_qemu_x128_row_margin": 16,
+      "y_tail": 86544,
+      "uv_tail": 44048,
+      "ratio_3_2": true,
+      "maxfs_52_fit": false,
+      "input_bytes": 18040320,
+      "reg480": "0x400010e0",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "reg43c": [
+        "0x8d1a8880",
+        "0x8dd35e80",
+        "0x8af00080",
+        "0x8ba8d680",
+        "0x8c054480",
+        "0x8cbe1a80"
+      ]
+    }
+  ],
+  "scope": "Unicorn WI descriptor + synthetic queue + native 0x102935DC,0x10293114,0x102AB3D6,0x102AB2FA. No actual IIP/AVC DMA, REC or STOP."
+}

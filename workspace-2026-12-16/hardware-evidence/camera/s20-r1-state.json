@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "files": [
+  {
+   "file": "WD11B.BIN",
+   "buffer_id": "0x1b",
+   "s19_condition_on_camera": true,
+   "state_ptr": "0xc3bbe160",
+   "desc_ptr": "0xc2cf3368",
+   "fields": {
+    "mode[0]": 1,
+    "byte[1]": 0,
+    "f4": 0,
+    "f10": 0,
+    "area[0x490]": 2,
+    "size[0x491]": 1,
+    "slow[0x492]": 4,
+    "packet_area[0x1401]": 0,
+    "readout_type[0x1402]": 3,
+    "[0x2a16]": 32
+   },
+   "guards": {
+    "state[0]==1": true,
+    "state[0x491]==1": true,
+    "state[0x492]>1": true,
+    "state[0x490]==2": true,
+    "state[0x1402]==3": true,
+    "state[1]==0": true
+   },
+   "failed_guards": [],
+   "descriptor": {
+    "kind": "0200",
+    "stride": 1392,
+    "size": [
+     1390,
+     928
+    ],
+    "offset": [
+     4,
+     2
+    ],
+    "base": "0xefc2c000",
+    "end": "0xefd67600"
+   }
+  }
+ ]
+}

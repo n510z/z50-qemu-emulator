@@ -1,0 +1,117 @@
+{
+  "scene_rows": 3728,
+  "physical_sensor_verified": false,
+  "runs": [
+    {
+      "profile": "control",
+      "file": "3840x2160",
+      "frames": 27,
+      "row5": [
+        4000,
+        2268,
+        6,
+        8,
+        3976,
+        2236,
+        3976,
+        2236
+      ],
+      "top": 298,
+      "height": 3131,
+      "bottom": 299,
+      "measured_percent": 83.9894,
+      "estimated_percent": 83.9861,
+      "failures": [
+        "live_view_progress_not_confirmed"
+      ]
+    },
+    {
+      "profile": "c2",
+      "file": "3840x2560",
+      "frames": 27,
+      "row5": [
+        4000,
+        2688,
+        6,
+        8,
+        3976,
+        2640,
+        3976,
+        2640
+      ],
+      "top": 16,
+      "height": 3696,
+      "bottom": 16,
+      "measured_percent": 99.1462,
+      "estimated_percent": 99.1416,
+      "failures": [
+        "live_view_progress_not_confirmed"
+      ]
+    },
+    {
+      "profile": "c2-y4",
+      "file": "3840x2560",
+      "frames": 27,
+      "row5": [
+        4000,
+        2688,
+        6,
+        4,
+        3976,
+        2652,
+        3976,
+        2652
+      ],
+      "top": 5,
+      "height": 3713,
+      "bottom": 10,
+      "measured_percent": 99.6017,
+      "estimated_percent": 99.5976,
+      "failures": [
+        "live_view_progress_not_confirmed"
+      ]
+    }
+  ],
+  "full_pyramid": [
+    {
+      "crop": 2640,
+      "quarter": 660,
+      "eighth": 330,
+      "needed": 3474240,
+      "slot": 3480064,
+      "free": 5824
+    },
+    {
+      "crop": 2644,
+      "quarter": 661,
+      "eighth": 331,
+      "needed": 3480256,
+      "slot": 3480064,
+      "free": -192
+    },
+    {
+      "crop": 2652,
+      "quarter": 663,
+      "eighth": 332,
+      "needed": 3490784,
+      "slot": 3480064,
+      "free": -10720
+    },
+    {
+      "crop": 2660,
+      "quarter": 665,
+      "eighth": 333,
+      "needed": 3501312,
+      "slot": 3480064,
+      "free": -21248
+    },
+    {
+      "crop": 2664,
+      "quarter": 666,
+      "eighth": 333,
+      "needed": 3505824,
+      "slot": 3480064,
+      "free": -25760
+    }
+  ]
+}

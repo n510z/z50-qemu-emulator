@@ -1,0 +1,44 @@
+{
+  "keys": [
+    62.75,
+    82.453
+  ],
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      12,
+      35,
+      26,
+      0,
+      108
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "encoder_stops": [
+    1
+  ],
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 32776,
+      "error": "Stream map '' matches no streams.\nTo ignore this, add a trailing '?' to the map.\nFailed to set value '0:V:0' for option 'map': Invalid argument\nError parsing options for output file -.\nError opening output files: Invalid argument"
+    }
+  ],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. No timing, audio, sensor or Open Gate validation."
+}

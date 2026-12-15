@@ -1,0 +1,518 @@
+[
+ {
+  "name": "DSC_0205.MOV",
+  "bytes": 3988801,
+  "sps_mbs": [
+   120,
+   68
+  ],
+  "sps_level": 41,
+  "avc1": [
+   1920,
+   1080
+  ],
+  "mdhd_s": 2.002,
+  "stsz_samples": 60,
+  "stream": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "rate": "30000/1001",
+   "frames_meta": 60
+  },
+  "decoded": 60,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    1080,
+    1920
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0205-f0000.png",
+   "30": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0205-f0030.png",
+   "59": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0205-f0059.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   58.2,
+   145.5,
+   210.5
+  ],
+  "luma_tl_std_over_time": 0.1
+ },
+ {
+  "name": "DSC_0206.MOV",
+  "bytes": 5465184,
+  "sps_mbs": [
+   120,
+   68
+  ],
+  "sps_level": 41,
+  "avc1": [
+   1920,
+   1080
+  ],
+  "mdhd_s": 2.803,
+  "stsz_samples": 84,
+  "stream": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "rate": "30000/1001",
+   "frames_meta": 84
+  },
+  "decoded": 84,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    1080,
+    1920
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0206-f0000.png",
+   "42": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0206-f0042.png",
+   "83": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0206-f0083.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   58.2,
+   145.8,
+   210.7
+  ],
+  "luma_tl_std_over_time": 0.14
+ },
+ {
+  "name": "DSC_0207.MOV",
+  "bytes": 5192600,
+  "sps_mbs": [
+   120,
+   68
+  ],
+  "sps_level": 41,
+  "avc1": [
+   1920,
+   1080
+  ],
+  "mdhd_s": 2.603,
+  "stsz_samples": 78,
+  "stream": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "rate": "30000/1001",
+   "frames_meta": 78
+  },
+  "decoded": 78,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    1080,
+    1920
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0207-f0000.png",
+   "39": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0207-f0039.png",
+   "77": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0207-f0077.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   59.3,
+   144.7,
+   211.5
+  ],
+  "luma_tl_std_over_time": 0.14
+ },
+ {
+  "name": "DSC_0208.MOV",
+  "bytes": 45704380,
+  "sps_mbs": [
+   240,
+   135
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 2.703,
+  "stsz_samples": 81,
+  "stream": {
+   "codec": "h264",
+   "w": 3840,
+   "h": 2160,
+   "rate": "30000/1001",
+   "frames_meta": 81
+  },
+  "decoded": 81,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2160,
+    3840
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0208-f0000.png",
+   "40": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0208-f0040.png",
+   "80": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0208-f0080.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   56.4,
+   239.7,
+   204.1
+  ],
+  "luma_tl_std_over_time": 0.71
+ },
+ {
+  "name": "DSC_0209.MOV",
+  "bytes": 119274683,
+  "sps_mbs": [
+   240,
+   135
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 7.56,
+  "stsz_samples": 189,
+  "stream": {
+   "codec": "h264",
+   "w": 3840,
+   "h": 2160,
+   "rate": "25/1",
+   "frames_meta": 189
+  },
+  "decoded": 189,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2160,
+    3840
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0209-f0000.png",
+   "94": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0209-f0094.png",
+   "188": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0209-f0188.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   77.3,
+   241.5,
+   190.8
+  ],
+  "luma_tl_std_over_time": 2.19
+ },
+ {
+  "name": "DSC_0210.MOV",
+  "bytes": 134493624,
+  "sps_mbs": [
+   216,
+   144
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 8.64,
+  "stsz_samples": 216,
+  "stream": {
+   "codec": "h264",
+   "w": 3456,
+   "h": 2304,
+   "rate": "25/1",
+   "frames_meta": 216
+  },
+  "decoded": 216,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2304,
+    3456
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0210-f0000.png",
+   "108": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0210-f0108.png",
+   "215": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0210-f0215.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   55.9,
+   161.8,
+   149.1
+  ],
+  "luma_tl_std_over_time": 2.0
+ },
+ {
+  "name": "DSC_0211.MOV",
+  "bytes": 156779238,
+  "sps_mbs": [
+   224,
+   144
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 10.08,
+  "stsz_samples": 252,
+  "stream": {
+   "codec": "h264",
+   "w": 3584,
+   "h": 2304,
+   "rate": "25/1",
+   "frames_meta": 252
+  },
+  "decoded": 252,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2304,
+    3584
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0211-f0000.png",
+   "126": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0211-f0126.png",
+   "251": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0211-f0251.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   56.0,
+   204.8,
+   151.3
+  ],
+  "luma_tl_std_over_time": 2.47
+ },
+ {
+  "name": "DSC_0212.MOV",
+  "bytes": 109351238,
+  "sps_mbs": [
+   208,
+   155
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 6.96,
+  "stsz_samples": 174,
+  "stream": {
+   "codec": "h264",
+   "w": 3328,
+   "h": 2480,
+   "rate": "25/1",
+   "frames_meta": 174
+  },
+  "decoded": 174,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2480,
+    3328
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0212-f0000.png",
+   "87": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0212-f0087.png",
+   "173": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0212-f0173.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   54.6,
+   116.6,
+   113.1
+  ],
+  "luma_tl_std_over_time": 1.99
+ },
+ {
+  "name": "DSC_0213.MOV",
+  "bytes": 202099368,
+  "sps_mbs": [
+   192,
+   168
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 12.72,
+  "stsz_samples": 318,
+  "stream": {
+   "codec": "h264",
+   "w": 3072,
+   "h": 2688,
+   "rate": "25/1",
+   "frames_meta": 318
+  },
+  "decoded": 318,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2688,
+    3072
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0213-f0000.png",
+   "159": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0213-f0159.png",
+   "317": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0213-f0317.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   69.8,
+   77.2,
+   115.7
+  ],
+  "luma_tl_std_over_time": 3.14
+ },
+ {
+  "name": "DSC_0214.MOV",
+  "bytes": 132137802,
+  "sps_mbs": [
+   201,
+   135
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 8.52,
+  "stsz_samples": 213,
+  "stream": {
+   "codec": "h264",
+   "w": 3216,
+   "h": 2160,
+   "rate": "25/1",
+   "frames_meta": 213
+  },
+  "decoded": 213,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2160,
+    3216
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0214-f0000.png",
+   "106": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0214-f0106.png",
+   "212": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0214-f0212.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   70.8,
+   66.0,
+   188.6
+  ],
+  "luma_tl_std_over_time": 0.86
+ },
+ {
+  "name": "DSC_0215.MOV",
+  "bytes": 93834043,
+  "sps_mbs": [
+   240,
+   135
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 5.88,
+  "stsz_samples": 147,
+  "stream": {
+   "codec": "h264",
+   "w": 3840,
+   "h": 2160,
+   "rate": "25/1",
+   "frames_meta": 147
+  },
+  "decoded": 147,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2160,
+    3840
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0215-f0000.png",
+   "73": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0215-f0073.png",
+   "146": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0215-f0146.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   64.2,
+   239.1,
+   192.8
+  ],
+  "luma_tl_std_over_time": 3.39
+ },
+ {
+  "name": "DSC_0216.MOV",
+  "bytes": 105237923,
+  "sps_mbs": [
+   192,
+   168
+  ],
+  "sps_level": 51,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "mdhd_s": 6.72,
+  "stsz_samples": 168,
+  "stream": {
+   "codec": "h264",
+   "w": 3072,
+   "h": 2688,
+   "rate": "25/1",
+   "frames_meta": 168
+  },
+  "decoded": 168,
+  "decode_errors": 0,
+  "first_errors": [],
+  "duplicates": 0,
+  "decoded_shapes": [
+   [
+    2688,
+    3072
+   ]
+  ],
+  "thumbs": {
+   "0": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0216-f0000.png",
+   "84": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0216-f0084.png",
+   "167": "Z:\\proshivka\\emulator\\reports\\enctest-camera-20261114\\DSC_0216-f0167.png"
+  },
+  "luma_tl_right_bottom_mean": [
+   68.1,
+   79.0,
+   115.5
+  ],
+  "luma_tl_std_over_time": 1.08
+ }
+]

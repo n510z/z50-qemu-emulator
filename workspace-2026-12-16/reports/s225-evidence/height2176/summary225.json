@@ -1,0 +1,47 @@
+{
+  "height": 2176,
+  "qemu_sha256": "1aaaf3678d257bf0191a9c54f089b1b9d2c031f27a96afe9356e6a0e2d769e81",
+  "firmware_sha256": "73d3362e5022ff72f9fcee7dc0d639cc58c661a42568a597d7e1649b380e073a",
+  "camera": false,
+  "session_verified": true,
+  "deferred": 0,
+  "rescans": 0,
+  "clips": [
+    {
+      "frames": 57,
+      "descriptors": 78,
+      "drain": {
+        "event": 1557,
+        "pending": 2,
+        "queue": 2,
+        "detached": [],
+        "active": [
+          77,
+          78
+        ]
+      },
+      "final_by_bit1": 31,
+      "final_by_bit2": 47,
+      "fat_delta_ms": 24,
+      "file_sha256": "e9bbfed2100535c88eb6396c7b63780f640e250d3002ff95fe62abf5a18a41ae"
+    },
+    {
+      "frames": 57,
+      "descriptors": 80,
+      "drain": {
+        "event": 1405,
+        "pending": 2,
+        "queue": 2,
+        "detached": [],
+        "active": [
+          79,
+          80
+        ]
+      },
+      "final_by_bit1": 66,
+      "final_by_bit2": 14,
+      "fat_delta_ms": -4,
+      "file_sha256": "b65fc7c659bd5ddc7d1696a07877a128fdb56f05dd8a8875bf9a68781e16a785"
+    }
+  ]
+}

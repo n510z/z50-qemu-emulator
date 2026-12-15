@@ -1,0 +1,624 @@
+{
+ "firmware": "firmware\\extracted\\z50-eg-stock.bin",
+ "commands": [
+  {
+   "states": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "reached": 4,
+   "command": "wait_power 4 480"
+  },
+  {
+   "waited": 6.0,
+   "command": "wait 6"
+  },
+  {
+   "key": "shutter",
+   "edge": true,
+   "press_copied": true,
+   "release_copied": true,
+   "command": "live_key shutter"
+  },
+  {
+   "waited": 5.0,
+   "command": "wait 5"
+  },
+  {
+   "key": "rec",
+   "edge": true,
+   "press_copied": true,
+   "release_copied": true,
+   "command": "live_key rec"
+  },
+  {
+   "waited": 8.0,
+   "command": "wait 8"
+  },
+  {
+   "power": 4,
+   "keys": {
+    "mgr": "0xc1817134",
+    "event_flags": "0x0",
+    "dispatch_inhibit": 0,
+    "subscriber": "0x10058d6d"
+   },
+   "movie_selector": 1,
+   "card_slot": 1,
+   "recorder_snapshot_valid": 1,
+   "movie_prepare_state": 0,
+   "movie_source_kind": 0,
+   "movie_source": "0x0",
+   "retained_movie_descriptor": "0x0",
+   "control_stage": 0,
+   "command": "capture_status"
+  },
+  {
+   "key": "rec",
+   "edge": true,
+   "press_copied": true,
+   "release_copied": true,
+   "command": "live_key rec"
+  },
+  {
+   "waited": 2.0,
+   "command": "wait 2"
+  },
+  {
+   "diagnostic_guest_call": "0x1013bfcd",
+   "hits": [],
+   "capture_operation": 1,
+   "r0": "0x0",
+   "command": "probe_movie prepare"
+  },
+  {
+   "hits": [
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b283f0",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b283f0"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b2b090",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b2b090"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b2dd30",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b2dd30"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b309d0",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b309d0"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b33670",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b33670"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b36310",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b36310"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b38fb0",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b38fb0"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b3bc50",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b3bc50"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b3e8f0",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b3e8f0"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b41590",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b41590"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b44230",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b44230"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b46ed0",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b46ed0"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b49b70",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b49b70"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b4c810",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b4c810"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b4f4b0",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b4f4b0"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b52150",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b52150"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b54df0",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b54df0"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b57a90",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b57a90"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b5a730",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b5a730"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b5d3d0",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b5d3d0"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b60070",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b60070"
+    },
+    {
+     "stage": "capture: check movie preparation state",
+     "lr": "0x1020d0b1",
+     "r0": "0x00000001",
+     "r1": "0x00000000",
+     "r2": "0xc3b62d10",
+     "capture_state": 1,
+     "frame_code": 2
+    },
+    {
+     "stage": "capture: source eligibility returned",
+     "lr": "0x101454cd",
+     "r0": "0x00000000",
+     "r1": "0xfffffffc",
+     "r2": "0xc3b62d10"
+    }
+   ],
+   "control_stage_address": "0xc1816a40",
+   "control_stage": 0,
+   "command": "observe_rec 12"
+  },
+  {
+   "power": 4,
+   "keys": {
+    "mgr": "0xc1817134",
+    "event_flags": "0x0",
+    "dispatch_inhibit": 0,
+    "subscriber": "0x10058d6d"
+   },
+   "movie_selector": 1,
+   "card_slot": 1,
+   "recorder_snapshot_valid": 1,
+   "movie_prepare_state": 1,
+   "movie_source_kind": 0,
+   "movie_source": "0x0",
+   "retained_movie_descriptor": "0x0",
+   "control_stage": 0,
+   "command": "capture_status"
+  }
+ ],
+ "passed": true,
+ "nor_inputs": {
+  "manifest": "C:\\tmp\\z50-capture-workspace\\emulator\\hardware-inputs\\nor-s159\\nor-partitions.json",
+  "scope": "Reconstructed from camera RAM copies of loaded NVRAM items; not a physical NOR dump",
+  "partitions": [
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\hardware-inputs\\nor-s159\\nor-13e80000.bin",
+    "base": "0x13e80000",
+    "bytes": 1572864,
+    "sha256": "387743671c6c6efac8f2e0b310978bf7af0ea031eb494c498ed723924bf91a76"
+   }
+  ]
+ },
+ "saved_card": "C:\\tmp\\z50-capture-0239.img",
+ "directory": "C:\\tmp\\z50-controls\\local-capture",
+ "provenance": {
+  "firmware": {
+   "path": "C:\\tmp\\z50-capture-workspace\\firmware\\extracted\\z50-eg-stock.bin",
+   "bytes": 31404090,
+   "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+  },
+  "qemu": {
+   "path": "C:\\tmp\\z50-capture-workspace\\emulator\\.build\\frame-scene-ch8\\qemu-system-arm-frame-scene.exe",
+   "bytes": 9986627,
+   "sha256": "d4734b229cb23fe9e1ec4bb920122849f0444921f220ee518c57341e492e2ae5"
+  },
+  "generator": {
+   "path": "C:\\tmp\\z50-capture-workspace\\emulator\\prepare_z50.py",
+   "bytes": 116947,
+   "sha256": "37e6d4658f548691409b7d6d2a30feeda81ffc270def59d1618b7b71a544e593"
+  },
+  "overlay": {
+   "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 241269,
+   "sha256": "69ace77c361e640f0e4152f6e0a490c7efea6ead10904c8e11d481fec76d490c"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-bus-wait.h",
+    "bytes": 11928,
+    "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+   },
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 241269,
+    "sha256": "69ace77c361e640f0e4152f6e0a490c7efea6ead10904c8e11d481fec76d490c"
+   },
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 12341,
+    "sha256": "b5654f9cea735747384a3ecb41f8d1ef13af3efacd1d48bfa6e9146b6b105229"
+   },
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4723,
+    "sha256": "f6fed66f7fca56adfe5a133d347371c73020e56424cd195d89ecdb8f38e9376f"
+   },
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 9295,
+    "sha256": "c35288829453e627b7a460e1fd6768ef909b203fdee2be8bc618da40e24d5bdd"
+   },
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-orientation.h",
+    "bytes": 4798,
+    "sha256": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f"
+   },
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 97971,
+    "sha256": "4347136f404f7222334fcc4dade54f8bb42f3672e7f4bb9bcbd20d2013ae77d7"
+   },
+   {
+    "path": "C:\\tmp\\z50-capture-workspace\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "C:\\tmp\\z50-capture-workspace\\emulator\\.build\\frame-scene-ch8\\z50-build.json",
+  "binary_matches_build_manifest": true,
+  "source_matches_build_manifest": true,
+  "command": [
+   "C:\\tmp\\z50-capture-workspace\\emulator\\.build\\frame-scene-ch8\\qemu-system-arm-frame-scene.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=C:\\tmp\\z50-controls\\local-capture\\uart.log",
+   "-bios",
+   "C:\\tmp\\z50-capture-workspace\\firmware\\extracted\\z50-eg-stock.bin",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:60105",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=C:\\tmp\\z50-capture-0239.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "C:\\tmp\\z50-controls\\local-capture\\graphics",
+   "Z50_RESEARCH_SHA256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+   "Z50_RESEARCH_LENGTH": "31404090",
+   "Z50_FRAME_SCENE": "C:\\tmp\\z50-controls\\local-capture\\frame-scene.le16",
+   "Z50_SENSOR_MODEL": "1",
+   "Z50_FRAME_MODEL": "1",
+   "Z50_RESIZER_MODEL": "1",
+   "Z50_ORIENTATION_VARIANT": "1",
+   "Z50_ORIENTATION_MODEL": "1",
+   "Z50_EXMCU_TEST_DEVICE": "1",
+   "Z50_EXMCU_SYSTEM": "1",
+   "Z50_EXMCU_SYSTEM_STATUS": "0",
+   "Z50_EXMCU_BOOT_FRAMES": "1:1:2:03000000000000000000000000000001000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100;500:16:2:01000000010000000000000034000000340000001800000000000000de150000ac1e00000000000060000000db8ec4230000000000000000000000000000000000000000000000000000000000000000010c0c0c0c0c0c0c0c0c0c0c50042003cb5500f4;200:4:2:13000000f1000000dd0b000000000000110b110b110b110b000000000000000000000000000000001e00000000001307d20544058307000000000000000000000000000000000000000000000000000000000000000000000000000000000000;200:4:2:03000000000000000100000000000000000000000000000000000000000000000000000000100000;800:4:2:130000000000000000000000000000000000000000000000000000000000000000000000000000000f0000009b09b205b905a0040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;1300:2:2:01000000010000000000000000000003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000",
+   "Z50_EXMCU_LENS_ACK": "1",
+   "Z50_LCD_SCANOUT_TEST": "1",
+   "Z50_TG_PERIODIC_TEST": "1",
+   "Z50_TG_PAIRED_TEST": "1",
+   "Z50_NOR_FLASH": "1",
+   "Z50_NOR_IMAGE": "13e80000:C:\\tmp\\z50-capture-workspace\\emulator\\hardware-inputs\\nor-s159\\nor-13e80000.bin"
+  },
+  "sensor_image": {
+   "image": "C:\\tmp\\z50-capture-workspace\\hardware-evidence\\open-gate\\preview-compare-strict-stock-0.jpg",
+   "image_sha256": "8aed7f7034ac552e024609e68874bf550dfe8d4619007620329f79e8567f4602",
+   "raw_sha256": "127c03996495fed164fbbdf8640206b68a9d133441a6b1f1190fd5837350911d",
+   "width": 5600,
+   "height": 3728,
+   "stride": 11200,
+   "content_box": [
+    0,
+    289,
+    5600,
+    3439
+   ],
+   "transfer": "sRGB to linear",
+   "packing": "synthetic RGGB12 in LE16",
+   "z50_validated": false
+  }
+ },
+ "outcome": "completed",
+ "sensor_evidence": {
+  "raw_transfers": 0,
+  "frame_dma_transfers": 0,
+  "frame_dma_blockers": [],
+  "timing_events": 2981,
+  "sensor_hardware_validated": false,
+  "encoder_hardware_validated": false
+ },
+ "new_or_changed_entries": []
+}

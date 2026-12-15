@@ -1,0 +1,82 @@
+{
+  "passed": false,
+  "failures": [
+    "split_stop_unverified",
+    "shadow_layout_unconfirmed",
+    "repeated_iip_buffers",
+    "wi_input_order_not_confirmed",
+    "incomplete_command_cycle",
+    "capture_stop_ack_pending",
+    "expected_one_new_mov",
+    "live_view_progress_not_confirmed"
+  ],
+  "idle_frame_advance": null,
+  "start_barrier": {
+    "completed": true,
+    "events": 5,
+    "signalled": true,
+    "frames": 2,
+    "wall_s": 0.453
+  },
+  "startup_last": {
+    "t": 27.672,
+    "mode": 25,
+    "ready": 3,
+    "lock": 0,
+    "queue": 0,
+    "cap_sm": 2,
+    "prep": 0,
+    "rec_state": 0,
+    "input_balance": 1,
+    "output_balance": 3,
+    "card_allowed": 1,
+    "card_state": 0,
+    "lens_mount": "01010201",
+    "error_mask": 0,
+    "stop_count": 12,
+    "stop_acks": 0,
+    "service": "09",
+    "workers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allocated": 86,
+    "sequence": 67
+  },
+  "startup_peak_queue": 13,
+  "observed_start_s": 31.281,
+  "rec_to_start_s": 3.609,
+  "last": {
+    "t": 504.015,
+    "mode": 16,
+    "ready": 3,
+    "lock": 0,
+    "queue": 0,
+    "cap_sm": 5,
+    "prep": 6,
+    "rec_state": 2,
+    "input_balance": 0,
+    "output_balance": 5,
+    "card_allowed": 1,
+    "card_state": 0,
+    "lens_mount": "01010201",
+    "error_mask": 0,
+    "stop_count": 1,
+    "stop_acks": 27,
+    "service": "0e",
+    "workers": [
+      2,
+      0,
+      3,
+      1,
+      2,
+      1
+    ],
+    "allocated": 0,
+    "sequence": 52
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "scope": "Reconstructed from camera RAM copies of loaded NVRAM items; not a physical NOR dump",
+ "env": {
+  "Z50_NOR_FLASH": "1",
+  "Z50_NOR_IMAGE": "13420000:\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\hardware-inputs\\nor-s159\\nor-13420000.bin;13e80000:\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\hardware-inputs\\nor-s159\\nor-13e80000.bin"
+ },
+ "partitions": [
+  {
+   "item": "0x38",
+   "storage": "0x15",
+   "base": "0x13420000",
+   "size": "0xe0000",
+   "format": "raw",
+   "marker_at": "0x134ffffc",
+   "source": "nvram-item-38-c9868000.bin",
+   "source_sha256": "b7da57f63bc97339064e29e5a31a4cdae2c5d77ead32ff30558768f939215e5c",
+   "file": "nor-13420000.bin",
+   "sha256": "9347ad27349a4511a7d48e31eb1c012b3500e67ae8b4d666aae0df89c38c7980"
+  },
+  {
+   "item": "0x3b",
+   "storage": "0x18",
+   "base": "0x13e80000",
+   "size": "0x180000",
+   "format": "raw",
+   "marker_at": "0x13fffffc",
+   "source": "nvram-item-3b-c9700000.bin",
+   "source_sha256": "9d5146d8ee4b8c7eec233926cc551ab8b63c47736583d22e88543eb55751ed3e",
+   "file": "nor-13e80000.bin",
+   "sha256": "387743671c6c6efac8f2e0b310978bf7af0ea031eb494c498ed723924bf91a76"
+  }
+ ]
+}

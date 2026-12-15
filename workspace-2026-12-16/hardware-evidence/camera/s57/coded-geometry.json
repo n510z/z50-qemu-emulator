@@ -1,0 +1,303 @@
+[
+  {
+    "file": "%USERPROFILE%\\Desktop\\test\\t1\\DCIM\\100NZ_50\\DSC_0074.MOV",
+    "bytes": 7591668,
+    "tracks": [
+      {
+        "size": [
+          1920,
+          1080
+        ],
+        "timescale": 30000,
+        "duration_s": 3.6036,
+        "handler": "vide",
+        "format": "avc1",
+        "h264": {
+          "profile": "High",
+          "constraints": "0x0",
+          "level": 4.1,
+          "sps_hex": "67640029ad00d301e0089f966e020202800001f48000753042",
+          "pps_hex": "68ce1f2c"
+        },
+        "samples": 108,
+        "sample_bytes": 6244420,
+        "max_sample": 271745,
+        "sync_samples": 8,
+        "first_sync": [
+          1,
+          16,
+          31,
+          46
+        ],
+        "fps": 29.97,
+        "video_mbps": 13.86,
+        "sample_entry_size": [
+          1920,
+          1080
+        ],
+        "container_sar": null,
+        "coded_macroblock_size": [
+          1920,
+          1088
+        ],
+        "sps_visible_size": [
+          1920,
+          1080
+        ],
+        "sps_fields": {
+          "profile_idc": 100,
+          "constraints": 0,
+          "level_idc": 41,
+          "sps_id": 0,
+          "chroma_format_idc": 1,
+          "bit_depth_luma": 0,
+          "bit_depth_chroma": 0,
+          "qpprime_bypass": 0,
+          "seq_scaling_matrix_present": 1,
+          "scaling_lists_end": null,
+          "log2_max_frame_num": 0,
+          "pic_order_cnt_type": 0,
+          "log2_max_poc_lsb": 1,
+          "max_num_ref_frames": 2,
+          "gaps_allowed": 0,
+          "pic_width_in_mbs_minus1": 119,
+          "pic_height_in_map_units_minus1": 67,
+          "frame_mbs_only": 1,
+          "direct_8x8": 1,
+          "frame_cropping": 1,
+          "crop_left": 0,
+          "crop_right": 0,
+          "crop_top": 0,
+          "crop_bottom": 4,
+          "vui_flag_at": null,
+          "vui_parameters_present": 1,
+          "aspect_flag_at": null,
+          "aspect_ratio_info_present": 0
+        },
+        "display_width_after_pasp": 1920,
+        "uses_non_square_container_pixels": false
+      },
+      {
+        "size": [
+          0,
+          0
+        ],
+        "timescale": 48000,
+        "duration_s": 3.6035,
+        "handler": "soun",
+        "format": "sowt",
+        "samples": 172968
+      }
+    ],
+    "duration_s": 3.6036,
+    "nikon": {
+      "NCDT": "000000124e4348444e696b6f6e00020000000000095b4e43544700000001000200124e494b4f4e20434f52504f524154494f4e0000000002000200104e494b4f4e205a20353000000000000000000003000200204e494b4f4e205a2035302056",
+      "NCHD": "4e696b6f6e0002000000",
+      "NCTG": "00000001000200124e494b4f4e20434f52504f524154494f4e0000000002000200104e494b4f4e205a20353000000000000000000003000200204e494b4f4e205a203530205665722e30322e3630000000000000000000000000000000110002"
+    },
+    "mdat_bytes": 6936300,
+    "sha256": "220fd24178a28659bad075d85842968e14dd2686911b8278db20e5613a4f2983",
+    "sensor_coverage_verified": false,
+    "scope": "Container/SPS metadata; no proof of physical sensor coverage or resolved detail"
+  },
+  {
+    "file": "%USERPROFILE%\\Desktop\\test\\t1\\DCIM\\100NZ_50\\DSC_0075.MOV",
+    "bytes": 109061893,
+    "tracks": [
+      {
+        "size": [
+          3840,
+          2160
+        ],
+        "timescale": 24000,
+        "duration_s": 6.131125,
+        "handler": "vide",
+        "format": "avc1",
+        "h264": {
+          "profile": "High",
+          "constraints": "0x0",
+          "level": 5.1,
+          "sps_hex": "67640033ad00d200f0010fa6e020202800001f480005dc0420",
+          "pps_hex": "68ce1f2c"
+        },
+        "samples": 147,
+        "sample_bytes": 105001141,
+        "max_sample": 1670476,
+        "sync_samples": 13,
+        "first_sync": [
+          1,
+          13,
+          25,
+          37
+        ],
+        "fps": 23.976,
+        "video_mbps": 137.01,
+        "sample_entry_size": [
+          3840,
+          2160
+        ],
+        "container_sar": [
+          56,
+          65
+        ],
+        "coded_macroblock_size": [
+          3840,
+          2160
+        ],
+        "sps_visible_size": [
+          3840,
+          2160
+        ],
+        "sps_fields": {
+          "profile_idc": 100,
+          "constraints": 0,
+          "level_idc": 51,
+          "sps_id": 0,
+          "chroma_format_idc": 1,
+          "bit_depth_luma": 0,
+          "bit_depth_chroma": 0,
+          "qpprime_bypass": 0,
+          "seq_scaling_matrix_present": 1,
+          "scaling_lists_end": null,
+          "log2_max_frame_num": 0,
+          "pic_order_cnt_type": 0,
+          "log2_max_poc_lsb": 1,
+          "max_num_ref_frames": 1,
+          "gaps_allowed": 0,
+          "pic_width_in_mbs_minus1": 239,
+          "pic_height_in_map_units_minus1": 134,
+          "frame_mbs_only": 1,
+          "direct_8x8": 1,
+          "frame_cropping": 0,
+          "vui_flag_at": null,
+          "vui_parameters_present": 1,
+          "aspect_flag_at": null,
+          "aspect_ratio_info_present": 0
+        },
+        "display_width_after_pasp": 3308.3076923076924,
+        "uses_non_square_container_pixels": true
+      },
+      {
+        "size": [
+          0,
+          0
+        ],
+        "timescale": 48000,
+        "duration_s": 6.131,
+        "handler": "soun",
+        "format": "sowt",
+        "samples": 294288
+      }
+    ],
+    "duration_s": 6.131125,
+    "nikon": {
+      "NCDT": "000000124e4348444e696b6f6e00020000000000095b4e43544700000001000200124e494b4f4e20434f52504f524154494f4e0000000002000200104e494b4f4e205a20353000000000000000000003000200204e494b4f4e205a2035302056",
+      "NCHD": "4e696b6f6e0002000000",
+      "NCTG": "00000001000200124e494b4f4e20434f52504f524154494f4e0000000002000200104e494b4f4e205a20353000000000000000000003000200204e494b4f4e205a203530205665722e30322e3630000000000000000000000000000000110002"
+    },
+    "mdat_bytes": 106178301,
+    "sha256": "b7054e19461b286dea1e707b0979b0c0ce965fd00fb27ffdf84bf1483b32a5a0",
+    "sensor_coverage_verified": false,
+    "scope": "Container/SPS metadata; no proof of physical sensor coverage or resolved detail"
+  },
+  {
+    "file": "%USERPROFILE%\\Desktop\\test\\t1\\DCIM\\100NZ_50\\DSC_0076.MOV",
+    "bytes": 92983620,
+    "tracks": [
+      {
+        "size": [
+          3840,
+          2160
+        ],
+        "timescale": 30000,
+        "duration_s": 5.3053,
+        "handler": "vide",
+        "format": "avc1",
+        "h264": {
+          "profile": "High",
+          "constraints": "0x0",
+          "level": 5.1,
+          "sps_hex": "67640033ad00d200f0010fa6e020202800001f480007530420",
+          "pps_hex": "68ce1f2c"
+        },
+        "samples": 159,
+        "sample_bytes": 89081428,
+        "max_sample": 1662920,
+        "sync_samples": 11,
+        "first_sync": [
+          1,
+          16,
+          31,
+          46
+        ],
+        "fps": 29.97,
+        "video_mbps": 134.33,
+        "sample_entry_size": [
+          3840,
+          2160
+        ],
+        "container_sar": [
+          56,
+          65
+        ],
+        "coded_macroblock_size": [
+          3840,
+          2160
+        ],
+        "sps_visible_size": [
+          3840,
+          2160
+        ],
+        "sps_fields": {
+          "profile_idc": 100,
+          "constraints": 0,
+          "level_idc": 51,
+          "sps_id": 0,
+          "chroma_format_idc": 1,
+          "bit_depth_luma": 0,
+          "bit_depth_chroma": 0,
+          "qpprime_bypass": 0,
+          "seq_scaling_matrix_present": 1,
+          "scaling_lists_end": null,
+          "log2_max_frame_num": 0,
+          "pic_order_cnt_type": 0,
+          "log2_max_poc_lsb": 1,
+          "max_num_ref_frames": 1,
+          "gaps_allowed": 0,
+          "pic_width_in_mbs_minus1": 239,
+          "pic_height_in_map_units_minus1": 134,
+          "frame_mbs_only": 1,
+          "direct_8x8": 1,
+          "frame_cropping": 0,
+          "vui_flag_at": null,
+          "vui_parameters_present": 1,
+          "aspect_flag_at": null,
+          "aspect_ratio_info_present": 0
+        },
+        "display_width_after_pasp": 3308.3076923076924,
+        "uses_non_square_container_pixels": true
+      },
+      {
+        "size": [
+          0,
+          0
+        ],
+        "timescale": 48000,
+        "duration_s": 5.305166666666667,
+        "handler": "soun",
+        "format": "sowt",
+        "samples": 254648
+      }
+    ],
+    "duration_s": 5.3053,
+    "nikon": {
+      "NCDT": "000000124e4348444e696b6f6e00020000000000095b4e43544700000001000200124e494b4f4e20434f52504f524154494f4e0000000002000200104e494b4f4e205a20353000000000000000000003000200204e494b4f4e205a2035302056",
+      "NCHD": "4e696b6f6e0002000000",
+      "NCTG": "00000001000200124e494b4f4e20434f52504f524154494f4e0000000002000200104e494b4f4e205a20353000000000000000000003000200204e494b4f4e205a203530205665722e30322e3630000000000000000000000000000000110002"
+    },
+    "mdat_bytes": 90100028,
+    "sha256": "07f98cf48a92d2e54ee2b3b18ce9b6c0b4f06bd4ac5ef35aea4b1bd40aca0048",
+    "sensor_coverage_verified": false,
+    "scope": "Container/SPS metadata; no proof of physical sensor coverage or resolved detail"
+  }
+]

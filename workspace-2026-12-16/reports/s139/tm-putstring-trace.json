@@ -1,0 +1,7 @@
+{
+ "firmware": "Z:\\proshivka\\emulator\\output\\open-gate-s139\\EG1630WC.BIN",
+ "function": "0x100521a8",
+ "arg": "0x10038a9c",
+ "trace": [],
+ "error": "RuntimeError(\"Stock API did not return: {'function': '0x100521a8', 'arguments': ['0x10038a9c'], 'stop': 'T02thread:02;', 'registers': {'r0': '0xc29e0dc8', 'r1': '0x10000aaa', 'r2': '0x000000aa', 'r3': '0xffffffff', 'r4': '0x00000003', 'r5': '0x0000014b', 'r6': '0x00000001', 'r7': '0xc1806dec', 'r8': '0x00000074', 'r9': '0xc180405c', 'r10': '0x00000805', 'r11': '0x00000000', 'r12': '0x802f0200', 'r13': '0xc509b6e4', 'r14': '0xc29e0013', 'r15': '0xc29e0530', 'cpsr': '0x200000b3', 'packet_bytes': 68}, 'completed': False, 'context_restored': False, 'kind': 'explicit diagnostic input through stock firmware API', 'observations': []}\")"
+}

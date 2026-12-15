@@ -1,0 +1,88 @@
+{
+ "label": "base3",
+ "arm": "none",
+ "steps": [
+  [
+   1794153128.34,
+   "identify",
+   {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 1,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+   }
+  ],
+  [
+   1794153128.35,
+   "D1A6/D0A0/D0A4",
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   1794153128.4,
+   "rom_s122",
+   {
+    "0x104f4420": true,
+    "0x1136b1b0": true,
+    "0x1136d2b8": true
+   }
+  ],
+  [
+   1794153128.4,
+   "events_flush",
+   []
+  ],
+  [
+   1794153128.53,
+   "prm",
+   {
+    "magic": "0x0",
+    "flags": 1,
+    "stride": 5184,
+    "width": 3446,
+    "height": 2268,
+    "hit_t1": 0,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 3446,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xd62000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1ae035d",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794153128.53,
+   "D1F0",
+   "0x200f"
+  ],
+  [
+   1794153128.54,
+   "StartLiveView",
+   "0x2001"
+  ],
+  [
+   1794153129.55,
+   "lv_preview",
+   28663
+  ]
+ ]
+}

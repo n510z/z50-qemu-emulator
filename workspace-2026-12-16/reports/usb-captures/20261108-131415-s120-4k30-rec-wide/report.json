@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "kind": "imp_wide_capture",
+  "label": "s120-4k30-rec-wide",
+  "read_only_memory": true,
+  "length": "0x1400",
+  "snapshots": [
+    {
+      "stage": "rec",
+      "utc": "2026-11-08T10:14:21.749410+00:00",
+      "blocks": {
+        "imp0": {
+          "address": "0x20380000",
+          "bytes": 5120,
+          "sha256": "fbdd23eb6678639f256cd8484d65a96df56c7bb83d4a66e74c9d54b55ec4c0df"
+        },
+        "imp1": {
+          "address": "0x203c0000",
+          "bytes": 5120,
+          "sha256": "5663e44e7000619c83e96da836c20c953f0ee32a2e45de1c04e30e5efdedc9fd"
+        }
+      },
+      "seconds": 9.98
+    }
+  ],
+  "steps": [
+    {
+      "utc": "2026-11-08T10:14:16.282640+00:00",
+      "step": "identify",
+      "value": {
+        "build": "S70R",
+        "magic": "0x53373052",
+        "gate": 1,
+        "gate_setting": "0x158e",
+        "gate_predicate_has_camera_evidence": true
+      }
+    },
+    {
+      "utc": "2026-11-08T10:14:16.311471+00:00",
+      "step": "props_before",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 1,
+        "0xd0a0": 0,
+        "0xd0a4": 16384
+      }
+    },
+    {
+      "utc": "2026-11-08T10:14:16.373062+00:00",
+      "step": "set_D1F0",
+      "value": "0x2001"
+    },
+    {
+      "utc": "2026-11-08T10:14:16.412165+00:00",
+      "step": "StartLiveView",
+      "value": "0x2001"
+    },
+    {
+      "utc": "2026-11-08T10:14:16.919295+00:00",
+      "step": "D0A4",
+      "value": 0
+    },
+    {
+      "utc": "2026-11-08T10:14:18.745136+00:00",
+      "step": "StartMovieRecord",
+      "value": [
+        "0x2001",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:14:31.728426+00:00",
+      "step": "rec_dump",
+      "value": 9.98
+    },
+    {
+      "utc": "2026-11-08T10:14:32.413126+00:00",
+      "step": "EndMovieRecord",
+      "value": [
+        "0x2001",
+        [],
+        13.67
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:14:35.453084+00:00",
+      "step": "props_after",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 1,
+        "0xd0a0": 0,
+        "0xd0a4": 0
+      }
+    }
+  ],
+  "outcome": "done",
+  "camera": {
+    "model": "Z 50",
+    "version": "V2.60"
+  }
+}

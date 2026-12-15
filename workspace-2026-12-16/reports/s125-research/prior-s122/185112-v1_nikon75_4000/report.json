@@ -1,0 +1,154 @@
+{
+ "label": "v1_nikon75_4000",
+ "arm": "self",
+ "steps": [
+  [
+   1794153072.65,
+   "identify",
+   {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 1,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+   }
+  ],
+  [
+   1794153072.66,
+   "D1A6/D0A0/D0A4",
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   1794153072.71,
+   "rom_s122",
+   {
+    "0x104f4420": true,
+    "0x1136b1b0": true,
+    "0x1136d2b8": true
+   }
+  ],
+  [
+   1794153072.71,
+   "events_flush",
+   [
+    [
+     "0x4006",
+     "0xd0b5"
+    ]
+   ]
+  ],
+  [
+   1794153073.77,
+   "arm",
+   {
+    "width": 3446,
+    "t1_out_w": 4000,
+    "t1_in_w": 5600,
+    "t2_b": 492,
+    "predicted_b": 738,
+    "stride": 5184,
+    "height": 2268,
+    "flags": 1,
+    "tiles": null,
+    "source": "Z:\\proshivka\\emulator\\output\\open-gate-s122\\EG1630VW.BIN",
+    "writes": 165
+   }
+  ],
+  [
+   1794153073.9,
+   "prm",
+   {
+    "magic": "0x314d5250",
+    "flags": 1,
+    "stride": 5184,
+    "width": 3446,
+    "height": 2268,
+    "hit_t1": 0,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 3446,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xd62000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1ae035d",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794153073.92,
+   "D1F0",
+   "0x2001"
+  ],
+  [
+   1794153073.92,
+   "StartLiveView",
+   "0x2001"
+  ],
+  [
+   1794153074.93,
+   "lv_preview",
+   28655
+  ],
+  [
+   1794153085.97,
+   "StartMovieRecord",
+   "0xa004"
+  ],
+  [
+   1794153086.18,
+   "disarm",
+   {
+    "magic": "0x0",
+    "flags": 1,
+    "stride": 5184,
+    "width": 3446,
+    "height": 2268,
+    "hit_t1": 0,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 3446,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xd62000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1ae035d",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794153086.18,
+   "D0A4_after",
+   0
+  ]
+ ],
+ "t1_file": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\t1v\\v1_nikon75_4000.bin"
+}

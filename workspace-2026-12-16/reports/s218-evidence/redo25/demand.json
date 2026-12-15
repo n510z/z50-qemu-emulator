@@ -1,0 +1,200 @@
+{
+  "source": "02c626a97d1e16a513658b163bf4519553cce661448baaabb1bbd97c4b96f688",
+  "stop": {
+    "drain_pending": 2,
+    "drain_iip": 2,
+    "preview_start_pending": 0,
+    "preview_start_allocated": 0,
+    "last_allocated": 32,
+    "last_pending": 2,
+    "last_prep": 0,
+    "last_ready": 3,
+    "return_sample_host_seconds": 538.25
+  },
+  "groups": [
+    {
+      "queued_before": 0,
+      "pushed": 3,
+      "done": 0,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 3
+    },
+    {
+      "queued_before": 3,
+      "pushed": 6,
+      "done": 0,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 3
+    },
+    {
+      "queued_before": 6,
+      "pushed": 11,
+      "done": 2,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 9,
+      "pushed": 14,
+      "done": 5,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 12,
+      "pushed": 17,
+      "done": 8,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 15,
+      "pushed": 20,
+      "done": 11,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 18,
+      "pushed": 23,
+      "done": 14,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 21,
+      "pushed": 26,
+      "done": 17,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 24,
+      "pushed": 29,
+      "done": 20,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 27,
+      "pushed": 32,
+      "done": 23,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 30,
+      "pushed": 35,
+      "done": 26,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 33,
+      "pushed": 38,
+      "done": 29,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 36,
+      "pushed": 41,
+      "done": 32,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 39,
+      "pushed": 44,
+      "done": 35,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 42,
+      "pushed": 47,
+      "done": 38,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 45,
+      "pushed": 50,
+      "done": 41,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 48,
+      "pushed": 53,
+      "done": 44,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 51,
+      "pushed": 56,
+      "done": 47,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 54,
+      "pushed": 59,
+      "done": 50,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 57,
+      "pushed": 62,
+      "done": 53,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    }
+  ],
+  "predicted": [],
+  "frames": 54,
+  "choices": 60,
+  "scope": "Only at WI bank boundaries with a verified zero baseline. Predicts from attempted submissions. Excludes actual DMA readiness. Last six positions were programmed but not consumed."
+}

@@ -1,0 +1,202 @@
+{
+  "qemu_only": true,
+  "sha256": "c1dcc622de74d64931a6958042bc9172397ad54fac30d35b46637fe7a731ec66",
+  "frames": 1515,
+  "fps": 25,
+  "seconds": 60.6,
+  "pcm_pairs": 2908800,
+  "clock": {
+    "frames": 1515,
+    "min_ns": 40000000,
+    "max_ns": 40000000,
+    "max_read_delay_ns": 781728,
+    "outside_1pct": 0,
+    "draining": [
+      1514,
+      1515
+    ]
+  },
+  "guest_status_reads": {
+    "max_phase_ns": 749696,
+    "end_phase_ns": -10976,
+    "outliers": [
+      {
+        "frame": 579,
+        "error_ns": 777672
+      },
+      {
+        "frame": 580,
+        "error_ns": -738496
+      }
+    ]
+  },
+  "dma": {
+    "ages": {
+      "6": 41,
+      "7": 376,
+      "8": 378,
+      "9": 378,
+      "10": 340,
+      "11": 2
+    },
+    "frames": 1515,
+    "anomalies": [],
+    "unused_preloads": [
+      {
+        "frame": 30,
+        "old_order": 0,
+        "new_order": 30,
+        "y": "8af00080"
+      }
+    ]
+  },
+  "writes": {
+    "matched": 1515,
+    "unused_after_stop": 6,
+    "duplicates": []
+  },
+  "grid": {
+    "submits": 1534,
+    "releases": 1514,
+    "blocks": 20,
+    "without_grid": 1,
+    "max_age": 0,
+    "released_by_finish": [],
+    "3": {
+      "uses": 1511,
+      "bad": [],
+      "early": [],
+      "changed_prefix": [],
+      "changed_block": []
+    },
+    "4": {
+      "uses": 18,
+      "bad": [],
+      "early": [],
+      "changed_prefix": [],
+      "changed_block": []
+    }
+  },
+  "age_ticks": [
+    {
+      "first": 1,
+      "count": 125,
+      "min": 6,
+      "max": 11,
+      "mean": 8.552
+    },
+    {
+      "first": 126,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.312
+    },
+    {
+      "first": 251,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.384
+    },
+    {
+      "first": 376,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.392
+    },
+    {
+      "first": 501,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.4
+    },
+    {
+      "first": 626,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.408
+    },
+    {
+      "first": 751,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.384
+    },
+    {
+      "first": 876,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.424
+    },
+    {
+      "first": 1001,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.4
+    },
+    {
+      "first": 1126,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.416
+    },
+    {
+      "first": 1251,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.344
+    },
+    {
+      "first": 1376,
+      "count": 125,
+      "min": 6,
+      "max": 10,
+      "mean": 8.392
+    },
+    {
+      "first": 1501,
+      "count": 15,
+      "min": 6,
+      "max": 10,
+      "mean": 8.333
+    }
+  ],
+  "choice_delay": {
+    "3": 504,
+    "2": 528,
+    "1": 135,
+    "4": 348
+  },
+  "cached": [],
+  "errors": [],
+  "levels": [
+    {
+      "wi_level": 52,
+      "sps_level": 60,
+      "macroblocks": 45414,
+      "wi_size_rate_fit": false,
+      "stream_size_rate_fit": true
+    }
+  ],
+  "photo_memory_restored": true,
+  "stop": {
+    "rec_pending": 3,
+    "reset_pending": 1,
+    "first_encoder_gap": 0,
+    "drain_pending": 2,
+    "drain_jobs": 2,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 42.812
+  },
+  "released": true
+}

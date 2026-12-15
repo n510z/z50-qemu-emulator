@@ -1,0 +1,173 @@
+{
+  "source": "c98fcbcd84051ecf866f42c38a58e7fcd9d081a844c79773e216728c868e92eb",
+  "stop": {
+    "drain_pending": 16,
+    "drain_iip": 16,
+    "preview_start_pending": 0,
+    "preview_start_allocated": 0,
+    "last_allocated": 30,
+    "last_pending": 2,
+    "last_prep": 0,
+    "last_ready": 3,
+    "return_sample_host_seconds": 540.312
+  },
+  "groups": [
+    {
+      "queued_before": 0,
+      "pushed": 3,
+      "done": 0,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 3
+    },
+    {
+      "queued_before": 3,
+      "pushed": 6,
+      "done": 0,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 3
+    },
+    {
+      "queued_before": 6,
+      "pushed": 11,
+      "done": 2,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 2
+    },
+    {
+      "queued_before": 9,
+      "pushed": 14,
+      "done": 5,
+      "available": 5,
+      "expected_cached": [],
+      "reserve_after": 2,
+      "iip": 3
+    },
+    {
+      "queued_before": 12,
+      "pushed": 16,
+      "done": 8,
+      "available": 4,
+      "expected_cached": [],
+      "reserve_after": 1,
+      "iip": 4
+    },
+    {
+      "queued_before": 15,
+      "pushed": 18,
+      "done": 11,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 5
+    },
+    {
+      "queued_before": 18,
+      "pushed": 21,
+      "done": 14,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 8
+    },
+    {
+      "queued_before": 21,
+      "pushed": 24,
+      "done": 17,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 11
+    },
+    {
+      "queued_before": 24,
+      "pushed": 27,
+      "done": 20,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 14
+    },
+    {
+      "queued_before": 27,
+      "pushed": 30,
+      "done": 23,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    },
+    {
+      "queued_before": 30,
+      "pushed": 33,
+      "done": 26,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    },
+    {
+      "queued_before": 33,
+      "pushed": 36,
+      "done": 29,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    },
+    {
+      "queued_before": 36,
+      "pushed": 39,
+      "done": 32,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    },
+    {
+      "queued_before": 39,
+      "pushed": 42,
+      "done": 35,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 17
+    },
+    {
+      "queued_before": 42,
+      "pushed": 45,
+      "done": 38,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    },
+    {
+      "queued_before": 45,
+      "pushed": 48,
+      "done": 41,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    },
+    {
+      "queued_before": 48,
+      "pushed": 51,
+      "done": 44,
+      "available": 3,
+      "expected_cached": [],
+      "reserve_after": 0,
+      "iip": 16
+    }
+  ],
+  "predicted": [],
+  "frames": 45,
+  "choices": 51,
+  "scope": "Only at WI bank boundaries with a verified zero baseline. Predicts from attempted submissions. Excludes actual DMA readiness. Last six positions were programmed but not consumed."
+}

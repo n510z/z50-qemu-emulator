@@ -1,0 +1,205 @@
+{
+  "qemu_only": true,
+  "fps": 40,
+  "original_failures": [
+    "unread_buffers_before_second_stream",
+    "diagnostic_fault_injection"
+  ],
+  "clips": [
+    {
+      "frames": 54,
+      "seconds": 1.35,
+      "pcm_pairs": 64800,
+      "clock": {
+        "frames": 54,
+        "min_ns": 25000000,
+        "max_ns": 25000000,
+        "max_read_delay_ns": 58632,
+        "outside_1pct": 0,
+        "draining": [
+          53,
+          54
+        ]
+      },
+      "ordered_inputs": [
+        0,
+        53
+      ],
+      "pre_roll": [],
+      "preload": [],
+      "grid": {
+        "submits": 74,
+        "releases": 54,
+        "blocks": 20,
+        "without_grid": 1,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 50,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 18,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 54,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 62,
+        "fresh": 60,
+        "max_delay_ticks": 4
+      }
+    },
+    {
+      "frames": 51,
+      "seconds": 1.275,
+      "pcm_pairs": 61200,
+      "clock": {
+        "frames": 51,
+        "min_ns": 25000000,
+        "max_ns": 25000000,
+        "max_read_delay_ns": 169584,
+        "outside_1pct": 0,
+        "draining": []
+      },
+      "ordered_inputs": [
+        133,
+        183
+      ],
+      "pre_roll": [
+        26,
+        27,
+        28,
+        29,
+        40
+      ],
+      "preload": [],
+      "grid": {
+        "submits": 78,
+        "releases": 58,
+        "blocks": 20,
+        "without_grid": 1,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 52,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 18,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 51,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 60,
+        "fresh": 57,
+        "max_delay_ticks": 5
+      }
+    }
+  ],
+  "schedule": {
+    "extra_control_ticks": 0,
+    "ticks": 30,
+    "skipped": 15,
+    "complete": true,
+    "divisor": 2
+  },
+  "recovery": {
+    "scheduled": 15,
+    "events": {
+      "4": 15
+    },
+    "outputs": {
+      "f1": 15
+    },
+    "completed_both": 0
+  },
+  "reevaluated_pair_failures": [],
+  "restart": {
+    "start_seq": 300,
+    "first_order": 133,
+    "last_order": 183,
+    "replaced_before_first_order": [
+      26,
+      27,
+      28,
+      29,
+      40
+    ],
+    "retired_entries": 74,
+    "old_addresses": [
+      "937ac480/93ff4b80",
+      "94419080/94c61780",
+      "95085c80/958ce380",
+      "95cf2880/9653af80",
+      "9695f480/971a7b80",
+      "975cc080/97e14780",
+      "98238c80/98a81380",
+      "98ea5880/996edf80",
+      "ad1b1080/ad9f9780",
+      "ade1dc80/ae666380",
+      "aea8a880/af2d2f80",
+      "af6f7480/aff3fb80",
+      "b0364080/b0bac780",
+      "b0fd0c80/b1819380",
+      "cfdd2200/d061a900",
+      "cff54400/d079cb00",
+      "d00d6600/d091ed00",
+      "ede3b000/ee683700",
+      "eeaa7c00/ef2f0300",
+      "ef714800/eff5cf00",
+      "f0381400/f0bc9b00",
+      "f0fee000/f1836700",
+      "f21a6c00/f29ef300",
+      "f3470400/f3cb8b00"
+    ],
+    "reused_addresses": [
+      "937ac480/93ff4b80",
+      "94419080/94c61780",
+      "95085c80/958ce380",
+      "95cf2880/9653af80",
+      "9695f480/971a7b80",
+      "975cc080/97e14780",
+      "98238c80/98a81380",
+      "98ea5880/996edf80",
+      "ad1b1080/ad9f9780",
+      "ade1dc80/ae666380"
+    ],
+    "preview_overwrites": 50,
+    "proof": {
+      "discarded_before_wi": 5,
+      "verified_slots": 51,
+      "replacement_frames": [
+        26,
+        27,
+        28,
+        29,
+        40
+      ]
+    }
+  },
+  "warnings": [
+    "8af00080/8b748780",
+    "8bb6cc80/8c3b5380",
+    "8c7d9880/8d021f80",
+    "8d446480/8dc8eb80",
+    "8e0b3080/8e8fb780"
+  ]
+}

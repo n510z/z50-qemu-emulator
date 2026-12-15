@@ -1,0 +1,843 @@
+{
+  "camera": {
+    "samples": 12,
+    "advance": 338,
+    "first": 779,
+    "last": 1117,
+    "min_pending": 5,
+    "max_pending": 6,
+    "growth": 1,
+    "max_queue": 0,
+    "modes": [
+      24
+    ]
+  },
+  "camera_properties": [
+    1,
+    2,
+    2,
+    0,
+    1,
+    2
+  ],
+  "observed_properties": [
+    [
+      1,
+      2,
+      2,
+      0,
+      1,
+      2
+    ]
+  ],
+  "runs": [
+    {
+      "samples": 23,
+      "advance": 235,
+      "first": 68,
+      "last": 303,
+      "min_pending": 2,
+      "max_pending": 4,
+      "growth": 1,
+      "max_queue": 0,
+      "modes": [
+        24
+      ],
+      "start_s": 61.984,
+      "end_s": 118.391,
+      "max_input": 2,
+      "max_output": 6,
+      "zero_balances": 8,
+      "cache_matches": null,
+      "sampled_depth_in_camera_range": false
+    },
+    {
+      "samples": 23,
+      "advance": 436,
+      "first": 29,
+      "last": 465,
+      "min_pending": 2,
+      "max_pending": 4,
+      "growth": 0,
+      "max_queue": 0,
+      "modes": [
+        24
+      ],
+      "start_s": 176.281,
+      "end_s": 260.016,
+      "max_input": 1,
+      "max_output": 6,
+      "zero_balances": 0,
+      "cache_matches": null,
+      "sampled_depth_in_camera_range": false
+    }
+  ],
+  "movie_transitions": [
+    {
+      "t": 61.984,
+      "sequence": 68,
+      "changes": [
+        {
+          "t": 61.984,
+          "pc": "0x10108a6c",
+          "mode": 24,
+          "output": 24,
+          "prep": 0,
+          "buffer": "0x0"
+        },
+        {
+          "t": 118.516,
+          "pc": "0x1010d63c",
+          "mode": 6,
+          "output": 6,
+          "prep": 1,
+          "buffer": "0x0"
+        },
+        {
+          "t": 120.016,
+          "pc": "0x1040d03a",
+          "mode": 6,
+          "output": 6,
+          "prep": 1,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 120.156,
+          "pc": "0x1013bc82",
+          "mode": 6,
+          "output": 6,
+          "prep": 2,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 123.594,
+          "pc": "0x102772ee",
+          "mode": 6,
+          "output": 6,
+          "prep": 3,
+          "buffer": "0xc3a9f950"
+        }
+      ],
+      "commands": [
+        {
+          "t": 118.391,
+          "command": 1,
+          "byte8": 0
+        },
+        {
+          "t": 120.156,
+          "command": 2,
+          "byte8": 0
+        },
+        {
+          "t": 122.828,
+          "command": 3,
+          "byte8": 0
+        }
+      ]
+    },
+    {
+      "t": 136.672,
+      "sequence": 68,
+      "changes": [
+        {
+          "t": 136.672,
+          "pc": "0x1021fda2",
+          "mode": 6,
+          "output": 6,
+          "prep": 3,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 137.031,
+          "pc": "0x1026e27c",
+          "mode": 6,
+          "output": 6,
+          "prep": 4,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 142.594,
+          "pc": "0x1013bfde",
+          "mode": 6,
+          "output": 6,
+          "prep": 5,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 142.656,
+          "pc": "0x1010d63c",
+          "mode": 6,
+          "output": 6,
+          "prep": 6,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 166.859,
+          "pc": "0x101431b8",
+          "mode": 24,
+          "output": 6,
+          "prep": 6,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 167.281,
+          "pc": "0x1013bfde",
+          "mode": 24,
+          "output": 24,
+          "prep": 6,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 167.297,
+          "pc": "0x1026cfb6",
+          "mode": 24,
+          "output": 24,
+          "prep": 7,
+          "buffer": "0xc3a9f950"
+        },
+        {
+          "t": 168.594,
+          "pc": "0x1040d03a",
+          "mode": 24,
+          "output": 24,
+          "prep": 0,
+          "buffer": "0x0"
+        }
+      ],
+      "commands": [
+        {
+          "t": 137.0,
+          "command": 4,
+          "byte8": 0
+        },
+        {
+          "t": 141.781,
+          "command": 5,
+          "byte8": 0
+        },
+        {
+          "t": 142.594,
+          "command": 6,
+          "byte8": 0
+        },
+        {
+          "t": 167.281,
+          "command": 7,
+          "byte8": 0
+        },
+        {
+          "t": 167.891,
+          "command": 0,
+          "byte8": 0
+        }
+      ]
+    }
+  ],
+  "gui_pool": [],
+  "waits": {},
+  "high_bit": {},
+  "samples": [
+    {
+      "t": 25.641,
+      "sequence": 0,
+      "pending": 0,
+      "service": "06",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 29.672,
+      "sequence": 0,
+      "pending": 0,
+      "service": "06",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 32.828,
+      "sequence": 0,
+      "pending": 2,
+      "service": "06",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 37.516,
+      "sequence": 0,
+      "pending": 5,
+      "service": "09",
+      "lock": 1,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 48.984,
+      "sequence": 30,
+      "pending": 2,
+      "service": "09",
+      "lock": 1,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 53.016,
+      "sequence": 41,
+      "pending": 2,
+      "service": "09",
+      "lock": 1,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 57.031,
+      "sequence": 52,
+      "pending": 3,
+      "service": "09",
+      "lock": 1,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 61.984,
+      "sequence": 68,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 68.469,
+      "sequence": 89,
+      "pending": 2,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 72.484,
+      "sequence": 104,
+      "pending": 2,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 76.516,
+      "sequence": 119,
+      "pending": 2,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 80.531,
+      "sequence": 138,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 84.531,
+      "sequence": 154,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 88.547,
+      "sequence": 176,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 92.562,
+      "sequence": 191,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        3
+      ]
+    },
+    {
+      "t": 96.578,
+      "sequence": 206,
+      "pending": 2,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 100.609,
+      "sequence": 219,
+      "pending": 2,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 104.641,
+      "sequence": 238,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 108.656,
+      "sequence": 256,
+      "pending": 2,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 112.656,
+      "sequence": 274,
+      "pending": 2,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 116.672,
+      "sequence": 296,
+      "pending": 4,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 136.672,
+      "sequence": 68,
+      "pending": 69,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 147.812,
+      "sequence": 86,
+      "pending": 86,
+      "service": "0e",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 151.844,
+      "sequence": 86,
+      "pending": 86,
+      "service": "0e",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 155.891,
+      "sequence": 86,
+      "pending": 0,
+      "service": "0f",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 159.906,
+      "sequence": 86,
+      "pending": 0,
+      "service": "0f",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 163.937,
+      "sequence": 86,
+      "pending": 0,
+      "service": "0f",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 176.281,
+      "sequence": 29,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 180.844,
+      "sequence": 48,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        6
+      ]
+    },
+    {
+      "t": 184.859,
+      "sequence": 72,
+      "pending": 4,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 188.891,
+      "sequence": 94,
+      "pending": 4,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 192.891,
+      "sequence": 118,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 196.906,
+      "sequence": 143,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 200.922,
+      "sequence": 165,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 204.953,
+      "sequence": 188,
+      "pending": 4,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 208.969,
+      "sequence": 214,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 212.969,
+      "sequence": 238,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        6
+      ]
+    },
+    {
+      "t": 216.984,
+      "sequence": 265,
+      "pending": 2,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 221.0,
+      "sequence": 292,
+      "pending": 4,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 225.016,
+      "sequence": 319,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 229.047,
+      "sequence": 345,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 233.062,
+      "sequence": 370,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 237.094,
+      "sequence": 385,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 241.109,
+      "sequence": 397,
+      "pending": 4,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 245.141,
+      "sequence": 412,
+      "pending": 4,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 249.156,
+      "sequence": 433,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 253.187,
+      "sequence": 445,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 257.203,
+      "sequence": 457,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": 260.016,
+      "sequence": 465,
+      "pending": 3,
+      "service": "09",
+      "lock": 0,
+      "queue": 0,
+      "balances": [
+        1,
+        3
+      ]
+    }
+  ],
+  "end": {
+    "t": 260.016,
+    "sequence": 465,
+    "pending": 3,
+    "service": "09",
+    "lock": 0,
+    "queue": 0,
+    "balances": [
+      1,
+      3
+    ]
+  },
+  "limits": "Sampled WI preview only. Runs require a matching mode, output, wait mask, live service, no lock, no preparation and writable card. Waits are capped and may include earlier startup phases. No pixel or recording validation."
+}

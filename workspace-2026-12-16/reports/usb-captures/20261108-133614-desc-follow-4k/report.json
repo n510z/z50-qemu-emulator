@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "kind": "descriptor_follow_4k",
+  "outcome": "done",
+  "read_only_memory": true,
+  "steps": [
+    {
+      "utc": "2026-11-08T10:36:14.480153+00:00",
+      "step": "identify",
+      "value": {
+        "build": "S70R",
+        "magic": "0x53373052",
+        "gate": 1,
+        "gate_setting": "0x158e",
+        "gate_predicate_has_camera_evidence": true
+      }
+    },
+    {
+      "utc": "2026-11-08T10:36:14.489180+00:00",
+      "step": "D0A0_before",
+      "value": 7
+    },
+    {
+      "utc": "2026-11-08T10:36:16.557481+00:00",
+      "step": "D0A0_set",
+      "value": 0
+    },
+    {
+      "utc": "2026-11-08T10:36:18.927651+00:00",
+      "step": "StartMovieRecord",
+      "value": "0x2001"
+    },
+    {
+      "utc": "2026-11-08T10:36:24.532797+00:00",
+      "step": "pool_0c_inuse",
+      "value": [
+        "0x3",
+        "0xcea00000",
+        "0xdd2200",
+        "0xc2ab5190",
+        "0xc2ab5148"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.548041+00:00",
+      "step": "pool_1f_inuse",
+      "value": [
+        "0x10",
+        "0xd0258800",
+        "0x206a00",
+        "0xc2ac5ea0",
+        "0xc2ac38a0"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.549499+00:00",
+      "step": "pool_23_inuse",
+      "value": [
+        "0x12",
+        "0x88a00000",
+        "0x14400",
+        "0xc2ad1a60",
+        "0xc2ac38a0"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.554655+00:00",
+      "step": "pool_25_inuse",
+      "value": [
+        "0x14",
+        "0xd48cb400",
+        "0x500000",
+        "0xc2ac41d0",
+        "0xc2ac41d0"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.559268+00:00",
+      "step": "pool_27_inuse",
+      "value": [
+        "0x15",
+        "0x89e4d800",
+        "0x603000",
+        "0xc2ab51a8",
+        "0xc2ad9a20"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.561340+00:00",
+      "step": "pool_28_inuse",
+      "value": [
+        "0x16",
+        "0x8a450800",
+        "0x402000",
+        "0xc2ad9a38",
+        "0xc2ad9a38"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.563945+00:00",
+      "step": "pool_2c_inuse",
+      "value": [
+        "0x1a",
+        "0x80000000",
+        "0x10000",
+        "0xc2ab51f0",
+        "0xc2ab51f0"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.630225+00:00",
+      "step": "desc_c2ab5190",
+      "value": [
+        "0xc2ab5148",
+        "0xc2b8cd88",
+        "0xc2ac2f20",
+        "0xc2ac43a8",
+        "0xc2ab51b8",
+        "0xc2ab5189",
+        "0xc2ad9a20",
+        "0xc2ad9a20",
+        "0xc2ac7cc0",
+        "0xc2ab51b0",
+        "0xc2ab51d0",
+        "0xc2ab51a1",
+        "0x87221000",
+        "0xc00",
+        "0xc2ac7090",
+        "0xc2ac7090"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.696922+00:00",
+      "step": "desc_c2ab5148",
+      "value": [
+        "0xc2b8cd88",
+        "0xc2ab5190",
+        "0xc2ba0850",
+        "0xc2ac2e98",
+        "0xc2ab5170",
+        "0xc2ab5141",
+        "0xc2ab5160",
+        "0xc2ab5160",
+        "0xc2ac6bd8",
+        "0xc2ac7ad0",
+        "0xc2ab5188",
+        "0xc2ab5159",
+        "0x839a8000",
+        "0x11a8000",
+        "0xc2b873c0",
+        "0xc2ac5f08"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.739328+00:00",
+      "step": "desc_c2ac5ea0",
+      "value": [
+        "0xf21a6c00",
+        "0x1c4000",
+        "0xc2ac5ea8",
+        "0xc2ac5ea8",
+        "0xc2ac5ec8",
+        "0xc2ac5e99",
+        "0xb3517000",
+        "0xc6cc00",
+        "0xc2ac5ec0",
+        "0xc2ac5ec0",
+        "0xc2ac5ee8",
+        "0xc2ac5eb1",
+        "0xb4183c00",
+        "0xc6cc00",
+        "0xc2ac5ed8",
+        "0xc2ac5ed8"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.776457+00:00",
+      "step": "desc_c2ac38a0",
+      "value": [
+        "0xef714800",
+        "0xc6cc00",
+        "0xc2b9e6c0",
+        "0xc2b9f8c8",
+        "0xc2ac38c8",
+        "0xc2ac3899",
+        "0xcff54400",
+        "0x182200",
+        "0xc2ac5918",
+        "0xc2ac4a88",
+        "0xc2ac38e0",
+        "0xc2ac38b1",
+        "0xede3b000",
+        "0xc6cc00",
+        "0xc2ac38d8",
+        "0xc2ac38d8"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.834406+00:00",
+      "step": "desc_c2ad1a60",
+      "value": [
+        "0xf21a6c00",
+        "0x1c4000",
+        "0xc2ad1a68",
+        "0xc2ad1a68",
+        "0x3",
+        "0x0",
+        "0xc2ad1a90",
+        "0xc2ad1a59",
+        "0xc1d8a3cc",
+        "0xc1d8a3cc",
+        "0x0",
+        "0xc2ac7ad0",
+        "0xc2ad1ab0",
+        "0xc2ad1a79",
+        "0x1220000",
+        "0x87cb1400"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.874274+00:00",
+      "step": "desc_c2ac41d0",
+      "value": [
+        "0xc2ac41d0",
+        "0xc2ac41d0",
+        "0xc2ac44e8",
+        "0xc2ac3d70",
+        "0xc2ac4200",
+        "0xc2ac41c9",
+        "0xc1da25dc",
+        "0xc2ac41f4",
+        "0x0",
+        "0xc2ac41e8",
+        "0xc1da25dc",
+        "0x0",
+        "0xc2ac4270",
+        "0xc2ac41e1",
+        "0xc2ac4d48",
+        "0xc2b8c300"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.943198+00:00",
+      "step": "desc_c2ab51a8",
+      "value": [
+        "0xc2ad9a20",
+        "0xc2ad9a20",
+        "0xc2ac7cc0",
+        "0xc2ab51b0",
+        "0xc2ab51d0",
+        "0xc2ab51a1",
+        "0x87221000",
+        "0xc00",
+        "0xc2ac7090",
+        "0xc2ac7090",
+        "0xc2ab51e8",
+        "0xc2ab51b9",
+        "0x0",
+        "0xc2ab1238",
+        "0xc2ab51e0",
+        "0xc2ab51e0"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:24.989641+00:00",
+      "step": "desc_c2ad9a20",
+      "value": [
+        "0xc2ab51a8",
+        "0xc2ab51a8",
+        "0xc2ad9520",
+        "0xc2ad9a28",
+        "0xc2ad9a48",
+        "0xc2ad9a19",
+        "0xc2ad9a38",
+        "0xc2ad9a38",
+        "0xc2ad9538",
+        "0xc2ad9a40",
+        "0xc2ad9b48",
+        "0xc2ad9a31",
+        "0xc1fa254c",
+        "0x108f4f00",
+        "0x2cf9",
+        "0x240024"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:25.035141+00:00",
+      "step": "desc_c2ad9a38",
+      "value": [
+        "0xc2ad9a38",
+        "0xc2ad9a38",
+        "0xc2ad9538",
+        "0xc2ad9a40",
+        "0xc2ad9b48",
+        "0xc2ad9a31",
+        "0xc1fa254c",
+        "0x108f4f00",
+        "0x2cf9",
+        "0x240024",
+        "0x64500000",
+        "0x64000000",
+        "0x7801564",
+        "0x7800780",
+        "0xc2019ed0",
+        "0x3"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:25.098233+00:00",
+      "step": "desc_c2ab51f0",
+      "value": [
+        "0xc2ab51f0",
+        "0xc2ab51f0",
+        "0xc2acc798",
+        "0xc2ab51f8",
+        "0xc2ab5218",
+        "0xc2ab51e9",
+        "0x8c053c",
+        "0xc2a704b0",
+        "0xc2ac7e50",
+        "0xc2ac9348",
+        "0xc2ab5230",
+        "0xc2ab5201",
+        "0xc2ad5210",
+        "0xc2ab5268",
+        "0xc1f9ecb8",
+        "0xc2ab5228"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:36:25.795749+00:00",
+      "step": "EndMovieRecord",
+      "value": "0x2001"
+    }
+  ]
+}

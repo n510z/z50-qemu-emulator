@@ -1,0 +1,83 @@
+{
+  "live_view_observed": true,
+  "pending_stop": null,
+  "target": {
+    "cap_sm": 2,
+    "ready": 3,
+    "queue": 0,
+    "lock": 0,
+    "service": 9
+  },
+  "sdes": {
+    "first_end": 34.891,
+    "first_stop": 38.938,
+    "wait_return": [
+      1,
+      1,
+      1
+    ],
+    "driver_return": [
+      0,
+      0,
+      0
+    ],
+    "masks": [],
+    "err_reads": null,
+    "sequence_pass": true,
+    "first_reference_state": 268.828
+  },
+  "first_verified_s": 268.828,
+  "card_allowed_times_s": [],
+  "times_s": [
+    268.828,
+    269.344,
+    269.672,
+    269.703,
+    269.719,
+    270.485,
+    270.594,
+    274.625,
+    278.641,
+    282.672,
+    286.688,
+    290.703,
+    291.782,
+    291.86,
+    293.0,
+    293.438,
+    297.485,
+    301.5,
+    305.516,
+    309.532,
+    310.766,
+    311.032,
+    311.844,
+    311.969,
+    315.016
+  ],
+  "output_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "first_callback": 183.766,
+  "release_times": [
+    264.813
+  ],
+  "coverage_verified": false,
+  "recording_verified": false,
+  "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+}

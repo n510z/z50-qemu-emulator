@@ -1,0 +1,328 @@
+[
+ {
+  "t": 2.1,
+  "name": "power_sm",
+  "pc": "0x1005d4e0",
+  "lr": "0x1006ba4d",
+  "r0": "0xc181b090",
+  "r1": "0x00000003",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.1,
+  "name": "ui_power_step",
+  "pc": "0x1027abbc",
+  "lr": "0x10279a31",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.1,
+  "name": "sender_fn",
+  "pc": "0x1027a6a4",
+  "lr": "0x10279a83",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.1,
+  "name": "callA",
+  "pc": "0x101fab98",
+  "lr": "0x101fab95",
+  "r0": "0xc18c1098",
+  "r1": "0x00000000",
+  "packet": "T05thread:02;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.1,
+  "name": "send_05040016",
+  "pc": "0x10289a54",
+  "lr": "0x1027a72d",
+  "r0": "0x00000000",
+  "r1": "0xc181e508",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.1,
+  "name": "send_05040016",
+  "pc": "0x10289a54",
+  "lr": "0x1027a72d",
+  "r0": "0x00000000",
+  "r1": "0xc181e508",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.1,
+  "name": "init_1a0c",
+  "pc": "0x10169e16",
+  "lr": "0x101fab9d",
+  "r0": "0xc18c1098",
+  "r1": "0x00000000",
+  "packet": "T05thread:02;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.1,
+  "name": "sender_fn",
+  "pc": "0x1027a6a4",
+  "lr": "0x10279a83",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.1,
+  "name": "sender_fn",
+  "pc": "0x1027a6a4",
+  "lr": "0x10279a83",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.2,
+  "name": "sender_fn",
+  "pc": "0x1027a6a4",
+  "lr": "0x10279a83",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.2,
+  "name": "sender_fn",
+  "pc": "0x1027a6a4",
+  "lr": "0x10279a83",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.3,
+  "name": "sender_fn",
+  "pc": "0x1027a6a4",
+  "lr": "0x10279a83",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.3,
+  "name": "sender_fn",
+  "pc": "0x1027a6a4",
+  "lr": "0x10279a83",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 6.4,
+  "name": "sender_fn",
+  "pc": "0x1027a6a4",
+  "lr": "0x10279a83",
+  "r0": "0xc1824e94",
+  "r1": "0xc1824e94",
+  "packet": "T05thread:01;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 10.2,
+  "name": "clear_bit",
+  "pc": "0x101660f4",
+  "lr": "0x10084bcf",
+  "r0": "0x00000004",
+  "r1": "0x00000000",
+  "packet": "T05thread:02;",
+  "ctx28": "0000000f"
+ },
+ {
+  "t": 10.6,
+  "name": "bit1_site",
+  "pc": "0x10201316",
+  "lr": "0x1005f9af",
+  "r0": "0x00000004",
+  "r1": "0xc18c1378",
+  "packet": "T05thread:02;",
+  "ctx28": "0000000b"
+ },
+ {
+  "t": 10.6,
+  "name": "clear_bit",
+  "pc": "0x101660f4",
+  "lr": "0x1020131d",
+  "r0": "0x00000001",
+  "r1": "0xc18c1378",
+  "packet": "T05thread:02;",
+  "ctx28": "0000000b"
+ },
+ {
+  "t": 10.6,
+  "name": "callB",
+  "pc": "0x101fe3f8",
+  "lr": "0x100c485b",
+  "r0": "0xc18c1080",
+  "r1": "0x00000001",
+  "packet": "T05thread:02;",
+  "ctx28": "0000000a"
+ },
+ {
+  "t": 10.6,
+  "name": "init_1a0c",
+  "pc": "0x10169e16",
+  "lr": "0x101fe3fd",
+  "r0": "0xc18c1080",
+  "r1": "0x00000001",
+  "packet": "T05thread:02;",
+  "ctx28": "0000000a"
+ },
+ {
+  "final": {
+   "p00": "00000000",
+   "p08": "00000105",
+   "p28": "0000000a"
+  },
+  "power": [
+   0,
+   255,
+   3246504804
+  ],
+  "d75c": "010000000a060600000200000000000000000000",
+  "e508": "0000000001000000000000000100000000000000000000000000000000000000",
+  "screen": "d10000018b8c20101c00000000200000010000000000000041505049444c45008301000147756949644576319f8d051000000000000000006f9827107d982710899a2710c39a2710d39a2710d59a27105f9b2710799b27107b9b27107d9b2710819b2710859b2710899b27108d9b2710919b27100100000069a6271051aa27100fab27100fab27103bab27100000000000000000000000000000000000000000000000001700000000000000ae00ad00",
+  "lcd": {
+   "live_on": "0x0",
+   "live_format": "0x0",
+   "live_size": "0x0",
+   "live_position": "0x0",
+   "osd_on": "0x0",
+   "osd_format": "0x0",
+   "osd_size": "0x0",
+   "osd_color": "0x0",
+   "osd_alpha": "0x0"
+  },
+  "provenance": {
+   "firmware": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\mv10\\apps\\out\\usbw\\EG1630WO.BIN",
+    "bytes": 31429678,
+    "sha256": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac"
+   },
+   "qemu": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "bytes": 9975013,
+    "sha256": "aba033ccd80c8cd9ba781cedae4d56e0c9dc1295b0f69987c66143a3dcba059b"
+   },
+   "generator": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+    "bytes": 93287,
+    "sha256": "2445e0cb4d46e3db656e1847b83c7e9dd0e96e0610b959a1e24f77de96075f3b"
+   },
+   "overlay": {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 220104,
+    "sha256": "a1077e640e50e3e81c5865558db6c9f869d99dfb128f63063689e65069c4da6c"
+   },
+   "python": "3.12.14",
+   "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+   "overlays": [
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+     "bytes": 11928,
+     "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+     "bytes": 220104,
+     "sha256": "a1077e640e50e3e81c5865558db6c9f869d99dfb128f63063689e65069c4da6c"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+     "bytes": 10755,
+     "sha256": "c644ab48e170d3ec85247a53a8e0c0fcba4b38545094434cebb0f2e553c06f4f"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+     "bytes": 28417,
+     "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+     "bytes": 4246,
+     "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+     "bytes": 8104,
+     "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+     "bytes": 97360,
+     "sha256": "7e1de3f3aacfdbeb06d60a62aef12a9ba093a0e421c23cbe6eb3985f568a6612"
+    },
+    {
+     "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+     "bytes": 1708,
+     "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+    }
+   ],
+   "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+   "binary_matches_build_manifest": false,
+   "source_matches_build_manifest": false,
+   "command": [
+    "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "-M",
+    "nikon-z50-display",
+    "-smp",
+    "2",
+    "-accel",
+    "tcg,thread=single",
+    "-display",
+    "none",
+    "-serial",
+    "none",
+    "-monitor",
+    "none",
+    "-chardev",
+    "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\probe-s158-readiness\\uart.log",
+    "-bios",
+    "\\\\vmware-host\\Shared Folders\\proshivka\\mv10\\apps\\out\\usbw\\EG1630WO.BIN",
+    "-device",
+    "loader,addr=0x10020000,cpu-num=0",
+    "-device",
+    "loader,addr=0x10020000,cpu-num=1",
+    "-gdb",
+    "tcp:127.0.0.1:56744",
+    "-S",
+    "-icount",
+    "shift=6,align=off,sleep=off",
+    "-d",
+    "guest_errors"
+   ],
+   "device_options": {
+    "Z50_MMIO_QUIET": "1",
+    "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\probe-s158-readiness\\graphics",
+    "Z50_RESEARCH_SHA256": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+    "Z50_RESEARCH_LENGTH": "31429678",
+    "Z50_EXMCU_TEST_DEVICE": "1",
+    "Z50_EXMCU_SYSTEM": "1",
+    "Z50_EXMCU_SYSTEM_STATUS": "0",
+    "Z50_EXMCU_SYSTEM_PUSH": "03000000000000000000000000000001000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100",
+    "Z50_EXMCU_BOOT_FRAMES": "500:16:2:01000000010000000000000034000000340000001800000000000000de150000ac1e00000000000060000000db8ec4230000000000000000000000000000000000000000000000000000000000000000010c0c0c0c0c0c0c0c0c0c0c50042003cb5500f4;200:4:2:13000000f1000000dd0b000000000000110b110b110b110b000000000000000000000000000000001e00000000001307d20544058307000000000000000000000000000000000000000000000000000000000000000000000000000000000000;200:4:2:03000000000000000100000000000000000000000000000000000000000000000000000000100000;800:4:2:130000000000000000000000000000000000000000000000000000000000000000000000000000000f0000009b09b205b905a0040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;1300:2:2:01000000010000000000000000000003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000"
+   }
+  }
+ }
+]

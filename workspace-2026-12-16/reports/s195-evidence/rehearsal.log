@@ -1,0 +1,24 @@
+before {'size': 0, 'app': 0, 'gate': 1, 'req': 1432180053, 'act': 1432180053, 'tg': 3174, 'ready': 3, 'pool1': [32, 4063669248, 35696640, 17848320], 'pool2': [536870915, 2330984448, 781701120, 26056704], 'ring': 557627689, 'pyr': [288788612, 288788612]}
+literal sites: [('0x1012190c', '0xd038e000'), ('0x10121f08', '0xd038e000'), ('0x10122750', '0xd038e000'), ('0x101268fc', '0xd038e150')]
+before: 0x1B ['0x20', '0xf236ac00', '0x220b000', '0x1105800'] 0x2D ['0x20000003', '0x8af00000', '0x2e97d000', '0x18d9800'] D0A0 0
+armed; toggling movie size to rebuild the pools
+other size: 0x1B ['0x20', '0xefc2c000', '0x220b000', '0x1105800'] 0x2D ['0x20000003', '0x8af00000', '0x305e8000', '0x19cc000']
+after : 0x1B ['0x20', '0xb0364000', '0x28da000', '0x146d000'] 0x2D ['0x20000003', '0x8af00000', '0x25464000', '0x18d9800'] D0A0 0
+NEW LAYOUT ACTIVE
+preview regions 0x1B: [['0x11b0000', '0xb0364000', '0x28da000', '0x146d000', '0x2', '0x0']]
+Traceback (most recent call last):
+  File "<stdin>", line 83, in <module>
+  File "\\vmware-host\Shared Folders\proshivka\open+lut/s174-tools\s195_switch.py", line 114, in prepare
+    self.save('expanded',check_layout(c,3,True))
+                         ^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut/s174-tools\s195_switch.py", line 53, in check_layout
+    raise ValueError(f'Unexpected allocation mode {s}')
+ValueError: Unexpected allocation mode {'runtime': [17, 2278233088, 13920256, 3480064, 7, 4, 0, 3480], 'tag': 19005440, 'region': [19005440, 2278233088, 13920256, 3480064, 4, 0], 'flags': [1, 0, 0, 0], 'layout': 2, 'slot': 3507200, 'base': 2278233088, 'active': 1}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<stdin>", line 117, in <module>
+  File "\\vmware-host\Shared Folders\proshivka\open+lut/s174-tools\s195_switch.py", line 129, in restore
+    raise RuntimeError(f'Stock mode 2 not confirmed {s}')
+RuntimeError: Stock mode 2 not confirmed {'runtime': [17, 2278233088, 13920256, 3480064, 7, 4, 0, 3480], 'tag': 19005440, 'region': [19005440, 2278233088, 13920256, 3480064, 4, 0], 'flags': [1, 0, 0, 0], 'layout': 2, 'slot': 3480064, 'base': 2278233088, 'active': 1}

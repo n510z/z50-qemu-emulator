@@ -1,0 +1,55 @@
+{
+  "utc": "2026-12-12T09:30:33.846305+00:00",
+  "candidates": [
+    "EG1630WF",
+    "EG1630WG",
+    "EG1630WH",
+    "EG1630WI",
+    "EG1630WK",
+    "EG1630WL",
+    "EG1630WM",
+    "EG1630WN",
+    "EG1630WO"
+  ],
+  "checks": [
+    {
+      "addr": "0x11e18330",
+      "matched": [
+        "EG1630WG",
+        "EG1630WH",
+        "EG1630WI",
+        "EG1630WK",
+        "EG1630WL",
+        "EG1630WM",
+        "EG1630WN",
+        "EG1630WO"
+      ]
+    },
+    {
+      "addr": "0x11e18460",
+      "matched": [
+        "EG1630WH",
+        "EG1630WI",
+        "EG1630WK",
+        "EG1630WL",
+        "EG1630WM",
+        "EG1630WN",
+        "EG1630WO"
+      ]
+    },
+    {
+      "addr": "0x11e184c0",
+      "matched": [
+        "EG1630WI",
+        "EG1630WK",
+        "EG1630WL",
+        "EG1630WM",
+        "EG1630WN",
+        "EG1630WO"
+      ]
+    }
+  ],
+  "storage_result": 8193,
+  "storage_data": "0100000000000100",
+  "build": "S70R"
+}

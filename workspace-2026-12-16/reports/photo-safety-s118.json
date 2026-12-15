@@ -1,0 +1,156 @@
+{
+ "firmware": "output\\open-gate-s118\\EG1630VP.BIN",
+ "firmware_sha256": "25bf3d175ebaec183c0bb4e8f09414d50be0e6e3d5ee77fe88c99479d43fae8c",
+ "patch_only": true,
+ "static": {
+  "changed": [
+   "0x11304f08",
+   "0x11304f09",
+   "0x11304f0c",
+   "0x11304f0d",
+   "0x11304f10",
+   "0x11304f11",
+   "0x11304f18",
+   "0x11304f19",
+   "0x11369494",
+   "0x11369495",
+   "0x11369498",
+   "0x11369499",
+   "0x1136949c",
+   "0x1136949d",
+   "0x113694a0",
+   "0x113694a1",
+   "0x113694a4",
+   "0x113694a5"
+  ],
+  "undeclared": [],
+  "photo_columns_touched": [],
+  "appended_bytes": 0,
+  "gate_before_logger": true,
+  "changed_outside_wrapper": [],
+  "method": "Exact rebuild; RAM trace gated by PRM1/FIN0; native unarmed equivalence tested separately"
+ },
+ "directory": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s118-20261108-074907-661210",
+ "provenance": {
+  "firmware": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s118\\EG1630VP.BIN",
+   "bytes": 31416582,
+   "sha256": "25bf3d175ebaec183c0bb4e8f09414d50be0e6e3d5ee77fe88c99479d43fae8c"
+  },
+  "qemu": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 9970143,
+   "sha256": "50120935607d73921b84f89d862b262c72084e7c6f1a9304cb4542e6b19c3897"
+  },
+  "generator": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 79138,
+   "sha256": "86fe71d5eb2989ca32bec2986ba57c0128f940c9d0e48908775bbcec57d3fd84"
+  },
+  "overlay": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 210516,
+   "sha256": "790159aa3a6fa2804e7b79e4208f1450a5ee553af78055fb0339d29531b890b7"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+    "bytes": 11928,
+    "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 210516,
+    "sha256": "790159aa3a6fa2804e7b79e4208f1450a5ee553af78055fb0339d29531b890b7"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 10785,
+    "sha256": "027a4065662c1c46425dd33cc3487bdf71fce3d8e13b52796d6214fd2923cdca"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4246,
+    "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 8104,
+    "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 96391,
+    "sha256": "a09f2fc8064fc7a9287df595e75d5dbd50eb034340a2765fb869ca955cc88793"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": false,
+  "source_matches_build_manifest": false,
+  "command": [
+   "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s118-20261108-074907-661210\\uart.log",
+   "-bios",
+   "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s118\\EG1630VP.BIN",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:61684",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\sd-lab.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s118-20261108-074907-661210\\graphics",
+   "Z50_RESEARCH_SHA256": "25bf3d175ebaec183c0bb4e8f09414d50be0e6e3d5ee77fe88c99479d43fae8c",
+   "Z50_RESEARCH_LENGTH": "31416582"
+  }
+ },
+ "scope": "Static declared edits and QEMU boot observation only; no photo exposure, photo LV or physical rollback",
+ "camera_photo_verified": false,
+ "boot_checkpoint_reached": true,
+ "finish_trace_header": "00000000000000000000000000000000",
+ "finish_trace_inactive": true,
+ "outcome": "completed",
+ "guest_faults": {
+  "source": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s118-20261108-074907-661210\\uart.log",
+  "exceptions": [],
+  "scope": "native UART exception markers only; absence is not proof of successful execution"
+ },
+ "hits": [],
+ "wrapper_hits": 0,
+ "logger_hits": 0,
+ "photo_safe": true
+}

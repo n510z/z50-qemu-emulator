@@ -1,0 +1,248 @@
+﻿папка;тип;камера/SoC;эмулятор-технология;файлы моделей устройств;звенья цепочки;состояние;оценка 0-5;чем полезна;чем не полезна
+11ly322_nextz5-fw;реверс;Nikon Z5;нет;-;-;полный чекаут;0;-;-
+11ly322_z5-fw-research;реверс;Nikon Z5;нет;-;-;полный чекаут;0;-;-
+1219864497a-tech_A7R3A-Expanded-Menu-P5;мод;Sony A7R3A;нет;-;-;полный чекаут;0;-;-
+19h_ida-uniphier-ipp;мод/инструмент/док (мелкое);-;нет;-;дек;полный чекаут;0;см. звенья/тип;-
+23202_goprofw;данные;GoPro;нет;data/models.md;-;полный чекаут;0;-;-
+3376135811-prog_A7R3-BionzX-cRAW-Research;реверс;Sony A7R3;нет;cRAW;-;полный чекаут;0;-;-
+A2Sumie_NijiN;инструмент;Nikon?;нет;capture 9;-;полный чекаут;0;-;-
+A2Sumie_NijiN.WaveletRawDec;инструмент;RAW декодер;нет;mp4 2;-;полный чекаут;0;-;-
+A2Sumie_NijiN.converters;инструмент;-;нет;-;-;полный чекаут;0;-;-
+ADCDS_gopro-root;реверс;GoPro;нет;-;-;полный чекаут;0;-;-
+AchooLuv_NikonLink;инструмент;Nikon;нет;-;-;полный чекаут;0;-;-
+Ackermancxy_z8-negative-auto;мод;Nikon Z8 + Fenestra;нет;negative_auto.wlm, LUT-плагин;ISP(LUT) + зап;полный чекаут;1;Плагин LUT для Z8;не для Z50
+AleLosco_OpenEXPEED-Nikon-D90-Firmware-Research;реверс;Nikon D90 (EXPEED);нет;ghidra 180 файлов;-;полный чекаут;1;Ghidra-проект EXPEED D90;старое поколение
+Anasshlaibi_nikon-zr-opengate-lab;реверс+эмулятор;Nikon ZR C1.10/2.00 (EXPEED 7);zr-qemu внешне;R3D/IntoPIX TICO-RAW формат 0xFF12/0xFF20 слайсы, FxCaptureProfile 144B, zr_open_gate.c;захв(Readout envelope 6064x4040) + зап(R3D контейнер/слайсы!);полный чекаут;2;Формат R3D NE и геометрия захвата ZR по реальным файлам;не моделирует кодек
+Aristyo2006_z50-HighBitrate;мод/док;Nikon Z50;нет;README+3 файла;код(битрейт);полный чекаут;1;Z50 битрейт-мод заметка;2 файла без кода в сэмпле? (всего 4)
+DavidBuchanan314_--_ILCE-7M4-RE;реверс;Sony A7 IV (CXD900xx);нет;memory map /proc/iomem, BootROM ffffb800 keys, AES-XTS eMMC, udif platform.c ссылки;захв(карта памяти) + зап(eMMC);полный чекаут;2;Точная карта периферии CXD900xx;Sony
+DavidBuchanan314_--_Sony-ILCE-7M4-Linux;BSP-ядро;Sony A7 IV (CXD900xx, Socionext-родня);нет;linux-kernel/drivers/udif/mach-cxd900xx (platform.c!), 17.5K drivers файлов;захв(udif платформа) + зап + дис;полный чекаут;3;Полное GPL-ядро камеры Sony: udif/mach-cxd900xx — карта устройств BIONZ XR;ядро, не эмулятор
+Djoulzy_PentaxK1mark2;мод;Pentax K-1 II;нет;1196 файлов, mcu 63;mcu;полный чекаут;1;-;-
+Erlla_--_sony-a7m4-custom-firmware;мод/инструмент/док (мелкое);a7:51;нет;codec: training/source/native_codec.py, exfat: a7m4/fat.py;захв+зап+дис+mcu;полный чекаут;0;см. звенья/тип;-
+FenchylFeng_z7-qemu;эмулятор;Nikon Z7;QEMU;qemu/nikon-z7-lab.c, z7-isp.h, z7-shoulder.h;дис + ISP;полный чекаут;2;копия семейства z7;без видео
+Findefor_Z6ModKit;мод;Z6II;нет;h264 3;код;полный чекаут;1;-;-
+Fly-beep-256_z62_qemu;эмулятор;Nikon Z6II dual EXPEED 6 + STM32F412 MCU;QEMU 10.2.4 (входит src/qemu);hw/arm/nikon-z6ii.c 127K, nikon-z6ii-devices.h 216K, nikon-ex1850-reset.c 190K, nikon-z6ii-bayer-qemu.h 25K, nikon-z6ii-functional-isp.h, nikon-z6ii-ipu2402.c, nikon-z6ii-hdmi*.h (~120K), nikon-z6ii-slave-pipeline.h, ba2-* (MCU);захв(bayer-qemu, image-*-map) + ISP(functional-isp, ipu2402) + дис(LCD/HDMI) + mcu(STM32, ba2);полный чекаут;4;Максимальный набор моделей EXPEED 6: Bayer-источник, IPU, HDMI, slave-движок, MCU-шина;кодера и MOV нет, экспозиция/RAW-ISP «pending»
+FreexFox_project-arcoiris;мод+эмулятор;Nikon D300S;Java-эмулятор + патчи;tools/nikon_emulator/NikonEmulator.jar, дампы a640/a750 .dtx, live-histogram патчи;дис(histogram) + захв;полный чекаут;1;Патчи live-view D300S + дампы EXPEED-era;старое поколение
+GITHUB-HASSELBLAD-SJCAM-2026-11-22-RU.md;док;-;нет;-;-;файл .md (не папка);0;заметка о поиске;не папка
+GITHUB-M10V-ARMV7-2026-11-22-RU.md;док;-;нет;-;-;файл .md (не папка);0;заметка о поиске;не папка
+GITHUB-NIKON-2026-11-15-RU.md;док;-;нет;-;-;файл .md (не папка);0;заметка о поиске;не папка
+GITHUB-NIKON-2026-11-20-RU.md;док;-;нет;-;-;файл .md (не папка);0;заметка о поиске;не папка
+GoPro-Research;реверс;GoPro (Socionext);нет;fb/sd-driver ссылки;зап;полный чекаут;1;-;-
+He0xD4C0_Nikon_Z5_2-firmware-research;реверс;Nikon Z5II + 10 старых тел;нет;tools/nkfw_container.py (ключи/декод контейнеров), CEVA-XM6 строки, 91 слабость OSS;код(сведения о контейнерах/кодерах);полный чекаут (в сэмпле 2/3 на диске);2;Контейнеры/ключи Nikon всех поколений, XM6 DSP строки;не моделирует тракт
+Hearts-Ace_--_sony-a7r5-custom-firmware;мод;Sony A7R5;нет;gfx 66 (Fuji-родня?);-;полный чекаут;1;-;-
+Issue421_leica-m10-toolkit;реверс;Leica M10;нет;codec 6;код;полный чекаут;1;-;-
+Itinerary200_a7m4-lut;инструмент;Sony A7M4;нет;LUT;ISP;полный чекаут;0;-;-
+JKWTCN_z7ii-extensions;мод;Nikon Z7II;нет;capture 18, disp 21, mcu 3;дис + mcu;полный чекаут;1;мод-расширения Z7II;-
+Jimmy6Smiles_--_Hasselblad-X2DII-400MP-Source;данные;Hasselblad X2DII;нет;pixel shift 291 файлов;захв(pixel shift);полный чекаут;1;-;-
+Jimmy6Smiles_--_Hasselblad-X2DII-Extensions;мод;X2DII;нет;-;-;полный чекаут;0;-;-
+Jimmy6Smiles_--_Sony-Alpha-Research;мод/инструмент/док (мелкое);-;нет;-;-;полный чекаут;0;см. звенья/тип;-
+Kagander_a6000-Mods;мод;Sony a6000;нет;-;-;полный чекаут;0;-;-
+Konamill-bot_--_x2d-cim-notes;док;X2D CIM;нет;заметки;ISP;полный чекаут;1;-;-
+KonradIT_gopro-firmware-archive;данные;GoPro;нет;-;-;полный чекаут;0;-;-
+LORDHanashiro_nikon-z7ii-research;реверс/док;-;нет;-;код;полный чекаут;0;см. звенья/тип;-
+Lincan19540_--_fx30-firmware-research;реверс+эмулятор;Sony FX30 / A7C II;QEMU 11.1.2 (A7C2 archive);qemu/code/qemu-sony-native.patch + usb.patch, 85 скриптов, скриншоты boot;дис(640x480 меню) + USB(сервис-мода 054C:0336);полный чекаут;3;A7C2 firmware в QEMU: загрузка до меню, сервисный USB-протокол;first-setup «system error» блокер, FX30 неперенесён
+Lost-week-1025_CXD90057-CST;реверс;Sony CXD90057;нет;-;-;полный чекаут;1;-;-
+LuisVergara-kun_d3500-expeed4-research;реверс;D3500 EXPEED4;нет;mov 1;-;полный чекаут;1;-;-
+LuoStickmin_D750-QEMU;эмулятор;Nikon D750 (EXPEED 4);QEMU 11.1 overlay nikon-d750-lab.c 73K;boot-цепь M0/M1, E5/E6 треки, адреса D7x0 (D850 0x10020000/D750 0x90020000);захватов нет;полный чекаут;1;Знание boot-цепи EXPEED 4/5;GUI/ISP/CMOS вне объёма
+LuoStickmin_D780-QEMU;эмулятор;Nikon D780 (EXPEED 6!);QEMU overlay;e6-prep, 0x04266000 таймеры;нет;полный чекаут;1;EXPEED 6 D780 peripheral init;ранняя стадия
+LuoStickmin_D850-QEMU;эмулятор;Nikon D850 (EXPEED 5, T-Kernel);QEMU 11.1 overlay;hw/arm/nikon-d850-lab.c, M1 MMU done, T-Kernel locate, MIDR 0x000FC0F4;нет;полный чекаут;1;EXPEED 5 boot + T-Kernel позиция;GUI нет
+LuoStickmin_E4_HQ_VID;док;Nikon EXPEED4;нет;-;-;полный чекаут;0;-;-
+LuoStickmin_FAILED_RESEARCHING;док;Nikon;нет;-;-;полный чекаут;0;-;-
+LuoStickmin_Nikon-Expeed-4-and-5-firmware-tool;инструмент;EXPEED 4/5;нет;распаковка;-;полный чекаут;1;-;-
+LuoStickmin_nikon-d200-to-e3-evidence;док;Nikon D200/E3;нет;-;-;полный чекаут;0;-;-
+LuoStickmin_nikon-l-data;данные;Nikon L;нет;ghidra 3;-;полный чекаут;0;-;-
+MJ-best_np3-lab;инструмент;Nikon NP3;нет;-;ISP;полный чекаут;1;-;-
+Maiengelei_Nikon_Pixel_Merge;инструмент;Nikon;нет;-;-;полный чекаут;0;-;-
+Maiengelei_Nikon_USB_Export;инструмент;Nikon;нет;-;-;полный чекаут;0;-;-
+Meghnus_oly-truepic-harness;инструмент;Olympus TruePic;Unicorn-harness;ofh/difftest/cpufuzz, lane;ISP;полный чекаут;1;методика дифф-тестов прошивочных функций;не наш SoC
+Narrowcat_FReLIT-CMOS;реверс;CMOS FReLIT;нет;sensor 1;захв;полный чекаут;0;-;-
+Nielk74_ricoh-gr3-doom;мод;Ricoh GR III;нет;Doom;дис;полный чекаут;0;-;-
+NikonUnlock;мод;Nikon;нет;-;-;полный чекаут;0;-;-
+Ninals-GitHub_TRON;док;TRON/T-Kernel;нет;TEF PDF, ReadMe;-;полный чекаут;1;форумные материалы T-Engine;-
+Origami-Forever_nikon-z50-3x3-grid;мод;Nikon Z50 C2.60?;нет;мод сетки 3x3;дис;полный чекаут;1;мод непосредственно Z50;мелочь
+PIPA12344_Fenestra-Z8-C311-source;мод;Nikon Z8 C3.11;нет (камера-мод Fenestra + WLM SDK);fenestra*.py, SOURCE-INVENTORY.json 112K, плагины H.265/ProRes/Log от NikonFirmwarePatch;код(H.265/ProRes моды) + зап;полный чекаут;3;H.265/ProRes-плагины для EXPEED 7: данные о параметрах кодека камеры;Z8, не Z50, это моды, не модели эмулятора
+PIPA12344_NikonFirmwarePatch-04.18;мод;Nikon (04.18);нет;isp 8;ISP;полный чекаут;1;-;-
+PIPA12344_z8-card-wav;мод;Z8;нет;-;-;полный чекаут;0;-;-
+PIPA12344_z8-full-pool-shutter-sound;мод;Z8;нет;-;-;полный чекаут;0;-;-
+PacoZhou1_--_Open-Hasselblad;BSP?;Hasselblad;нет;capture 72, enc 55, mcu 42, dts 17 (в индексе);захв + код;только дерево (git ls-files есть, файлов на диске нет);1;состав по индексу интригует (enc/capture);ТОЛЬКО ДЕРЕВО — файлов на диске нет
+Penth4x_k10d-firmware-c;эмулятор/реверс;Pentax K10D (Fujitsu FR/FR60Lite);QEMU fork qemu-frn (-machine k10d);cpu/src/* (вся прошивка в C!), dsp/ (сенсор/AE/SR контроллер), codiff-трейсинг;захв(DSP: сенсор/AE) + дис + зап(SD) + mcu(cpucom);полный чекаут;2;Вся прошивка восстановлена в C и грузится в QEMU FR, метод diff-верификации;FR-архитектура, не ARM, не наш SoC
+Pinksert_D200-firmware-analysis;мод/инструмент/док (мелкое);-;нет;-;-;полный чекаут;0;см. звенья/тип;-
+Pinksert_D300-emulator-analysis;эмулятор;Nikon D300 (Fujitsu FR, RealOS/ITRON);собственный FR30-эмулятор Python;emu/fr_emu.py, fr_itron.py, fr_svc.py, frbox/bexpeed.py, data/A3000111.bin (дамп);захв/ISP заготовки D300;полный чекаут;2;FR-семейство (родня Milbeaut) эмулируется, syscalls RealOS;D300 — древняя платформа
+Pinksert_D300-firmware-analysis;мод/инструмент/док (мелкое);-;нет;-;-;полный чекаут;0;см. звенья/тип;-
+Pinksert_D90-firmware-analysis;мод/инструмент/док (мелкое);-;нет;-;-;полный чекаут;0;см. звенья/тип;-
+Plena258_Plena258-NIKON-Z6-BIN-restore;данные;Z6;нет;-;-;полный чекаут;0;-;-
+PrintStructor_--_sony-cxd90014-swd-recovery;реверс;Sony CXD90014;нет;SWD;-;полный чекаут;1;-;-
+PuzzleFF_nikon-z-region-unlock;мод;Nikon Z;нет;-;-;полный чекаут;0;-;-
+PuzzleFF_zfc-patchkit;мод;Zfc;нет;-;-;полный чекаут;0;-;-
+PuzzleFF_zfc-shutter-converter;мод;Zfc;нет;-;-;полный чекаут;0;-;-
+RafalB82_sony-a6000-re;реверс;Sony a6000;нет;ghidra 1;-;полный чекаут;0;-;-
+RdWing_Fenestra;мод;Nikon Z6III C2.01 + ZR/Z9;нет;как Fenestra + порт z63-c201;mcu + дис + зап;полный чекаут;2;Порт Fenestra на Z6III с приёмкой эмулятора;то же
+RdWing_nikon-lut-to-np3;инструмент;Nikon;нет;LUT→NP3;ISP;полный чекаут;0;-;-
+RdWing_z63patch;мод;Nikon Z6III C2.01;нет;h265 6 файлов, патчи;код(H.265 параметры);полный чекаут;2;Патчи Z6III (H.265/битрейт);камера-мод
+RebornTGW_--_Sony-Open-Gate-Lab;док;Sony;нет;-;-;полный чекаут;1;-;-
+Soptik1290_--_Hasselblad-X1D-50c-Firmware-Toolkit;инструмент;X1D-50c;нет;455 файлов;-;полный чекаут;1;-;-
+South-Bridge_z8-custom-shutter-sound;мод;Z8;нет;-;-;полный чекаут;0;-;-
+South-Bridge_z8-single-point-subject-detection;мод;Z8;нет;-;-;полный чекаут;0;-;-
+Thresher1861_NikonAIControl;пусто;Nikon;нет;-;-;пустой git (0 файлов);0;-;пустой git-репо
+WeiCheng97_--_Hasselblad-X2d-series-5g-unlock;мод;X2D;нет;-;-;полный чекаут;0;-;-
+WonderLantern_Fenestra;мод;Nikon ZR C1.10 / Z9 C5.32;нет (runtime .wlm модов);src/platform/*, module SDK, patcher.py;mcu + зап(card modules);полный чекаут;2;SDK формата .wlm и хуков прошивки EXPEED 7;DO NOT FLASH, адреса только ZR/Z9
+WonderLantern_WonderLantern-z6;мод;Nikon Z6;нет;17 файлов, мод;-;полный чекаут;1;-;-
+WonderLantern_nikon-fw-key-tool;инструмент;Nikon (ключи контейнеров);нет;-;код(ключи);полный чекаут;1;-;-
+WonderLantern_wonder-lantern-z30;мод;Nikon Z30 C1.20;нет (card-loader мод);loader EG209020.BIN + Z30/WL.PATCH, imu-embedding NCTG/telemetry;код + зап(imu-трек в файле);полный чекаут;2;Загрузчик модов с карты + Gyroflow-телеметрия в видео;не эмулятор
+WonderLantern_wonder-lantern-z7;мод;Nikon Z7;нет;мод-расширения;дис;полный чекаут;1;мод;-
+WonderLantern_z30-qemu;эмулятор;Nikon Z30 C1.20 (EXPEED 6);QEMU (z30 machine);qemu/nikon-z30-display.c 181K, nikon-z30-gpu.h 28K, nikon-z30-isp.h, nikon-z30-isp-pixels.h, nikon-z30.c 13K;дис + ISP + захв;полный чекаут;3;ISP/GPU/display EXPEED 6;без кодера/записи
+WonderLantern_z30-sapp;данные;Nikon Z30;нет;4 файла;-;полный чекаут;0;-;-
+WonderLantern_z5-sapp-rescue;данные;Nikon Z5;нет;-;-;полный чекаут;0;-;-
+WonderLantern_z63-qemu;эмулятор;Nikon Z6III (EXPEED 7: 3xA53 RTOS + 1 ядро Linux 4.14 + STM32F4);QEMU 10.2.4, 61 patch;patches/0004-MCU-model 1.19M, 0049-capture-models-from-zr 733K (Wave5 включён), 0009-sensor-streams/live-view, 0013-TENC/TDEC movie live view, 0039-JPEG на карту, 0041-JPEG декод;захв(Bayer live view) + код(Wave5 in, запись НЕ завершена) + дек(JPEG) + зап(CFexpress NVMe форматируется камерой) + дис + mcu(MCU-фреймы) + линза(synthetic Z-lens 8MHz serial);полный чекаут;4;Полнейший патч-сет: MCU, линза, touch, TENC/TDEC, NVMe-карта, JPEG реально пишется;movie recording не завершён на этом теле, resize после decode стопорит playback
+WonderLantern_z7-qemu;эмулятор;Nikon Z7 (EXPEED 6?);QEMU;qemu/nikon-z7-lab.c 169K (заморожен), z7-isp.h, z7-gpu.h;дис + ISP + захв;полный чекаут;2;Прародитель семейства, модели ISP Z7;заморожен, без видео
+WonderLantern_z8-qemu;эмулятор;Nikon Z8 C3.11 (EXPEED 7);QEMU 11.1.1 machine;qemu/nikon-z8-lab.c 1.14M, nikon-z8-wave5.h 58K, nikon-he-forward.inc 16.8K, z8-video-raw.h 31.6K, z8-capture-nv16.h, lossless, jpeg/jpgdec, pcie, stm32.h 125K (MCU);захв + ISP + код(Wave5+HE+JPEG) + дек + зап(NVMe/exFAT, bounded movie) + дис + mcu(STM32);полный чекаут;5;Меню/съёмка/NEF 8280x5520/запись Movie с воспроизведением на QEMU 11;не оригинальный кодек, EVF/XM6 silicon не смоделированы
+WonderLantern_z9-qemu;эмулятор;Nikon Z9 C5.32 (EXPEED 7, AArch64);QEMU 10.2.4 machine;qemu/nikon-z9-lab.c 1.14M, nikon-z9-wave5.h 39K (кодер Wave5), nikon-he-forward.inc 16.5K + he-runtime.cpp (функциональный HE/HE* RAW-кодер), nikon-expeed-sensor-fifo.h 13.9K, capture-pool, z9-capture-nv16.h, z9-video-raw.h 36K, jpeg.h, pcie.h (NVMe CFexpress), lossless;захв(sensor-fifo/pool, Bayer u16) + ISP(коррекция/main-output/NV16) + код(Wave5 H264/HEVC + HE RAW + JPEG) + дек(jpeg) + зап(NVMe/exFAT карта) + дис + mcu(peer);полный чекаут;5;Полный смоделированный тракт EXPEED 7: Bayer→NV16→Wave5→файл, двe photo-квалификации;алгоритмы ISP/кодека функциональные, не оригинал, адреса EXPEED 7, не Z50
+WonderLantern_zr-qemu;эмулятор;Nikon ZR C1.11 (EXPEED 7);QEMU 10.2.4 machine (тот же board что Z9);qemu/nikon-z9-lab.c 1.14M (общий), nikon-z9-wave5.h 39K, he-forward/he-runtime, z9-video-raw, capture-nv16, -M nikon-zr-lab;захв + ISP + код(HEVC Main10 4K 30s x2 + R3D NE 6K 59.94 x2 — проверено) + дек + зап(exFAT) + дис;полный чекаут;5;Единственный эмулятор с ПРОВЕРЕННОЙ записью видео (4K HEVC Main10 и 6K R3D, кадры и контейнеры проверены независимо);кодирование хостом x264/x265 + LibRaw, входы ZR fingerprinted под C1.11
+XCQi_Nikon-1-custom-firmware;мод;Nikon 1;нет;-;-;полный чекаут;0;-;-
+XinmiaoZhao_NikonFirmwarePatch;мод;Nikon Z8/Z9 (EXPEED 7);нет;h265 7, capture 10, isp 10;код(H.265/битрейт) + захв(HE precapture);полный чекаут;2;HE/HE* RAW-precapture и H.265 моды Z8/Z9;камера-мод
+YCX81_fenestra-z8;эмулятор;z8:9643,om1:1;QEMU;qemu: research/z8-live/build-tools/livediag/feat-c64label/c64label-qemu.md, codec: host/z9_update_codec.py, h264: research/z8-live/build-tools/livediag/codex-w5/src-fix29/codec/live_h264_idr.c, h265: research/z8-live/build-tools/livediag/feat-font/src/codec/hevc_test.c, exfat: include/fenestra_exfat.h;захв+код+дек+зап+дис+mcu;полный чекаут;1;см. звенья/тип;-
+YCX81_lut-to-np3;инструмент;Nikon;нет;-;-;полный чекаут;0;-;-
+YCX81_z8-qemu;эмулятор;Nikon Z8 C3.11 + Fenestra V71.7-r17;QEMU 10.2.4 machine;qemu/nikon-z9-lab.c 841K, producer-journal, persistent-media, capture-nv16, experiments/* Wave5 H264/HEVC + Live audio оверлеи;захв + ISP + код(Wave5 оверлеи) + зап(exFAT virtual card, MOV Live) + дис(1024x682 scanout);полный чекаут;4;Whole-guest Fenestra верификация, .wlm SDK практика, MOV Live-клипы;Wave5-оверлеи не в основном билде, XM6 fallback вместо DSP
+aa2246740_projectricoh;реверс/мод;Ricoh GR/GXR (A12);нет;firmware/mainline/engine (fx_kernel/fx_image/boot_adapter), lut_p0_timing;ISP(fx_image) + код(lut);полный чекаут;1;Движок GR/GXR reconstruct;старое
+abaeyens_qemu-expeed;эмулятор;Nikon Z6II, EXPEED 6 (EX1850);QEMU 6.x/подмодели устройств;qemu/expeed6_h264.c 17.6K [Код], iip_model.c 30K (ISP), mipu_model.c 19.5K (видеокодек MIPU), jpeg_model.c, sensor_model.c, z6ii_sensor.c, fe_model.c, expeed6_disp.c, nor/sd/nvme;захв(sens/fe) + ISP(IIP) + код(H264+MIPU+JPEG) + зап(SD/NVMe/exFAT) + дис + mcu(exmcu);полный чекаут;5;Единственный регистровый набор моделей EXPEED 6: H264-кодер, IIP(IMP?), JPEG, сенсор, дисплей — прямой дон для Z50;видеозапись «частично, пустые кадры», совместимость адресов с Z50 не сверена, MIPU без пикселей
+adasngle_testmywatch;BSP/SDK;MTK-часы/телефон (SAP SDK);нет;SAP .chm docs + CUI Camera API, codec 98, mux 54, mp4 38;код(MTK) + зап;полный чекаут;0;не наш SoC;MTK feature-phone SDK
+ahonn_GRKit;мод;Ricoh GR III/IV;нет;839 файлов;-;полный чекаут;1;-;-
+aiaadikari-glitch_coolpix-p600-re;реверс;Coolpix P600;нет;-;-;полный чекаут;0;-;-
+alexhude_LeicaHacks;реверс;Leica;нет;exfat 4;зап;полный чекаут;0;-;-
+alperkaganavci_nikon-raw-playback;инструмент;Nikon;нет;-;-;полный чекаут;0;-;-
+andreasmalataras_D700-Manual-focus-Trap;инструмент;D700;нет;-;-;полный чекаут;0;-;-
+arcanelantern_a1ii-open-gate-test;реверс/мод;Sony a1II;нет;-;-;полный чекаут;1;-;Sony
+arcanelantern_a6700-open-gate-test;реверс/мод;Sony a6700;нет;h264 4;код + зап;полный чекаут;1;-;Sony
+arcanelantern_a7iii-open-gate-test;реверс/мод;Sony a7III;нет;-;-;полный чекаут;1;-;Sony
+arcanelantern_a7iv-open-gate-test;реверс/мод;Sony a7IV;нет;h265 2;код;полный чекаут;1;-;Sony
+arcanelantern_a7s-open-gate-test;реверс/мод;Sony a7S;нет;-;-;полный чекаут;1;-;Sony
+arcanelantern_a7siii-open-gate-test;реверс/мод;Sony a7SIII;нет;-;-;полный чекаут;1;-;Sony
+arcanelantern_fx2-open-gate-test;реверс/мод;Fujifilm X2? / FX2;нет;h265 19 файлов;код + зап;полный чекаут;2;Fuji кодек параметры;не наш SoC
+arcanelantern_fx30-open-gate-test;реверс/мод;Sony FX30;нет;fx30:117;код;полный чекаут;2;FX30 open-gate;Sony
+arcanelantern_zve1-open-gate-test;реверс/мод;Sony ZV-E1;нет;h265 патчи;код + зап;полный чекаут;2;как выше;Sony
+bionz-x-research;эмулятор;Sony a6400 (CXD90045) + 13 тел;QEMU 11.1.3 machine + Unicorn L2/L3;qemu-a6400/ (4xA5 SMP, eMMC 18 разделов, 40 .ko, av-cam LIRO, im.elf), src/a6400/machine/soc_cxd90045.py;захв(opt-in luma→LCD) + ISP(CC 3DLUT/EC Gamma слайсы) + дис(im.elf UI 640x480) + mcu + USB DWC3;полный чекаут;3;Sony BIONZ X: полная система, Unicorn-движок, 13 тел, Open Gate таблицы;нет кодера/записи, Sony CXD
+blueicx_NikoZ8S;данные;Z8S?;нет;-;-;полный чекаут;0;-;-
+caioluders_gr3x-lain-edition;мод;Ricoh GR3x;нет;мод;-;полный чекаут;0;-;-
+charlatanshost_fp-codec-lab;реверс;Sigma FP;нет;h265 5, codec 6;код;полный чекаут;1;-;-
+chen001-design_nikon-z50-downloads;данные;Z50;нет;-;-;полный чекаут;0;-;-
+cokeenet_zve10-qemu;эмулятор;Sony ZV-E10 (CXD90045, ARMv7);QEMU (boot) + RE;docs/analysis/qemu/*, A7C2 reference, fastboot rescue, eMMC карты разделов;дис(pipeline unfinished) + зап(RE карты);полный чекаут;3;ZV-E10: QEMU boot + полная карта eMMC/сервисных каналов;дисплей-тракт не завершён
+cqkking_ricoh-gr4-4k-mod;мод;Ricoh GR IV;нет;4K/HEVC мод;код(H.265!);полный чекаут;2;Включение 4K/H.265 на GR4 — практические параметры кодека Milbeaut;GR4
+cqkking_ricoh-gr4-ai-af-mod;мод;Ricoh GR IV;нет;AF/AI мод;mcu(AF);полный чекаут;1;-;-
+cqkking_ricoh-gr4-hlg-mod;мод;Ricoh GR IV;нет;HLG мод;ISP(HLG);полный чекаут;1;-;-
+cskx097986_nikon-d5300-firmware-patch;мод+эмулятор;Nikon D5300 (EXPEED 4);QEMU overlay;qemu/d5300.c 84K, d5300-capture.c.inc 31.6K, d5300-jpeg.c.inc 16K;захв(capture.inc) + код(jpeg.inc);полный чекаут;2;Модели захвата/JPEG для EXPEED 4 + патч RAW;D5300, старая платформа
+daqwankoenig_nikon-coolpix-research;реверс;Coolpix;нет;ghidra 29;-;полный чекаут;1;-;-
+daqwankoenig_nikon-p510-research;реверс;Coolpix P510;нет;ghidra 29;-;полный чекаут;0;-;-
+derrickyau9_--_Hasselblad-X2DII-ADB-Enable;мод;X2DII;нет;-;-;полный чекаут;0;-;-
+duart38_--_Hazel-firmware;данные;Hassel (Hasselblad?);нет;-;-;полный чекаут;0;-;-
+dwc3-reference-fragments;данные;Xilinx DWC3;нет;dwc3-core.h;-;не git (ls);0;-;-
+ea_bosch_headunit_root;инструмент;Bosch (не камера);нет;-;-;полный чекаут;0;-;-
+ephowe_nikon-z8-halfpress-raw-precapture;эмулятор-иссл;Nikon Z8 C3.11;QEMU (z8-lab fork);experiments/held-half/model/qemu/nikon-z8-lab.c 861K, z8-capture-nv16.h, owned-raw/nv16, lossless;захв(hold→27 NEF) + код(lossless14) + зап(virtual card);полный чекаут;3;Полублок precapture-модели Z8 с 27 NEF и аудитом;модель-онли, не оригинальный кодек
+fishcu_oly_fw_analysis;реверс;Olympus;нет;-;-;полный чекаут;1;-;-
+flatpanda_om-emu;эмулятор;Olympus OM (TruePic, Cortex-A53);HLE-эмулятор;analysis/olyom-isp-bench, docs/hle-gaps/*, a53-spec.md, nd128 патчи .dis;ISP(bench) + дис;полный чекаут;2;Olympus-эмулятор с картой HLE-пробелов, ISP-бенч;не наш SoC
+fujihack_fujihack;эмулятор;-;Unicorn;-;-;полный чекаут;0;см. звенья/тип;-
+gasdevmco_leica-m8-firmware;реверс;Leica M8;нет;ghidra 3;-;полный чекаут;0;-;-
+gerard662_nikon-picture-control-matcher;инструмент;Nikon;нет;-;-;полный чекаут;0;-;-
+gh-search-2026-11-20;док;-;нет;INVENTORY-2026-11-20.md + page json;-;не git (ls);0;-;-
+gopro_OpenGoPro;док;GoPro (протокол);нет;в индексе 920;-;только дерево (git ls-files есть, файлов на диске нет);1;-;ТОЛЬКО ДЕРЕВО
+gr3x-fw-hack;реверс;Ricoh GRIII(x) (Linux+Milbeaut?);Docker-запуск камеры-системы;tools/extract-firmware, build-kernel, mocks shmem/IPCU, docker/system/start.sh (rc.local);захв(shmem/IPC) + mcu(camctld);полный чекаут;2;Загрузка рутовой системы GR3x в Docker с заглушками IPC — системная карта процессов;QEMU-ядро не завёлся, ISP нет
+gueipul_--_sigma-fp-l-opengate-cinemod;мод;Sigma FP-L;нет;-;-;полный чекаут;0;-;-
+haotiandi1011-lgtm_1dlut-z30-filters;мод;Z30;нет;-;ISP;полный чекаут;1;-;-
+huwanduf_P7000-SCN-Firmware;мод;Coolpix P7000;нет;-;-;полный чекаут;0;-;-
+hypoxic_GP2-linux-4.19.124;BSP-ядро;GoPro HERO (GP2, Socionext/Milbeaut-родня);нет;ядро 4.19 с drivers/media, socionext/m10v упоминания (91/89 файлов);захв(media) + код(staging codecs) + зап + дис;полный чекаут;3;Ядро экшн-камеры на Socionext-SoC: V4L2/кодеки/захват;GP2 — не EXPEED, generic-драйверы
+hypoxic_gopro-HERO7;данные;GoPro HERO7;нет;-;-;полный чекаут;0;-;-
+hypoxic_m16c-interface;инструмент;M16C MCU (GoPro);нет;-;mcu;полный чекаут;0;-;-
+i-am-shodan_PHDK;реверс;Pentax K30 (MB91696AM = Milbeaut FR80!);нет;в индексе: патчи/RE;mcu;только дерево (git ls-files есть, файлов на диске нет);1;Milbeaut FR80-камера RE;ТОЛЬКО ДЕРЕВО
+i-am-shodan_PentaxFirmwareTool;инструмент;Pentax;нет;декриптор;-;полный чекаут;0;-;-
+iampaulc_open-camera-firmware;док;-;нет;ghidra 2;-;полный чекаут;0;-;-
+iant4093_TruongStream;инструмент;-;нет;-;-;полный чекаут;0;-;-
+icxnc1_nikon-z8-rust-builder;инструмент;Z8;нет;-;-;полный чекаут;0;-;-
+idontknownihil_gr3-film-mods;мод;Ricoh GR III/IV;нет;film-моды;ISP;полный чекаут;1;-;-
+jeromykovatana_opengate-studio;мод;Sony ZV-E1/a7SIII/FX3 (+9 тел);Unicorn-верификация;330 .so хелперов, mp4_3x2 native headers, rtmd gyro track, bionz_clip_check;код(XAVC H264/HEVC) + зап(MP4/rtmd gyro!);полный чекаут;2;Нативные 3:2 MP4-заголовки Sony и rtmd-гироскоп: контракты MP4 камеры;Sony
+jhihhe_Jhih-FilmLab;инструмент;-;нет;-;-;полный чекаут;0;-;-
+jpereiranet_nef-inject;инструмент;Nikon NEF;нет;-;-;полный чекаут;0;-;-
+jr4qpv_rtk_kernel;BSP-ядро;RealTek;нет;3770 файлов;-;полный чекаут;1;-;не камера Nikon/Socionext
+keowu_--_sjcam;BSP?;SJCAM;нет;в индексе 1733: dma 21, kbuild 22, drivers 40;захв + зап;только дерево (git ls-files есть, файлов на диске нет);1;-;ТОЛЬКО ДЕРЕВО
+killsmm_m10v_multimedia_server;реверс/инструмент;Milbeaut M10V;нет;CMake, структура.drawio, isp 6;ISP(приём видеопотока RTOS);полный чекаут;1;Скелет мультимедиа-сервера M10V (RTOS→хост);минимальный
+killsmm_m10v_qt_host_controller;инструмент;Milbeaut M10V;нет;Qt host контроллер;-;полный чекаут;0;-;-
+knowXD_--_nex7-firmware-research;реверс;Sony NEX-7;нет;h264 14 файлов;код;полный чекаут;1;-;-
+koshiro_nikond750;реверс;D750;нет;ghidra 4;-;полный чекаут;0;-;-
+lachgil_sigma-fp-lab;реверс;Sigma FP;нет;-;-;полный чекаут;1;-;-
+lemonadesaltbagel_GR4-DOOM;мод;GR IV;нет;-;-;полный чекаут;0;-;-
+lemonadesaltbagel_GR4-LUTSmith;мод;GR IV;нет;-;ISP;полный чекаут;1;-;-
+lemonadesaltbagel_GR4-MonoUnlock;мод;GR IV;нет;-;-;полный чекаут;0;-;-
+lemonadesaltbagel_GR4-XPanUnlock;мод;GR IV;нет;-;-;полный чекаут;0;-;-
+leogenot_--_sony-a7m4-custom-firmware-open-gate;мод;Sony A7M4;нет;-;-;полный чекаут;1;-;-
+linux-mainline-analogs-8d7fe988;данные;mainline аналоги;нет;SOURCES.md + drivers;-;не git (ls);0;-;-
+linux-mainline-milbeaut;BSP-ядро;Milbeaut M10V (mainline);нет;sdhci-milbeaut.c, milbeaut-hdmac/xdmac/usio, clk-milbeaut.c, m10v.dtsi/evb.dts, platsmp;захв(DMA) + зап(SDHCI!) + mcu(USIO);не git (ls);3;Мэйнлайн-драйверы Milbeaut M10V: SDHCI, DMA, таймеры, DTS;нет ISP/кодера
+lukaj99_ticoraw;реверс;TICO-RAW (IntoPIX);нет;enc 2, mp4 1;код(TICO-RAW!);полный чекаут;1;TICO-RAW кодек — формат RAW Nikon ZR/EXPEED7;-
+lukebaze_LeicaM8-mod;мод;Leica M8;нет;-;-;полный чекаут;0;-;-
+m10v_ca7_rtos;RTOS;Milbeaut M10V Cortex-A7 (T-Kernel 2.0);нет;kernel_cfg.c, config, target/cpu_tkernel, mptk_* заголовки;mcu;не git (ls);2;RTOS-платформа M10V (мир RTOS прошивок Milbeaut);нет драйверов устройств
+m10v_mono;BSP-ядро;Milbeaut M10V (mono);нет;1802 файла, drivers 832, arch 110;захв + зап;полный чекаут;3;Драйверное дерево M10V;нет README, состав уточнять по списку
+ma1co_OpenMemories-Docs;док;Sony;нет;-;-;полный чекаут;0;-;-
+ma1co_Sony-PMCA-RE;инструмент;Sony PMCA;нет;-;-;полный чекаут;1;-;-
+masterflai_pmca-re-reloaded;инструмент;Sony PMCA;нет;-;-;полный чекаут;0;-;-
+matheusbgodoi_--_sony-a6700-open-suite;мод;Sony a6700;нет;-;-;полный чекаут;0;-;-
+matnetik_m11-firmware-notes;док;Leica M11;нет;-;-;полный чекаут;0;-;-
+missingno7_nevtoraw;инструмент;Nikon NEV→RAW;нет;-;-;полный чекаут;0;-;-
+mouseos_nikon-coolpix-b500-research;реверс;Coolpix B500;нет;codec 3;-;полный чекаут;1;-;-
+n3therlands_z7-qemu;эмулятор;Nikon Z7;QEMU;qemu/nikon-z7-lab.c, z7-isp.h;дис + ISP;полный чекаут;2;копия;без видео
+new-Beginner_nikon-z62-qemu;эмулятор;Nikon Z6II/Z7II C1.70;QEMU 10.2.4 (z62-dual-lab);qemu/nikon-z72.c 135K, nikon-z62-lcd.c 9.7K, nikon-z62-sensor-config.c 16.5K, nikon-z72-controller*.c (ADC/battery/DMA/GPIO/I2C), nikon-gpu.h 29.7K;захв(sensor-config, 2 внешн.采集 границы) + дис(LCD) + mcu(контроллер-PLC полный) + зап(вирт. SD FAT32 монтируется);полный чекаут;3;Меню/OSD/виртуальная SD работают, модели контроллера reusable;live view/фото/видео не пройдены, тракта нет
+new-Beginner_z62-qemu;эмулятор;Nikon Z6II C1.70 (EXPEED 6, dual);QEMU 10.2.4 + хост-софт;qemu/nikon-z6ii.c 19.8K, qemu/z62-capturework/* (CW DMA/статистика/preview-контракты), z62-analog-input, z62-capcom, capture-contacts;захв(CW DMA, 13 DMA/13 ACK) + ISP(статистика/LUT) + код(софт H264/MP4 640x424) + зап(объект-карта FAT/MP4) + дис(ориг. LCD) + mcu;полный чекаут (в сэмпле 2/3 на диске);5;Самый документированный тракт Z62: реальный DMA, статистика ISP, софт-видео с сохранением MP4, честные границы (D-уровень: нативное кодирование НЕ сделано);нативный JPEG/NEF на карту не завершён, видео 640x424 VFR без звука, адреса Z50 не совпадают
+nightglasses_z7ii-qemu;эмулятор;Nikon Z7II;QEMU;capture 61, disp 16 файлов исследования CaptureWork;захв(CaptureWork источник) + дис;полный чекаут;2;Исходные исследования CaptureWork (цитируются new-Beginner);не завершено
+nils-fl_RicohGR;мод;Ricoh GR;нет;раскладки кнопок;mcu;полный чекаут;0;-;-
+nivag8899_olympus-em1m3-research;реверс;Olympus E-M1III;нет;-;-;полный чекаут;0;-;-
+noahengelking_nikon-d7500-firmware-notes;док;D7500;Unicorn упоминание;-;-;полный чекаут;0;-;-
+novaglow577-arch_nikon-z9-0532;данные;Z9;нет;-;-;полный чекаут;0;-;-
+nsud-dev_ghidra-mn103;инструмент;Ghidra MN103;нет;-;-;полный чекаут;0;-;-
+nsud-dev_olympus-firmware-notes;док;Olympus;нет;заметки emu 23;-;полный чекаут;1;-;-
+ottokiksmaler_nx500_nx1_modding;реверс;Samsung NX1/NX500 (DRIM);нет;mcu/disp;дис;полный чекаут;1;-;-
+overscanindustries_koma;реверс/док;-;нет;-;захв+дек+дис+mcu;полный чекаут;0;см. звенья/тип;-
+papepopa_d7200fw;реверс;D7200;нет;ghidra 14;-;полный чекаут;0;-;-
+radium-wang_ricoh-gr4-firmware-analysis-and-feature-expansion;реверс;Ricoh GR IV (Milbeaut);нет;gr4:104 файлов исследования;ISP + код;полный чекаут;2;GR4 firmware analysis;GR
+ricoh-imaging_oss;BSP-ядро;Ricoh GR III (linux-1.21.2) и GR IV (linux-5.15.182) — Milbeaut;нет;GRIII_221/linux-kernel-1.21.2, GRIV_121/linux-5.15.182 (полные GPL-деревья), _tarballs;захв(BSP захват) + ISP(драйверы Milbeaut) + код(Milbeaut кодеки) + зап + дис;не git (ls);4;Официальные GPL-ядра GR IV/III: драйверы SoC Milbeaut-семейства (наш класс SoC);ядро, не модели, на диске полные деревья
+rikardwallen_--_x1d-remote;мод/инструмент/док (мелкое);-;нет;-;-;полный чекаут;0;см. звенья/тип;-
+s3lemming_z9-firmware-patch;мод;Nikon Z9;нет;карта патч;-;полный чекаут;1;-;-
+s3lemming_z9-qemu;эмулятор;Nikon Z9 C5.32 (продолжение P315);QEMU 10.2.4 fork;qemu/nikon-z9-lab.c 1.07M, nikon-z9-wave5.h 33.7K, nikon-z9-cxx-isp.h, nikon-z9-cxx-packet.h 22.7K (packed Bayer), cxx-ring/queue/nr, bayer-packet.h, audio-clock;захв(Cxx-режимы 6/7/16/16 JPEG) + ISP(cxx-isp/NR/геометрия) + код(wave5, jpeg) + зап(NVMe/exFAT) + аудио;полный чекаут;4;Ремарки захвата Cxx, транспорт Bayer, очереди/owners — детали контрактов захвата;видеозапись Z9 не квалифицирована
+scanfsec_--_cim-diffs-public;данные;Hasselblad X2D (CIM);нет;диффы CIM;ISP(CIM diff);только дерево (git ls-files есть, файлов на диске нет);1;-;ТОЛЬКО ДЕРЕВО
+scanfsec_--_hasselblad-x-unleashed;мод;Hasselblad X1D/X2D;нет;в дереве: enc 120, dec 244, codec 83, kbuild 45;код + дек + зап;только дерево (git ls-files есть, файлов на диске нет);1;Хассель-моды с видеоразработкой (MP4 in-camera);ТОЛЬКО ДЕРЕВО (checkout пуст)
+sedirk_nikon-z-astro-firmware;мод;Nikon Z6 C3.80;нет;astro/long-exposure мод;-;полный чекаут;1;-;-
+simeonpilgrim_nikon-firmware-tools;реверс/док;expeed:9,d750:9,a7:1;нет;codec: java/emulator/src/main/com/nikonhacker/emu/peripherials/jpegcodec/fr/frjpegcodec.java;захв+код+зап+дис+mcu;полный чекаут;0;см. звенья/тип;-
+sony-zve10-gpl-2.02;BSP-ядро;Sony ZV-E10 2.02;нет;src/linux-kernel;захв + зап + дис;не git (ls);2;GPL-ядро ZV-E10;Sony
+soralis0912_--_sony-a7cii-open-gate-test;реверс;Sony a7CII;нет;-;-;полный чекаут;0;-;-
+soralis0912_MB8AC031-CFW;реверс;Sony MB8AC031;нет;-;-;полный чекаут;1;-;-
+sputier_raw-net;инструмент;RAW;нет;-;-;полный чекаут;0;-;-
+stubby-1.60.1;BSP;Ricoh GR (GPL-компонент stubby);нет;socionext 6, sdhci 5, exfat 2;зап;полный чекаут;1;часть GPL-выгрузки Ricoh;одна утилита
+t2r05_fx30-senser-map;мод/инструмент/док (мелкое);fx30:6,a7:4;нет;-;дис;полный чекаут (в сэмпле 2/3 на диске);0;см. звенья/тип;-
+terraseraph_nikon-remote;инструмент;Nikon remote;нет;-;mcu;полный чекаут;0;-;-
+tkernel;RTOS+док;T-Kernel 2/ SMP (Milbeaut-семейство);нет;SMP-T-Kernel spec PDF x2, t-kernel/, tkernel_2/;mcu;не git (ls);2;Спецификации T-Kernel — RTOS внутри EXPEED 4/5 (D850/T-Kernel подтверждён);нет камеры
+tokim25_nikon-z30-research;реверс;Z30;нет;-;-;полный чекаут;1;-;-
+trolldbois_theta;реверс;Ricoh Theta;нет;-;-;полный чекаут;0;-;-
+tron-forum_mtk3_bsp;RTOS-BSP;Milbeaut MTK3 (T-Kernel 3);нет;501 файл: BSP устройство-драйверы;mcu;полный чекаут;2;T-Kernel 3 BSP для Milbeaut;RTOS, не камера-специфика
+tron-forum_mtk3_bsp2;RTOS-BSP;Milbeaut (T-Kernel 3 BSP2);нет;340 файлов;mcu;полный чекаут;2;-;-
+tron-forum_mtk3_ext_sec;RTOS-BSP;Milbeaut ext_sec;нет;69 файлов;зап(sec storage);полный чекаут;1;-;-
+tron-forum_mtk3bsp2_samples;RTOS-BSP;Milbeaut samples;нет;115 файлов;-;полный чекаут;1;-;-
+tron-forum_mtkernel_3;RTOS;T-Kernel 3 (Milbeaut);нет;448 файлов, capture 4;mcu;полный чекаут;2;-;-
+tron-forum_t2ex;RTOS;T2EX (T-Kernel 2 Extended);нет;1164 файлов, таймеры;mcu;полный чекаут;1;-;-
+tron-forum_tkernel_2;RTOS;T-Kernel 2.0;нет;693 файла;mcu;полный чекаут;1;-;-
+tylermcm_WonderLanternZ7;мод+эмулятор;Nikon Z7 C3.80;QEMU z7-lab + моды;z7-qemu/qemu/nikon-z7-lab.c 169K, nikon-z7-isp.h, nikon-z7-isp-pixels.h, nikon-z7-gpu.h 31.5K;дис + ISP + захв;полный чекаут;2;Z7 модели ISP/GPU + реальные LCD-моды;без видео
+tylermcm_nikon-z7-extensions;мод+эмулятор;Nikon Z7 C3.80;то же;те же z7-qemu модели;дис + ISP;полный чекаут;2;как выше;то же
+uben001_fp-ELZone-FalseColor-toggle-legends;мод;Sigma FP;нет;-;-;полный чекаут;0;-;-
+waiw18_video-to-camera-mov;инструмент;Nikon (MOV/MP4 ISO-BMFF);нет;tools/box-mutant.py, box-tree.py, docs: «MOV与MP4结构差异», «尼康ISO-BMFF子集-参考», «相机GOP结构-实测», «码流字段对齐-实测»;зап(MOV/ISO-BMFF Nikon-подмножество, GOP, выравнивание полей —实测!);полный чекаут;3;Практическая спецификация Nikon MOV-контейнера (какой бокс где, GOP, выравнивание) — прямой дон для хост-рекордера Z50;это конвертер на ПК, не эмулятор
+wjhrdy_fpl-modkit;мод;Sigma FP-L;нет;-;-;полный чекаут;0;-;-
+wonder-lantern-z30;мод;Nikon Z30 C1.20;нет (фvx-патчеры прошивки);patch.py, Keystone-патчи, bitrate-slowmo-uncap, aspect-profiles, nef-menu, gyro-evr;код(битрейт 4K/1080p моды) + зап(длительность slowmo);полный чекаут;2;Параметры видеорежимов EXPEED 6 изнутри прошивки (битрейт, профили);камера-мод, не эмулятор, Z30
+wonder-lantern-z5;мод;Nikon Z5 C1.50;нет;patch.py, shutter-sound, histogram;mcu(звук) + дис;полный чекаут;1;Знание контейнера Z5/EG1650;узкий мод
+wonder-lantern-z50-firmware;мод;Nikon Z50 C2.60 (eg1630_026000.bi);нет;eg1630_026000_patch.bin, prepare_wav.py, WL-SOUND.CFG;mcu(звук shutter);полный чекаут;2;Единственный мод непосредственно Z50: контейнер eg1630, патч-механика;только shutter-sound, без видео
+xiaoqingfeng0526_z62-qemu-lab;эмулятор;Nikon Z6II/Z7II (NOR-dump);QEMU 11.1.2 patches;patches/0001-hw-arm-nikon-z62-z72-machine-models.patch 525K (pflash NOR 0x10000000, MAIN 0x10020000, LCD 1024x682 YYUV422A, GPU FIFO 0x20180000, CVP, sensor-config);дис(LCD/GPU) + mcu(контроллер) , захв(CVP принимается, ответа нет);полный чекаут;3;Адреса NOR 0x10020000/LCD/GPU для поколения EXPEED 6, патч-сет чистый;сенсор/линза/ускоритель не смоделированы, видео нет
+xioi_z6iifw_patch;мод;Z6II;нет;-;-;полный чекаут;0;-;-
+xtd1145_z6ii-fw-lab;эмулятор+мод;Nikon Z6II EG1850 C1.70;QEMU 11.1.2 hw/arm overlay;qemu/hw/arm/nikon-* (в индексе есть, на диске под-путь отсутствует в сэмпле), qemu-patches/system/memory.c, work/hookpack (17 хуков), PTP-чтение 0xC5EFF000;дис(HUD работает) + mcu(HookPack хуки);полный чекаут;2;100/100 soak, HookPack/PTP-инструменты для Z6II;сами machine-файлы в индексе, на диске не найдены при осмотре
+xulfr_om-firmware-atlas;реверс;Olympus OM;нет;isp 5, mp4 13;ISP + зап;полный чекаут;1;-;-
+xxxizum1kxxx_rev_k52s;реверс/док;-;нет;-;зап;полный чекаут;0;см. звенья/тип;-
+xyl-g_Nikon-Pill;инструмент;Nikon;нет;-;-;полный чекаут;0;-;-
+youyli03_z5mod;мод;Nikon Z5;нет;5 файлов z5:16;-;полный чекаут;1;Z5 мод (дон z5-qemu);-
+yunhyok_pentax-k3ii-firmware-analysis;реверс;Pentax K-3 II;нет;dma/scaler 4;захв;полный чекаут;1;-;-
+yunhyok_pentax-k3iii-firmware-analysis;реверс;Pentax K-3 III;нет;isp 5, mcu 27;ISP;полный чекаут;1;-;-
+yunhyok_pentax-q7-firmware-analysis;реверс;Pentax Q7;нет;-;-;полный чекаут;1;-;-
+z5-qemu;эмулятор;Nikon Z5 C1.50 (EXPEED 6);QEMU 10.2.4;reference/z5-qemu/qemu/nikon-z5.c 196K, nikon-functional-isp.h, nikon-gpu.h 29K, nikon-isp-pixels.h, nikon-z5-profile.h;дис(LCD 720x480) + ISP(functional-isp) + захв(RAW первый ввод);полный чекаут;3;Z5 (EXPEED 6) GUI-эмулятор с ISP-заготовками, вклад z6-модели;фотосъёмка/запись не пройдены, firmware_pipeline=0
+z6-qemu-ref;эмулятор-реф;Nikon Z6;QEMU (single file);nikon-z6.c (1 файл, размер см. ls);дис + ISP;не git (ls);1;референс z6-машины;один файл
+zhaoo_m10v;мод;Ricoh GR III/IIIx/IV/II (Milbeaut);нет (Node+Python патчеры);isp 36, scaler 8, codec 11, film-симуляции, 2433 файлов;ISP(параметры) + код + зап;полный чекаут;2;Практические патчеры Milbeaut-прошивок GR: ISP/фильтры;GR, не Z50
+zve10-2026-11-22;коллекция;Sony ZV-E10 (12 репо);смешанное;cokeenet/chocotan zve10-qemu, ivica00 bionz-x, nolan2628 Astra и др. (HEAD-срезы);смешанные;не git (ls);2;Срез 12 Sony-ZVE10 репозиториев для E3;дубликаты основных
+zynqmp-regs-trm-md-usb3-fragments;данные;ZynqMP USB3;нет;regs таблицы;-;не git (ls);0;-;-

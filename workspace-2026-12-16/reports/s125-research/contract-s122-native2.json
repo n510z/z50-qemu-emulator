@@ -1,0 +1,45 @@
+{
+  "sha256": "0965c8fb51582e23751b6f3c5189348825a9bdc136aba55253a03d244e386d52",
+  "fixture": "4K type8 area0 state; scratch descriptors; output rectangle table row0 selected by harness",
+  "selected_t1": "0x1136d14c",
+  "selected_t2": "0x1136e0c8",
+  "resizer": [
+    3446,
+    2268
+  ],
+  "buffer": [
+    4000,
+    2268,
+    6000
+  ],
+  "imp_rect": [
+    10,
+    14,
+    3980,
+    2240
+  ],
+  "unit2020_width": 4000,
+  "quarter": [
+    861,
+    567,
+    3888
+  ],
+  "eighth": [
+    430,
+    284,
+    1296
+  ],
+  "hazards": [
+    "resizer_imp_raster_mismatch"
+  ],
+  "prediction": "configuration_conflict",
+  "recording_verified": false,
+  "recording_outcome": "unknown",
+  "unexecuted": [
+    "unit20203000 command execution",
+    "IMP pixels and IRQ",
+    "final scaler",
+    "encoder",
+    "mux/SD finalization"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+ "firmware": "output\\diag-s48\\EG1630TL.BIN",
+ "firmware_sha256": "5c77e703ab6c1f81a0a74a32dcce3839ae9e2004e976a12f8f337cde2ae8b63f",
+ "patch_only": false,
+ "static": {
+  "changed_outside_wrapper": [],
+  "appended_bytes": 728,
+  "movie_gate_index": 41,
+  "logger_call_index": 59,
+  "gate_before_logger": true,
+  "logger": "0x11e13870"
+ },
+ "directory": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s48-s111",
+ "provenance": {
+  "firmware": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s48\\EG1630TL.BIN",
+   "bytes": 31406866,
+   "sha256": "5c77e703ab6c1f81a0a74a32dcce3839ae9e2004e976a12f8f337cde2ae8b63f"
+  },
+  "qemu": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 9962283,
+   "sha256": "10e34d514ff61cccc2aa2c14afed3be4d34ab233d817666e8203660a1d87e071"
+  },
+  "generator": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 67893,
+   "sha256": "b782dcf2d17a7ef74e195d71189550ff30c599c52f0ed5b5a36955d4c68749de"
+  },
+  "overlay": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 206169,
+   "sha256": "330878bd449eebfa45c82f4c25e278e5f7cf930191ed2351a7e96c9281373ba1"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 206169,
+    "sha256": "330878bd449eebfa45c82f4c25e278e5f7cf930191ed2351a7e96c9281373ba1"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 10785,
+    "sha256": "027a4065662c1c46425dd33cc3487bdf71fce3d8e13b52796d6214fd2923cdca"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4246,
+    "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 8104,
+    "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 91799,
+    "sha256": "5acd3b8f761ceeb30d6efe18f2fa03b0afaa6cd226f2c1938ba9c63abf0a7a15"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": true,
+  "source_matches_build_manifest": true,
+  "command": [
+   "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s48-s111\\uart.log",
+   "-bios",
+   "%USERPROFILE%\\Desktop\\emulator\\output\\diag-s48\\EG1630TL.BIN",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:51906",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\sd-lab.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s48-s111\\graphics",
+   "Z50_RESEARCH_SHA256": "5c77e703ab6c1f81a0a74a32dcce3839ae9e2004e976a12f8f337cde2ae8b63f",
+   "Z50_RESEARCH_LENGTH": "31406866"
+  }
+ },
+ "scope": "Static declared edits and QEMU boot observation only; no photo exposure, photo LV or physical rollback",
+ "camera_photo_verified": false,
+ "boot_checkpoint_reached": true,
+ "outcome": "completed",
+ "guest_faults": {
+  "source": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\photo-safety-s48-s111\\uart.log",
+  "exceptions": [],
+  "scope": "native UART exception markers only; absence is not proof of successful execution"
+ },
+ "hits": [],
+ "wrapper_hits": 0,
+ "logger_hits": 0,
+ "photo_safe": true
+}

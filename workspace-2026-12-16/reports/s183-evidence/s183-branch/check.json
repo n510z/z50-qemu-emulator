@@ -1,0 +1,258 @@
+{
+  "requests": [],
+  "queue_limit": 0,
+  "rec_presses": 0,
+  "prep": [
+    0
+  ],
+  "encoder": 0,
+  "dma": 0,
+  "fat": {
+    "changed": [
+      {
+        "path": "/NIKON001.DSC",
+        "directory": false,
+        "size": 512,
+        "cluster": 3
+      },
+      {
+        "path": "/DCIM",
+        "directory": true,
+        "size": 0,
+        "cluster": 4
+      },
+      {
+        "path": "/NIKON",
+        "directory": true,
+        "size": 0,
+        "cluster": 5
+      },
+      {
+        "path": "/NIKON/Z_50",
+        "directory": true,
+        "size": 0,
+        "cluster": 6
+      }
+    ],
+    "removed": [],
+    "movies": [],
+    "unchanged_movies": []
+  },
+  "fat_error": null,
+  "jobs": {
+    "waits": {
+      "04190009": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 27.281
+      },
+      "04190006": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 80.687
+      },
+      "start_4": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 82.281
+      },
+      "start_2": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 82.531
+      },
+      "start_final": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 83.344
+      },
+      "output": {
+        "ok": 7,
+        "failed": 1,
+        "first_s": 86.234
+      }
+    },
+    "first": {
+      "0x100ad52e": {
+        "t": 82.281,
+        "iip_frame": 608,
+        "ring_masks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 7
+      },
+      "0x100ad5c0": {
+        "t": 82.531,
+        "iip_frame": 609,
+        "ring_masks": [
+          6,
+          6,
+          6,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 8
+      },
+      "0x100ad5ea": {
+        "t": 83.344,
+        "iip_frame": 611,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 8
+      },
+      "0x102098b8": {
+        "t": 83.375,
+        "iip_frame": 612,
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 9
+      },
+      "0x100b1fa8": {
+        "t": 86.125,
+        "iip_frame": 628,
+        "input_balance": 4,
+        "output_balance": 12,
+        "stop_count": 26
+      },
+      "0x1020a3bc": {
+        "t": 86.187,
+        "iip_frame": 629,
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 26
+      },
+      "0x1020a432": {
+        "t": 86.203,
+        "iip_frame": 629,
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 26
+      },
+      "0x100b226a": {
+        "t": 86.219,
+        "iip_frame": 629,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          6,
+          6,
+          6,
+          6
+        ],
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 26
+      }
+    },
+    "high_bit": {
+      "input_balance": {
+        "first_s": 90.594,
+        "first_raw": "0xffffffff",
+        "signed_min": -14
+      },
+      "output_balance": {
+        "first_s": 94.734,
+        "first_raw": "0xfffffffd",
+        "signed_min": -42
+      }
+    },
+    "unarmed": [],
+    "last": {
+      "t": 195.25,
+      "ready": 3,
+      "cap_sm": 2,
+      "lock": 0,
+      "queue": 60,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 4294967282,
+      "output_balance": 4294967254,
+      "stop_count": 862
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds."
+  },
+  "live": {
+    "live_view_observed": false,
+    "pending_stop": null,
+    "target": {
+      "cap_sm": 2,
+      "ready": 3,
+      "queue": 0,
+      "lock": 0,
+      "service": 9
+    },
+    "sdes": {
+      "first_end": 19.797,
+      "first_stop": 21.141,
+      "wait_return": [
+        1,
+        1,
+        1
+      ],
+      "driver_return": [
+        0,
+        0,
+        0
+      ],
+      "masks": [],
+      "err_reads": null,
+      "sequence_pass": true,
+      "first_reference_state": null
+    },
+    "first_verified_s": null,
+    "card_allowed_times_s": [],
+    "times_s": [],
+    "output_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "first_callback": 86.187,
+    "release_times": [
+      91.297
+    ],
+    "coverage_verified": false,
+    "recording_verified": false,
+    "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+  },
+  "scope": "Decisions grouped by request time. Missing breakpoints or FAT evidence are inconclusive."
+}

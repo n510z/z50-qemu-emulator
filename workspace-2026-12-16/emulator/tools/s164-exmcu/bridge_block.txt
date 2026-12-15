@@ -1,0 +1,115 @@
+            # S164 EX MCU co-simulation bridge (Z50_EXMCU_BRIDGE=port, opt-in).
+            # QEMU connects to 127.0.0.1:port where tools/s164-exmcu/bridge.py
+            # runs the real MCU firmware ex1630 (Unicorn). Lockstep in QEMU
+            # virtual time: every Z50_EXMCU_BRIDGE_STEP ms (default 1) QEMU sends
+            # 'T'+u64 virtual ms and blocks until the MCU side answers 'A'; in
+            # between the MCU may send 'F'+256 B frames, queued for the EG as
+            # unsolicited MCU frames. Every SoC frame is forwarded as 'F'+256 B
+            # and none of the hypothesis replies (SYSTEM/LENS/BOOT_FRAMES) run.
+            edits['    unsigned exmcu_boot_next;\n'] = '''    unsigned exmcu_boot_next;
+    int exmcu_bridge_fd;
+    unsigned exmcu_bridge_step_ms;
+    uint64_t exmcu_bridge_frames_in, exmcu_bridge_frames_out;
+    QEMUTimer *exmcu_bridge_timer;
+'''
+            edits['        s->exmcu_boot_timer = timer_new_ns(QEMU_CLOCK_VIRTUAL, z50_exmcu_boot_frame, s);\n'] = '''        s->exmcu_boot_timer = timer_new_ns(QEMU_CLOCK_VIRTUAL, z50_exmcu_boot_frame, s);
+        z50_exmcu_bridge_init(s);
+'''
+            edits['/* Z50_EXMCU_BOOT_FRAMES = "delay_ms:channel:route:hexbody;..." - the delay of\n'] = '''static bool z50_exmcu_bridge_io(Z50LabState *s, uint8_t *buf, size_t len, bool out)
+{
+    size_t done = 0;
+    while (done < len) {
+        ssize_t n = out ? send(s->exmcu_bridge_fd, (const char *)buf + done, len - done, 0)
+                        : recv(s->exmcu_bridge_fd, (char *)buf + done, len - done, 0);
+        if (n <= 0) {
+            fprintf(stderr, "Z50_EXMCU_BRIDGE_CLOSED dir=%s done=%zu len=%zu\n", out ? "out" : "in", done, len);
+            closesocket(s->exmcu_bridge_fd);
+            s->exmcu_bridge_fd = -1;
+            return false;
+        }
+        done += n;
+    }
+    return true;
+}
+
+static void z50_exmcu_bridge_send(Z50LabState *s, const uint8_t *tx)
+{
+    uint8_t rec[257];
+    rec[0] = 'F';
+    memcpy(rec + 1, tx, 256);
+    if (z50_exmcu_bridge_io(s, rec, sizeof(rec), true)) {
+        s->exmcu_bridge_frames_out++;
+    }
+}
+
+static void z50_exmcu_bridge_tick(void *opaque)
+{
+    Z50LabState *s = opaque;
+    if (s->exmcu_bridge_fd < 0) { return; }
+    uint8_t rec[257];
+    uint64_t vms = qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL) / 1000000;
+    rec[0] = 'T';
+    stq_le_p(rec + 1, vms);
+    if (!z50_exmcu_bridge_io(s, rec, 9, true)) { return; }
+    bool queued = false;
+    for (;;) {
+        if (!z50_exmcu_bridge_io(s, rec, 1, false)) { return; }
+        if (rec[0] == 'A') { break; }
+        if (rec[0] != 'F' || !z50_exmcu_bridge_io(s, rec + 1, 256, false)) {
+            fprintf(stderr, "Z50_EXMCU_BRIDGE_PROTOCOL record=0x%02x\n", rec[0]);
+            return;
+        }
+        if (s->exmcu_rx_count >= ARRAY_SIZE(s->exmcu_rx)) {
+            fprintf(stderr, "Z50_EXMCU_BRIDGE_DROP channel=%u reason=reply_queue_full vms=%" PRIu64 "\n", rec[1], vms);
+            continue;
+        }
+        unsigned index = (s->exmcu_rx_head + s->exmcu_rx_count) % ARRAY_SIZE(s->exmcu_rx);
+        memcpy(s->exmcu_rx[index], rec + 1, 256);
+        s->exmcu_rx_count++;
+        s->exmcu_bridge_frames_in++;
+        queued = true;
+        fprintf(stderr, "Z50_EXMCU_BRIDGE_RX channel=%u route=%u length=%u body0=0x%02x queued=%u vms=%" PRIu64 "\n",
+                rec[1], rec[2], lduw_le_p(rec + 3), rec[9], s->exmcu_rx_count, vms);
+    }
+    if (queued) {
+        s->exmcu_gpio_pending |= 8;
+        z50_exmcu_irq(s);
+    }
+    timer_mod(s->exmcu_bridge_timer,
+              qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL) + s->exmcu_bridge_step_ms * 1000000LL);
+}
+
+static void z50_exmcu_bridge_init(Z50LabState *s)
+{
+    s->exmcu_bridge_fd = -1;
+    const char *port = getenv("Z50_EXMCU_BRIDGE");
+    if (!port || !*port) { return; }
+    const char *step = getenv("Z50_EXMCU_BRIDGE_STEP");
+    s->exmcu_bridge_step_ms = step ? MAX(1, (unsigned)g_ascii_strtoull(step, NULL, 0)) : 1;
+    char *addr = g_strdup_printf("127.0.0.1:%s", port);
+    Error *err = NULL;
+    s->exmcu_bridge_fd = inet_connect(addr, &err);
+    if (s->exmcu_bridge_fd < 0) {
+        error_report_err(err);
+        fprintf(stderr, "Z50_EXMCU_BRIDGE_FAILED addr=%s\n", addr);
+        g_free(addr);
+        exit(1);
+    }
+    fprintf(stderr, "Z50_EXMCU_BRIDGE_CONNECTED addr=%s step_ms=%u model=ex1630_unicorn\n", addr, s->exmcu_bridge_step_ms);
+    g_free(addr);
+    s->exmcu_bridge_timer = timer_new_ns(QEMU_CLOCK_VIRTUAL, z50_exmcu_bridge_tick, s);
+    timer_mod(s->exmcu_bridge_timer, qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL) + 1000000LL);
+}
+
+/* Z50_EXMCU_BOOT_FRAMES = "delay_ms:channel:route:hexbody;..." - the delay of
+'''
+            edits['    static int system_peer = -1;\n'] = '''    if (s->exmcu_bridge_fd >= 0) {
+        z50_exmcu_bridge_send(s, tx);
+        z50_exmcu_irq(s);
+        return;
+    }
+    static int system_peer = -1;
+'''
+            edits['#include "system/runstate.h"\n'] = '''#include "system/runstate.h"
+#include "qemu/sockets.h"
+'''

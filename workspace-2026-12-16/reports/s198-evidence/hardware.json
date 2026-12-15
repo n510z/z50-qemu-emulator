@@ -1,0 +1,78 @@
+[
+  {
+    "name": "DSC_0021.MOV",
+    "reference": "DSC_0020.JPG",
+    "seconds": 6.12,
+    "distinct": 153,
+    "decoded": 153,
+    "sampled": 10,
+    "min_overlap": 100.0,
+    "min_margin_lrtb": [
+      3.336,
+      4.855,
+      0.711,
+      7.035
+    ],
+    "median_margin_lrtb": [
+      3.4055,
+      4.9990000000000006,
+      0.7755000000000001,
+      7.1114999999999995
+    ],
+    "weak_samples": 3,
+    "phase_count": 7,
+    "phase_min": 100.0,
+    "band_rms": [
+      0.044,
+      0.025,
+      0.023
+    ],
+    "periodic": false,
+    "last_minus_previous_y_per_phase": [
+      32.353,
+      32.336,
+      32.341
+    ],
+    "jumps": 0,
+    "tail": 0,
+    "undo_verified": true
+  },
+  {
+    "name": "DSC_0022.MOV",
+    "reference": "DSC_0020.JPG",
+    "seconds": 60.0,
+    "distinct": 1500,
+    "decoded": 1500,
+    "sampled": 16,
+    "min_overlap": 99.9894863,
+    "min_margin_lrtb": [
+      2.209,
+      3.369,
+      -0.766,
+      6.021
+    ],
+    "median_margin_lrtb": [
+      2.567,
+      3.8155,
+      -0.1425,
+      6.687
+    ],
+    "weak_samples": 5,
+    "phase_count": 2,
+    "phase_min": 99.9929,
+    "band_rms": [
+      0.021,
+      0.014,
+      0.01
+    ],
+    "periodic": false,
+    "last_minus_previous_y_per_phase": [
+      30.241,
+      30.224,
+      30.223
+    ],
+    "jumps": 0,
+    "tail": 0,
+    "undo_verified": true
+  }
+]

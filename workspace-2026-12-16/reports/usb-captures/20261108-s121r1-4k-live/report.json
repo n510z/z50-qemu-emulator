@@ -1,0 +1,218 @@
+{
+  "kind": "s121r1_4k_live",
+  "outcome": "done",
+  "steps": [
+    {
+      "utc": "2026-11-08T13:41:36.106830+00:00",
+      "step": "identify",
+      "value": {
+        "build": "S70R",
+        "magic": "0x53373052",
+        "gate": 1,
+        "gate_setting": "0x158e",
+        "gate_predicate_has_camera_evidence": true
+      }
+    },
+    {
+      "utc": "2026-11-08T13:41:36.136465+00:00",
+      "step": "props",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 0,
+        "0xd0a0": 0,
+        "0xd0a4": 16384,
+        "0xd1f0": 0
+      }
+    },
+    {
+      "utc": "2026-11-08T13:41:43.051508+00:00",
+      "step": "StartMovieRecord",
+      "value": [
+        "0x2001",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "utc": "2026-11-08T13:41:44.268475+00:00",
+      "step": "live_1s",
+      "value": {
+        "imp0_size": [
+          "0xfa008dc",
+          "0x0",
+          "0x0"
+        ],
+        "imp1_size": "ValueError('Unaligned or non-whitelisted four-word read')",
+        "imp0_win": [
+          "0xf8c000a",
+          "0x0",
+          "0x0"
+        ],
+        "imp1_win": [
+          "0xf8c000a",
+          "0x0",
+          "0x0"
+        ],
+        "imp0_tiles": [
+          "0x0",
+          "0x1d1f",
+          "0x0"
+        ],
+        "imp1_tiles": [
+          "0x0",
+          "0x0",
+          "0x0"
+        ],
+        "imp0_360": [
+          "0x75800d5",
+          "0xe10",
+          "0x88a4a400"
+        ],
+        "imp1_360": [
+          "0x6dc02d0",
+          "0xe10",
+          "0x88a4a400"
+        ],
+        "stage": [
+          "0xfa0",
+          "0x8dc",
+          "0x0"
+        ],
+        "line_cnt": [
+          "0x457",
+          "0x0",
+          "0x0"
+        ],
+        "t1_regs": [
+          "0xc8015e0",
+          "0xa080e",
+          "0xe900000"
+        ],
+        "out_ch": [
+          "0x3",
+          "0x3",
+          "0x85cf8000"
+        ],
+        "dual": {
+          "afd8": "0x1",
+          "afe0": "0x1",
+          "afec": "0x1"
+        }
+      }
+    },
+    {
+      "utc": "2026-11-08T13:41:46.334005+00:00",
+      "step": "live_3s",
+      "value": {
+        "imp0_size": [
+          "0xfa008dc",
+          "0x0",
+          "0x0"
+        ],
+        "imp1_size": "ValueError('Unaligned or non-whitelisted four-word read')",
+        "imp0_win": [
+          "0xf8c000a",
+          "0x0",
+          "0x0"
+        ],
+        "imp1_win": [
+          "0xf8c000a",
+          "0x0",
+          "0x0"
+        ],
+        "imp0_tiles": [
+          "0x0",
+          "0x1d1f",
+          "0x0"
+        ],
+        "imp1_tiles": [
+          "0x0",
+          "0x1d1f",
+          "0x0"
+        ],
+        "imp0_360": [
+          "0x45d00f1",
+          "0xe10",
+          "0x88a4a400"
+        ],
+        "imp1_360": [
+          "0x300004c",
+          "0xe10",
+          "0x88a4a400"
+        ],
+        "stage": [
+          "0xfa0",
+          "0x8dc",
+          "0x0"
+        ],
+        "line_cnt": [
+          "0x868",
+          "0x0",
+          "0x0"
+        ],
+        "t1_regs": [
+          "0xc8015e0",
+          "0xa080e",
+          "0xe900000"
+        ],
+        "out_ch": [
+          "0x3",
+          "0x2",
+          "0x84b50000"
+        ],
+        "dual": {
+          "afd8": "0x1",
+          "afe0": "0x1",
+          "afec": "0x1"
+        }
+      }
+    },
+    {
+      "utc": "2026-11-08T13:41:46.870184+00:00",
+      "step": "EndMovieRecord",
+      "value": [
+        "0x2001",
+        3.81
+      ]
+    },
+    {
+      "utc": "2026-11-08T13:41:48.877998+00:00",
+      "step": "events",
+      "value": [
+        {
+          "code": "0x4008",
+          "param": "0x0"
+        },
+        {
+          "code": "0x4006",
+          "param": "0xd1a8"
+        },
+        {
+          "code": "0x4006",
+          "param": "0xd1a2"
+        },
+        {
+          "code": "0x4006",
+          "param": "0xd1bb"
+        },
+        {
+          "code": "0x4006",
+          "param": "0x5013"
+        },
+        {
+          "code": "0x4006",
+          "param": "0x501c"
+        },
+        {
+          "code": "0x4006",
+          "param": "0xd030"
+        },
+        {
+          "code": "0x4006",
+          "param": "0xd0a0"
+        }
+      ]
+    }
+  ]
+}

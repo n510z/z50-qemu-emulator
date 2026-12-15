@@ -1,0 +1,138 @@
+[
+  {
+    "gate": false,
+    "input_width": 3216,
+    "requested": false,
+    "result": [
+      3840,
+      2160,
+      30000,
+      1001,
+      0,
+      1,
+      15,
+      144000000,
+      120000000
+    ],
+    "hits": 0
+  },
+  {
+    "gate": false,
+    "input_width": 3216,
+    "requested": true,
+    "result": [
+      3840,
+      2160,
+      30000,
+      1001,
+      0,
+      1,
+      15,
+      144000000,
+      120000000
+    ],
+    "hits": 0
+  },
+  {
+    "gate": false,
+    "input_width": 3840,
+    "requested": false,
+    "result": [
+      3840,
+      2160,
+      30000,
+      1001,
+      0,
+      1,
+      15,
+      144000000,
+      120000000
+    ],
+    "hits": 0
+  },
+  {
+    "gate": false,
+    "input_width": 3840,
+    "requested": true,
+    "result": [
+      3840,
+      2160,
+      30000,
+      1001,
+      0,
+      1,
+      15,
+      72000000,
+      60000000
+    ],
+    "hits": 1
+  },
+  {
+    "gate": true,
+    "input_width": 3216,
+    "requested": false,
+    "result": [
+      3216,
+      2160,
+      25000,
+      1000,
+      0,
+      1,
+      12,
+      144000000,
+      120000000
+    ],
+    "hits": 0
+  },
+  {
+    "gate": true,
+    "input_width": 3216,
+    "requested": true,
+    "result": [
+      3216,
+      2160,
+      25000,
+      1000,
+      0,
+      1,
+      12,
+      144000000,
+      120000000
+    ],
+    "hits": 0
+  },
+  {
+    "gate": true,
+    "input_width": 3840,
+    "requested": false,
+    "result": [
+      3840,
+      2560,
+      25000,
+      1000,
+      0,
+      1,
+      12,
+      144000000,
+      120000000
+    ],
+    "hits": 0
+  },
+  {
+    "gate": true,
+    "input_width": 3840,
+    "requested": true,
+    "result": [
+      3840,
+      2560,
+      25000,
+      1000,
+      0,
+      1,
+      12,
+      72000000,
+      60000000
+    ],
+    "hits": 1
+  }
+]

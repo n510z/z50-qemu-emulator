@@ -1,0 +1,142 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "scope": "Isolated setup writes only. No sensor, frame transfer, hardware AVC, ISP, mux or file.",
+  "controls": [
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "fps": 25,
+      "mb_per_row": 240,
+      "mb_frame": 32400,
+      "wi_c80": 32400,
+      "exact_block_count": true,
+      "delta_percent": 0.0,
+      "c84_51": 19660,
+      "c84_52": 41472,
+      "rate_fits_51": true,
+      "rate_fits_52": true,
+      "pcm_pairs_per_frame_48k": "48000/25"
+    },
+    {
+      "size": [
+        4080,
+        2032
+      ],
+      "fps": 25,
+      "mb_per_row": 255,
+      "mb_frame": 32385,
+      "wi_c80": 32384,
+      "exact_block_count": false,
+      "delta_percent": -0.0463,
+      "c84_51": 19660,
+      "c84_52": 41472,
+      "rate_fits_51": true,
+      "rate_fits_52": true,
+      "pcm_pairs_per_frame_48k": "48000/25"
+    },
+    {
+      "size": [
+        4096,
+        2032
+      ],
+      "fps": 25,
+      "mb_per_row": 256,
+      "mb_frame": 32512,
+      "wi_c80": 32512,
+      "exact_block_count": true,
+      "delta_percent": 0.3457,
+      "c84_51": 19660,
+      "c84_52": 41472,
+      "rate_fits_51": true,
+      "rate_fits_52": true,
+      "pcm_pairs_per_frame_48k": "48000/25"
+    },
+    {
+      "size": [
+        4160,
+        2000
+      ],
+      "fps": 25,
+      "mb_per_row": 260,
+      "mb_frame": 32500,
+      "wi_c80": 32500,
+      "exact_block_count": true,
+      "delta_percent": 0.3086,
+      "c84_51": 19660,
+      "c84_52": 41472,
+      "rate_fits_51": true,
+      "rate_fits_52": true,
+      "pcm_pairs_per_frame_48k": "48000/25"
+    },
+    {
+      "size": [
+        4176,
+        1984
+      ],
+      "fps": 25,
+      "mb_per_row": 261,
+      "mb_frame": 32364,
+      "wi_c80": 32364,
+      "exact_block_count": true,
+      "delta_percent": -0.1111,
+      "c84_51": 19660,
+      "c84_52": 41472,
+      "rate_fits_51": true,
+      "rate_fits_52": true,
+      "pcm_pairs_per_frame_48k": "48000/25"
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "fps": 32,
+      "mb_per_row": 240,
+      "mb_frame": 32400,
+      "wi_c80": 32400,
+      "exact_block_count": true,
+      "delta_percent": 0.0,
+      "c84_51": 15360,
+      "c84_52": 32400,
+      "rate_fits_51": false,
+      "rate_fits_52": true,
+      "pcm_pairs_per_frame_48k": "48000/32"
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "fps": 35,
+      "mb_per_row": 240,
+      "mb_frame": 32400,
+      "wi_c80": 32400,
+      "exact_block_count": true,
+      "delta_percent": 0.0,
+      "c84_51": 14043,
+      "c84_52": 29622,
+      "rate_fits_51": false,
+      "rate_fits_52": true,
+      "pcm_pairs_per_frame_48k": "48000/35"
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "fps": 40,
+      "mb_per_row": 240,
+      "mb_frame": 32400,
+      "wi_c80": 32400,
+      "exact_block_count": true,
+      "delta_percent": 0.0,
+      "c84_51": 12288,
+      "c84_52": 25920,
+      "rate_fits_51": false,
+      "rate_fits_52": true,
+      "pcm_pairs_per_frame_48k": "48000/40"
+    }
+  ]
+}

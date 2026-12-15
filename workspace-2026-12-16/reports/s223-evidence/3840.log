@@ -1,0 +1,15 @@
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=25.00 hypothesis=1
+EDGE_LAYOUT pitch=3984 offset=128 delta=8685312
+Z50_FINISH_CHAIN event=start coded_w=3840 coded_h=1080 state=recording
+Z50_H264_STREAM setup=0x00000003 period_ns=40000000 hypothesis=1
+Z50_H264_TIMING coded=3840x2160 fps=25/1
+Z50_H264_NV12 frame=0 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=96/168/80 bytes=1600
+Z50_H264_ENCODE frame=0 size=3840x2160 mb=32400 mbs_sec=810000 au_bytes=1600 mode=X264_IDR silicon_budget=OK hypothesis=1
+Z50_H264_NV12 frame=1 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=96/168/80 bytes=429
+Z50_H264_NV12 frame=2 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=96/168/80 bytes=359
+Z50_H264_NV12 frame=3 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=96/168/80 bytes=504
+Z50_H264_NV12 frame=4 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=96/168/80 bytes=507
+Z50_H264_NV12 frame=5 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=96/168/80 bytes=511
+Z50_H264_STOP frames=9 bank=1 bank_off=0x23de hypothesis=1
+Z50_H264_STREAM setup=0x00000003 period_ns=40000000 hypothesis=1
+Z50_H264_ERROR frame=0 size=3840x2160 stride=3984 input_or_codec=1

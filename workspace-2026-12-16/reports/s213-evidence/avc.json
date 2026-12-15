@@ -1,0 +1,192 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "input": {
+    "capacity": 29,
+    "rejected": [
+      30
+    ],
+    "consumed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31
+    ],
+    "attempt_count": 31
+  },
+  "trials": [
+    {
+      "gop": 12,
+      "columns": [
+        "write",
+        "read",
+        "processed",
+        "partial",
+        "groups"
+      ],
+      "cases": [
+        [
+          179,
+          179,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          0
+        ],
+        [
+          9,
+          9,
+          11,
+          11,
+          0
+        ],
+        [
+          10,
+          10,
+          12,
+          0,
+          1
+        ],
+        [
+          12,
+          12,
+          14,
+          2,
+          1
+        ]
+      ],
+      "over_90_signal": "0x200",
+      "full_signal": "0x200"
+    },
+    {
+      "gop": 15,
+      "columns": [
+        "write",
+        "read",
+        "processed",
+        "partial",
+        "groups"
+      ],
+      "cases": [
+        [
+          179,
+          179,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          0
+        ],
+        [
+          12,
+          12,
+          14,
+          14,
+          0
+        ],
+        [
+          13,
+          13,
+          15,
+          0,
+          1
+        ],
+        [
+          15,
+          15,
+          17,
+          2,
+          1
+        ]
+      ],
+      "over_90_signal": "0x200",
+      "full_signal": "0x200"
+    },
+    {
+      "gop": 20,
+      "columns": [
+        "write",
+        "read",
+        "processed",
+        "partial",
+        "groups"
+      ],
+      "cases": [
+        [
+          179,
+          179,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          0
+        ],
+        [
+          17,
+          17,
+          19,
+          19,
+          0
+        ],
+        [
+          18,
+          18,
+          20,
+          0,
+          1
+        ],
+        [
+          20,
+          20,
+          22,
+          2,
+          1
+        ]
+      ],
+      "over_90_signal": "0x200",
+      "full_signal": "0x200"
+    }
+  ],
+  "scope": "Injected type-4 notifications. No IRQ timing. RTOS, descriptor release, GOP formatting and message dispatch intercepted."
+}

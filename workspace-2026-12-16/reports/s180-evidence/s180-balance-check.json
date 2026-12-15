@@ -1,0 +1,118 @@
+{
+  "live_view_observed": true,
+  "pending_stop": null,
+  "target": {
+    "cap_sm": 2,
+    "ready": 3,
+    "queue": 0,
+    "lock": 0,
+    "service": 9
+  },
+  "sdes": {
+    "first_end": 28.641,
+    "first_stop": 32.735,
+    "wait_return": [
+      1,
+      1,
+      1
+    ],
+    "driver_return": [
+      0,
+      0,
+      0
+    ],
+    "masks": [],
+    "err_reads": null,
+    "sequence_pass": true,
+    "first_reference_state": 189.985
+  },
+  "first_verified_s": 189.985,
+  "card_allowed_times_s": [],
+  "times_s": [
+    189.985,
+    190.25,
+    190.297,
+    190.297,
+    190.532,
+    191.203,
+    191.938,
+    191.969,
+    191.969,
+    192.625,
+    193.391,
+    205.703,
+    206.907,
+    214.0
+  ],
+  "output_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "first_callback": 178.735,
+  "release_times": [
+    189.625
+  ],
+  "coverage_verified": false,
+  "recording_verified": false,
+  "scope": "Five sampled service fields plus output callback. No pixel or file validation.",
+  "buffers": {
+    "camera": {
+      "samples": 12,
+      "advance": 113,
+      "first": 1301,
+      "last": 1414,
+      "min_pending": 5,
+      "max_pending": 6,
+      "growth": 0,
+      "max_queue": 0,
+      "modes": [
+        25
+      ]
+    },
+    "runs": [
+      {
+        "samples": 30,
+        "advance": 67,
+        "first": 62,
+        "last": 129,
+        "min_pending": 75,
+        "max_pending": 141,
+        "growth": 66,
+        "max_queue": 1,
+        "modes": [
+          24
+        ],
+        "start": 189.985,
+        "end": 214.0,
+        "within_reference_span": false
+      }
+    ],
+    "output_events": {
+      "comparisons": 16,
+      "matched_skips": 15,
+      "matched_waits": 1,
+      "excess": 16,
+      "skip_hits": 16,
+      "wait_hits": 1,
+      "output_callback_hits": 1,
+      "max_input_balance": 99,
+      "max_output_balance": 294,
+      "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+    },
+    "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+  }
+}

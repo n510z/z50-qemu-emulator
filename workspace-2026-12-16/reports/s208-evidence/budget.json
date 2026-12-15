@@ -1,0 +1,129 @@
+{
+  "camera_verified": [
+    3840,
+    2560
+  ],
+  "note": "2E pitch and padding are conservative scenarios only. Neither threshold is proven.",
+  "modes": [
+    {
+      "width": 3840,
+      "height": 2560,
+      "pitch": 3984,
+      "macroblocks": 38400,
+      "available_slots": 40,
+      "slot": 15418368,
+      "input_bytes": 15298560,
+      "above_16_mib": false,
+      "pitch_above_4096": false,
+      "visible_422_margin": 3592192,
+      "padded_422_margin": 2695552,
+      "reference_padded_margin": 4325760,
+      "alternative_2e": {
+        "slot": 20557824,
+        "base": "0xb90eb000",
+        "gap": 85008384,
+        "margin": 384
+      }
+    },
+    {
+      "width": 3936,
+      "height": 2624,
+      "pitch": 4080,
+      "macroblocks": 40344,
+      "available_slots": 38,
+      "slot": 16182272,
+      "input_bytes": 16058880,
+      "above_16_mib": false,
+      "pitch_above_4096": false,
+      "visible_422_margin": 2596864,
+      "padded_422_margin": 1677952,
+      "reference_padded_margin": 3308160,
+      "alternative_2e": {
+        "slot": 21577728,
+        "base": "0xb8ef9000",
+        "gap": 82968576,
+        "margin": 2688
+      }
+    },
+    {
+      "width": 3984,
+      "height": 2656,
+      "pitch": 4128,
+      "macroblocks": 41334,
+      "available_slots": 37,
+      "slot": 16570368,
+      "input_bytes": 16445952,
+      "above_16_mib": false,
+      "pitch_above_4096": true,
+      "visible_422_margin": 2089984,
+      "padded_422_margin": 1159936,
+      "reference_padded_margin": 2790144,
+      "alternative_2e": {
+        "slot": 22093824,
+        "base": "0xb8dfd000",
+        "gap": 81936384,
+        "margin": 768
+      }
+    },
+    {
+      "width": 4032,
+      "height": 2688,
+      "pitch": 4176,
+      "macroblocks": 42336,
+      "available_slots": 36,
+      "slot": 16963584,
+      "input_bytes": 16837632,
+      "above_16_mib": true,
+      "pitch_above_4096": true,
+      "visible_422_margin": 1576960,
+      "padded_422_margin": 635776,
+      "reference_padded_margin": 2265984,
+      "alternative_2e": {
+        "slot": 22618112,
+        "base": "0xb8cfd000",
+        "gap": 80887808,
+        "margin": 896
+      }
+    },
+    {
+      "width": 4080,
+      "height": 2720,
+      "pitch": 4224,
+      "macroblocks": 43350,
+      "available_slots": 36,
+      "slot": 17360896,
+      "input_bytes": 17233920,
+      "above_16_mib": true,
+      "pitch_above_4096": true,
+      "visible_422_margin": 1057792,
+      "padded_422_margin": 105472,
+      "reference_padded_margin": 1735680,
+      "alternative_2e": {
+        "slot": 23150592,
+        "base": "0xb8bf9000",
+        "gap": 79822848,
+        "margin": 3072
+      }
+    },
+    {
+      "width": 4176,
+      "height": 2784,
+      "pitch": 4320,
+      "macroblocks": 45414,
+      "available_slots": 34,
+      "slot": 18170880,
+      "input_bytes": 18040320,
+      "above_16_mib": true,
+      "pitch_above_4096": true,
+      "visible_422_margin": 1024,
+      "padded_422_margin": -973568,
+      "reference_padded_margin": 656640,
+      "alternative_2e": {
+        "slot": 24227840,
+        "base": "0xb89eb000",
+        "gap": 77668352,
+        "margin": 1280
+      }
+    }
+  ]
+}

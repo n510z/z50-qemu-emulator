@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\s174-tools\s174_trace.py", line 1202, in <module>
+    main()
+  File "Z:\proshivka\open+lut\s174-tools\s174_trace.py", line 1160, in main
+    observe(s, args.seconds, {} if args.free else points, report, fixture)
+  File "Z:\proshivka\open+lut\s174-tools\s174_trace.py", line 330, in observe
+    pkt = r.receive()
+          ^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 27, in receive
+    if self.byte() == ord('$'): break
+       ^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 21, in byte
+    self.buffer.extend(self.sock.recv(65536))
+                       ^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение

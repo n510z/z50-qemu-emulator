@@ -1,0 +1,64 @@
+{
+  "session": "S112 A1",
+  "date": "2026-11-07",
+  "evidence_class": "static (Ghidra export + eg-atlas + raw EG bytes); runtime confirmation = step-44",
+  "startlv_chain": {
+    "entry": "StartCameraLiveView 0x101f7052 -> action handler 3 FUN_101f7134 [S109 runtime]",
+    "preconditions": [
+      "FUN_101f821e() == 0 (sub-state)",
+      "FUN_101f81c2() == 2 (capture service mode; S109: reached 2 after slot seeding)"
+    ],
+    "step1": {
+      "call": "FUN_101f5e78(4, 0)",
+      "meaning": "submit capture op 4 (StartLV FrontEnd) + wait completion",
+      "wait": "tk_wai_flg(0xc23877a4, 0x10, TMO 10000); success also needs DAT_c18c0e1c == 0",
+      "completion_setter": "thunk_FUN_101f7ffa 0x1015ca86 (module 1015): (op, state) -> DAT_c18c0e1c = state; set_flg(0xc23877a4, 1<<op)",
+      "runtime_status": "op-4 EXECUTED in S109 E8 (service reached mode 2)"
+    },
+    "step2": {
+      "call": "FUN_101731ca(0xc23877a4, 0x40000, TMO 10000)",
+      "meaning": "wait frontend-ready event bit 0x40000",
+      "setter": "FUN_101f6920(result): only if FUN_101f821e()==1 -> DAT_c18c0e22 = result; set_flg(0xc23877a4, 0x40000)",
+      "callers": ["FUN_101fc01e +0x20 (result 0 = success)", "FUN_101fc01e +0x27 (result 0x1e = failure)"]
+    },
+    "success": "sub-state 2 (FUN_101f8206(2)) + notify 0x38 -> return 0; anything else -> 0x1e (our honest result)",
+    "frontend_event_handler_FUN_101fc01e": {
+      "conditions": [
+        "DAT_c23879e8 == 2 (frontend state byte)",
+        "*(char*)param_1 == 0 (event OK)",
+        "FUN_10204ef6(3) != 0: transition state->3 allowed by RAM table 0xc18c10b4 (7x7 words, row=from, stride 0x1c)"
+      ],
+      "dispatch": "router FUN_101fcd40 case message 0x4150018 -> FUN_1005fdf8(FUN_101fc01e, data, 8, arg)"
+    }
+  },
+  "message_routers": {
+    "FUN_101fcd40": "capture event router (module 101f): ids 0x4100xxx/0x4141xxx/0x4150xxx/0x4230xxx/0x42e0xxx/0x4270xxx+... -> handlers; called from FUN_101fd1ce (capture init)",
+    "FUN_101fd1ce": "capture service init: FUN_10148b04(0x101fcd41) receiver-alive check, sends 0x4150025, FUN_10148d94(&3, 0x101fcd41) registers receiver -> EXPLAINS the S109 slot seeding (slots at 0xc23874fc+4*n <- 0x101fcd41)",
+    "FUN_10200b5c": "module-1020 router: case 0x4150018 -> FUN_1005fdf8(&LAB_101ffdd2, data, 1); frontend driver module",
+    "FUN_1005fdf8": "async dispatch (103 call sites) - module 1005 message pump"
+  },
+  "flag_0xc23877a4_bitmap": {
+    "0x00000001..0x00020000": "op 0..0x13 completion bits (1<<op), set by thunk 0x1015ca86",
+    "0x00040000": "frontend-ready for StartLV (FUN_101f6920)",
+    "0x00080000": "FUN_101f695a",
+    "0x00100000": "FUN_101f6adc / FUN_101f69e8",
+    "0x00200000": "FUN_10205b82 (module 1020)",
+    "0x00400000": "FUN_101f6ca4",
+    "0x00800000": "FUN_101f6e7c",
+    "0x01000000": "FUN_101f6e94",
+    "0x20000000": "FUN_101f6f56 / FUN_101f6bc6",
+    "0x40000000": "FUN_101f6abc (waited in FUN_101f659a)",
+    "0x80000000": "FUN_101f6a5c"
+  },
+  "state_bytes": {
+    "0xc18c0e1c": "capture op state (0 = ok; written by thunk)",
+    "0xc18c0e22": "StartLV result byte (0 ok / 0x1e fail)",
+    "0xc18c0e3c": "verbose/debug enable",
+    "0xc18c0e40": "trace enable",
+    "0xc23879e8": "frontend state 0..6 (FUN_10204ef6 via FUN_1020600e table 0xc18c10b4)",
+    "0xc2387c4d": "second frontend-ish state (==2 branch in FUN_101fc01e)"
+  },
+  "module_irq_registrations": "89 tk_def_int sites total (wrapper FUN_101aeea6(intno, handler)); NONE in module 101f -> 101f purely waits flags set by driver ISR paths (modules 100d/1011/1015)",
+  "missing_event_for_emulator": "message 0x4150018 (frontend event) never posted in QEMU -> bit 0x40000 never set -> StartLV honest 0x1e. Origin: module 1020 frontend driver, upstream of both routers; to be observed live in step-44",
+  "honest_limits": "Ghidra C is reconstructed; bit semantics derived from one decoded path each; runtime step-44 must confirm which messages actually flow"
+}

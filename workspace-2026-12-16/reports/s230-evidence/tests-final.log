@@ -1,0 +1,51 @@
+test_header_restores_on_failure (test_s230.S230.test_header_restores_on_failure) ... ok
+test_previous_completion (test_s230.S230.test_previous_completion) ... ok
+test_rate_pair (test_s230.S230.test_rate_pair) ... ok
+test_ring (test_s230.S230.test_ring) ... ok
+test_start_observer (test_s230.S230.test_start_observer) ... ok
+test_time_order (test_s230.S230.test_time_order) ... ok
+test_traces (test_s230.S230.test_traces) ... ok
+test_wrong_device_or_overlap (test_s230.S230.test_wrong_device_or_overlap) ... ok
+test_zero_and_closing (test_s230.S230.test_zero_and_closing) ... ok
+test_256mb_profile (test_s229.S229.test_256mb_profile) ... ok
+test_avc_rows (test_s229.S229.test_avc_rows) ... ok
+test_bounds (test_s229.S229.test_bounds) ... ok
+test_case9_builder (test_s229.S229.test_case9_builder) ... ok
+test_guard_and_control (test_s229.S229.test_guard_and_control) ... ok
+test_guest_and_ram (test_s229.S229.test_guest_and_ram) ... ok
+test_guest_width_table (test_s229.S229.test_guest_width_table) ... ok
+test_live_shape_read (test_s229.S229.test_live_shape_read) ... ok
+test_missing_outsize_not_zero (test_s229.S229.test_missing_outsize_not_zero) ... ok
+test_original_mov (test_s229.S229.test_original_mov) ... ok
+test_planes (test_s229.S229.test_planes) ... ok
+test_retired (test_s229.S229.test_retired) ... ok
+test_telemetry (test_s229.S229.test_telemetry) ... ok
+test_wait_child (test_s229.S229.test_wait_child) ... ok
+test_wi_math (test_s229.S229.test_wi_math) ... ok
+test_width_fields (test_s229.S229.test_width_fields) ... ok
+test_bad_region (test_s201_capacity.CapacityTest.test_bad_region) ... ok
+test_partial_staging (test_s201_capacity.CapacityTest.test_partial_staging) ... ok
+test_read_only (test_s201_capacity.CapacityTest.test_read_only) ... ok
+test_switch (test_s201_capacity.CapacityTest.test_switch) ... ok
+test_budget_and_guard (test_s208.TestHardware.test_budget_and_guard) ... ok
+test_padded_2e (test_s208.TestHardware.test_padded_2e) ... ok
+test_restore (test_s208.TestHardware.test_restore) ... ok
+test_scratch_profile (test_s208.TestHardware.test_scratch_profile) ... ok
+test_sensor (test_s208.TestHardware.test_sensor) ... ok
+test_temporary_profile (test_s208.TestHardware.test_temporary_profile) ... ok
+test_camera_log (test_s213.TestStats.test_camera_log) ... ok
+test_depth (test_s213.TestStats.test_depth) ... ok
+test_old_bursts (test_s213.TestStats.test_old_bursts) ... ok
+test_registers (test_s213.TestStats.test_registers) ... ok
+test_reset (test_s213.TestStats.test_reset) ... ok
+test_avc (test_s213.TestWI.test_avc) ... ok
+test_codec (test_s213.TestWI.test_codec) ... ok
+test_flags (test_s213.TestWI.test_flags) ... ok
+test_pll (test_s213.TestWI.test_pll) ... ok
+test_queue (test_s213.TestWI.test_queue) ... ok
+test_tail (test_s213.TestWI.test_tail) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 22.273s
+
+OK

@@ -1,0 +1,477 @@
+{
+  "requests": [
+    {
+      "t": 83.469,
+      "key": "rec",
+      "queue": 1,
+      "ready": 3,
+      "lock": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "decisions": [
+        {
+          "t": 88.687,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x0000001e",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 0,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {}
+        },
+        {
+          "t": 88.703,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 88.703,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 88.703,
+          "pc": "0x10337d96",
+          "r0": "0x00000001",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 88.719,
+          "pc": "0x10337940",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 88.719,
+          "pc": "0x10337db4",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 88.719,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 88.734,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x00000000",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 0,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {}
+        },
+        {
+          "t": 88.734,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 88.75,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 88.75,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        }
+      ]
+    },
+    {
+      "t": 102.422,
+      "key": "rec",
+      "queue": 1,
+      "ready": 3,
+      "lock": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "decisions": [
+        {
+          "t": 102.625,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x0000001e",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 0,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {}
+        },
+        {
+          "t": 102.641,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 102.641,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 102.656,
+          "pc": "0x10337d96",
+          "r0": "0x00000001",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 102.656,
+          "pc": "0x10337940",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 102.656,
+          "pc": "0x10337db4",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 102.672,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x0000001e"
+        },
+        {
+          "t": 103.109,
+          "pc": "0x102ffc28",
+          "r0": "0x00000000",
+          "r4": "0x00000000",
+          "rec_path": {
+            "rec_mode": 1,
+            "rec_control": 0,
+            "rec_assignment": 0,
+            "rec_assignment_next": 0,
+            "app_guard": 0,
+            "app_guard5": 0,
+            "obj0": 0,
+            "obj5": 0,
+            "obj44": 0
+          },
+          "differences": {}
+        },
+        {
+          "t": 103.109,
+          "pc": "0x102ffc3c",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 103.109,
+          "pc": "0x102ffcb8",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        },
+        {
+          "t": 103.125,
+          "pc": "0x102ffcc6",
+          "r0": "0x00000000",
+          "r4": "0x00000000"
+        }
+      ]
+    },
+    {
+      "t": 122.359,
+      "key": "menu",
+      "queue": 1,
+      "ready": 3,
+      "lock": 0,
+      "card_allowed": 1,
+      "card_state": 0,
+      "decisions": []
+    }
+  ],
+  "queue_limit": 1,
+  "rec_presses": 2,
+  "prep": [
+    0
+  ],
+  "encoder": 0,
+  "dma": 0,
+  "fat": {
+    "changed": [
+      {
+        "path": "/NIKON001.DSC",
+        "directory": false,
+        "size": 512,
+        "cluster": 3
+      },
+      {
+        "path": "/DCIM",
+        "directory": true,
+        "size": 0,
+        "cluster": 4
+      },
+      {
+        "path": "/NIKON",
+        "directory": true,
+        "size": 0,
+        "cluster": 5
+      },
+      {
+        "path": "/NIKON/Z_50",
+        "directory": true,
+        "size": 0,
+        "cluster": 6
+      }
+    ],
+    "removed": [],
+    "movies": [],
+    "unchanged_movies": []
+  },
+  "fat_error": null,
+  "jobs": {
+    "waits": {
+      "04190009": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 31.016
+      },
+      "04190006": {
+        "ok": 16,
+        "failed": 0,
+        "first_s": 69.641
+      },
+      "start_4": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 70.922
+      },
+      "start_2": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 71.0
+      },
+      "start_final": {
+        "ok": 1,
+        "failed": 0,
+        "first_s": 71.734
+      },
+      "output": {
+        "ok": 1,
+        "failed": 2,
+        "first_s": 79.625
+      }
+    },
+    "first": {
+      "0x100ad52e": {
+        "t": 70.922,
+        "iip_frame": 520,
+        "ring_masks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 7
+      },
+      "0x100ad5c0": {
+        "t": 71.0,
+        "iip_frame": 520,
+        "ring_masks": [
+          6,
+          6,
+          6,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 8
+      },
+      "0x100ad5ea": {
+        "t": 71.734,
+        "iip_frame": 522,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 8
+      },
+      "0x102098b8": {
+        "t": 71.766,
+        "iip_frame": 523,
+        "input_balance": 0,
+        "output_balance": 0,
+        "stop_count": 9
+      },
+      "0x100b1fa8": {
+        "t": 79.578,
+        "iip_frame": 597,
+        "input_balance": 4,
+        "output_balance": 12,
+        "stop_count": 83
+      },
+      "0x1020a3bc": {
+        "t": 79.609,
+        "iip_frame": 597,
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 83
+      },
+      "0x1020a432": {
+        "t": 79.609,
+        "iip_frame": 597,
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 83
+      },
+      "0x100b226a": {
+        "t": 79.625,
+        "iip_frame": 597,
+        "ring_masks": [
+          318,
+          318,
+          318,
+          318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_balance": 3,
+        "output_balance": 12,
+        "stop_count": 83
+      },
+      "ready_b": {
+        "t": 79.859,
+        "input_balance": 1,
+        "output_balance": 3,
+        "stop_count": 85
+      }
+    },
+    "high_bit": {
+      "input_balance": {
+        "first_s": 83.437,
+        "first_raw": "0xffffffff",
+        "signed_min": -32
+      },
+      "output_balance": {
+        "first_s": 84.719,
+        "first_raw": "0xfffffffd",
+        "signed_min": -96
+      }
+    },
+    "unarmed": [],
+    "last": {
+      "t": 135.641,
+      "ready": 3,
+      "cap_sm": 2,
+      "lock": 0,
+      "queue": 1,
+      "card_allowed": 1,
+      "card_state": 0,
+      "input_balance": 4294967264,
+      "output_balance": 4294967200,
+      "stop_count": 749
+    },
+    "scope": "Capped observations. Missing sites are inconclusive. Times are host seconds."
+  },
+  "live": {
+    "live_view_observed": false,
+    "pending_stop": null,
+    "target": {
+      "cap_sm": 2,
+      "ready": 3,
+      "queue": 0,
+      "lock": 0,
+      "service": 9
+    },
+    "sdes": {
+      "first_end": 22.672,
+      "first_stop": 23.75,
+      "wait_return": [
+        1,
+        1,
+        1
+      ],
+      "driver_return": [
+        0,
+        0,
+        0
+      ],
+      "masks": [],
+      "err_reads": null,
+      "sequence_pass": true,
+      "first_reference_state": null
+    },
+    "first_verified_s": null,
+    "card_allowed_times_s": [],
+    "times_s": [],
+    "output_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "first_callback": 79.609,
+    "release_times": [
+      82.891
+    ],
+    "coverage_verified": false,
+    "recording_verified": false,
+    "scope": "Five sampled service fields plus output callback. No pixel or file validation."
+  },
+  "scope": "Decisions grouped by request time. Missing breakpoints or FAT evidence are inconclusive."
+}

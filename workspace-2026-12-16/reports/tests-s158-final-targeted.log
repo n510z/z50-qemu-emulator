@@ -1,0 +1,164 @@
+test_native_gpio_reader_matches_camera_variant (test_orientation_variant.OrientationVariant.test_native_gpio_reader_matches_camera_variant) ... ok
+test_native_decoder_matches_camera (test_boot_battery.BatteryBootFrame.test_native_decoder_matches_camera) ... ok
+test_profile_includes_battery_before_periodic_status (test_boot_battery.BatteryBootFrame.test_profile_includes_battery_before_periodic_status) ... ok
+test_absent_observations_are_not_success (test_boot_health.BootMilestones.test_absent_observations_are_not_success) ... ok
+test_battery_error_result_is_not_ready (test_boot_health.BootMilestones.test_battery_error_result_is_not_ready) ... ok
+test_battery_fix_does_not_claim_power_or_display (test_boot_health.BootMilestones.test_battery_fix_does_not_claim_power_or_display) ... ok
+test_console_passed (test_camera_console.CameraConsole.test_console_passed) ... ok
+test_dial_submit_accepted (test_camera_console.CameraConsole.test_dial_submit_accepted) ... ok
+test_manager_flags_readable (test_camera_console.CameraConsole.test_manager_flags_readable) ... ok
+test_setting_read_native (test_camera_console.CameraConsole.test_setting_read_native) ... ok
+test_real_fill_dma_and_single_spi_packet_dispatch (test_z50_device_dispatch.GeneratedDeviceDispatchTests.test_real_fill_dma_and_single_spi_packet_dispatch) ... ok
+test_cache_middle_clean_and_slot_reuse (test_z50_c_models.Z50CModelsTest.test_cache_middle_clean_and_slot_reuse) ... ok
+test_cache_top_address_and_zero_length_clean (test_z50_c_models.Z50CModelsTest.test_cache_top_address_and_zero_length_clean) ... ok
+test_execution_requires_unicorn_and_valid_mode (test_z50_c_models.Z50CModelsTest.test_execution_requires_unicorn_and_valid_mode) ... ok
+test_identity_filter_packs_every_pixel_and_guards_output (test_z50_c_models.Z50CModelsTest.test_identity_filter_packs_every_pixel_and_guards_output) ... ok
+test_missing_images_cannot_be_replaced_by_synthetic_firmware (test_z50_c_models.Z50CModelsTest.test_missing_images_cannot_be_replaced_by_synthetic_firmware) ... ok
+test_native_stages_do_not_claim_recording (test_z50_c_models.Z50CModelsTest.test_native_stages_do_not_claim_recording) ... Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=test addr=0xc2900000 len=64 count=1 overflow=0 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=test addr=0xc2900080 len=64 count=1 overflow=0 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=test addr=0xc2900000 len=64 count=1 overflow=0 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=test addr=0xfffffffc len=4 count=1 overflow=0 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=window_5 win_y0=0 win_rows=5 active_rows=5 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=1866x2 out=1866x2 step=1/1 a=0 b=333 active_in=2 active_out=2/2 bytes=5598 hypothesis=1
+Z50_ISP_RESIZER_B_UNKNOWN_PAIR out_w=1866 b=600 evidence=D
+Z50_ISP_RESIZER_STALL in=1866x2 out=1866x2 step=1/1 a=0 b=333 lines=2 bytes=5504 status_8210=0x100 status_8270=0x10 status_82f4=0x200 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=window_1132 win_y0=106 win_rows=1132 active_rows=1132 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=1864x1242 out=1398x932 step=4/3 a=18 b=1638 active_in=1132 active_out=849/932 bytes=1954404 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3174 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_STALL in=5600x3728 out=4000x2268 step=8/5 a=17 b=492 lines=10 bytes=59904 status_8210=0x100 status_8270=0x10 status_82f4=0x200 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_STALL in=5600x3728 out=4000x2268 step=3/2 a=15 b=492 lines=10 bytes=59904 status_8210=0x100 status_8270=0x10 status_82f4=0x200 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=3/2 a=15 b=280 active_in=3174 active_out=2116/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 paylook
+test_no_sensor_window_or_codec_completion_at_reset (test_z50_c_models.Z50CModelsTest.test_no_sensor_window_or_codec_completion_at_reset) ... ok
+test_prepare_z50_and_gcc_compile_nikon_z50_display_c (test_z50_c_models.Z50CModelsTest.test_prepare_z50_and_gcc_compile_nikon_z50_display_c)
+prepare_z50.py generates nikon-z50-display.c and nikon-z50-isp.h that compile cleanly with gcc -Werror. ... ok
+test_t1_z6_isp_dummy_drain_ported (test_z50_c_models.Z50CModelsTest.test_t1_z6_isp_dummy_drain_ported)
+nikon-z50-isp.h implements the 448-byte format-2 dummy drain from upstream/z6-qemu. ... ok
+test_t2_sensor_channel8_wire_order_and_reg_0000_window (test_z50_c_models.Z50CModelsTest.test_t2_sensor_channel8_wire_order_and_reg_0000_window)
+Channel 8 parses 0x81,reg_hi,reg_lo,data... and extracts window from register 0x0000 (+10, +12). ... ad_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_ISP_RESIZER_FRAME frame=1 in=5600x3728 out=4000x2268 step=7/5 a=17 b=492 active_in=3174 active_out=2268/2268 bytes=13608000 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0800 payload_bytes=2 mode=unconfigured win_y0=0 win_rows=0 active_rows=0 dec=1 hypothesis=1
+Z50_H264_UNMODELED addr=0x24070000 value=0x00000001 encoded=0 hypothesis=1
+Z50_H264_UNMODELED addr=0x24070004 value=0x00000001 encoded=0 hypothesis=1
+Z50_H264_UNMODELED addr=0x24070010 value=0x00000001 encoded=0 hypothesis=1
+Z50_H264_UNMODELED addr=0x24070100 value=0x00000001 encoded=0 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=1 cmd=0x81 reg=0x0000 payload_bytes=21 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=2 cmd=0x81 reg=0x0800 payload_bytes=7 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=3 cmd=0x81 reg=0x0883 payload_bytes=1 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=4 cmd=0x81 reg=0x0887 payload_bytes=12 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=5 cmd=0x81 reg=0x089d payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=6 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=uhd_4k_3174 win_y0=308 win_rows=3174 active_rows=3174 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=7 cmd=0x81 reg=0x0000 payload_bytes=21 mode=window_1132 win_y0=106 win_rows=1132 active_rows=1132 dec=1 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=8 cmd=0x81 reg=0x0800 payload_bytes=7 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=9 cmd=0x81 reg=0x0883 payload_bytes=1 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=10 cmd=0x81 reg=0x0887 payload_bytes=12 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_SENSOR_CH8_PACKET pkt=11 cmd=0x81 reg=0x089d payload_bytes=8 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypook
+test_t7_cache_coherency_s28_violation_vs_s29_clean (test_z50_c_models.Z50CModelsTest.test_t7_cache_coherency_s28_violation_vs_s29_clean)
+Isolated cache contract detects dirty DMA; this does not test CP15 integration. ... ok
+test_bounded_dma_ring_interrupts_and_failures (test_frame_device.FrameDeviceTests.test_bounded_dma_ring_interrupts_and_failures) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 35.740s
+
+OK
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+thesis=1
+Z50_SENSOR_CH8_PACKET pkt=12 cmd=0x81 reg=0x0a2b payload_bytes=8 mode=photo_lv_full_decimated win_y0=106 win_rows=1132 active_rows=1132 dec=3 hypothesis=1
+Z50_V6_MODELS sensor=1 frame=1 resizer=1 h264=1 gui_fill=1 cache=1 imp=1 hypothesis=1
+Z50_CACHE_DMA_VIOLATION engine=sdhci_adma2 addr=0xc2900000 len=64 count=1 overflow=0 hypothesis=1

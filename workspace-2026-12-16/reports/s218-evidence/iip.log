@@ -1,0 +1,98 @@
+test_live_irq_and_banks (test_s179_iip.IipTests.test_live_irq_and_banks) ... Z50_IIP_DIRECT_START unit=0 seq=0
+Z50_IIP_DIRECT_START unit=0 seq=0
+Z50_IIP_DIRECT_START unit=1 seq=0
+Z50_IIP_DIRECT_START unit=1 seq=0
+Z50_IIP_DIRECT_START unit=2 seq=0
+Z50_IIP_DIRECT_START unit=2 seq=0
+Z50_IIP_DIRECT_START unit=3 seq=0
+Z50_IIP_DIRECT_START unit=3 seq=0
+Z50_IIP_DIRECT_START unit=4 seq=0
+Z50_IIP_DIRECT_START unit=4 seq=0
+Z50_IIP_DIRECT_START unit=5 seq=0
+Z50_IIP_DIRECT_START unit=5 seq=0
+Z50_IIP_DIRECT_START unit=6 seq=0
+Z50_IIP_DIRECT_START unit=6 seq=0
+Z50_IIP_DIRECT_START unit=7 seq=0
+Z50_IIP_DIRECT_START unit=7 seq=0
+Z50_IIP_DIRECT_DONE mask=ff enabled=0 seq=0 pixel_dma=0
+Z50_IIP_DIRECT_START unit=7 seq=0
+Z50_IIP_DIRECT_DONE mask=80 enabled=80 seq=0 pixel_dma=0
+Z50_PPC_FRAME seq=1 phase=0 bank0_edge=0x21 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=1 bank0_edge=0x8 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=2 bank0_edge=0x10 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=3 bank0_edge=0x40 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_PREROLL active=1 seq=1 period_ns=40000000 hypothesis=1
+Z50_PPC_PREROLL active=0 seq=2 period_ns=40000000 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=0 bank0_edge=0x21 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=1 bank0_edge=0x8 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=2 bank0_edge=0x10 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=3 bank0_edge=0x40 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_PREROLL active=1 seq=36 period_ns=40000000 hypothesis=1
+Z50_PPC_PREROLL active=0 seq=37 period_ns=40000000 hypothesis=1
+Z50_PPC_FRAME seq=60 phase=0 bank0_edge=0x21 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=60 phase=1 bank0_edge=0x8 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=60 phase=2 bank0_edge=0x10 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=60 phase=3 bank0_edge=0x40 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_PREROLL active=1 seq=69 period_ns=40000000 hypothesis=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=1 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=2 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=3 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=4 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=5 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=6 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=7 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=0 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=1 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=2 mask=2 valid=1ff dirty=4 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=3 mask=2 valid=1fd dirty=2 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=4 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=5 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=6 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=7 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_REC_LIMIT tick=15 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=16 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=17 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=18 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=19 seq=28 divisor=5 hold=0
+Z50_IIP_REC_LIMIT tick=20 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=21 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=22 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=23 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=24 seq=28 divisor=5 hold=0
+Z50_IIP_REC_LIMIT tick=25 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=26 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=27 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=28 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=29 seq=28 divisor=5 hold=0
+Z50_IIP_REC_LIMIT tick=30 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=31 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=32 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=33 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=34 seq=28 divisor=5 hold=0
+Z50_IIP_REC_LIMIT tick=35 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=36 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=37 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=38 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=39 seq=28 divisor=5 hold=0
+Z50_IIP_REC_LIMIT tick=40 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=41 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=42 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=43 seq=28 divisor=5 hold=1
+Z50_IIP_REC_LIMIT tick=44 seq=28 divisor=5 hold=0
+Z50_IIP_REC_LIMIT tick=15 seq=28 divisor=2 hold=1
+Z50_IIP_RECOVER seq=29 from=28 pending=3 events=c out=71 fe=126 ns=0
+Z50_IIP_REC_LIMIT tick=15 seq=29 divisor=2 hold=1
+Z50_IIP_RECOVER seq=30 from=29 pending=3 events=88 out=61 fe=127 ns=0
+Z50_IIP_CLOCK seq=30 start=1/3 mode=1/2 irq_en=0/f1/0 status20=88 status1c=61 pixel_dma=0
+Z50_IIP_REC_LIMIT tick=15 seq=30 divisor=2 hold=1
+Z50_IIP_CLOCK seq=30 start=1/1 mode=1/2 irq_en=0/f1/0 status20=730 status1c=0 pixel_dma=0
+Z50_IIP_RECOVER seq=31 from=30 pending=3 events=4 out=10 fe=128 ns=0
+Z50_IIP_REC_LIMIT tick=15 seq=31 divisor=2 hold=1
+Z50_IIP_REC_LIMIT tick=15 seq=32 divisor=2 hold=1
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 13.057s
+
+OK
+Prepared experimental Z50 QEMU overlay

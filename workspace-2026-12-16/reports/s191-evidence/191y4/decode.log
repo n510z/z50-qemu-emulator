@@ -1,0 +1,37 @@
+[aist#0:1/pcm_s16le @ 000001f80dd43640] Guessed Channel Layout: stereo
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '%USERPROFILE%\AppData\Local\Temp\s174\s190-191y4\run-1\fat-001.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    creation_time   : 2026-12-12T18:43:13.000000Z
+  Duration: 00:00:01.08, start: 0.000000, bitrate: 22106 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2560, 6491 kb/s, 25 fps, 25 tbr, 25k tbn (default)
+    Metadata:
+      creation_time   : 2026-12-12T18:43:13.000000Z
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](eng): Audio: pcm_s16le (sowt / 0x74776F73), 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      creation_time   : 2026-12-12T18:43:13.000000Z
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (pcm_s16le (native) -> pcm_s16le (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    encoder         : Lavf63.1.102
+  Stream #0:0(eng): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 3840x2560, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      creation_time   : 2026-12-12T18:43:13.000000Z
+      vendor_id       : [0][0][0][0]
+  Stream #0:1(eng): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      creation_time   : 2026-12-12T18:43:13.000000Z
+      vendor_id       : [0][0][0][0]
+[out#0/null @ 000001f80dcee2c0] video:11KiB audio:202KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   27 fps=0.0 q=-0.0 Lsize=N/A time=00:00:01.08 bitrate=N/A speed= 4.3x elapsed=0:00:00.25    

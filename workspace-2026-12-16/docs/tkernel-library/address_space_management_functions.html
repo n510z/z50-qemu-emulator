@@ -1,0 +1,5759 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML
+><HEAD
+><TITLE
+>Address Space Management Functions</TITLE
+><META
+NAME="GENERATOR"
+CONTENT="Modular DocBook HTML Stylesheet Version 1.79"><LINK
+REL="HOME"
+TITLE="T-Kernel 2.0 Specification"
+HREF="TEF020-S001-02.00.03_en.html"><LINK
+REL="UP"
+TITLE="T-Kernel/SM Functions"
+HREF="tkernel_sm_functions.html"><LINK
+REL="PREVIOUS"
+TITLE="T-Kernel/SM Functions"
+HREF="tkernel_sm_functions.html"><LINK
+REL="NEXT"
+TITLE="Device Management Functions"
+HREF="device_management_functions.html"></HEAD
+><BODY
+CLASS="section"
+BGCOLOR="#FFFFFF"
+TEXT="#000000"
+LINK="#0000FF"
+VLINK="#840084"
+ALINK="#0000FF"
+><DIV
+CLASS="NAVHEADER"
+><TABLE
+SUMMARY="Header navigation table"
+WIDTH="100%"
+BORDER="0"
+CELLPADDING="0"
+CELLSPACING="0"
+><TR
+><TH
+COLSPAN="3"
+ALIGN="center"
+>T-Kernel 2.0 Specification</TH
+></TR
+><TR
+><TD
+WIDTH="10%"
+ALIGN="left"
+VALIGN="bottom"
+><A
+HREF="tkernel_sm_functions.html"
+ACCESSKEY="P"
+>Prev</A
+></TD
+><TD
+WIDTH="80%"
+ALIGN="center"
+VALIGN="bottom"
+>T-Kernel/SM Functions</TD
+><TD
+WIDTH="10%"
+ALIGN="right"
+VALIGN="bottom"
+><A
+HREF="device_management_functions.html"
+ACCESSKEY="N"
+>Next</A
+></TD
+></TR
+></TABLE
+><HR
+ALIGN="LEFT"
+WIDTH="100%"></DIV
+><DIV
+CLASS="section"
+><H1
+CLASS="section"
+><A
+NAME="address_space_management_functions"
+>Address Space Management Functions</A
+></H1
+><P
+>Address space management functions perform various operations or managements on logical address spaces. These functions are mainly realized by operating on MMUs or page tables, and offer address space configuration functions to set a task space, address space checking that checks access privilege, locking memory space (resident), and conversion and mapping between logical address and physical address.</P
+><P
+>These functions are used to not only implement system programs such as device drivers and subsystems but also to realize a virtual memory system by combining subsystems that process a demand paging related processing.</P
+><P
+>APIs for address space management functions are provided even for systems that do not use MMUs. In consideration of portability and expandability, it is preferable for applications to use these APIs appropriately even on the systems that do not use MMUs.</P
+><P
+>In T-Kernel, four levels from 0 to 3 (meaning privileged mode, user mode, etc.) are defined as the protection level at runtime, and also four levels from 0 to 3 are defined as the protection level of memory to be accessed. The currently running execution task can access only to the memory with the same or lower protection level. An MMU is responsible for checking the memory privileges at runtime. This function is useful for protecting a system such as OS from being illegally accessed by programs. To realize a memory access privileges check function, T-Kernel sets configuration of MMU and others appropriately.</P
+><P
+>Caller access privilege information of memory is held for each task to indicate the access right of a protection level immediately before an extended SVC is called. As the information indicates the protection level prior to an extended SVC, it may not be identical to the current protection level at runtime. For example, when a task that is running at protection level 3 calls an extended SVC that usually runs at protection level 0, the task will have an access right of protection level 3. When extended SVC (a) calls extended SVC (b), making a nested call, the caller access privilege information at the extended SVC (b) that is called in a nested manner has a protection level of immediately before the extended SVC (b) has been called, which means the protection level 0 under which the extended SVC (a) is running.</P
+><P
+>Caller access privilege information of memory is set as follows.<P
+></P
+><UL
+><LI
+><P
+>Immediately after a task is started, the protection level at runtime specified when the task was created is set as the caller access privilege information.</P
+></LI
+><LI
+><P
+>When an extended SVC is called, the protection level at the time of the call is set as the caller access privilege information.</P
+></LI
+><LI
+><P
+>Upon return from the extended SVC, the caller access privilege information reverts to that at the time the extended SVC was called.</P
+></LI
+><LI
+><P
+>&#13;	      When <A
+HREF="address_space_management_functions.html#SetTaskSpace"
+>SetTaskSpace()</A
+> is issued, the protection level of the specified task just before the call to an extended SVC is set as the caller access privilege information of the invoking task. When the call to extended SVC is nested, the protection level at runtime just before the last call to the extended SVC is set. When the specified task is running a task portion, the protection level at runtime specified when the task was created is set as the caller access privilege information of the running task.</P
+></LI
+></UL
+>
+      </P
+><P
+>Caller access privilege information of memory is maintained in order for extended SVC to support operations depending on the protection levels of callers. For example, <A
+HREF="address_space_management_functions.html#address_space_checking"
+>address space checking functions (ChkSpaceXXX)</A
+> can be used in extended SVC to check memory access privilege of the caller, as it utilizes caller access privilege information instead of current protection level at runtime.</P
+><DIV
+CLASS="section"
+><H2
+CLASS="section"
+><A
+NAME="address_space_configuration"
+>Address Space Configuration</A
+></H2
+><P
+>How to handle T-Kernel address space is explained in <A
+HREF="memory.html#address_space"
+>the Section called <I
+>Address Space</I
+> in the Chapter called <I
+>T-Kernel Concepts</I
+></A
+>. Address space configuration functions provide APIs for setting task address spaces and caller access privilege information.</P
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="SetTaskSpace"
+>SetTaskSpace - Set Task Space</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21487"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN21489"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = SetTaskSpace
+          </CODE
+>(ID tskid
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21496"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21498"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"><COL
+WIDTH="17%"><COL
+WIDTH="33%"><COL
+WIDTH="42%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ID</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>tskid</CODE
+>
+              </TD
+><TD
+>Task ID</TD
+><TD
+>Task ID of the task which has the source address space</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21511"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21513"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"
+TITLE="c1"><COL
+WIDTH="17%"
+TITLE="c2"><COL
+WIDTH="33%"
+TITLE="c3"><COL
+WIDTH="42%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21526"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21528"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_ID</SPAN
+>
+              </TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>tskid</CODE
+> is invalid</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_NOEXS</SPAN
+>
+              </TD
+><TD
+>Object does not exist (the task specified in <CODE
+CLASS="varname"
+>tskid</CODE
+> does not exist)</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OBJ</SPAN
+>
+              </TD
+><TD
+>&#13;                Invoking task specified by other than <TT
+CLASS="literal"
+>TSK_SELF</TT
+></TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21552"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21554"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21569"
+>Description</A
+></H4
+><P
+>Sets the task space and caller access privilege information of the invoking task according to the task specified in <CODE
+CLASS="varname"
+>tskid</CODE
+>. As a result, the task that executed this API has the same address space as the task with <CODE
+CLASS="varname"
+>tskid</CODE
+>, and the protection level of the specified task just before the call to an extended SVC is set as the caller access privilege information of the invoking task. When the call to extended SVC is nested, the protection level at runtime just before the last call to the extended SVC is set. When the specified task is running a task portion, the protection level at runtime specified when the specified task was created is set as the caller access privilege information of the invoking task.</P
+><P
+>Note that, even if the address space or caller access privilege information of the task <CODE
+CLASS="varname"
+>tskid</CODE
+> (target task) is changed after executing this API, the address space or caller access privilege information of the invoking task is not affected. This means that only the state of the target task at the time when executing this API is reflected to that of the invoking task. The invoking task does not follow the later states of the target task.</P
+><P
+>When this API is executed during an extended SVC and the extended SVC returns to the caller, its caller access privilege information is restored to the state prior to calling the extended SVC. However, its task space is not restored. The task space set by this API is still valid after the extended SVC returned to the caller.</P
+><P
+>&#13;        The task ID of the invoking task cannot be specified in <CODE
+CLASS="varname"
+>tskid</CODE
+>. If <TT
+CLASS="literal"
+>TSK_SELF</TT
+> is used to specify the invoking task, caller access privilege information is set to the currently running protection level; task space is not switched in this case.</P
+><P
+>Note that the protection level at runtime is not altered after changing caller access privilege information.</P
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21581"
+>Additional Notes</A
+></H4
+><P
+>&#13;        In the situation that a task A (a task that calls an extended SVC for the device management or subsystem) requests another task B to manage a device driver or subsystem, <A
+HREF="address_space_management_functions.html#SetTaskSpace"
+>SetTaskSpace()</A
+> is used to set the task space and caller access privilege information of the managing task B as the same as those of the requestor task A.</P
+><P
+>For example, it is assumed that the managing task B for the device driver reads the input data from the device and stores it in the buffer X specified by the requestor task A. If the address of the buffer X is included in the task space of the task A, and the requestor task A and the managing task B have different task spaces, the managing task B cannot access the buffer X and store the input data in it.</P
+><P
+>In such a case, the managing task B can execute <A
+HREF="address_space_management_functions.html#SetTaskSpace"
+>SetTaskSpace()</A
+> in advance to set its task space as the same as that of the requestor task A to access the buffer X. Since the caller access privilege information of the managing task B becomes the same as that of the requestor task A, it is checked appropriately when storing the input data in the buffer X.</P
+><P
+>Use <A
+HREF="tkernel_os_functions.html#tk_set_tsp"
+>tk_set_tsp</A
+> to set the task space only without setting the caller access privilege information.</P
+></DIV
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H2
+CLASS="section"
+><A
+NAME="address_space_checking"
+>Address Space Checking</A
+></H2
+><P
+>The following functions check whether access is allowed to the specified memory space, based on the current caller access privilege information.</P
+><P
+>APIs named ChkSpaceXXX() are provided for such checking. The last letter of API name means as follows:</P
+><P
+></P
+><UL
+><LI
+><P
+>R: Check for read access privilege.</P
+></LI
+><LI
+><P
+>RW: Check for read and write access privilege.</P
+></LI
+><LI
+><P
+>RE: Check for read and execute access privilege.</P
+></LI
+></UL
+><P
+>If the current caller access privilege information does not allow access to the target memory space, or memory does not exist in the target memory space, an error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned. The same error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned when the access is not allowed for a part of the target memory space, or a part of memory does not exist in the target memory space.</P
+><P
+>If the target memory space for checking is a task space, the currently set task space is used.</P
+><DIV
+CLASS="note"
+><P
+></P
+><TABLE
+CLASS="note"
+WIDTH="100%"
+BORDER="0"
+><TR
+><TD
+WIDTH="25"
+ALIGN="CENTER"
+VALIGN="TOP"
+><IMG
+SRC="../images/note.gif"
+HSPACE="5"
+ALT="Note"></TD
+><TH
+ALIGN="LEFT"
+VALIGN="MIDDLE"
+><B
+>Additional Notes</B
+></TH
+></TR
+><TR
+><TD
+>&nbsp;</TD
+><TD
+ALIGN="LEFT"
+VALIGN="TOP"
+><P
+>When a general application task A running at lower protection level requests a device driver or subsystem running at higher protection level for a processing, if a parameter or return parameter of the processing is placed in the memory space X, a check should be performed by the device driver or subsystem side to check if the requesting task A has access privileges for the memory space X. If this check is not performed, task A can, for example, easily access the disallowed memory space via a device driver or subsystem illegally. APIs for address space checking are functions that are assumed to be used to perform such a check in these situation.</P
+></TD
+></TR
+></TABLE
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="ChkSpaceR"
+>ChkSpaceR - Check Read Access Privilege</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21610"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN21612"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = ChkSpaceR
+          </CODE
+>(void *addr
+          , INT len
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21621"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21623"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"><COL
+WIDTH="17%"><COL
+WIDTH="33%"><COL
+WIDTH="42%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>addr</CODE
+>
+              </TD
+><TD
+>Memory Start Address</TD
+><TD
+>Start address of the target memory</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Size of the target memory (in bytes)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21642"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21644"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"
+TITLE="c1"><COL
+WIDTH="17%"
+TITLE="c2"><COL
+WIDTH="33%"
+TITLE="c3"><COL
+WIDTH="42%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21657"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21659"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>Memory cannot be accessed</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21672"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21674"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21689"
+>Description</A
+></H4
+><P
+>&#13;        Based on the current caller access privilege information, checks whether read access is allowed to the <CODE
+CLASS="varname"
+>len</CODE
+> bytes memory area from the address specified in <CODE
+CLASS="varname"
+>addr</CODE
+>. <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+> is returned if access is allowed; <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned otherwise.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="ChkSpaceRW"
+>ChkSpaceRW - Check Read-Write Access Privilege</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21698"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN21700"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = ChkSpaceRW
+          </CODE
+>(void *addr
+          , INT len
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21709"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21711"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"><COL
+WIDTH="17%"><COL
+WIDTH="33%"><COL
+WIDTH="42%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>addr</CODE
+>
+              </TD
+><TD
+>Memory Start Address</TD
+><TD
+>Start address of the target memory</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Size of the target memory (in bytes)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21730"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21732"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"
+TITLE="c1"><COL
+WIDTH="17%"
+TITLE="c2"><COL
+WIDTH="33%"
+TITLE="c3"><COL
+WIDTH="42%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21745"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21747"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>Memory cannot be accessed</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21760"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21762"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21777"
+>Description</A
+></H4
+><P
+>&#13;        Based on the current caller access privilege information, checks whether both read and write accesses are allowed to the <CODE
+CLASS="varname"
+>len</CODE
+> bytes memory area from the address specified in <CODE
+CLASS="varname"
+>addr</CODE
+>. <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+> is returned if both accesses are allowed; <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned if at least one is prohibited.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="ChkSpaceRE"
+>ChkSpaceRE - Check Read-Execute Access Privilege</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21786"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN21788"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = ChkSpaceRE
+          </CODE
+>(void *addr
+          , INT len
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21797"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21799"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"><COL
+WIDTH="17%"><COL
+WIDTH="33%"><COL
+WIDTH="42%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>addr</CODE
+>
+              </TD
+><TD
+>Memory Start Address</TD
+><TD
+>Start address of the target memory</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Size of the target memory (in bytes)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21818"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21820"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="8%"
+TITLE="c1"><COL
+WIDTH="17%"
+TITLE="c2"><COL
+WIDTH="33%"
+TITLE="c3"><COL
+WIDTH="42%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21833"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21835"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>Memory cannot be accessed</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21848"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21850"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21865"
+>Description</A
+></H4
+><P
+>&#13;        Based on the current caller access privilege information, checks whether read access is allowed to the <CODE
+CLASS="varname"
+>len</CODE
+> bytes memory area from the address specified in <CODE
+CLASS="varname"
+>addr</CODE
+> and whether that memory area can be executed as a program. <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+> is returned if both are allowed; <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned if at least one is prohibited.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="ChkSpaceBstrR"
+>ChkSpaceBstrR - Check Read Access Privilege (String)</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21874"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN21876"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>INT rlen = ChkSpaceBstrR
+          </CODE
+>(CONST UB *str
+          , INT max
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21885"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21887"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="21%"><COL
+WIDTH="14%"><COL
+WIDTH="29%"><COL
+WIDTH="36%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST UB*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>str</CODE
+>
+              </TD
+><TD
+>String</TD
+><TD
+>Start address of the target string</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>max</CODE
+>
+              </TD
+><TD
+>Max Length</TD
+><TD
+>Maximum length of the target string</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21906"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21908"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="21%"
+TITLE="c1"><COL
+WIDTH="14%"
+TITLE="c2"><COL
+WIDTH="29%"
+TITLE="c3"><COL
+WIDTH="36%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>rlen</CODE
+>
+              </TD
+><TD
+>Result Length</TD
+><TD
+>Length of the accessible string (in bytes)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21921"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21923"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>Memory cannot be accessed</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21932"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21934"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21949"
+>Description</A
+></H4
+><P
+>&#13;        Based on the current caller access privilege information, checks whether read access and write access is allowed to the memory area from <CODE
+CLASS="varname"
+>str</CODE
+> to the string termination ('\0') or to the number of characters (bytes) specified in <CODE
+CLASS="varname"
+>max</CODE
+>, whichever comes first. If <CODE
+CLASS="varname"
+>max</CODE
+> = 0 is set, privilege is checked up to the string termination.</P
+><P
+>If access is allowed, the length of the string (in bytes) is returned. If the string termination occurs before <CODE
+CLASS="varname"
+>max</CODE
+> bytes, the length to the character before '\0' is returned; if <CODE
+CLASS="varname"
+>max</CODE
+> characters are scanned before the string termination is seen, <CODE
+CLASS="varname"
+>max</CODE
+> is returned.</P
+><P
+>If access is prohibited, the error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="ChkSpaceBstrRW"
+>ChkSpaceBstrRW - Check Read-Write Access Privilege (String)</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21963"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN21965"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>INT rlen = ChkSpaceBstrRW
+          </CODE
+>(CONST UB *str
+          , INT max
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21974"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21976"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="21%"><COL
+WIDTH="14%"><COL
+WIDTH="29%"><COL
+WIDTH="36%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST UB*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>str</CODE
+>
+              </TD
+><TD
+>String</TD
+><TD
+>Start address of the target string</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>max</CODE
+>
+              </TD
+><TD
+>Max Length</TD
+><TD
+>Maximum length of the target string</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN21995"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN21997"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="21%"
+TITLE="c1"><COL
+WIDTH="14%"
+TITLE="c2"><COL
+WIDTH="29%"
+TITLE="c3"><COL
+WIDTH="36%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>rlen</CODE
+>
+              </TD
+><TD
+>Result Length</TD
+><TD
+>Length of the accessible string (in bytes)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22010"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22012"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>Memory cannot be accessed</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22021"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22023"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22038"
+>Description</A
+></H4
+><P
+>&#13;        Based on the current caller access privilege information, checks whether read access  and write access is allowed to the memory area from <CODE
+CLASS="varname"
+>str</CODE
+> to the string termination ('\0') or to the number of characters (bytes) specified in <CODE
+CLASS="varname"
+>max</CODE
+>, whichever comes first. If <CODE
+CLASS="varname"
+>max</CODE
+> = 0 is set, privilege is checked up to the string termination.</P
+><P
+>If both read and write access is allowed, the length of the string (bytes) is returned. If the string termination occurs before <CODE
+CLASS="varname"
+>max</CODE
+> bytes, the length to the character before '\0' is returned; if <CODE
+CLASS="varname"
+>max</CODE
+> characters are scanned before the string termination is seen, <CODE
+CLASS="varname"
+>max</CODE
+> is returned.</P
+><P
+>If at least one of read and write accesses is prohibited, the error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="ChkSpaceTstrR"
+>ChkSpaceTstrR - Check Read Access Privilege (TRON Code)</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22052"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN22054"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>INT rlen = ChkSpaceTstrR
+          </CODE
+>(CONST TC *str
+          , INT max
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22063"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22065"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="21%"><COL
+WIDTH="14%"><COL
+WIDTH="29%"><COL
+WIDTH="36%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST TC*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>str</CODE
+>
+              </TD
+><TD
+>String</TD
+><TD
+>Start address of the target string</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>max</CODE
+>
+              </TD
+><TD
+>Max Length</TD
+><TD
+>Maximum length of the target string</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22084"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22086"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="21%"
+TITLE="c1"><COL
+WIDTH="14%"
+TITLE="c2"><COL
+WIDTH="29%"
+TITLE="c3"><COL
+WIDTH="36%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>rlen</CODE
+>
+              </TD
+><TD
+>Result Length</TD
+><TD
+>Length of the accessible string (in TRON code characters)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22099"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22101"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>Memory cannot be accessed</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22110"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22112"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22127"
+>Description</A
+></H4
+><P
+>&#13;        Based on the current caller access privilege information, checks whether read access is allowed to the memory area from <CODE
+CLASS="varname"
+>str</CODE
+> to the TRON code string termination (<TT
+CLASS="literal"
+>TNULL</TT
+> = 0x0000) or to the number of characters (number of TRON code characters) specified in <CODE
+CLASS="varname"
+>max</CODE
+>, whichever comes first. If <CODE
+CLASS="varname"
+>max</CODE
+> = 0 is set, privilege is checked up to the string termination.</P
+><P
+>If access is allowed, the length of the string (number of TRON code characters) is returned. If the string termination occurs before <CODE
+CLASS="varname"
+>max</CODE
+> TRON code characters, the length to the character before <TT
+CLASS="literal"
+>TNULL</TT
+> is returned; if <CODE
+CLASS="varname"
+>max</CODE
+> characters are scanned before the string termination is seen, <CODE
+CLASS="varname"
+>max</CODE
+> is returned.</P
+><P
+>If access is prohibited, the error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned.</P
+><P
+>&#13;        <CODE
+CLASS="varname"
+>str</CODE
+> must be an even-numbered address.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="ChkSpaceTstrRW"
+>ChkSpaceTstrRW - Check Read-Write Access Privilege (TRON Code)</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22145"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN22147"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>INT rlen = ChkSpaceTstrRW
+          </CODE
+>(CONST TC *str
+          , INT max
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22156"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22158"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="21%"><COL
+WIDTH="14%"><COL
+WIDTH="29%"><COL
+WIDTH="36%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST TC*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>str</CODE
+>
+              </TD
+><TD
+>String</TD
+><TD
+>Start address of the target string</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>max</CODE
+>
+              </TD
+><TD
+>Max Length</TD
+><TD
+>Maximum length of the target string (in TRON code characters)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22177"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22179"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="21%"
+TITLE="c1"><COL
+WIDTH="14%"
+TITLE="c2"><COL
+WIDTH="29%"
+TITLE="c3"><COL
+WIDTH="36%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>rlen</CODE
+>
+              </TD
+><TD
+>Result Length</TD
+><TD
+>Length of the accessible string</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22192"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22194"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>Memory cannot be accessed</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22203"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22205"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22220"
+>Description</A
+></H4
+><P
+>&#13;        Based on the current caller access privilege information, checks whether read access is and write access allowed to the memory area from <CODE
+CLASS="varname"
+>str</CODE
+> to the TRON code string termination (<TT
+CLASS="literal"
+>TNULL</TT
+> = 0x0000) or to the number of characters (number of TRON code characters) specified in <CODE
+CLASS="varname"
+>max</CODE
+>, whichever comes first. If <CODE
+CLASS="varname"
+>max</CODE
+> = 0 is set, privilege is checked up to the string termination.</P
+><P
+>If both read and write access is allowed, the length of the string (number of TRON code characters) is returned. If the string termination occurs before <CODE
+CLASS="varname"
+>max</CODE
+> TRON code characters, the length to the character before <TT
+CLASS="literal"
+>TNULL</TT
+> is returned; if <CODE
+CLASS="varname"
+>max</CODE
+> characters are scanned before the string termination is seen, <CODE
+CLASS="varname"
+>max</CODE
+> is returned.</P
+><P
+>If at least one of read and write accesses is prohibited, the error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned.</P
+><P
+>&#13;        <CODE
+CLASS="varname"
+>str</CODE
+> must be an even-numbered address.</P
+></DIV
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H2
+CLASS="section"
+><A
+NAME="logical_address_space_management"
+>Logical Address Space Management</A
+></H2
+><P
+>Logical address space management functions provide APIs relating to converting address (conversion from a logical address to a physical address), making memory resident, and setting memory access privileges.</P
+><P
+>T-Kernel performs the address conversion (conversion from a logical address to a physical address) using MMUs in order to manage the access privileges for memory, realize a task space, and use memory efficiently. While usual programs does not need to handle any physical address because they are running in a logical address space, some system programs that directly operate a hardware device such as a device driver that performs DMA transfer may handle physical addresses.  Since mapping between a logical address and a physical address must be retrieved or set, <A
+HREF="address_space_management_functions.html#CnvPhysicalAddr"
+>CnvPhysicalAddr()</A
+>, <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+>, and <A
+HREF="address_space_management_functions.html#UnmapMemory"
+>UnmapMemory()</A
+> are provided as APIs for these operations.</P
+><P
+>When a virtual memory system is constructed on T-Kernel, a situation occurs where memory being accessed from program A does not physically exist in main memory (paged out state). When there is an access to the paged-out memory, in the case of some CPU, an MMU detects the access and raises a page fault CPU exception, letting the virtual memory system that processes the exception returns (pages in) the paged out memory content from an external disk (secondary storage device) to memory. As this processing is performed, program A can proceed with its processing regardless of whether the accessed memory is paged out or not. This is the general implementation method of a virtual memory system.</P
+><P
+>The above page-in processing cannot be performed when a page fault occurs, however, for those programs which are during execution of task-independent portion, dispatch disabled, or interrupts disabled. For this reason, to avoid page faults during execution of a program, all the memory to be accessed must be made resident in advance by paging them in. The same action also needs to be performed when performing a DMA transfer or executing a strictly time-constrained program. <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> for locking (making resident) memory space and <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> for releasing the locked memory space are provided as APIs for this kind of situation.</P
+><P
+>In addition to this, <A
+HREF="address_space_management_functions.html#GetSpaceInfo"
+>GetSpaceInfo()</A
+> to retrieve various information on address space, <A
+HREF="address_space_management_functions.html#SetMemoryAccess"
+>SetMemoryAccess()</A
+> to set memory access privileges, etc. are provided as APIs.</P
+><P
+>APIs that perform processing related to DMA transfer also perform memory cache control optimized to the DMA transfer. Specifically, when performing a conversion from a logical address to a physical address using <A
+HREF="address_space_management_functions.html#CnvPhysicalAddr"
+>CnvPhysicalAddr()</A
+>, memory caching for the target memory space is turned off so that DMA transfer can be performed. After completing the DMA transfer, making memory nonresident by executing <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> returns memory caching to the on state.</P
+><DIV
+CLASS="note"
+><P
+></P
+><TABLE
+CLASS="note"
+WIDTH="100%"
+BORDER="0"
+><TR
+><TD
+WIDTH="25"
+ALIGN="CENTER"
+VALIGN="TOP"
+><IMG
+SRC="../images/note.gif"
+HSPACE="5"
+ALT="Note"></TD
+><TH
+ALIGN="LEFT"
+VALIGN="MIDDLE"
+><B
+>Additional Notes</B
+></TH
+></TR
+><TR
+><TD
+>&nbsp;</TD
+><TD
+ALIGN="LEFT"
+VALIGN="TOP"
+><P
+>T-Kernel/SM sets or operates MMUs and page tables in order to manage correspondence relationship (mapping) between a logical space and a physical space, memory access privileges, page nonexistence, making a page resident, etc. However, T-Kernel is not the sole entity to realize a virtual memory system. In order to actually realize a virtual memory system, other various processings such as page in/out between the physical memory and the disk (secondary storage device) are required. These processings are performed by subsystems (part of T-Kernel Extension) for realizing a virtual memory system rather than T-Kernel itself.</P
+></TD
+></TR
+></TABLE
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="LockSpace"
+>LockSpace - Lock Memory Space</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22258"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN22260"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = LockSpace
+          </CODE
+>(CONST void *addr
+          , INT len
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22269"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22271"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"><COL
+WIDTH="15%"><COL
+WIDTH="31%"><COL
+WIDTH="38%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>addr</CODE
+>
+              </TD
+><TD
+>Memory Start Address</TD
+><TD
+>Start address of memory to be locked</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Size of memory to be locked (in bytes)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22290"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22292"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"
+TITLE="c1"><COL
+WIDTH="15%"
+TITLE="c2"><COL
+WIDTH="31%"
+TITLE="c3"><COL
+WIDTH="38%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22305"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22307"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+>
+              </TD
+><TD
+>Parameter error (<CODE
+CLASS="varname"
+>len</CODE
+> ≦ 0)</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>An area out of the memory space is specified</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_NOMEM</SPAN
+>
+              </TD
+><TD
+>Insufficient memory (page in memory for resident cannot be allocated)</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_LIMIT</SPAN
+>
+              </TD
+><TD
+>Lock attempts exceed the upper limit of the number of locks</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22333"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22335"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22350"
+>Description</A
+></H4
+><P
+>Locks (makes resident) the <CODE
+CLASS="varname"
+>len</CODE
+> bytes memory area from the logical address <CODE
+CLASS="varname"
+>addr</CODE
+> (target area). After making an area resident with this API, the target area will not be paged out, and is always mapped to a physical address space and allocated to the real memory (physical memory).</P
+><P
+>When a part of the target area has been paged out, it is paged in before making the area resident. If the real memory cannot be allocated for paging in, the error code <SPAN
+CLASS="errorname"
+>E_NOMEM</SPAN
+> is returned.</P
+><P
+><A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> can be executed more than once for the same memory area. In this case, the number of <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> operations is counted and the same number of <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> operations can make the area nonresident. That is, the resident state can be nested by <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+>. However, there is an implementation-dependent upper limit to the nesting depth (difference between the numbers of <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> and <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> operations). If <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> is executed exceeding the upper limit, the error code <SPAN
+CLASS="errorname"
+>E_LIMIT</SPAN
+> is returned.</P
+><P
+>&#13;        If 0 or less is specified in <CODE
+CLASS="varname"
+>len</CODE
+>, the error code <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+> is returned. If the target area includes an area out of the memory space (logical address that is not assumed to be allocated to memory), the error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned.</P
+><P
+>The lock operation (making resident) with this API is performed in units of page, using the MMU function. Therefore, if <CODE
+CLASS="varname"
+>addr</CODE
+> is not the start address of a page or <CODE
+CLASS="varname"
+>len</CODE
+> is not an integral multiple of the page size, the entire pages containing the range specified by <CODE
+CLASS="varname"
+>addr</CODE
+> and <CODE
+CLASS="varname"
+>len</CODE
+> are taken as the target area. For example, if 1 is specified in <CODE
+CLASS="varname"
+>len</CODE
+>, one page area is locked.</P
+><P
+>In a system without MMU, all the memory can be considered resident. Thus, no specific operation must be performed in <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+>, but <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+> must be returned rather than an error code, in consideration of compatibility with a system using MMU. In a system without MMU, whether or not to check errors such as <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+> is implementation-dependent.</P
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22380"
+>Additional Notes</A
+></H4
+><P
+>&#13;        Among memory resident operations with <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+>, the page-in and some other operations are performed by calling the subsystem to realize a virtual memory system. The calling interface is implementation-dependent.</P
+><P
+>&#13;        An area in  logical address space allocated by <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+> must not be included in the target area for <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+>. The subsequent correct behavior of the whole system in such a case is not guaranteed.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="UnlockSpace"
+>UnlockSpace - Unlock Memory Space</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22389"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN22391"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = UnlockSpace
+          </CODE
+>(CONST void *addr
+          , INT len
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22400"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22402"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"><COL
+WIDTH="15%"><COL
+WIDTH="31%"><COL
+WIDTH="38%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>addr</CODE
+>
+              </TD
+><TD
+>Memory Start Address</TD
+><TD
+>Start address of memory to be unlocked</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Size of memory to be unlocked (in bytes)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22421"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22423"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"
+TITLE="c1"><COL
+WIDTH="15%"
+TITLE="c2"><COL
+WIDTH="31%"
+TITLE="c3"><COL
+WIDTH="38%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22436"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22438"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+>
+              </TD
+><TD
+>Parameter error (<CODE
+CLASS="varname"
+>len</CODE
+> ≦ 0)</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>An area out of the memory space is specified</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_LIMIT</SPAN
+>
+              </TD
+><TD
+>Non-locked area was specified</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22460"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22462"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22477"
+>Description</A
+></H4
+><P
+>Unlocks (makes nonresident) the <CODE
+CLASS="varname"
+>len</CODE
+> bytes area from the logical address <CODE
+CLASS="varname"
+>addr</CODE
+> (target area). After being made nonresident with this API, the target area will be subject to page-out.</P
+><P
+>If the memory cache mode was off for the target area, it is turned on.</P
+><P
+>The target area must be the same area that was specified when <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> was issued to lock it. Note that it is not possible to unlock just a part of a locked area. In addition, T-Kernel cannot detect such an operation as an error. The caller is responsible for specifying the same area.</P
+><P
+>When <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> was executed more than once for the same memory area, the same number of <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> operations can make it nonresident. <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> returns <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+> rather than an error even if the memory area is not made nonresident because the number of <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> operations does not reach the number of <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> operations. On the other hand, if a non-locked area is specified for the target area, <SPAN
+CLASS="errorname"
+>E_LIMIT</SPAN
+> is returned as the lock count error.</P
+><P
+>&#13;        If 0 or less is specified in <CODE
+CLASS="varname"
+>len</CODE
+>, the error code <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+> is returned. If the target area includes an area out of the memory space (logical address that is not assumed to be allocated to memory), the error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned.</P
+><P
+>The unlock operation (making nonresident) with this API is performed in units of page, using the MMU function. Therefore, if <CODE
+CLASS="varname"
+>addr</CODE
+> is not the start address of a page or <CODE
+CLASS="varname"
+>len</CODE
+> is not an integral multiple of the page size, the entire pages containing the range specified by <CODE
+CLASS="varname"
+>addr</CODE
+> and <CODE
+CLASS="varname"
+>len</CODE
+> are taken as the target area. For example, if 1 is specified in <CODE
+CLASS="varname"
+>len</CODE
+>, one page area is unlocked.</P
+><P
+>In a system without MMU, all the memory can be considered resident. Thus, no specific operation must be performed in <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> as well as <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+>, but <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+> must be returned rather than an error code, in consideration of compatibility with a system using MMU. In a system without MMU, whether or not to check errors such as <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+> is implementation-dependent.</P
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22508"
+>Additional Notes</A
+></H4
+><P
+>&#13;        A logical address area allocated by <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+> must not be included in the target area for <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+>. The subsequent correct behavior of the whole system is not guaranteed in such a case.</P
+><P
+>When performing the DMA transfer, the buffer memory area must be made resident and the buffer physical address must be set on the DMA controller after turning off the memory cache mode setting. Normal steps are as follows:</P
+><P
+></P
+><OL
+TYPE="1"
+><LI
+><P
+>&#13;            Use <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> to make the buffer resident.</P
+></LI
+><LI
+><P
+>&#13;            Use <A
+HREF="address_space_management_functions.html#CnvPhysicalAddr"
+>CnvPhysicalAddr()</A
+> to get the buffer physical address and turn off the buffer memory cache mode setting.</P
+></LI
+><LI
+><P
+>Perform the DMA transfer between the buffer and the I/O device.</P
+></LI
+><LI
+><P
+>&#13;            Use <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> to make the buffer nonresident and turn on the buffer memory cache mode setting.</P
+></LI
+></OL
+><P
+><A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> always turns on the memory cache mode setting regardless of previously issued APIs as shown above. Note that the memory cache mode setting may be changed by executing <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+>.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="CnvPhysicalAddr"
+>CnvPhysicalAddr - Get Physical Address</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22531"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN22533"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>INT rlen = CnvPhysicalAddr
+          </CODE
+>(CONST void *vaddr
+          , INT len
+          , void **paddr
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22544"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22546"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"><COL
+WIDTH="15%"><COL
+WIDTH="31%"><COL
+WIDTH="38%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>vaddr</CODE
+>
+              </TD
+><TD
+>Virtual Address</TD
+><TD
+>Logical address of the source</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Memory area size (in bytes)</TD
+></TR
+><TR
+><TD
+>void**</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>paddr</CODE
+>
+              </TD
+><TD
+>Pointer to Physical Address</TD
+><TD
+>Pointer to the area to return the physical address corresponding to the logical address</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22571"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22573"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"
+TITLE="c1"><COL
+WIDTH="15%"
+TITLE="c2"><COL
+WIDTH="31%"
+TITLE="c3"><COL
+WIDTH="38%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>rlen</CODE
+>
+              </TD
+><TD
+>Result Length</TD
+><TD
+>Size of contiguous physical address area (in bytes)</TD
+></TR
+><TR
+><TD
+COLSPAN="2"
+ALIGN="right"
+>or</TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+><TR
+><TD
+>void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>paddr</CODE
+>
+              </TD
+><TD
+>Physical Address</TD
+><TD
+>Physical address corresponding to the logical address</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22596"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22598"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+>
+              </TD
+><TD
+>Parameter error (cache of the target area cannot be controlled)</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>An area out of the memory space is specified</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22615"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22617"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22632"
+>Description</A
+></H4
+><P
+>Gets the physical address corresponding to the logical address <CODE
+CLASS="varname"
+>vaddr</CODE
+>, returning the result in <CODE
+CLASS="varname"
+>paddr</CODE
+>. Also returns the contiguous size (in bytes) of the corresponding physical address in the return code <CODE
+CLASS="varname"
+>rlen</CODE
+>, within the <CODE
+CLASS="varname"
+>len</CODE
+> bytes memory area from <CODE
+CLASS="varname"
+>vaddr</CODE
+>. That is, the contiguous correspondence between the logical address and the physical address exists only for <CODE
+CLASS="varname"
+>rlen</CODE
+> in size (<CODE
+CLASS="varname"
+>rlen</CODE
+>≦<CODE
+CLASS="varname"
+>len</CODE
+>). The contiguous area in the logical address space from <CODE
+CLASS="varname"
+>vaddr</CODE
+> for <CODE
+CLASS="varname"
+>rlen</CODE
+> corresponds to the contiguous area in the physical address space from <CODE
+CLASS="varname"
+>paddr</CODE
+> for <CODE
+CLASS="varname"
+>rlen</CODE
+>.</P
+><P
+>Also turns off the memory cache mode setting for the physical address area from <CODE
+CLASS="varname"
+>paddr</CODE
+> for <CODE
+CLASS="varname"
+>rlen</CODE
+> (target area). This assumes that the DMA transfer is performed after executing <A
+HREF="address_space_management_functions.html#CnvPhysicalAddr"
+>CnvPhysicalAddr()</A
+>. If it is not possible to make memory cached off partly by a hardware limitation, this API flush the cache memory (that is, write back it and invalidate it).</P
+><P
+>&#13;        <A
+HREF="address_space_management_functions.html#CnvPhysicalAddr"
+>CnvPhysicalAddr()</A
+> does not make the target area resident. Before performing the DMA transfer, the buffer area must be made resident (locked) by separately issuing <A
+HREF="address_space_management_functions.html#LockSpace"
+>LockSpace()</A
+> for the buffer area.</P
+><P
+>&#13;        If 0 or less is specified in <CODE
+CLASS="varname"
+>len</CODE
+>, the error code <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+> is returned. If the <CODE
+CLASS="varname"
+>len</CODE
+> bytes memory area from <CODE
+CLASS="varname"
+>vaddr</CODE
+> includes an area out of the memory space (logical address that is not assumed to be allocated to memory), the error code <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+> is returned.</P
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22660"
+>Additional Notes</A
+></H4
+><P
+>&#13;        The <A
+HREF="address_space_management_functions.html#CnvPhysicalAddr"
+>CnvPhysicalAddr()</A
+> API is intended to be used for preparing the DMA transfer. For concrete usage for the DMA transfer, see the additional note for <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+>.</P
+><P
+>&#13;        For the target area of <A
+HREF="address_space_management_functions.html#CnvPhysicalAddr"
+>CnvPhysicalAddr()</A
+>, it is best to set the memory attribute that guarantees the completion of memory access in addition to turning off the cache mode setting.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="MapMemory"
+>MapMemory - Map Memory</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22669"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN22671"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = MapMemory
+          </CODE
+>(CONST void *paddr
+          , INT len
+          , UINT attr
+          , void **laddr
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22684"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22686"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"><COL
+WIDTH="15%"><COL
+WIDTH="31%"><COL
+WIDTH="38%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>paddr</CODE
+>
+              </TD
+><TD
+>Physical Address</TD
+><TD
+>Physical address to be mapped</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Size of memory to be mapped (in bytes)</TD
+></TR
+><TR
+><TD
+>UINT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>attr</CODE
+>
+              </TD
+><TD
+>Attribute</TD
+><TD
+>Memory attribute for mapping</TD
+></TR
+><TR
+><TD
+>void**</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>laddr</CODE
+>
+              </TD
+><TD
+>Pointer to Logical Address</TD
+><TD
+>Pointer to the area to return the mapped logical address</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22717"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22719"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"
+TITLE="c1"><COL
+WIDTH="15%"
+TITLE="c2"><COL
+WIDTH="31%"
+TITLE="c3"><COL
+WIDTH="38%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+><TR
+><TD
+>void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>laddr</CODE
+>
+              </TD
+><TD
+>Logical Address</TD
+><TD
+>Mapped logical address</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22738"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22740"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+>
+              </TD
+><TD
+>Parameter error (<CODE
+CLASS="varname"
+>len</CODE
+> ≦ 0)</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_LIMIT</SPAN
+>
+              </TD
+><TD
+>Insufficient logical address space to be mapped</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_NOMEM</SPAN
+>
+              </TD
+><TD
+>Insufficient real memory for allocating or insufficient memory for managing logical address space</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22762"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22764"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22779"
+>Description</A
+></H4
+><P
+>Maps the <CODE
+CLASS="varname"
+>len</CODE
+> bytes contiguous area from the physical address <CODE
+CLASS="varname"
+>paddr</CODE
+> to a logical address space and returns the mapped logical start address in <CODE
+CLASS="varname"
+>laddr</CODE
+>. The mapped memory area is made resident (locked). The attributes specified in <CODE
+CLASS="varname"
+>attr</CODE
+> are set for the mapped memory area.</P
+><P
+>&#13;        The following attributes can be specified in <CODE
+CLASS="varname"
+>attr</CODE
+>:</P
+><PRE
+CLASS="synopsis"
+>attr := (MM_USER || MM_SYSTEM) | [MM_READ] | [MM_WRITE] | [MM_EXECUTE] | [MM_CDIS]</PRE
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22789"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <TT
+CLASS="literal"
+>MM_USER</TT
+>
+              </TD
+><TD
+>User level access</TD
+></TR
+><TR
+><TD
+>&#13;                <TT
+CLASS="literal"
+>MM_SYSTEM</TT
+>
+              </TD
+><TD
+>System level access</TD
+></TR
+><TR
+><TD
+>&#13;                <TT
+CLASS="literal"
+>MM_READ</TT
+>
+              </TD
+><TD
+>Read access</TD
+></TR
+><TR
+><TD
+>&#13;                <TT
+CLASS="literal"
+>MM_WRITE</TT
+>
+              </TD
+><TD
+>Write access</TD
+></TR
+><TR
+><TD
+>&#13;                <TT
+CLASS="literal"
+>MM_EXECUTE</TT
+>
+              </TD
+><TD
+>Execution</TD
+></TR
+><TR
+><TD
+>&#13;                <TT
+CLASS="literal"
+>MM_CDIS</TT
+>
+              </TD
+><TD
+>Disable cache</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+><P
+>Other attributes may be specified depending on the hardware or implementation.</P
+><P
+>&#13;        If <TT
+CLASS="literal"
+>NULL</TT
+> is specified in <CODE
+CLASS="varname"
+>paddr</CODE
+>, the actual contiguous <CODE
+CLASS="varname"
+>len</CODE
+> bytes physical memory is allocated for address and the real memory physical address space is mapped to the logical address space.</P
+><P
+>&#13;        If 0 or less is specified in <CODE
+CLASS="varname"
+>len</CODE
+>, the error code <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+> is returned. If the allocation fails due to insufficient mapped logical address space, the error code <SPAN
+CLASS="errorname"
+>E_LIMIT</SPAN
+> is returned. If the memory required to manage the logical address space cannot be allocated or the real memory cannot be allocated when <TT
+CLASS="literal"
+>NULL</TT
+> is specified in <CODE
+CLASS="varname"
+>paddr</CODE
+>, the error code <SPAN
+CLASS="errorname"
+>E_NOMEM</SPAN
+> is returned.</P
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22830"
+>Additional Notes</A
+></H4
+><P
+>&#13;        <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+> has the function to map the space for an I/O device (Video RAM etc.) located in the physical address space to the logical address space that can be accessed directly from a program such as a device driver.</P
+><P
+>The mapped logical address <CODE
+CLASS="varname"
+>laddr</CODE
+> is automatically allocated during execution of this API. The mapped logical address cannot be specified.</P
+><P
+>An address within the system memory managed by T-Kernel cannot be specified in <CODE
+CLASS="varname"
+>paddr</CODE
+>. When you want to reserve the system memory with <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+>, specify <TT
+CLASS="literal"
+>NULL</TT
+> in <CODE
+CLASS="varname"
+>paddr</CODE
+> to use the system memory that is automatically allocated by T-Kernel.</P
+><P
+>&#13;        Values corresponding to symbols (mnemonics) for attributes specified in <CODE
+CLASS="varname"
+>attr</CODE
+> may vary depending on implementation. Therefore, the above symbols should be used for <CODE
+CLASS="varname"
+>attr</CODE
+>, in consideration of compatibility.</P
+><P
+><A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+> must not be executed for the physical address area that is already a target of <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+>. The memory allocated by <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+> is a resident memory and cannot be made nonresident, so <A
+HREF="address_space_management_functions.html#UnlockSpace"
+>UnlockSpace()</A
+> should not be called to make it nonresident. The caller is responsible for preventing such usage.</P
+><P
+>&#13;        After executing <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+>, directly accessing <CODE
+CLASS="varname"
+>paddr</CODE
+> or subsequent physical address using other method rather than via the logical address allocated as <CODE
+CLASS="varname"
+>laddr</CODE
+> may cause cache inconsistency or other problem. With such an access, the caller is responsible for paying careful attention to data consistency.</P
+><P
+>&#13;        If <TT
+CLASS="literal"
+>MM_CDIS</TT
+> is specified for <CODE
+CLASS="varname"
+>attr</CODE
+>, the memory attribute should guarantee the completion of memory access in addition to not using cache.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="UnmapMemory"
+>UnmapMemory - Unmap Memory</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22858"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN22860"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = UnmapMemory
+          </CODE
+>(CONST void *laddr
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22867"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22869"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"><COL
+WIDTH="15%"><COL
+WIDTH="31%"><COL
+WIDTH="38%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>laddr</CODE
+>
+              </TD
+><TD
+>Logical Address</TD
+><TD
+>Logical address to be unmapped</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22882"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22884"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"
+TITLE="c1"><COL
+WIDTH="15%"
+TITLE="c2"><COL
+WIDTH="31%"
+TITLE="c3"><COL
+WIDTH="38%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22897"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22899"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+>
+              </TD
+><TD
+>Parameter error (invalid <CODE
+CLASS="varname"
+>laddr</CODE
+>)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22913"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22915"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22930"
+>Description</A
+></H4
+><P
+>&#13;        Unmaps (releases) a logical address area allocated by <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+>. The logical address of the area to be unmapped is specified in <CODE
+CLASS="varname"
+>laddr</CODE
+>. It must be the value retrieved from the return parameter <CODE
+CLASS="varname"
+>laddr</CODE
+> of <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+>.</P
+><P
+>&#13;        If <CODE
+CLASS="varname"
+>paddr</CODE
+> = <TT
+CLASS="literal"
+>NULL</TT
+> is specified to allocate the real memory when executing <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory()</A
+>, it is also released by executing <A
+HREF="address_space_management_functions.html#UnmapMemory"
+>UnmapMemory()</A
+>. </P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="GetSpaceInfo"
+>GetSpaceInfo - Get Various Information about Address Space</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22944"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN22946"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>ER ercd = GetSpaceInfo
+          </CODE
+>(CONST void *addr
+          , INT len
+          , T_SPINFO *pk_spinfo
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22957"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22959"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"><COL
+WIDTH="15%"><COL
+WIDTH="31%"><COL
+WIDTH="38%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>addr</CODE
+>
+              </TD
+><TD
+>Start Address</TD
+><TD
+>Start logical address to get the information for</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Space size to get the information for (in bytes)</TD
+></TR
+><TR
+><TD
+>T_SPINFO*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>pk_spinfo</CODE
+>
+              </TD
+><TD
+>Packet to Return Address Space Info</TD
+><TD
+>Pointer to the area to return the address space information</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN22984"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN22986"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"
+TITLE="c1"><COL
+WIDTH="15%"
+TITLE="c2"><COL
+WIDTH="31%"
+TITLE="c3"><COL
+WIDTH="38%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>ER</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>ercd</CODE
+>
+              </TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+><P
+>&#13;        <CODE
+CLASS="varname"
+>pk_spinfo</CODE
+> Detail:</P
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN23001"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"
+TITLE="c1"><COL
+WIDTH="15%"
+TITLE="c2"><COL
+WIDTH="31%"
+TITLE="c3"><COL
+WIDTH="38%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>paddr</CODE
+>
+              </TD
+><TD
+>Physical Address</TD
+><TD
+>&#13;                Physical address corresponding to <CODE
+CLASS="varname"
+>addr</CODE
+></TD
+></TR
+><TR
+><TD
+>void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>page</CODE
+>
+              </TD
+><TD
+>Page Start Address</TD
+><TD
+>&#13;                Start physical address of the page that <CODE
+CLASS="varname"
+>addr</CODE
+> belongs to</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>pagesz</CODE
+>
+              </TD
+><TD
+>Page Size</TD
+><TD
+>Page size (in bytes)</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>cachesz</CODE
+>
+              </TD
+><TD
+>Cache Line Size</TD
+><TD
+>Cache line size (in bytes)</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>cont</CODE
+>
+              </TD
+><TD
+>Continuous Length</TD
+><TD
+>Contiguous physical address space size (in bytes)</TD
+></TR
+><TR
+><TD
+COLSPAN="4"
+>(Other implementation-dependent parameters may be added beyond this point.)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23042"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN23044"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+>
+              </TD
+><TD
+>Parameter error (<CODE
+CLASS="varname"
+>addr</CODE
+>, <CODE
+CLASS="varname"
+>len</CODE
+>, or <CODE
+CLASS="varname"
+>pk_spinfo</CODE
+> is invalid or cannot be used)</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_MACV</SPAN
+>
+              </TD
+><TD
+>Memory cannot be accessed; memory access privilege error</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23064"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN23066"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23081"
+>Description</A
+></H4
+><P
+>Gets the address space information about the <CODE
+CLASS="varname"
+>len</CODE
+> bytes space from the logical address <CODE
+CLASS="varname"
+>addr</CODE
+> and returns it in the return parameter <CODE
+CLASS="varname"
+>pk_spinfo</CODE
+>. Returns the physical address corresponding to <CODE
+CLASS="varname"
+>addr</CODE
+> in <CODE
+CLASS="varname"
+>paddr</CODE
+>. Returns the start physical address of the page that <CODE
+CLASS="varname"
+>addr</CODE
+> belongs to in <CODE
+CLASS="varname"
+>page</CODE
+>.</P
+><P
+>&#13;        Returns the page size in <CODE
+CLASS="varname"
+>pagesz</CODE
+>. The page size is defined in MMU and the same value as is used as unit for setting the memory access permission in <A
+HREF="address_space_management_functions.html#SetMemoryAccess"
+>SetMemoryAccess()</A
+> or the cache mode in <A
+HREF="memory_cache_control_functions.html#SetCacheMode"
+>SetCacheMode()</A
+>.</P
+><P
+>&#13;        Returns the cache line size in <CODE
+CLASS="varname"
+>cachesz</CODE
+>. The cache line size is the same value as is used as unit for controlling the cache in <A
+HREF="memory_cache_control_functions.html#ControlCache"
+>ControlCache()</A
+>.</P
+><P
+>&#13;        Returns the contiguous size (in bytes) of the corresponding physical address in <CODE
+CLASS="varname"
+>cont</CODE
+>, within the <CODE
+CLASS="varname"
+>len</CODE
+> bytes space from <CODE
+CLASS="varname"
+>addr</CODE
+>. That is, the contiguous correspondence between the logical address and the physical address exists only for <CODE
+CLASS="varname"
+>cont</CODE
+> in size (<CODE
+CLASS="varname"
+>cont</CODE
+>≦<CODE
+CLASS="varname"
+>len</CODE
+>). The contiguous area in the logical address space from <CODE
+CLASS="varname"
+>addr</CODE
+> for <CODE
+CLASS="varname"
+>cont</CODE
+> corresponds to the contiguous area in the physical address space from <CODE
+CLASS="varname"
+>paddr</CODE
+> for <CODE
+CLASS="varname"
+>cont</CODE
+>.</P
+><P
+>If a paged out area exists in the range, physical addresses up to just before it are considered contiguous. Particularly, if a page to which <CODE
+CLASS="varname"
+>addr</CODE
+> belongs is paged out, <CODE
+CLASS="varname"
+>cont</CODE
+> = 0 is returned. In this case, <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+> is returned in the return code <CODE
+CLASS="varname"
+>ercd</CODE
+> and the contents other than <CODE
+CLASS="varname"
+>cont</CODE
+> in the return parameters of <CODE
+CLASS="varname"
+>pk_spinfo</CODE
+> are undefined.</P
+><P
+>&#13;        If 0 or less is specified in <CODE
+CLASS="varname"
+>len</CODE
+>, the error code <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+> is returned. When an error occurs, the contents set in <CODE
+CLASS="varname"
+>pk_spinfo</CODE
+> are undefined.</P
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23120"
+>Difference from T-Kernel 1.0</A
+></H4
+><P
+>This API was added in T-Kernel 2.0.</P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H3
+CLASS="section"
+><A
+NAME="SetMemoryAccess"
+>SetMemoryAccess - Set Memory Access Privilege</A
+></H3
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23125"
+>C Language Interface</A
+></H4
+><DIV
+CLASS="funcsynopsis"
+><P
+></P
+><A
+NAME="AEN23127"
+></A
+><PRE
+CLASS="funcsynopsisinfo"
+>#include &#60;tk/tkernel.h&#62;</PRE
+><P
+><CODE
+><CODE
+CLASS="FUNCDEF"
+>INT rlen = SetMemoryAccess
+          </CODE
+>(CONST void *addr
+          , INT len
+          , UINT mode
+          );</CODE
+></P
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23138"
+>Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN23140"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"><COL
+WIDTH="15%"><COL
+WIDTH="31%"><COL
+WIDTH="38%"><TBODY
+VALIGN="top"
+><TR
+><TD
+>CONST void*</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>addr</CODE
+>
+              </TD
+><TD
+>Start Address</TD
+><TD
+>Start logical address of the memory area to set the access permission for</TD
+></TR
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>len</CODE
+>
+              </TD
+><TD
+>Length</TD
+><TD
+>Size of the memory area to set the access permission for (in bytes)</TD
+></TR
+><TR
+><TD
+>UINT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>mode</CODE
+>
+              </TD
+><TD
+>Memory Access Mode</TD
+><TD
+>Mode indicating the memory access permission to be set</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23165"
+>Return Parameter</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN23167"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="15%"
+TITLE="c1"><COL
+WIDTH="15%"
+TITLE="c2"><COL
+WIDTH="31%"
+TITLE="c3"><COL
+WIDTH="38%"
+TITLE="c4"><TBODY
+VALIGN="top"
+><TR
+><TD
+>INT</TD
+><TD
+>&#13;                <CODE
+CLASS="varname"
+>rlen</CODE
+>
+              </TD
+><TD
+>Result Length</TD
+><TD
+>Size of the area for which the memory access permission could be set (in bytes)</TD
+></TR
+><TR
+><TD
+COLSPAN="2"
+ALIGN="right"
+>or</TD
+><TD
+>Error Code</TD
+><TD
+>Error code</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23184"
+>Error Code</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN23186"
+></A
+><TABLE
+BORDER="0"
+FRAME="void"
+RULES="none"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="17%"
+TITLE="c1"><COL
+WIDTH="83%"
+TITLE="c2"><TBODY
+VALIGN="top"
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_OK</SPAN
+>
+              </TD
+><TD
+>Normal completion</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_PAR</SPAN
+>
+              </TD
+><TD
+>Parameter error (<CODE
+CLASS="varname"
+>addr</CODE
+>, <CODE
+CLASS="varname"
+>len</CODE
+>, or <CODE
+CLASS="varname"
+>mode</CODE
+> is invalid or cannot be used)</TD
+></TR
+><TR
+><TD
+>&#13;                <SPAN
+CLASS="errorname"
+>E_NOSPT</SPAN
+>
+              </TD
+><TD
+>Unsupported function (function specified in <CODE
+CLASS="varname"
+>mode</CODE
+> is unsupported)</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23207"
+>Valid Context</A
+></H4
+><DIV
+CLASS="informaltable"
+><P
+></P
+><A
+NAME="AEN23209"
+></A
+><TABLE
+BORDER="1"
+FRAME="border"
+RULES="all"
+WIDTH="100%"
+CLASS="CALSTABLE"
+><COL
+WIDTH="33%"><COL
+WIDTH="33%"><COL
+WIDTH="33%"><THEAD
+><TR
+><TH
+ALIGN="center"
+>Task portion</TH
+><TH
+ALIGN="center"
+>Quasi-task portion</TH
+><TH
+ALIGN="center"
+>Task-independent portion</TH
+></TR
+></THEAD
+><TBODY
+VALIGN="top"
+><TR
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>YES</TD
+><TD
+ALIGN="center"
+>NO</TD
+></TR
+></TBODY
+></TABLE
+><P
+></P
+></DIV
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23224"
+>Description</A
+></H4
+><P
+>Sets the memory access permission specified in <CODE
+CLASS="varname"
+>mode</CODE
+> for the <CODE
+CLASS="varname"
+>len</CODE
+> bytes memory area from the logical address <CODE
+CLASS="varname"
+>addr</CODE
+>. Returns the size (in bytes) of the area for which the memory access permission can actually be set, in the return code <CODE
+CLASS="varname"
+>rlen</CODE
+>.</P
+><P
+>&#13;        The following memory access permissions are specified in <CODE
+CLASS="varname"
+>mode</CODE
+>:</P
+><PRE
+CLASS="synopsis"
+>mode := ( MM_EXECUTE | MM_READ | MM_WRITE )
+                MM_EXECUTE      Execution access
+                MM_READ         Read access
+                MM_WRITE        Write access
+                    ...
+                /* Implementation-dependent mode may be added */</PRE
+><P
+>Setting the memory access permission with this API is performed in units of page, using the MMU function. Therefore, if <CODE
+CLASS="varname"
+>addr</CODE
+> is not the start address of a page or <CODE
+CLASS="varname"
+>len</CODE
+> is not an integral multiple of the page size, the entire pages containing the range specified by <CODE
+CLASS="varname"
+>addr</CODE
+> and <CODE
+CLASS="varname"
+>len</CODE
+> are taken as the target area for setting the memory access permission. For example, if 1 is specified in <CODE
+CLASS="varname"
+>len</CODE
+>, the memory access permission for one page is set.</P
+><P
+>Other memory access permissions may be specified depending on the hardware or implementation. Some or all of the above memory access permissions may not be set depending on the hardware or implementation. If any unavailable memory access permission is specified in <CODE
+CLASS="varname"
+>mode</CODE
+>, the error code <SPAN
+CLASS="errorname"
+>E_NOSPT</SPAN
+> is returned.</P
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23243"
+>Additional Notes</A
+></H4
+><P
+>For the memory area used by normal applications, appropriate memory access permissions are set in advance by T-Kernel. Therefore, normal applications do not need to use <A
+HREF="address_space_management_functions.html#SetMemoryAccess"
+>SetMemoryAccess()</A
+>. <A
+HREF="address_space_management_functions.html#SetMemoryAccess"
+>SetMemoryAccess()</A
+> is intended for use by special-purpose programs rather than normal applications, for example, to allocate the system memory, dynamically manage the security, or debug programs.</P
+><P
+>&#13;        The memory access permissions specified in <CODE
+CLASS="varname"
+>mode</CODE
+> are the same as some attributes specified in <CODE
+CLASS="varname"
+>attr</CODE
+> of <A
+HREF="address_space_management_functions.html#MapMemory"
+>MapMemory</A
+>.</P
+></DIV
+><DIV
+CLASS="section"
+><H4
+CLASS="section"
+><A
+NAME="AEN23252"
+>Difference from T-Kernel 1.0</A
+></H4
+><P
+>This API was added in T-Kernel 2.0.</P
+></DIV
+></DIV
+></DIV
+></DIV
+><DIV
+CLASS="NAVFOOTER"
+><HR
+ALIGN="LEFT"
+WIDTH="100%"><TABLE
+SUMMARY="Footer navigation table"
+WIDTH="100%"
+BORDER="0"
+CELLPADDING="0"
+CELLSPACING="0"
+><TR
+><TD
+WIDTH="33%"
+ALIGN="left"
+VALIGN="top"
+><A
+HREF="tkernel_sm_functions.html"
+ACCESSKEY="P"
+>Prev</A
+></TD
+><TD
+WIDTH="34%"
+ALIGN="center"
+VALIGN="top"
+><A
+HREF="TEF020-S001-02.00.03_en.html"
+ACCESSKEY="H"
+>Home</A
+></TD
+><TD
+WIDTH="33%"
+ALIGN="right"
+VALIGN="top"
+><A
+HREF="device_management_functions.html"
+ACCESSKEY="N"
+>Next</A
+></TD
+></TR
+><TR
+><TD
+WIDTH="33%"
+ALIGN="left"
+VALIGN="top"
+>T-Kernel/SM Functions</TD
+><TD
+WIDTH="34%"
+ALIGN="center"
+VALIGN="top"
+><A
+HREF="tkernel_sm_functions.html"
+ACCESSKEY="U"
+>Up</A
+></TD
+><TD
+WIDTH="33%"
+ALIGN="right"
+VALIGN="top"
+>Device Management Functions</TD
+></TR
+></TABLE
+></DIV
+></BODY
+></HTML
+>

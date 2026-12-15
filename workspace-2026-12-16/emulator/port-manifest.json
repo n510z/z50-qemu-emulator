@@ -1,0 +1,26 @@
+{
+  "port_status": "experimental shared-device hypothesis; not a validated Z50 camera",
+  "upstream": "WonderLantern/z30-qemu",
+  "sources": {
+    "nikon-z30-display.c": "c8f1e4108e958d1cd7377966c49e611d6ba2771981b2b01e3fdd5ac7b311245f",
+    "nikon-z30-gpu.h": "d2294dc84a7b05cc29c124459a58f48cc3f82dfa253ce8c555b00ecfef2d5977",
+    "nikon-z30-isp.h": "7a6404efea7b652d4a49276d61909b2c453cc920e90440a7603d1e72cb6899b1",
+    "nikon-z30-isp-pixels.h": "fea98ff8fb95e318f29e91a0904caec242951be251686f5704c68666cc32bca8",
+    "z30-display-map.h": "3ede39d73b844c0f7ed3998d2b143deec5a89ab7ae8c88f957230e89c7a788c7",
+    "nikon-z50-v6-models.h": "4347136f404f7222334fcc4dade54f8bb42f3672e7f4bb9bcbd20d2013ae77d7",
+    "nikon-z50-bus-wait.h": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7",
+    "nikon-z50-usb-idle.h": "1f95cc0435f3c6f0b513148fedf7655cf6625f6ac32fcc21e57802891f83fed5",
+    "nikon-z50-isp-stats.h": "a54ea01e75fb35cc2be4cef39da80f8194fe0811b5ebafdc6ff4a5515fc1db4b",
+    "nikon-z50-lens.h": "18d527a84e775472887fcab0f6cfacf0b019d14bf885a8441715804f763dd587",
+    "nikon-z50-lens-dma.h": "59076684f4dbd39a0ae0317fbada41eee7667977572b78d8f6f37a1746380237",
+    "nikon-z50-jpeg.h": "7811318003bc24557c04690f365e239630cb5a688dd9b8c197ecc6f327a8dd07",
+    "nikon-z50-iip-video.h": "b136bd2e114f22aa95a1730d6471d0a37661fafc1d4124ec931826cd59606b1a",
+    "nikon-z50-m3-ipcu.h": "8ea7711582ae6f2dcc2c1202c00b79a16b5b8ff4fd5255ec39c2af5af7b0a362",
+    "nikon-z50-readout.h": "49f703efef8e401530840457a579d75ce494712737569d8aacba47baaeaa34d2",
+    "nikon-z50-jdsdisp.h": "076f8016eb6fc80eaa66a1ea1aab8bc2c9502b47e41e98f741fff66fab9b87c7",
+    "nikon-z50-frame-device.h": "6d49a50a76d09fe449bfd053029310183d20cc669a2f7e9f536062986976e2f2",
+    "nikon-z50-h264.h": "29b8f34b487f0393f087ce1a96cbb3b9f56a9c55bd9fa93c5c6fcd74b72b89c9",
+    "nikon-z50-mipu-lut.h": "77995a690610d79e6a2fcbbfb1fd0856d5fe640db70e532c58e17c2eea781620",
+    "nikon-z50-orientation.h": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f"
+  }
+}

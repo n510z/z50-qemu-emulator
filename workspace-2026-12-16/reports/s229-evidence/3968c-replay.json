@@ -1,0 +1,90 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "step": "3968c",
+  "layout": {
+    "projected": [
+      32,
+      21
+    ],
+    "sl": [
+      3984,
+      2564
+    ],
+    "visible": [
+      3968,
+      2560
+    ],
+    "origin": 0,
+    "margins": {
+      "y": 63936,
+      "uv": 31968,
+      "ring": 8626176,
+      "secondary": 4608384,
+      "ref0_estimate": 4325760,
+      "ref1_estimate": 15138176
+    }
+  },
+  "desc": {
+    "width": 3968,
+    "height": 2560,
+    "offset_x": 0,
+    "pitch": 3984,
+    "buf_h": 2576,
+    "y_addr": "0x8af00000",
+    "uv_addr": "0x8b8cd800",
+    "delta_uv": 10278912,
+    "slot_bytes": 15418368,
+    "slot_mib": 14.7041,
+    "slot_under_16_mib": true,
+    "row_slack": 16,
+    "exact_3_2": false,
+    "pool_2d_bytes": 625360896,
+    "guard_40_slot_slack": 8626176,
+    "pitch_le_4096": true,
+    "width_le_4096": true,
+    "d08_exact_8bit": true,
+    "d08_w_mb_eff": 248,
+    "d08_reg_hex": "0x9ff7",
+    "macroblocks": 39680,
+    "max_ring_slots_in_2d": 40,
+    "pool_2e_422_slack_bytes": 4608384,
+    "ref0_422_slack_bytes": 4325760,
+    "ref1_gap_422_slack_bytes": 15138176,
+    "est_h264_ms_25p_rate": [
+      30.17,
+      30.3
+    ],
+    "est_h264_ms_4k30_worst": 31.07,
+    "avc_reg_0x480": "0x40000f90",
+    "avc_reg_0xe00": "0x8f80",
+    "avc_reg_0xe04": "0xa00",
+    "patch_bytes": {
+      "0x10127218": "0021",
+      "0x1012721C": "40f69070",
+      "0x10127222": "40f61022"
+    }
+  },
+  "stop_classes": {
+    "1280": 0,
+    "1920": 1,
+    "3840": 2,
+    "3968": 2
+  },
+  "synthetic_queue": {
+    "input_bytes": 15298560,
+    "reg480": "0x40000f90",
+    "order": [
+      2,
+      0,
+      1
+    ],
+    "reg43c": [
+      "0x8cc68800",
+      "0x8d636000",
+      "0x8af00000",
+      "0x8b8cd800",
+      "0x8bdb4400",
+      "0x8c781c00"
+    ]
+  }
+}

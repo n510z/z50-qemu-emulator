@@ -1,0 +1,32 @@
+{
+ "source": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s77\\EG1630UJ.BIN",
+ "points": [
+  492,
+  738,
+  1392,
+  2708
+ ],
+ "summary": {
+  "492": {
+   "device_outcome": "stalled",
+   "line_count": 8,
+   "prediction": null
+  },
+  "738": {
+   "device_outcome": "frames_transferred",
+   "line_count": 2268,
+   "prediction": null
+  },
+  "1392": {
+   "device_outcome": "frames_transferred",
+   "line_count": 2268,
+   "prediction": null
+  },
+  "2708": {
+   "device_outcome": "stalled",
+   "line_count": 8,
+   "prediction": null
+  }
+ },
+ "camera_evidence": "S63..S72: 492 stall(8 lines); S73..S76: 738 frames; S93 sweep: window 738..1392 accepted, 2708 stall [K]"
+}

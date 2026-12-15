@@ -1,0 +1,358 @@
+{
+  "input_path": {
+    "transfers": 54,
+    "wi_order": true,
+    "m3_handshake": true,
+    "phase_frames": 0,
+    "phase_order": false,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": 0,
+    "grids": 0,
+    "distinct_slots": 54,
+    "contiguous": true,
+    "input_frames": 54,
+    "windows": [
+      1
+    ],
+    "geometries": [
+      "4176x2784"
+    ],
+    "sensor_spans": [
+      [
+        2,
+        3723
+      ]
+    ],
+    "submitted_only": 50,
+    "x264": true,
+    "errors": 0
+  },
+  "keys": [
+    87.625,
+    159.906,
+    277.094
+  ],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": null,
+  "fault_pc": null,
+  "stop_irq": 40,
+  "timestamps": [
+    [
+      2026,
+      12,
+      13,
+      14,
+      45,
+      50,
+      0,
+      20
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1
+  ],
+  "drained_from": [
+    52
+  ],
+  "encoder_stops": [
+    54
+  ],
+  "encoder_timing": {
+    "frame_irqs": 54,
+    "stop_ms": 2104.004,
+    "bank_refills": [
+      {
+        "irq": 3,
+        "bank": 0,
+        "delay_us": 155.872
+      },
+      {
+        "irq": 6,
+        "bank": 32,
+        "delay_us": 164.848
+      },
+      {
+        "irq": 9,
+        "bank": 0,
+        "delay_us": 147.264
+      },
+      {
+        "irq": 12,
+        "bank": 32,
+        "delay_us": 203.728
+      },
+      {
+        "irq": 15,
+        "bank": 0,
+        "delay_us": 164.768
+      },
+      {
+        "irq": 18,
+        "bank": 32,
+        "delay_us": 144.704
+      },
+      {
+        "irq": 21,
+        "bank": 0,
+        "delay_us": 143.032
+      },
+      {
+        "irq": 24,
+        "bank": 32,
+        "delay_us": 148.816
+      },
+      {
+        "irq": 27,
+        "bank": 0,
+        "delay_us": 208.256
+      },
+      {
+        "irq": 30,
+        "bank": 32,
+        "delay_us": 254.848
+      },
+      {
+        "irq": 33,
+        "bank": 0,
+        "delay_us": 928.056
+      },
+      {
+        "irq": 36,
+        "bank": 32,
+        "delay_us": 166.304
+      },
+      {
+        "irq": 39,
+        "bank": 0,
+        "delay_us": 149.04
+      },
+      {
+        "irq": 42,
+        "bank": 32,
+        "delay_us": 240.256
+      },
+      {
+        "irq": 45,
+        "bank": 0,
+        "delay_us": 352.48
+      },
+      {
+        "irq": 48,
+        "bank": 32,
+        "delay_us": 318.064
+      },
+      {
+        "irq": 51,
+        "bank": 0,
+        "delay_us": 348.008
+      },
+      {
+        "irq": 54,
+        "bank": 32,
+        "delay_us": 142.744
+      }
+    ]
+  },
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 1624840,
+      "fat_times": {
+        "created": "2026-12-13T14:45:50",
+        "modified": "2026-12-13T14:45:50",
+        "creation_10ms": 4
+      },
+      "created_matches_wi": true,
+      "creation_delta_ms": 20,
+      "decoded_frames": 54,
+      "distinct_frames": 54,
+      "decode_time_base": "1/25",
+      "dimensions": "4176x2784",
+      "audio": {
+        "decoded_stereo_samples_48k": 103680,
+        "silent": true,
+        "duration_s": 2.16,
+        "video_s": 2.16,
+        "delta_samples": 0.0,
+        "expected_wi_samples": 103680,
+        "length_match": true
+      }
+    }
+  ],
+  "multiple_frames": true,
+  "scope": "Full video decode with normalized PTS. PCM checked for length. OG1 measures a test scene only. Physical sensor coverage is unverified.",
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "Two LV returns required",
+      "photo_memory_not_restored"
+    ],
+    "clips": []
+  },
+  "qemu": "ea068aadcc8f0dbafb63b9ed026f07d6a2e973df82edf6c3bf12aaed201e2214",
+  "lab": "0f605934a656d105aeaf8951376c8c711805df2af07432c7471fa116cbc42e88",
+  "lv_returns": [
+    {
+      "t": 244.734,
+      "sequence": 13,
+      "pending": 2,
+      "event_count": 440
+    }
+  ],
+  "pending_on_keys": [
+    2,
+    2,
+    2
+  ],
+  "photo_exit": {
+    "states": [],
+    "expected_layouts": {
+      "0": {
+        "34": [
+          2278233088,
+          13920256,
+          3480064
+        ],
+        "27": [
+          4263454720,
+          24087552,
+          12043776
+        ],
+        "45": null,
+        "46": null
+      },
+      "2": {
+        "34": [
+          2278233088,
+          13920256,
+          3480064
+        ],
+        "27": [
+          4022517760,
+          35696640,
+          17848320
+        ],
+        "45": [
+          2330984448,
+          811499520,
+          27049984
+        ],
+        "46": [
+          3142483968,
+          8294400,
+          4147200
+        ]
+      }
+    },
+    "confirmed": false
+  },
+  "second_attempt": {
+    "stalled": true,
+    "samples": 32,
+    "watchdog": null,
+    "pending_at_end": 1,
+    "last_state": "08",
+    "last_queue": 60,
+    "last_prep": 1,
+    "submitted": 264,
+    "allocated": 1
+  },
+  "first_clip": {
+    "frames": 54,
+    "fps": 25,
+    "pcm_pairs": 103680,
+    "dma": 54,
+    "before_stop": 52,
+    "markers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "audit": {
+      "ages": {
+        "6": 1,
+        "7": 12,
+        "8": 13,
+        "9": 12,
+        "10": 15,
+        "11": 1
+      },
+      "frames": 54,
+      "anomalies": [],
+      "unused_preloads": []
+    },
+    "writes": {
+      "matched": 54,
+      "unused_after_stop": 6,
+      "duplicates": []
+    },
+    "dates": true,
+    "all_encoded_saved": true
+  }
+}

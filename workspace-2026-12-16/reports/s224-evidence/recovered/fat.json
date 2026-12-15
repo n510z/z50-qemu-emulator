@@ -1,0 +1,64 @@
+{
+  "changed": [
+    {
+      "path": "/NIKON001.DSC",
+      "directory": false,
+      "size": 512,
+      "cluster": 3
+    },
+    {
+      "path": "/DCIM",
+      "directory": true,
+      "size": 0,
+      "cluster": 4
+    },
+    {
+      "path": "/DCIM/100NZ_50",
+      "directory": true,
+      "size": 0,
+      "cluster": 7
+    },
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "directory": false,
+      "size": 1595143,
+      "cluster": 40
+    },
+    {
+      "path": "/DCIM/100NZ_50/NC_FLLST.DAT",
+      "directory": false,
+      "size": 81920,
+      "cluster": 57
+    },
+    {
+      "path": "/NIKON",
+      "directory": true,
+      "size": 0,
+      "cluster": 5
+    },
+    {
+      "path": "/NIKON/Z_50",
+      "directory": true,
+      "size": 0,
+      "cluster": 6
+    }
+  ],
+  "removed": [],
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 1595143,
+      "fat_times": {
+        "created": "2026-12-14T19:14:42",
+        "modified": "2026-12-14T19:14:42",
+        "creation_10ms": 14
+      },
+      "sha256": "1c018cfbd1bb97998bdfd90273a55ca6d334db9dc8c1027cfc89796ea3ca9925",
+      "file": "fat-001.mov",
+      "scope": "First decoded frame from virtual FAT. No verification of motion or physical sensor.",
+      "frame": "fat-001.png",
+      "geometry_error": "No continuous chart area with enough contrast"
+    }
+  ],
+  "unchanged_movies": []
+}

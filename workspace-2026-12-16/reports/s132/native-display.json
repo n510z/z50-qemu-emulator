@@ -1,0 +1,118 @@
+{
+  "source_sha256": "3899500741aac544bbf758b13d662df1431860b7d0313d7bd127fcc1ec88ddb7",
+  "source_writer": "0x10266c76",
+  "output_timing_writer": "0x102676f6",
+  "cases": [
+    {
+      "width": 720,
+      "stride": 768,
+      "return_value": 0,
+      "writes": [
+        {
+          "address": "0x20144200",
+          "size": 4,
+          "value": "0x300004"
+        },
+        {
+          "address": "0x20144204",
+          "size": 4,
+          "value": "0x1e002d0"
+        },
+        {
+          "address": "0x20144240",
+          "size": 4,
+          "value": "0x300"
+        },
+        {
+          "address": "0x20144250",
+          "size": 4,
+          "value": "0x300"
+        },
+        {
+          "address": "0x20144600",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20144604",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2014440c",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "source_size": "0x1e002d0",
+      "y_stride": 768,
+      "uv_stride": 768
+    },
+    {
+      "width": 600,
+      "stride": 768,
+      "return_value": 0,
+      "writes": [
+        {
+          "address": "0x20144200",
+          "size": 4,
+          "value": "0x300004"
+        },
+        {
+          "address": "0x20144204",
+          "size": 4,
+          "value": "0x1e00258"
+        },
+        {
+          "address": "0x20144240",
+          "size": 4,
+          "value": "0x300"
+        },
+        {
+          "address": "0x20144250",
+          "size": 4,
+          "value": "0x300"
+        },
+        {
+          "address": "0x20144600",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x20144604",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "address": "0x2014440c",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "source_size": "0x1e00258",
+      "y_stride": 768,
+      "uv_stride": 768
+    },
+    {
+      "width": 601,
+      "stride": 768,
+      "return_value": 1,
+      "writes": [],
+      "source_size": "0x0",
+      "y_stride": 0,
+      "uv_stride": 0
+    },
+    {
+      "width": 720,
+      "stride": 767,
+      "return_value": 1,
+      "writes": [],
+      "source_size": "0x0",
+      "y_stride": 0,
+      "uv_stride": 0
+    }
+  ],
+  "evidence": "Native S131 Thumb code including its original validator; fixture supplies descriptor and MMIO RAM.",
+  "limitations": "No pixel engine, IRQ, bus timing or scale behavior modeled. Accepted 600-wide source does NOT prove stretching to 720.",
+  "conclusion": "Source width and memory stride are independent. 720x480 NV12 with stride768 is accepted by native Z50 code."
+}

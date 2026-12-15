@@ -1,0 +1,76 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+cam_dump.py	528	2026-11-18	Bulk read a camera RAM range over USB (FEE0 chunks, fallback FEE2 words): cam_dump.py addr len out.bin	z50_remote	USERPATH
+cam_nvram.py	1993	2026-11-18	Read-only USB dump of the camera's NVRAM item RAM buffers (descriptor table 0xc1889338, 28 B per item:	z50_remote	USERPATH
+cam_read.py	644	2026-11-18	Read camera RAM regions over USB (FEE2): cam_read.py out.json addr:len [addr:len ...]	z50_remote	USERPATH
+keybody.py	2216	2026-11-18	Find the MCU channel-2 key body (121 B, decoder 0x10245fd6 -> 12 words at 0xc25565e8) that decodes to the	unicorn	USERPATH FWREF
+manual_build.py	2072	2026-11-18	Rebuild qemu-system-arm.exe after a change to hw/arm/nikon-z50-display.c without meson regeneration:		USERPATH
+patch_input_s157.py	2783	2026-11-18	S157: z50_input.camera_status_env() also supplies the EX MCU power-on frames. Idempotent.		USERPATH
+patch_input_s157b.py	1599	2026-11-18	S157b: add the channel-4 type-0x13 bodies (camera) to z50_input BOOT_FRAMES. Idempotent.		USERPATH
+patch_prepare_s157.py	5176	2026-11-18	S157: add EX MCU power-on frames (Z50_EXMCU_BOOT_FRAMES) to emulator/prepare_z50.py. Idempotent.		USERPATH
+probe_1a0c.py	2029	2026-11-18	QEMU probe: with the camera power-on MCU status, does the firmware reach the init that sets setting 0x1a0c	session_z50, z50_input	USERPATH FWREF
+probe_a364.py	2328	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_a364b.py	2296	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_bits28.py	2548	2026-11-18	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_d75c_writer.py	1635	2026-11-18	QEMU: who writes 0xc181d75c..+0xc after kernel start (the struct holding the setup byte +9 and the	session_z50, z50_input	USERPATH FWREF
+probe_dump.py	942	2026-11-18	QEMU: boot WO with camera status, run N s after kernel start, dump regions (same as camera cam_read.py).	session_z50, z50_input	USERPATH FWREF
+probe_flags.py	2806	2026-11-18	QEMU: event-flag bits posted to the power-on screen task (0x10419cb4 r0 == flag obj 0xc1821804, r1 bits)	record_probe, session_z50, z50_input	USERPATH FWREF
+probe_keyframe.py	2988	2026-11-18		record_probe, session_z50, z50_input	USERPATH FWREF
+probe_mcu10.py	3844	2026-11-18	QEMU hypothesis test (diagnostic input through the stock receiver, not a model): at power-on the MCU	record_probe, session_z50, z50_input	USERPATH FWREF
+probe_nvram.py	3245	2026-11-18	QEMU hypothesis test (diagnostic input, not a model): the settings restore 0x101db632(item 0xf) fails	record_probe, session_z50, z50_input	USERPATH FWREF
+probe_pwrmsg.py	2195	2026-11-18	QEMU: messages reaching the power module handler 0x1023ec84 (msg+0x10 code, +0x14 arg) and the	session_z50, z50_input	USERPATH FWREF
+probe_req04.py	1772	2026-11-18	QEMU: APPCTL requests 0x040000xx (0x1005da10 r1 code, r2 data; 0x10331860 r0 code) and	session_z50, z50_input	USERPATH FWREF
+probe_s157.py	3321	2026-11-18	QEMU S157 acceptance: camera_status_env() now has the MCU power-on frames (settings backup on channel 0x10,	session_z50, z50_input	USERPATH FWREF
+probe_s157b.py	2657	2026-11-18	QEMU S157: trace the startup window handler 0x101fe95c (ctx 0xc2387bc0) with the model boot frames;	session_z50, z50_input	USERPATH FWREF
+probe_s157c.py	2655	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s158.py	2890	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s158_orientation.py	2892	2026-11-18	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_s158_orientation_variant1.py	2946	2026-11-18	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_s158_readiness.py	2834	2026-11-18	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_s159_bit2.py	3002	2026-11-18	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_s159_connidx.py	2833	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_connwatch.py	1847	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_ev0410.py	2674	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_ev7.py	2806	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_ev7b.py	2824	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_flagwatch.py	1847	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_i2c.py	1107	2026-11-18	Autonomous polling-sensor probe: no guest calls or RAM writes.	session_z50, z50_input	FWREF
+probe_s159_lens.py	2881	2026-11-18	QEMU S159: why the lens command 0x38 (LENSCMDS service 0xc285d440, state 0xc18dd8f8) keeps retrying.	session_z50, z50_input	USERPATH FWREF
+probe_s159_lenswatch.py	3076	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_lenswatch0.py	1767	2026-11-18	QEMU S159: who writes the lens status block 0xc18dd5c0 (byte 0 = 'lens attached', read by 0x1015dbf8)?	session_z50, z50_input	USERPATH FWREF
+probe_s159_mode_device.py	2923	2026-11-19	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_s159_mode_gate.py	2998	2026-11-19	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_s159_mode_timeout.py	2905	2026-11-19	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_s159_nvload.py	2869	2026-11-18	QEMU S159: NVRAM item loads with the NOR partitions preloaded (Z50_NOR_IMAGE). Which item loaders run, which	session_z50, z50_input	USERPATH FWREF
+probe_s159_orientation.py	2958	2026-11-18	QEMU: which links of the ctx+0x28 'pending' chain run after kernel start?	session_z50, z50_input	USERPATH FWREF
+probe_s159_power.py	2630	2026-11-18	QEMU S159: power SM events after the lens acknowledgment (Z50_EXMCU_LENS_ACK=1).	session_z50, z50_input	USERPATH FWREF
+probe_s159_powermsg.py	2752	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_powermsg2.py	2816	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_psrc.py	2739	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s159_statbits.py	2838	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_s160_connection_result.py	3132	2026-11-20		session_z50, z50_input	USERPATH FWREF
+probe_s160_device_nor.py	3371	2026-11-20		session_z50, z50_input	USERPATH FWREF
+probe_s160_device_start.py	3099	2026-11-20		session_z50, z50_input	USERPATH FWREF
+probe_s160_nor_load.py	3417	2026-11-20		session_z50, z50_input	USERPATH FWREF
+probe_s160_power_producer.py	2948	2026-11-19		session_z50, z50_input	USERPATH FWREF
+probe_settings.py	2094	2026-11-18	QEMU: who fills the settings value store (0xc24df338..) at boot, and its content after boot.	session_z50, z50_input	USERPATH FWREF
+probe_setupdone.py	2218	2026-11-18		record_probe, session_z50, z50_input	USERPATH FWREF
+probe_startwin.py	3152	2026-11-18	QEMU: power-on startup window. Camera settings store injected at 0x1017f3ec (diagnostic input) and the	record_probe, session_z50, z50_input	USERPATH FWREF
+probe_substate.py	2151	2026-11-18	QEMU: power-on screen 0xc1824df8 sub-state (+0x74) and the events routed to it (0x10464e80 obj, event, arg).	session_z50, z50_input	USERPATH FWREF
+probe_uigate.py	2288	2026-11-18	QEMU: power-on UI step 0x1027abbc (sets gate byte 0xc181d75c via 0x104175d6 unless screen id == 0xac)	session_z50, z50_input	USERPATH FWREF
+probe_uimethods.py	2319	2026-11-18		session_z50, z50_input	USERPATH FWREF
+probe_watch28.py	2083	2026-11-18	QEMU: who writes ctx 0xc18bea74 after .data init (+0x00/+0x08/+0x28/+0x30; camera 0x01000002/2/0/0,	session_z50, z50_input	USERPATH FWREF
+qemu_read.py	1554	2026-11-18	Boot the camera profile in QEMU (no debugger writes), wait N wall seconds after kernel start, read RAM.	session_z50, z50_input	USERPATH FWREF
+zadr.py	877	2026-11-18	Find adr/addw/subw pc computations (Thumb) in a range that yield one of the target addresses (+-1).		USERPATH FWREF
+zbr.py	1539	2026-11-18	Every Thumb branch encoding (T1..T4, bl/blx, cbz) at any halfword offset that lands on a target.		USERPATH FWREF
+zcallers.py	1210	2026-11-18	Callers (bl/blx/b.w) of Thumb targets in WO, plus literal pointers (target/1) in the image.		USERPATH FWREF
+zcopyto.py	1564	2026-11-18	Functions that load a literal in [lo,hi) and call a copy routine (memcpy 0x10172fb4 / 0x10172fb0 /		USERPATH FWREF
+zctx.py	786	2026-11-18	Show N Thumb instructions before each address (argument bits get loaded right before bl), with literals.		USERPATH FWREF
+zfind.py	629	2026-11-18	Word-aligned occurrences of 32-bit values in WO: zfind.py v1 v2 ...; zfind.py --dump addr n		USERPATH FWREF
+zlituse.py	1564	2026-11-18			USERPATH FWREF
+zmovw.py	631	2026-11-18	All Thumb-2 'movw rd, #imm16' with a given value in WO code: zmovw.py imm [imm...]		USERPATH FWREF
+zpost.py	1238	2026-11-18	Calls of a function with a constant r0 (movs r0,#imm within 4 instrs before the bl): zpost.py target imm...		USERPATH FWREF
+zpost1.py	1357	2026-11-18	Calls of a target with a constant r1 (mov/movs/movw r1,#imm within 6 instrs before): zpost1.py target imm...		USERPATH FWREF
+zprop.py	1181	2026-11-18	Setting id -> property record (table 0x11313a30, 16 B: type, size, ptr) via group table 0x1131e8d0		USERPATH FWREF
+zrange.py	581	2026-11-18	Word-aligned literals in WO code (0x10020000..0x10560000) whose value lies in [lo, hi).		USERPATH FWREF
+zslotcall.py	1099	2026-11-18	Find 'ldr rX,[rY,#off]' followed within 3 instrs by 'blx rX' in a Thumb range: zslotcall.py lo hi off...		USERPATH FWREF
+zstock.py	815	2026-11-18			USERPATH FWREF

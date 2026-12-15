@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "rule": "start + raw_y + tg_row == 501; fallback start % 12 == 2",
+  "scope": "geometry rule over camera-measured triples; no pixels, no movie",
+  "cases": [
+    {
+      "start": 308,
+      "raw_y": 186,
+      "tg_row": 7,
+      "sum": 501,
+      "start_mod_12": 8,
+      "verdict": "clean",
+      "reason": "308+186+7 = 501 = 501",
+      "camera_verdict": "clean",
+      "evidence": "stock 4K reference (mode table row 7, RAW y 186)",
+      "matches_camera": true
+    },
+    {
+      "start": 26,
+      "raw_y": 190,
+      "tg_row": 285,
+      "sum": 501,
+      "start_mod_12": 2,
+      "verdict": "clean",
+      "reason": "26+190+285 = 501 = 501",
+      "camera_verdict": "clean",
+      "evidence": "S96 USB sweep / S97 baked: lines ~600 -> 0-3",
+      "matches_camera": true
+    },
+    {
+      "start": 38,
+      "raw_y": 190,
+      "tg_row": 285,
+      "sum": 513,
+      "start_mod_12": 2,
+      "verdict": "residual",
+      "reason": "38+190+285 = 513 != 501, but start % 12 == 2 (S96 window-38 class: measured 0-3 lines)",
+      "camera_verdict": "residual",
+      "evidence": "S96: 501 violated (513) but 0-3 lines measured; start % 12 == 2",
+      "matches_camera": true
+    },
+    {
+      "start": 32,
+      "raw_y": 190,
+      "tg_row": 285,
+      "sum": 507,
+      "start_mod_12": 8,
+      "verdict": "lines",
+      "reason": "32+190+285 = 507 != 501 and start % 12 = 8 != 2 (12-line band pattern predicted, S93/S96)",
+      "camera_verdict": "lines",
+      "evidence": "S50 default rewrite: 12-line bands (measured in S93/S96 era)",
+      "matches_camera": true
+    },
+    {
+      "start": 31,
+      "raw_y": 190,
+      "tg_row": 285,
+      "sum": 506,
+      "start_mod_12": 7,
+      "verdict": "lines",
+      "reason": "31+190+285 = 506 != 501 and start % 12 = 7 != 2 (12-line band pattern predicted, S93/S96)",
+      "camera_verdict": "lines",
+      "evidence": "S49: stripe gone but purple cast; 31 % 12 == 7",
+      "matches_camera": true
+    }
+  ],
+  "all_anchors_match": true
+}

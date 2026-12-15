@@ -1,0 +1,46 @@
+{
+  "keys": [
+    61.703,
+    81.172
+  ],
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      12,
+      35,
+      21,
+      0,
+      660
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "encoder_stops": [
+    60
+  ],
+  "fat_error": null,
+  "movies": [
+    {
+      "path": "/DCIM/100NZ_50/DSC_0001.MOV",
+      "size": 9659000,
+      "decoded_frames": 60,
+      "distinct_frames": 1,
+      "dimensions": "1920x1080"
+    }
+  ],
+  "multiple_frames": true,
+  "scope": "Full video decode with normalized PTS. No timing, audio, sensor or Open Gate validation."
+}

@@ -1,0 +1,161 @@
+{
+  "run": "s179-th2",
+  "wall_seconds": 98,
+  "sha256": {
+    "qemu": "6e7d53eba7ed45501a3f10c758248dc871ca205bcba421590162838a556d8111",
+    "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac"
+  },
+  "manifest": {
+    "binary": true,
+    "source": true
+  },
+  "packets": 859,
+  "commands": {
+    "10:00": 1,
+    "11:00": 1,
+    "12:00": 1,
+    "13:00": 1,
+    "24:00": 1,
+    "24:10": 1,
+    "15:00": 1,
+    "21:00": 5,
+    "20:00": 316,
+    "20:01": 157,
+    "a0:02": 2,
+    "27:00": 1,
+    "25:00": 156,
+    "16:00": 213,
+    "a3:00": 1,
+    "a0:00": 1
+  },
+  "rejected": {},
+  "errors": {
+    "Z50_TRACE_UNMODELED": 66
+  },
+  "history_last_logged": 27001,
+  "first_packet": {
+    "10:00": "Z50_LENS_PACKET seq=0 mode=01 cmd=10:00 len=28 packets=1 event=2 in=55660002 out=55fe7f01",
+    "11:00": "Z50_LENS_PACKET seq=1 mode=01 cmd=11:00 len=74 packets=2 event=2 in=55000000 out=55000000",
+    "12:00": "Z50_LENS_PACKET seq=2 mode=01 cmd=12:00 len=66 packets=3 event=2 in=551e0000 out=55c003c0",
+    "13:00": "Z50_LENS_PACKET seq=3 mode=01 cmd=13:00 len=14 packets=4 event=2 in=55010000 out=55000000",
+    "24:00": "Z50_LENS_PACKET seq=4 mode=01 cmd=24:00 len=7426 packets=5 event=2 in=55000000 out=55000000",
+    "24:10": "Z50_LENS_PACKET seq=5 mode=01 cmd=24:10 len=3468 packets=6 event=2 in=55000000 out=55000000",
+    "15:00": "Z50_LENS_PACKET seq=6 mode=01 cmd=15:00 len=6 packets=7 event=2 in=55000000 out=55000000",
+    "21:00": "Z50_LENS_PACKET seq=7 mode=01 cmd=21:00 len=6 packets=8 event=2 in=55324f32 out=55000000",
+    "20:00": "Z50_LENS_PACKET seq=8 mode=01 cmd=20:00 len=258 packets=9 event=2 in=55000000 out=55c00300",
+    "20:01": "Z50_LENS_PACKET seq=9 mode=01 cmd=20:01 len=24 packets=10 event=2 in=55000000 out=55c003c0",
+    "a0:02": "Z50_LENS_PACKET seq=10 mode=01 cmd=a0:02 len=24 packets=11 event=2 in=55000000 out=55000000",
+    "27:00": "Z50_LENS_PACKET seq=12 mode=01 cmd=27:00 len=6 packets=13 event=2 in=55000000 out=55324f32",
+    "25:00": "Z50_LENS_PACKET seq=13 mode=01 cmd=25:00 len=6 packets=14 event=2 in=55000000 out=55000000",
+    "16:00": "Z50_LENS_PACKET seq=14 mode=01 cmd=16:00 len=4 packets=15 event=2 in=550100aa out=550f009c",
+    "a3:00": "Z50_LENS_PACKET seq=214 mode=01 cmd=a3:00 len=4 packets=471 event=2 in=550000ab out=550000ab",
+    "a0:00": "Z50_LENS_PACKET seq=224 mode=01 cmd=a0:00 len=24 packets=481 event=2 in=55000000 out=55000000"
+  },
+  "spi3_check": {
+    "valid": 16,
+    "observed": 16
+  },
+  "spi2_check": {
+    "valid": 0,
+    "observed": 0
+  },
+  "svc15_states": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    6,
+    8
+  ],
+  "ready_hits": [
+    1,
+    0
+  ],
+  "last": {
+    "t": 98.016,
+    "lens_service": "0012",
+    "lens_mount": "01010201",
+    "ready": 1,
+    "queue": 0,
+    "lock": 1,
+    "mode": 24,
+    "cap_sm": 3,
+    "setting": 1,
+    "lvsvc": "030102040101fe7f"
+  },
+  "hits": {
+    "checkpoint": 2,
+    "lv_publish": 16,
+    "lens_notice": 2,
+    "sample": 15,
+    "lens_gpio": 16,
+    "lens_payload_start": 16,
+    "lens_validate": 16,
+    "svc15_transition": 96,
+    "svc15_start": 1,
+    "svc15_submit": 1,
+    "sdes_state": 1,
+    "sdes_enable": 1,
+    "sdes_select": 1,
+    "irq94": 2,
+    "bit_write": 4,
+    "irq92": 2,
+    "cb92": 2,
+    "wait5_result": 2,
+    "fe_done": 16,
+    "frame_result": 2,
+    "fe_begin": 16,
+    "fe_wait": 16,
+    "fe_result": 16,
+    "enqueue_event10": 16,
+    "bit2": 16,
+    "edge2_direct": 16,
+    "msg_check": 16,
+    "enqueue_ready_a": 1,
+    "consume_event10": 16,
+    "0x1010d63c": 3,
+    "request_stop": 1,
+    "mode_write": 5,
+    "wait_return": 1,
+    "request_start": 1,
+    "sdes_result": 1,
+    "start_again": 3,
+    "0x100be838": 3,
+    "ready_a": 1,
+    "0x1020d098": 16,
+    "0x102097f8": 16,
+    "0x10209da2": 16,
+    "0x10090c90": 16,
+    "0x100909f8": 16,
+    "0x100af6aa": 3,
+    "0x100b0216": 3,
+    "0x100b0240": 3,
+    "0x10113bd4": 1,
+    "lens_timeout": 10,
+    "wait4_result": 1,
+    "applv_lock": 1
+  },
+  "sdes": {
+    "first_end": 36.829,
+    "first_stop": 38.61,
+    "wait_return": [
+      1,
+      1,
+      1
+    ],
+    "driver_return": [
+      0,
+      0,
+      0
+    ],
+    "masks": [],
+    "err_reads": 0,
+    "sequence_pass": true,
+    "first_reference_state": null
+  }
+}

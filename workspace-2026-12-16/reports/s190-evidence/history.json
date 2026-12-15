@@ -1,0 +1,583 @@
+{
+  "scope": "Архив камеры Z50. Размер и длина сверены по MOV и полному декодированию. Артефакты и сбои взяты из отчётов. Процент покрытия реальной матрицы по MOV не измерялся.",
+  "paths": "От корня proshivka",
+  "inventory": {
+    "c2_profiles": 28,
+    "usb_capture_directories": 101,
+    "warning": "Включают контрольные и повторные опыты. Числа нельзя складывать как количество уникальных режимов."
+  },
+  "reproduce": {
+    "ffmpeg": "ffmpeg 9.0.2 -hide_banner -nostdin -xerror -i FILE -map 0:v:0 -an -fps_mode passthrough -f null -",
+    "metadata": "В moov/trak с mdia/hdlr=vide ширина и высота берутся из последних двух 16.16 слов tkhd. Частота равна шкале mdhd, делённой на длительность сэмпла stts. Число сэмплов stsz сверено с декодированием.",
+    "trace": "Журналы сопоставлены по порядку проб, режиму, времени и описаниям в документах 12 и 25. Камерные часы показывают 2019 г. Для DSC_0295 привязка предположительная. Интервалы соседних NCTG 0291…0295 и вечерних отчётов совпадают до секунды (95, 43, 76, 44).",
+    "hash": "PowerShell Get-FileHash -Algorithm SHA256 -LiteralPath FILE"
+  },
+  "measurements": [
+    {
+      "path": "emulator/reports/ring40-camera/DSC_0239.MOV",
+      "sha256": "b45c20e60f8c1d9435fa242a5d5c0b860e77322be220f4e5a0269a591e44ed3d",
+      "bytes": 129003503,
+      "decoded": 207,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3216x2160",
+      "fps": "25",
+      "duration_s": 8.28
+    },
+    {
+      "path": "emulator/reports/c2-live/DSC_0241.MOV",
+      "sha256": "136807457b0e853ddaeacd5f66435842c6e7bc60de3aef39c51f5a10391fd915",
+      "bytes": 51180671,
+      "decoded": 75,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3216x2160",
+      "fps": "25",
+      "duration_s": 3,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261115-123249-c2a-2688-2652.json",
+        "sha256": "2c7d6e660e9a31e00473dce7cf46c1045d13f4ab43d5039f471bfe759df799c1",
+        "d0a0": 1,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2652,
+          3976,
+          2652
+        ]
+      }
+    },
+    {
+      "path": "emulator/reports/c2b-live/DSC_0258.MOV",
+      "sha256": "fc32bb77d5636a3edac715c946ecda520503f990520649f5172ac50d092382db",
+      "bytes": 52987091,
+      "decoded": 75,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3216x2160",
+      "fps": "25",
+      "duration_s": 3,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261115-173212-c2b1-2688-2652-2560.json",
+        "sha256": "420406d83baad2259c0a996fe0e350e585ecaeed736e99a80cf10e5beca28277",
+        "d0a0": 1,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2652,
+          3976,
+          2652
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf6130c00"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/c2b-live/DSC_0259.MOV",
+      "sha256": "d8de8ae137f1ba8df28f5aa86fe800e08f057800f09fd9cb0e6868a2244e85ec",
+      "bytes": 3571720,
+      "decoded": 0,
+      "decode_ok": false,
+      "error": "moov без trak, полезная длина mdat равна нулю",
+      "trace": {
+        "path": "mv10/apps/live/reports/20261115-173334-c2b-2688-2652-2560.json",
+        "sha256": "85382a080eb738e9fd47c579d29e1eab334af8e54c98c544403b0d064f371e14",
+        "d0a0": 1,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2652,
+          3976,
+          2652
+        ]
+      }
+    },
+    {
+      "path": "emulator/reports/c2b-live/DSC_0260.MOV",
+      "sha256": "1bf1bc7cc82a45163c4e2453c6065c22288f61b87e0a5700b9ad04cb2923f4cd",
+      "bytes": 52868655,
+      "decoded": 75,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "25",
+      "duration_s": 3,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261115-173655-c2b-2688-2652-2560.json",
+        "sha256": "b8dddcbbf84dcb71e7c4368cbd97ab6c7ca137b138d477904e29cb0d0bcc506d",
+        "d0a0": 1,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2652,
+          3976,
+          2652
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/c2b-live/DSC_0261.MOV",
+      "sha256": "6653806a3ec405c6d83dc9a4df9b27ab61810b8ab8ae30fc11ef7584c6efe411",
+      "bytes": 160933551,
+      "decoded": 240,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "24000/1001",
+      "duration_s": 10.01,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261115-174213-c2b-2688-2652-3840x2560.json",
+        "sha256": "08c0edf3678277741c090ffa8f106edfc79250bb1f431cac5f8d7ee2a6b6dfba",
+        "d0a0": 2,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2652,
+          3976,
+          2652
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/sro-pdaf/DSC_0276.MOV",
+      "sha256": "a4b050dfd3f9088714453f2675110e6c06910be182ca9fd74fc1767c8414ce6f",
+      "bytes": 129141738,
+      "decoded": 153,
+      "decode_ok": true,
+      "tkhd": "3840x2160",
+      "h264": "3840x2160",
+      "fps": "25",
+      "duration_s": 6.12
+    },
+    {
+      "path": "emulator/reports/sro-pdaf/DSC_0277.MOV",
+      "sha256": "9aa241eec9f1cc5fbc442f9e23e845ff39a2575d9a0a77576c4a54356fc4eb9d",
+      "bytes": 225568924,
+      "decoded": 258,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "24000/1001",
+      "duration_s": 10.7607,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261120-041658-c2b-2688-2652-3840x2560-s26-y4.json",
+        "sha256": "678a602fd0ac82a5d7b1ceb264af98cae7c568b9f59416f71877bb966bce509a",
+        "d0a0": 2,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          4,
+          3976,
+          2652,
+          3976,
+          2652
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/sro-pdaf/DSC_0280.MOV",
+      "sha256": "dc3231f9daec6baf1a65b4cbf0cc805319cdb23b5af2f9081481eeded525c44c",
+      "bytes": 124928995,
+      "decoded": 138,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2496",
+      "fps": "24000/1001",
+      "duration_s": 5.7557,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261120-042328-c2b-2688-2584-3840x2496-s26.json",
+        "sha256": "f8f448ef910e30181301fad8cd3aa08f9c9117f76850418206858c4a612c2579",
+        "d0a0": 2,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2584,
+          3976,
+          2584
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xe57000",
+          "uv_minus_y": "0x98f400",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/sro-pdaf/DSC_0281.MOV",
+      "sha256": "ab239e37e751cdd59982a3728c70c66793cbd92bef0fb356032b8c91c01e133e",
+      "bytes": 117197982,
+      "decoded": 129,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "24000/1001",
+      "duration_s": 5.3804,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261120-042542-c2b-2688-2652-3840x2560-s14.json",
+        "sha256": "d2891f8000c83be4a7954a4365d1deb046fa03f2d868e10530c6cb9eebfae292",
+        "d0a0": 2,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2652,
+          3976,
+          2652
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/sro-pdaf/DSC_0282.MOV",
+      "sha256": "fe4227a9eeb7f44fc70cb48c728069bbdecf5bfe48143852582c0e90ca3d70a7",
+      "bytes": 114791147,
+      "decoded": 126,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "24000/1001",
+      "duration_s": 5.2553,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261120-042750-c2b-2688-2640-3840x2560-s26.json",
+        "sha256": "fa2763299bc8453c27ad2035b5454c08328e90e46eb7b57e3e9b8accd6512bac",
+        "d0a0": 2,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2640,
+          3976,
+          2640
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/sro-pdaf/DSC_0283.MOV",
+      "sha256": "081ece8045e8e9844f4c46d46d47fe078806a9c8679d5ce9ddbf14de413dc3dc",
+      "bytes": 110078133,
+      "decoded": 129,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "25",
+      "duration_s": 5.16,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261120-043038-c2b-2688-2640-3840x2560-s26.json",
+        "sha256": "65c588ed541728e7a40d42d1cb0284a19fe4ef8ebd9409eb1cbe7d03e796dd12",
+        "d0a0": 1,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2640,
+          3976,
+          2640
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/sro-pdaf/DSC_0284.MOV",
+      "sha256": "dd32a3ff424a5ae9d9297f1b58c3e56d3478952f462382c97a1fd903a5a34d8d",
+      "bytes": 115685980,
+      "decoded": 129,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "24000/1001",
+      "duration_s": 5.3804,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261120-044334-c2b-2688-2640-3840x2560-s26-p660.json",
+        "sha256": "b8ce91d041291fc48348636312301e67e2413f10895b9ff1717a578b659bd301",
+        "d0a0": 2,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2640,
+          3976,
+          2640
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/sro-pdaf/DSC_0285.MOV",
+      "sha256": "69ccdf822b8c01917f6c3a026ec63b45d71abc0f36ef896775949dde49cb14c6",
+      "bytes": 93011735,
+      "decoded": 102,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "24000/1001",
+      "duration_s": 4.2542,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261120-044744-c2b-2688-2640-3840x2560-s26.json",
+        "sha256": "f536dd65339325d618028fd68ca9df4e4cb41e2b7ddbedd0a5c1289862aa1ca5",
+        "d0a0": 2,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2640,
+          3976,
+          2640
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    },
+    {
+      "path": "emulator/reports/usb-pdaf-session/DSC_0295.MOV",
+      "sha256": "70021a1c0333cd450af3a6af5ce07c9ec6334caeb523c8cb5453e5de577b3b8f",
+      "bytes": 91653036,
+      "decoded": 99,
+      "decode_ok": true,
+      "tkhd": "3216x2160",
+      "h264": "3840x2560",
+      "fps": "24000/1001",
+      "duration_s": 4.1291,
+      "trace": {
+        "path": "mv10/apps/live/reports/20261120-190839-c2b-2688-2640-3840x2560-s2-p660-pdaf-1a_258.json",
+        "sha256": "4d643f4d232776377442f5b23b7b78f9b383b91cc463cb3fd0426f05fb130739",
+        "d0a0": 2,
+        "ptp": [
+          "0x2001",
+          "0x2001"
+        ],
+        "isp_row5": [
+          4000,
+          2688,
+          6,
+          8,
+          3976,
+          2640,
+          3976,
+          2640
+        ],
+        "ring_2d": {
+          "stride": 3984,
+          "slots": 40,
+          "slot": "0xeb4400",
+          "uv_minus_y": "0x9cd800",
+          "ref1": "0xf236b000"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "path": "mv10/docs/12-MEMORY-POOLS-RU.md",
+      "sha256": "dbcfb82c50f94abcb7cede52a19ed55e880e56e1df42e17bb153927dbf6b51ef"
+    },
+    {
+      "path": "mv10/docs/25-OPEN-GATE-TALL-CLEAN-RU.md",
+      "sha256": "7f4bb960add69eb535b1a0004b7d2134d50b822b6bbf16a538abcd3cf7e5d7e6"
+    },
+    {
+      "path": "mv10/docs/34-OPEN-GATE-PDAF-AUDIT-RU.md",
+      "sha256": "045e1d7ac20661ab0eb47a6715acbf15f9265387e513f5a8e195a1a4e972af0a"
+    },
+    {
+      "path": "mv10/apps/live/c2.py",
+      "sha256": "81b71eb2cc85a44304a75796b79496cec4645c11a7a80965e49b169449ffe661"
+    },
+    {
+      "path": "mv10/apps/live/og_geometry.py",
+      "sha256": "6475e2b35162e9302c81ae97ffa812fdd87b08647023cdffb8c3a0ca60801524"
+    },
+    {
+      "path": "mv10/apps/live/live_layout.py",
+      "sha256": "e0e806534ffb8390749e1316cafc91652aa782d2a43106889ab511653c9b36f8"
+    }
+  ],
+  "full_height_reference": {
+    "clips": [
+      282,
+      283,
+      284
+    ],
+    "where": "mv10/docs/25 §6–7, trace.snaps.rec_1.5s и trace.during",
+    "sensor_start": 26,
+    "window_height": 3780,
+    "scale": "7/5",
+    "resizer": [
+      4000,
+      2688
+    ],
+    "row5": [
+      4000,
+      2688,
+      6,
+      8,
+      3976,
+      2640,
+      3976,
+      2640
+    ],
+    "imp0_rect": [
+      "0xe0a54",
+      "0x1",
+      "0x0",
+      "0xf8c000a"
+    ],
+    "profile": "0282 и 0283 без расширенной пирамиды, 0284 с пирамидой 660/330. На 0284 снижены шумы низа. В последних ~12 строках и на верхних цветных границах остались ограничения.",
+    "ring_2d": {
+      "base": "0x8af00000",
+      "allocated": "0x24c2a000",
+      "slots": 40,
+      "slot": "0xeb4400",
+      "stride": 3984,
+      "uv_minus_y": "0x9cd800",
+      "ref0": "0xf5553400",
+      "ref1": "0xf236b000"
+    },
+    "estimated_rows": "Только оценка по og_geometry.py: 26 + 16 × 7/5 − 2 = 46,4 до 26 + (16 + 2640) × 7/5 + 2 = 3746,4. Включены поля фильтра. Гипотеза 35…3752 относится к другому опыту с offY 4 и crop 2652."
+  },
+  "counterexamples": [
+    "Док. 12 §11–12. 0241 и 0258 имеют выход 3216×2160. У 0258 уже высокий буфер и шаг UV, несмотря на размер H.264.",
+    "0259 с ref1 0xB2C3E000. Обе команды PTP успешны, но дорожки нет. При ref1 0xF236B000 в 0260 и 0261 есть 3840×2560. Для 0261 описана полоса 2364–2375.",
+    "Док. 25 §6. 0277 при старте 26 и crop 2652 имеет дефект последних четырёх строк. 0280 при выходе 2496 имеет пурпурный верх. 0281 при старте 14 сохраняет полосу PDAF.",
+    "Док. 12 §12.6. При ширине 3856 с тем же шагом и кольцом связь с камерой оборвалась за 0,5 с. Журнал этой записи отсутствует. Из этого опыта нельзя определить точный механизм отказа.",
+    "Док. 12 §12.1. У 3968×2656 с crop 2660 и кольцом по 39 слотов были сбои. В приложенном опыте b1 3968 — запрос к скейлеру, в during.coded сохранено 3216×2160."
+  ],
+  "wide_control": {
+    "path": "mv10/apps/live/reports/20261115-174803-c2b1-2688-2660-3968x2656.json",
+    "sha256": "e124d956ff1adcab9fadfea69b1c55de93c0a4e0da0b5baeefd8902ff4cc9f5e"
+  }
+}

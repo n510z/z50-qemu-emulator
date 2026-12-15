@@ -1,0 +1,34 @@
+[aist#0:1/pcm_s16le @ 000001b393153740] Guessed Channel Layout: stereo
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'emulator/reports/s190-evidence/usb-light/DSC_0301.MOV':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    creation_time   : 2019-01-16T17:48:48.000000Z
+  Duration: 00:00:04.08, start: 0.000000, bitrate: 140452 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt709, progressive), 3840x2560, 133775 kb/s, 25 fps, 25 tbr, 25k tbn (default)
+    Metadata:
+      creation_time   : 2019-01-16T17:48:48.000000Z
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](eng): Audio: pcm_s16le (sowt / 0x74776F73), 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      creation_time   : 2019-01-16T17:48:48.000000Z
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 538315008
+    compatible_brands: qt  niko
+    encoder         : Lavf63.1.102
+  Stream #0:0(eng): Video: wrapped_avframe, yuvj420p(pc, bt709, progressive), 3840x2560, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      creation_time   : 2019-01-16T17:48:48.000000Z
+      vendor_id       : [0][0][0][0]
+frame=   12 fps=0.0 q=-0.0 size=N/A time=00:00:00.48 bitrate=N/A speed=0.924x elapsed=0:00:00.51    
+frame=   48 fps= 47 q=-0.0 size=N/A time=00:00:01.92 bitrate=N/A speed=1.87x elapsed=0:00:01.02    
+frame=   90 fps= 58 q=-0.0 size=N/A time=00:00:03.60 bitrate=N/A speed=2.33x elapsed=0:00:01.54    
+[out#0/null @ 000001b393147080] video:42KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  102 fps= 60 q=-0.0 Lsize=N/A time=00:00:04.08 bitrate=N/A speed=2.39x elapsed=0:00:01.70    

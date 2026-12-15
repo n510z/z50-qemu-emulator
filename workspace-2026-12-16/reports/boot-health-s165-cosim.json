@@ -1,0 +1,523 @@
+{
+  "passed": false,
+  "guest_writes": false,
+  "internal_function_calls": false,
+  "live_view_verified": false,
+  "recording_verified": false,
+  "menu_input_verified": false,
+  "scope": "Autonomous boot milestones only; MCU frames include reconstructed camera data",
+  "samples": [
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 15,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 203.281,
+      "virtual_ms": 5000,
+      "virtual_since_checkpoint_s": 5.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 235.234,
+      "virtual_ms": 10000,
+      "virtual_since_checkpoint_s": 10.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 274.203,
+      "virtual_ms": 15000,
+      "virtual_since_checkpoint_s": 15.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 579.984,
+      "virtual_ms": 20000,
+      "virtual_since_checkpoint_s": 20.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 886.875,
+      "virtual_ms": 25000,
+      "virtual_since_checkpoint_s": 25.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 989.156,
+      "virtual_ms": 30000,
+      "virtual_since_checkpoint_s": 30.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 1160.25,
+      "virtual_ms": 35000,
+      "virtual_since_checkpoint_s": 35.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 1424.797,
+      "virtual_ms": 40000,
+      "virtual_since_checkpoint_s": 40.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 1464.641,
+      "virtual_ms": 45000,
+      "virtual_since_checkpoint_s": 45.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 1498.156,
+      "virtual_ms": 50000,
+      "virtual_since_checkpoint_s": 50.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 1531.672,
+      "virtual_ms": 55000,
+      "virtual_since_checkpoint_s": 55.0
+    },
+    {
+      "power": 0,
+      "battery_result": 0,
+      "settings_restored": 1,
+      "pending_mask": 7,
+      "initialization_ready": 0,
+      "calibration": {
+        "raw": "0000",
+        "version": 0,
+        "predicted_native_error": 1024,
+        "version_accepted": false,
+        "full_calibration_verified": false,
+        "buffer_address": "0xc9775a00"
+      },
+      "setup_state": 1,
+      "display_state_raw": "000000000000000000ef9cc900f99cc900000000",
+      "lcd": {
+        "live_on": "0x0",
+        "live_format": "0x0",
+        "live_size": "0x0",
+        "live_position": "0x0",
+        "osd_on": "0x0",
+        "osd_format": "0x0",
+        "osd_size": "0x0",
+        "osd_color": "0x0",
+        "osd_alpha": "0x0"
+      },
+      "elapsed_seconds": 1567.094,
+      "virtual_ms": 60000,
+      "virtual_since_checkpoint_s": 60.0
+    }
+  ],
+  "provenance": {
+    "firmware": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin",
+      "bytes": 31404090,
+      "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+    },
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm-s164.exe",
+      "bytes": 9987132,
+      "sha256": "b469affce8698c64222f6eee798495c4250227bc4327e1707a8e9fed47d14ccd"
+    },
+    "generator": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+      "bytes": 116111,
+      "sha256": "eef3001826dd106294b533ff0530defe75531bc660631080bfc48d4208adf1f7"
+    },
+    "overlay": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 241125,
+      "sha256": "601f22bfc564343e9436a90b28afe7dded4112ef395e9239d143951cecae23bd"
+    },
+    "python": "3.12.10",
+    "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+    "overlays": [
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+        "bytes": 11928,
+        "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+        "bytes": 241125,
+        "sha256": "601f22bfc564343e9436a90b28afe7dded4112ef395e9239d143951cecae23bd"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+        "bytes": 10970,
+        "sha256": "8641ecfc46b66e57f6b0ecc40e050f5eb3dda5d4806d77f0d1e27e5191c7c8a2"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+        "bytes": 28417,
+        "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+        "bytes": 4723,
+        "sha256": "f6fed66f7fca56adfe5a133d347371c73020e56424cd195d89ecdb8f38e9376f"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+        "bytes": 9295,
+        "sha256": "c35288829453e627b7a460e1fd6768ef909b203fdee2be8bc618da40e24d5bdd"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-orientation.h",
+        "bytes": 4798,
+        "sha256": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+        "bytes": 97542,
+        "sha256": "0d0fab30dce2b7083149a7e2816e618aa47dcd81fa823f39c8dd3450c0e23bbd"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+        "bytes": 1708,
+        "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+      }
+    ],
+    "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+    "binary_matches_build_manifest": false,
+    "source_matches_build_manifest": false,
+    "command": [
+      "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm-s164.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\boot-health-20261120-154220-722565\\uart.log",
+      "-bios",
+      "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:62131",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors"
+    ],
+    "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\boot-health-20261120-154220-722565\\graphics",
+      "Z50_RESEARCH_SHA256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "Z50_RESEARCH_LENGTH": "31404090",
+      "Z50_ORIENTATION_VARIANT": "1",
+      "Z50_ORIENTATION_MODEL": "1",
+      "Z50_EXMCU_TEST_DEVICE": "1",
+      "Z50_EXMCU_BRIDGE": "47150",
+      "Z50_EXMCU_BRIDGE_STEP": "10",
+      "Z50_EXMCU_LENS_ACK": "1",
+      "Z50_VPAUSE_MS": "5000"
+    }
+  },
+  "directory": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\boot-health-20261120-154220-722565",
+  "time_mode": "virtual",
+  "checkpoint_virtual_ms": 0,
+  "milestones": {
+    "settings_restored": true,
+    "battery_ready": false,
+    "startup_window_completed": false,
+    "subsystems_ready": false,
+    "initialization_ready": false,
+    "calibration_version_accepted": false,
+    "power_on": false,
+    "osd_configured": false
+  },
+  "outcome": "boot_incomplete",
+  "unmet": [
+    "battery_ready",
+    "startup_window_completed",
+    "subsystems_ready",
+    "initialization_ready",
+    "calibration_version_accepted",
+    "power_on",
+    "osd_configured"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "kind": "stockarm_then_138arm",
+  "outcome": "done",
+  "phases": {
+    "A_stock_arm_recorded": false
+  },
+  "steps": [
+    {
+      "phase": "A",
+      "utc": "2026-11-08T11:51:31.639214+00:00",
+      "step": "identify",
+      "value": {
+        "build": "S70R",
+        "magic": "0x53373052",
+        "gate": 1,
+        "gate_setting": "0x158e",
+        "gate_predicate_has_camera_evidence": true
+      }
+    },
+    {
+      "phase": "A",
+      "utc": "2026-11-08T11:51:36.881386+00:00",
+      "step": "arm",
+      "value": {
+        "width": 4000,
+        "t1_out_w": 4000,
+        "t1_in_w": 5600,
+        "t2_b": 492,
+        "predicted_b": 492,
+        "stride": 6000,
+        "height": 2268,
+        "flags": 239,
+        "tiles": null,
+        "writes": 165
+      }
+    },
+    {
+      "phase": "A",
+      "utc": "2026-11-08T11:51:53.268850+00:00",
+      "step": "StartMovieRecord",
+      "value": [
+        "0xa004",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "phase": "A",
+      "utc": "2026-11-08T11:52:05.305165+00:00",
+      "step": "events",
+      "value": [
+        {
+          "code": "0x4008",
+          "param": "0x0"
+        },
+        {
+          "code": "0x4006",
+          "param": "0x5008"
+        },
+        {
+          "code": "0x4006",
+          "param": "0xd0a4"
+        },
+        {
+          "code": "0x400c",
+          "param": "0x10001"
+        },
+        {
+          "code": "0x4006",
+          "param": "0x5003"
+        },
+        {
+          "code": "0x4006",
+          "param": "0xd1b4"
+        }
+      ]
+    }
+  ]
+}

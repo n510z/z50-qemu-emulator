@@ -1,0 +1,69 @@
+{
+  "sha256": "0965c8fb51582e23751b6f3c5189348825a9bdc136aba55253a03d244e386d52",
+  "fixture": "4K type8 area0 state; scratch descriptors; output rectangle table row0 selected by harness",
+  "selected_t1": "0x1136d14c",
+  "selected_t2": "0x1136e0c8",
+  "resizer": [
+    3446,
+    2268
+  ],
+  "t2_width": 4000,
+  "pyramid": {
+    "produced": {
+      "quarter": [
+        1000,
+        4512
+      ],
+      "eighth": [
+        500,
+        1504
+      ]
+    },
+    "hazards": [
+      "pyramid_quarter_declared_861_produced_1000",
+      "pyramid_eighth_declared_430_produced_500"
+    ],
+    "beat_rows": {
+      "quarter": 27.940003,
+      "eighth": 55.880006
+    }
+  },
+  "residuals": [
+    "unwritten_buffer_columns"
+  ],
+  "buffer": [
+    4000,
+    2268,
+    6000
+  ],
+  "imp_rect": [
+    10,
+    14,
+    3980,
+    2240
+  ],
+  "unit2020_width": 4000,
+  "quarter": [
+    861,
+    567,
+    3888
+  ],
+  "eighth": [
+    430,
+    284,
+    1296
+  ],
+  "hazards": [
+    "pyramid_width_mismatch"
+  ],
+  "prediction": "configuration_conflict",
+  "recording_verified": false,
+  "recording_outcome": "unknown",
+  "unexecuted": [
+    "unit20203000 command execution",
+    "IMP pixels and IRQ",
+    "final scaler",
+    "encoder",
+    "mux/SD finalization"
+  ]
+}

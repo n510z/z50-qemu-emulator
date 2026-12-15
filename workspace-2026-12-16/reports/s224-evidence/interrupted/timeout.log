@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\s174_trace.py", line 318, in observe
+    pkt = r.receive()
+          ^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 27, in receive
+    if self.byte() == ord('$'): break
+       ^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 21, in byte
+    self.buffer.extend(self.sock.recv(65536))
+                       ^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\s174_trace.py", line 1171, in <module>
+    main()
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\s174_trace.py", line 1129, in main
+    observe(s, args.seconds, {} if args.free else points, report, fixture)
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\s174_trace.py", line 324, in observe
+    pkt = r.receive()
+          ^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 27, in receive
+    if self.byte() == ord('$'): break
+       ^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 21, in byte
+    self.buffer.extend(self.sock.recv(65536))
+                       ^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out

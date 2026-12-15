@@ -1,0 +1,42 @@
+{
+  "busy_ns": 3000000,
+  "phases": {
+    "before": {
+      "bytes": 141824,
+      "blocks": 277,
+      "commands": 25
+    },
+    "stream": {
+      "bytes": 0,
+      "blocks": 0,
+      "commands": 0
+    },
+    "repeat": {
+      "bytes": 0,
+      "blocks": 0,
+      "commands": 0
+    },
+    "after": {
+      "bytes": 3862016,
+      "blocks": 7543,
+      "commands": 13
+    }
+  },
+  "first_repeat": 96,
+  "repeated": 34,
+  "frames": 129,
+  "stop": 129,
+  "logged_sdhci_errors": 2,
+  "stream_guest_ms": 8600.014,
+  "scope": "Card block writes including FAT metadata. Not a physical speed measurement.",
+  "command_errors": [
+    [
+      "sdhci_send_command CMD52 ARG[0x88000c08]",
+      "sdhci_error timeout waiting for command response"
+    ],
+    [
+      "sdhci_send_command CMD05 ARG[0x00000000]",
+      "sdhci_error timeout waiting for command response"
+    ]
+  ]
+}

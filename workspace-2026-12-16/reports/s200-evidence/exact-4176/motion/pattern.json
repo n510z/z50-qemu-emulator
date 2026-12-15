@@ -1,0 +1,130 @@
+{
+  "cycle_failures": [],
+  "crop_width": 4188,
+  "frames": 27,
+  "decoded_phases": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2
+  ],
+  "dma": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2
+  ],
+  "response": [
+    {
+      "cycles": 321,
+      "dominant": 321,
+      "amplitude": 57.886,
+      "target_or_folded_amplitude": 57.886,
+      "above_nyquist": false
+    },
+    {
+      "cycles": 1282,
+      "dominant": 1282,
+      "amplitude": 23.526,
+      "target_or_folded_amplitude": 23.526,
+      "above_nyquist": false
+    },
+    {
+      "cycles": 1803,
+      "dominant": 1803,
+      "amplitude": 9.398,
+      "target_or_folded_amplitude": 9.398,
+      "above_nyquist": false
+    },
+    {
+      "cycles": 1934,
+      "dominant": 1934,
+      "amplitude": 8.26,
+      "target_or_folded_amplitude": 8.26,
+      "above_nyquist": false
+    },
+    {
+      "cycles": 2020,
+      "dominant": 772,
+      "amplitude": 7.987,
+      "target_or_folded_amplitude": 7.41,
+      "above_nyquist": false
+    },
+    {
+      "cycles": 2060,
+      "dominant": 732,
+      "amplitude": 8.427,
+      "target_or_folded_amplitude": 6.74,
+      "above_nyquist": false
+    },
+    {
+      "cycles": 2080,
+      "dominant": 712,
+      "amplitude": 8.593,
+      "target_or_folded_amplitude": 6.369,
+      "above_nyquist": false
+    },
+    {
+      "cycles": 2108,
+      "dominant": 684,
+      "amplitude": 8.755,
+      "target_or_folded_amplitude": 5.782,
+      "above_nyquist": true
+    },
+    {
+      "cycles": 2184,
+      "dominant": 608,
+      "amplitude": 8.797,
+      "target_or_folded_amplitude": 4.226,
+      "above_nyquist": true
+    }
+  ],
+  "sha256": "be19d16ef0dd851ee5d30a0b7a08f27a434ed982a232cc062f87d9eed4b6e690",
+  "limitations": "Four-phase synthetic Bayer chart. QEMU bilinear sub-lattices and x264, not physical T1 or camera MTF."
+}

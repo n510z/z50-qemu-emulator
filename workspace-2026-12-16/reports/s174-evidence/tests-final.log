@@ -1,0 +1,69 @@
+test_native_mmio (test_s174_devices.DeviceTests.test_native_mmio) ... ok
+test_lrsz_bank_geometry (test_s174_jdsdisp.JdsDisplay.test_lrsz_bank_geometry) ... ok
+test_nv12_nv16_edges (test_s174_jdsdisp.JdsDisplay.test_nv12_nv16_edges) ... ok
+test_overlay_alpha_q14 (test_s174_jdsdisp.JdsDisplay.test_overlay_alpha_q14) ... ok
+test_vsync (test_s174_jdsdisp.JdsDisplay.test_vsync) ... ok
+test_console_dial_retains_idle_profile (test_s174_selector.SelectorTest.test_console_dial_retains_idle_profile) ... ok
+test_invalid_dial_never_submits (test_s174_selector.SelectorTest.test_invalid_dial_never_submits) ... ok
+test_invalid_input_rejected (test_s174_selector.SelectorTest.test_invalid_input_rejected) ... ok
+test_live_dials_preserve_selector_and_held_keys (test_s174_selector.SelectorTest.test_live_dials_preserve_selector_and_held_keys) ... ok
+test_observe_separate_key_setting_and_capture_mode (test_s174_selector.SelectorTest.test_observe_separate_key_setting_and_capture_mode) ... ok
+test_original_boot_profile (test_s174_selector.SelectorTest.test_original_boot_profile) ... ok
+test_selector_edges_only_change_channel_two (test_s174_selector.SelectorTest.test_selector_edges_only_change_channel_two) ... ok
+test_dials (test_camera_input.CameraInput.test_dials) ... ok
+test_display_gate_documented (test_camera_input.CameraInput.test_display_gate_documented) ... ok
+test_hold_and_release (test_camera_input.CameraInput.test_hold_and_release) ... ok
+test_menu_key_reaches_key_store (test_camera_input.CameraInput.test_menu_key_reaches_key_store) ... ok
+test_passed (test_camera_input.CameraInput.test_passed) ... ok
+test_touch_logged (test_camera_input.CameraInput.test_touch_logged) ... ok
+test_full_battery_frame_decodes_to_4_bars_9000mv (test_s168_upgrades.S168UpgradesTests.test_full_battery_frame_decodes_to_4_bars_9000mv) ... ok
+test_h264_model_emits_ffprobe_valid_1080p_4k_and_opengate_streams (test_s168_upgrades.S168UpgradesTests.test_h264_model_emits_ffprobe_valid_1080p_4k_and_opengate_streams) ... ok
+test_shooting_env_and_build_manifest_consistency (test_s168_upgrades.S168UpgradesTests.test_shooting_env_and_build_manifest_consistency) ... ok
+test_synthetic_video_source_has_motion_and_valid_header (test_s168_upgrades.S168UpgradesTests.test_synthetic_video_source_has_motion_and_valid_header) ... ok
+test_build_manifest_source_and_binary_match (test_s169_upgrades.S169UpgradesTests.test_build_manifest_source_and_binary_match) ... ok
+test_h264_expeed6_protocol_and_s144_3248x2160_ffprobe (test_s169_upgrades.S169UpgradesTests.test_h264_expeed6_protocol_and_s144_3248x2160_ffprobe) ... ok
+test_prepare_z50_has_optin_copy_fill_and_opaque_osd_guard (test_s169_upgrades.S169UpgradesTests.test_prepare_z50_has_optin_copy_fill_and_opaque_osd_guard) ... ok
+test_session_copy_fill_model_defaults_false_for_stock_parity (test_s169_upgrades.S169UpgradesTests.test_session_copy_fill_model_defaults_false_for_stock_parity) ... ok
+test_cube_fit_and_c_python_parity (test_s170_mipu_lut.S170MipuLutTests.test_cube_fit_and_c_python_parity) ... ok
+test_session_mipu_lut_defaults_off_and_manifest_matches (test_s170_mipu_lut.S170MipuLutTests.test_session_mipu_lut_defaults_off_and_manifest_matches) ... ok
+test_cache_middle_clean_and_slot_reuse (test_z50_c_models.Z50CModelsTest.test_cache_middle_clean_and_slot_reuse) ... ok
+test_cache_top_address_and_zero_length_clean (test_z50_c_models.Z50CModelsTest.test_cache_top_address_and_zero_length_clean) ... ok
+test_execution_requires_unicorn_and_valid_mode (test_z50_c_models.Z50CModelsTest.test_execution_requires_unicorn_and_valid_mode) ... ok
+test_identity_filter_packs_every_pixel_and_guards_output (test_z50_c_models.Z50CModelsTest.test_identity_filter_packs_every_pixel_and_guards_output) ... ok
+test_missing_images_cannot_be_replaced_by_synthetic_firmware (test_z50_c_models.Z50CModelsTest.test_missing_images_cannot_be_replaced_by_synthetic_firmware) ... ok
+test_native_stages_do_not_claim_recording (test_z50_c_models.Z50CModelsTest.test_native_stages_do_not_claim_recording) ... ok
+test_no_sensor_window_or_codec_completion_at_reset (test_z50_c_models.Z50CModelsTest.test_no_sensor_window_or_codec_completion_at_reset) ... ok
+test_prepare_z50_and_gcc_compile_nikon_z50_display_c (test_z50_c_models.Z50CModelsTest.test_prepare_z50_and_gcc_compile_nikon_z50_display_c)
+prepare_z50.py generates nikon-z50-display.c and nikon-z50-isp.h that compile cleanly with gcc -Werror. ... ok
+test_t1_z6_isp_dummy_drain_ported (test_z50_c_models.Z50CModelsTest.test_t1_z6_isp_dummy_drain_ported)
+nikon-z50-isp.h implements the 448-byte format-2 dummy drain from upstream/z6-qemu. ... ok
+test_t2_sensor_channel8_wire_order_and_reg_0000_window (test_z50_c_models.Z50CModelsTest.test_t2_sensor_channel8_wire_order_and_reg_0000_window)
+Channel 8 parses 0x81,reg_hi,reg_lo,data... and extracts window from register 0x0000 (+10, +12). ... ok
+test_t7_cache_coherency_s28_violation_vs_s29_clean (test_z50_c_models.Z50CModelsTest.test_t7_cache_coherency_s28_violation_vs_s29_clean)
+Isolated cache contract detects dirty DMA; this does not test CP15 integration. ... ok
+test_real_fill_dma_and_single_spi_packet_dispatch (test_z50_device_dispatch.GeneratedDeviceDispatchTests.test_real_fill_dma_and_single_spi_packet_dispatch) ... ok
+test_bounded_dma_ring_interrupts_and_failures (test_frame_device.FrameDeviceTests.test_bounded_dma_ring_interrupts_and_failures) ... ok
+test_absent_observations_are_not_success (test_boot_health.BootMilestones.test_absent_observations_are_not_success) ... ok
+test_battery_error_result_is_not_ready (test_boot_health.BootMilestones.test_battery_error_result_is_not_ready) ... ok
+test_battery_fix_does_not_claim_power_or_display (test_boot_health.BootMilestones.test_battery_fix_does_not_claim_power_or_display) ... ok
+test_console_passed (test_camera_console.CameraConsole.test_console_passed) ... ok
+test_dial_submit_accepted (test_camera_console.CameraConsole.test_dial_submit_accepted) ... ok
+test_manager_flags_readable (test_camera_console.CameraConsole.test_manager_flags_readable) ... ok
+test_setting_read_native (test_camera_console.CameraConsole.test_setting_read_native) ... ok
+test_fee1_wire_params_captured (test_ptp_virtual_session.PtpVirtualSession.test_fee1_wire_params_captured) ... ok
+test_gate_value_photo_at_boot (test_ptp_virtual_session.PtpVirtualSession.test_gate_value_photo_at_boot) ... ok
+test_gated_commands_honest_status (test_ptp_virtual_session.PtpVirtualSession.test_gated_commands_honest_status) ... ok
+test_lookup (test_ptp_virtual_session.PtpVirtualSession.test_lookup) ... ok
+test_probe_passed (test_ptp_virtual_session.PtpVirtualSession.test_probe_passed) ... ok
+test_range_checker (test_ptp_virtual_session.PtpVirtualSession.test_range_checker) ... ok
+test_virtual_sender_return (test_ptp_virtual_session.PtpVirtualSession.test_virtual_sender_return) ... ok
+test_lcd_untouched_by_firmware (test_lcd_camera_layout.CameraLayout.test_lcd_untouched_by_firmware)
+Documents the gate: the stock boot leaves the LCD controller unprogrammed. ... ok
+test_log_names_layout (test_lcd_camera_layout.CameraLayout.test_log_names_layout) ... ok
+test_overlay_only (test_lcd_camera_layout.CameraLayout.test_overlay_only) ... ok
+test_overlay_over_live (test_lcd_camera_layout.CameraLayout.test_overlay_over_live) ... ok
+
+----------------------------------------------------------------------
+Ran 59 tests in 135.114s
+
+OK

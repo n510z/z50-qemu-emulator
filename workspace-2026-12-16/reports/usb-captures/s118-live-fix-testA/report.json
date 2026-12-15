@@ -1,0 +1,150 @@
+{
+  "armed": {
+    "width": 4000,
+    "t1_out_w": 3446,
+    "t1_in_w": 5600,
+    "t2_b": 492,
+    "predicted_b": 492,
+    "stride": 6000,
+    "height": 2268,
+    "flags": 239,
+    "tiles": null,
+    "source": "%USERPROFILE%\\Desktop\\emulator\\output\\open-gate-s114\\EG1630VL.BIN",
+    "writes": 165
+  },
+  "samples": [
+    {
+      "t": 1.41,
+      "in_flight": 5,
+      "isp_8210": "0x0",
+      "line_count": 1560,
+      "e70": [
+        "0xd7615e0",
+        "0xa080d",
+        "0xe900000",
+        "0xfa00000"
+      ],
+      "imp0_48": "0xfa008dc",
+      "imp1_48": "0xfa008dc",
+      "afec": 1
+    },
+    {
+      "t": 2.58,
+      "in_flight": 37,
+      "isp_8210": "0x6040000",
+      "line_count": 728,
+      "e70": [
+        "0xd7615e0",
+        "0xa080d",
+        "0xe900000",
+        "0xfa00000"
+      ],
+      "imp0_48": "0xfa008dc",
+      "imp1_48": "0x0",
+      "afec": 1
+    }
+  ],
+  "events": [
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0x5013"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0x501c"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd030"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd0a0"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd0a4"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd0bc"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd0c1"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd0c2"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd0f8"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd17a"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd1af"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd1b4"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd1f1"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd1b4"
+    ],
+    [
+      "0x4006",
+      "DevicePropChanged",
+      "0xd1f1"
+    ],
+    [
+      "0x4002",
+      "?",
+      "0x59190072"
+    ],
+    [
+      "0xc108",
+      "MovieRecordComplete",
+      "0x0"
+    ]
+  ],
+  "d0a4_after": 0,
+  "mrap_after": 0,
+  "hits": {
+    "hit_t1": 181,
+    "hit_t2": 1,
+    "hit_size": 62,
+    "hit_buf": 95,
+    "hit_unit": 89,
+    "hit_imp_rect": 0,
+    "hit_quarter": 0
+  },
+  "handles": [
+    "0x11004000",
+    "0x11190000",
+    "0x59190072"
+  ]
+}

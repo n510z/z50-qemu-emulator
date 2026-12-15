@@ -1,0 +1,35 @@
+{
+  "imp": 2632448,
+  "pyramid": 365344,
+  "ring": 8626176,
+  "luma": 79888,
+  "chroma": 39952,
+  "row": 16,
+  "luma_stale128": 79888,
+  "secondary": 4608384,
+  "ref0": 9584640,
+  "ref1": 20397056,
+  "mesh": {
+    "projected": [
+      32,
+      21
+    ],
+    "sl": [
+      3984,
+      2564
+    ],
+    "visible": [
+      3840,
+      2560
+    ],
+    "origin": 128,
+    "margins": {
+      "y": 63936,
+      "uv": 31968,
+      "ring": 8626176,
+      "secondary": 4608384,
+      "ref0_estimate": 4325760,
+      "ref1_estimate": 15138176
+    }
+  }
+}

@@ -1,0 +1,999 @@
+Z50_ISP_STATS_MODEL replay=stdW1 measured_this_frame=0 hypothesis=1
+Z50_EXMCU_TEST_DEVICE transport=spi0_spi1 capcom=2_4 no_lens=0 diagnostic_only=1
+Z50_PPC_FRAME_MODEL source=camera_s92_bank0_cycle+z6ii_expeed6_sif bank0=21,08,10,40 slots=period/4 bank7=1 sdes=1 sdes_model=1 hypothesis=1
+Z50_SDES_MODEL source=z6-qemu mode_ack=irq87 sequence_end=irq92 frames=0 hypothesis=1
+Z50_IMP_CTRL unit=0 off=c value=1 mask=0 active=0 seq=0
+Z50_IMP_CTRL unit=1 off=c value=1 mask=0 active=0 seq=0
+Z50_IMP_CTRL unit=0 off=0 value=3 mask=0 active=0 seq=0
+Z50_IMP_CTRL unit=1 off=0 value=3 mask=0 active=0 seq=0
+Z50_EXMCU_SERIAL_IDLE_TEST reg=04282014 bit=6 value=1 hypothesis=1 native_rx=0x102f9a8d
+Z50_EXMCU_TEST_TX channel=1 length=24 command=1 checksum=ff valid=1 data=0101000030322e36302e3030000000005a20353000000000
+Z50_EXMCU_SYSTEM_MODEL family=1 source=eg_codec_0x1024331c mcu_version=02.10.00 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=1 reply=2 length=24 queued=1 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=1 reply=3 length=106 queued=2 pushed=1 hypothesis=1
+Z50_EXMCU_LENS_MODEL channel=13 reply=ack source=camera_ram_0xc18da914 hypothesis=1
+Z50_EXMCU_LV_START_MODEL channels=10,13 source=eg_codecs_0x10245845_0x10245342 hypothesis=1
+Z50_EXMCU_LV_VR_POLL_MODEL ops=b0,a0,a5,a6,e0 source=eg_table_0x11391fd0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=5 command=8 checksum=ff valid=1 data=0800000009
+Z50_EXMCU_SYSTEM_R8_REPLY mode=fixed value=0x00 hypothesis=1 decoder=0x1024437e
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=9 length=5 queued=1 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=3 length=106 queued=2 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=8 command=10 checksum=ff valid=1 data=0a000000010a0a01
+Z50_EXMCU_SYSTEM_RA_REPLY id=0xb empty=1 hypothesis=1 decoder=0x1024440e
+Z50_EXMCU_SYSTEM_REPLY request=10 reply=11 length=1 queued=2 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=10 reply=3 length=106 queued=3 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=1 command=12 checksum=ff valid=1 data=0c
+Z50_EXMCU_SYSTEM_R12_REPLY value=0x01 hypothesis=1 decoder=0x10244492
+Z50_EXMCU_SYSTEM_REPLY request=12 reply=13 length=5 queued=2 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=12 reply=3 length=106 queued=3 pushed=1 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=0 channel=16 route=2 length=100 queued=1 supplied=1
+Z50_EXMCU_BOOT_FRAME index=1 channel=4 route=2 length=96 queued=1 supplied=1
+Z50_EXMCU_BOOT_FRAME index=2 channel=4 route=2 length=40 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000010000000001000000000000
+Z50_EXMCU_LENS_ACK request=2 sequence=1 reply=0x82 queued=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000020000000001000000000000
+Z50_EXMCU_LENS_ACK request=1 sequence=2 reply=0x81 queued=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011200000000000000a1000000000000000000000000000000
+Z50_EXMCU_TEST_REPLY command=2 queued=1 diagnostic_only=1 channel=10 sequence=0
+Z50_EXMCU_TEST_TX channel=10 length=1 command=84 checksum=ff valid=1 data=54
+Z50_EXMCU_LV_ACK channel=10 request=0x54 sub=0x00 rx_len=0 reply=0x55 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=3 channel=4 route=2 length=96 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011200000000000000a1000000000000000000000000000000
+Z50_EXMCU_TEST_REPLY command=2 queued=1 diagnostic_only=1 channel=10 sequence=0
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=010000000000050b0000000000000000b106056600030009240e610000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb1 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=17 length=8 command=3 checksum=ff valid=1 data=0300000001000000
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_SD_WRITE_BUSY delay_ns=3000000 model=card_programming_dat0_busy
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=4 channel=2 route=2 length=121 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=5 channel=13 route=2 length=16 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=2 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500401e48ff0000000000ff1e1e96
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=11 checksum=ff valid=1 data=0b000000020019020101000000000000e0010000000000000000000000000000
+Z50_EXMCU_LV_CH10_OTHER command=11 length=151 b16=0x01 b24=0xe0 b25=0x01
+Z50_EXMCU_LV_ACK channel=10 request=0x0b sub=0x00 rx_len=0 reply=0x0c seq=2 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=02000000040000000001000000000000
+Z50_EXMCU_LENS_ACK request=2 sequence=4 reply=0x82 queued=1
+Z50_EXMCU_TEST_TX channel=10 length=1 command=84 checksum=ff valid=1 data=54
+Z50_EXMCU_LV_ACK channel=10 request=0x54 sub=0x00 rx_len=0 reply=0x55 seq=4 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=01000000050000000001000000000000
+Z50_EXMCU_LENS_ACK request=1 sequence=5 reply=0x81 queued=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=4 checksum=ff valid=1 data=04000000060000000001000000000000
+Z50_EXMCU_LV_ACK channel=13 request=0x04 sub=0x00 rx_len=0 reply=0x84 seq=6 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=5 command=8 checksum=ff valid=1 data=0800000003
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=9 length=5 queued=1 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=3 length=106 queued=2 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=11 checksum=ff valid=1 data=0b00000000000000000000000100000000000000000000000000000000000000
+Z50_EXMCU_LV_CH10_OTHER command=11 length=151 b16=0x00 b24=0x00 b25=0x00
+Z50_EXMCU_LV_ACK channel=10 request=0x0b sub=0x00 rx_len=0 reply=0x0c seq=0 queued=2 hypothesis=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=4 checksum=ff valid=1 data=04000000090000000001000001000000
+Z50_EXMCU_LV_ACK channel=13 request=0x04 sub=0x00 rx_len=0 reply=0x84 seq=9 queued=2 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011200000000000000a1000000000000000000000000000000
+Z50_EXMCU_TEST_REPLY command=2 queued=2 diagnostic_only=1 channel=10 sequence=0
+Z50_EXMCU_TEST_TX channel=13 length=16 command=2 checksum=ff valid=1 data=020000000a0000000001000000000000
+Z50_EXMCU_LENS_ACK request=2 sequence=10 reply=0x82 queued=2
+Z50_EXMCU_TEST_TX channel=1 length=5 command=8 checksum=ff valid=1 data=0800000009
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=9 length=5 queued=2 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=8 reply=3 length=106 queued=3 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=13 length=16 command=1 checksum=ff valid=1 data=010000000b0000000001000000000000
+Z50_EXMCU_LENS_ACK request=1 sequence=11 reply=0x81 queued=3
+Z50_EXMCU_TEST_TX channel=10 length=1 command=84 checksum=ff valid=1 data=54
+Z50_EXMCU_LV_ACK channel=10 request=0x54 sub=0x00 rx_len=0 reply=0x55 seq=11 queued=4 hypothesis=1
+Z50_EXMCU_TEST_TX channel=1 length=8 command=10 checksum=ff valid=1 data=0a000000010a0a01
+Z50_EXMCU_SYSTEM_REPLY request=10 reply=11 length=1 queued=4 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=10 reply=3 length=106 queued=5 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011200000000000000a1000000000000000000000000000000
+Z50_EXMCU_TEST_REPLY command=2 queued=3 diagnostic_only=1 channel=10 sequence=0
+Z50_EXMCU_TEST_TX channel=1 length=1 command=12 checksum=ff valid=1 data=0c
+Z50_EXMCU_SYSTEM_REPLY request=12 reply=13 length=5 queued=3 pushed=0 hypothesis=1
+Z50_EXMCU_SYSTEM_REPLY request=12 reply=3 length=106 queued=4 pushed=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=010000000000050b0000000000000000b106056602030009240e630000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb1 rx_len=0 reply=0x02 seq=0 queued=3 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000019012e00000000000000a2000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa2 rx_len=46 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=9 length=6 command=2 checksum=ff valid=1 data=020000000000
+Z50_EXMCU_TEST_REPLY command=3 queued=1 diagnostic_only=1 channel=9 sequence=0
+Z50_EXMCU_CAPTURE_SYNC_TEST irq=65 cause=1 latency_ns=100000 diagnostic_only=1
+Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME_START seq=0 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=0 bank0_edge=0x21 set=0x21 enable0=0x79 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=1 bank0_edge=0x8 set=0x8 enable0=0x79 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=1 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=2 bank0_edge=0x10 set=0x10 enable0=0x79 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=1 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=1 phase=3 bank0_edge=0x40 set=0x40 enable0=0x79 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME_STOP seq=2 hypothesis=1
+Z50_SDES_ARMED at mode request
+Z50_SDES_CONFIG value=0 pc=100d9bd6 mode_unchanged=1 hypothesis=1
+Z50_PPC_FRAME_START seq=2 period_ns=16666667 enable0=0x79 enable7=0x200 sdes_mode_written=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=3 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_IIP_CLOCK seq=3 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_CHANNELS seq=4 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_IIP_CLOCK seq=4 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_CHANNELS seq=5 gates=fffffd40/1/2bf enable=0/0 set=0/0 dma_completed=0 hypothesis=1
+Z50_IIP_CLOCK seq=5 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_CHANNELS seq=6 gates=fffffd40/bd/2bf enable=a1/0 set=a1/0 dma_completed=0 hypothesis=1
+Z50_PPC_CHANNELS seq=7 gates=fffffd40/bd/2bf enable=a1/0 set=a1/0 dma_completed=0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=30 n=28 status_set=0x3 enable=0xf3 mode_written=0x0 irq92 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=30 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=30 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48060000000000061e1ec4
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_TRACE_UNMODELED W 20070010 size=4 value=00000001 pc=1008f614 seq=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=60 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=60 n=58 status_set=0x3 enable=0xf3 mode_written=0x0 irq92 hypothesis=1
+Z50_PPC_FRAME seq=60 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=60 gates=0/2bf/2bf enable=a1/180 set=a1/80 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=60 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=60 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=60 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_ISP_STOP engines=0x600 frame_completed=0
+Z50_ISP_STOP engines=0x2 frame_completed=0
+Z50_ISP_STOP engines=0x20 frame_completed=0
+Z50_ISP_STOP engines=0x90 frame_completed=0
+Z50_ISP_STOP engines=0xd frame_completed=0
+Z50_PPC_FRAME_STOP seq=68 hypothesis=1
+Z50_CAPTURE_DRAINED raw_batches=0 common_cause=0x80 new_frame=0
+Z50_SDES_MODE_REQUEST bank=1 mode=0 value=0
+Z50_SDES_MODE_COMPLETE irq87_status=400 new_frames=0
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8000
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8000
+Z50_SDES_MODE_COMPLETE irq87_status=40000 new_frames=0
+Z50_SDES_CONFIG value=0 pc=100d9bd6 mode_unchanged=1 hypothesis=1
+Z50_PPC_FRAME_START seq=68 period_ns=66666668 enable0=0x10000060 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_ISP_STOP engines=0x10 frame_completed=0
+Z50_ISP_STOP engines=0xd frame_completed=0
+Z50_PPC_FRAME_STOP seq=74 hypothesis=1
+Z50_CAPTURE_DRAINED raw_batches=0 common_cause=0x80 new_frame=0
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8000
+Z50_SDES_MODE_COMPLETE irq87_status=40000 new_frames=0
+Z50_EXMCU_TEST_TX channel=9 length=6 command=2 checksum=ff valid=1 data=020000000100
+Z50_EXMCU_TEST_REPLY command=3 queued=1 diagnostic_only=1 channel=9 sequence=0
+Z50_PPC_FRAME_START seq=74 period_ns=66666668 enable0=0x10000079 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1
+Z50_EXMCU_CAPTURE_SYNC_TEST irq=65 cause=1 latency_ns=100000 diagnostic_only=1
+Z50_PPC_FRAME_STOP seq=74 hypothesis=1
+Z50_SDES_CONFIG value=0 pc=100d9bd6 mode_unchanged=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME_START seq=74 period_ns=66666668 enable0=0x10000079 enable7=0xff31 sdes_mode_written=0x8000 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=90 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=90 n=88 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=90 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=90 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=90 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=90 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=120 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=120 n=118 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=120 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=120 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=120 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=120 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=120 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=150 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=150 n=148 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=150 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=150 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=150 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=150 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=180 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=180 n=178 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=180 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=180 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=180 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=180 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=180 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=210 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=210 n=208 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=210 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=210 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=210 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=210 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=240 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=240 n=238 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=240 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=240 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=240 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=240 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=240 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_BOOT_FRAME index=6 channel=13 route=2 length=16 queued=1 supplied=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=270 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=270 n=268 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=270 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=270 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=270 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=270 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=300 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=300 n=298 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=300 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=300 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=300 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=300 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=300 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=330 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=330 n=328 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=330 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=330 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=330 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=330 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=360 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=360 n=358 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=360 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=360 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=360 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=360 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=360 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=390 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=390 n=388 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=390 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=390 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_IIP_CLOCK seq=390 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=390 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=420 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=420 n=418 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=420 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=420 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=420 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=420 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=420 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=450 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=450 n=448 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=450 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=450 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=450 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=450 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=480 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=480 n=478 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=480 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=480 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=480 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=480 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=480 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=510 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=510 n=508 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=510 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=510 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=510 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=510 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=540 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=540 n=538 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=540 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=540 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=540 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=540 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=540 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=570 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=570 n=568 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=570 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=570 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=570 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=570 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=600 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=600 n=598 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=600 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=600 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=600 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=600 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=600 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=630 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=630 n=628 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=630 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=630 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=630 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=630 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=660 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=660 n=658 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=660 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=660 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=660 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=660 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=660 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=690 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=690 n=688 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=690 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=690 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=690 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=690 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=720 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=720 n=718 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=720 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=720 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=720 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=720 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=720 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=750 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=750 n=748 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=750 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=750 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=750 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=750 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=780 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=780 n=778 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_PPC_FRAME seq=780 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_CHANNELS seq=780 gates=fffff540/1/abf enable=81/180 set=0/0 dma_completed=0 hypothesis=1
+Z50_PPC_FRAME seq=780 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_IIP_CLOCK seq=780 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=780 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=810 phase=0 bank0_edge=0x21 set=0x21 enable0=0x10000079 unacked_before=0x0 bank7=0x1 hypothesis=1
+Z50_PPC_FRAME_SDES seq=810 n=808 status_set=0x3 enable=0xf3 mode_written=0x8000 irq92 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_PPC_FRAME seq=810 phase=1 bank0_edge=0x8 set=0x8 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=810 phase=2 bank0_edge=0x10 set=0x10 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_IIP_CLOCK seq=810 start=0/0 mode=0/0 irq_en=1/0/3ff7ffc status20=7fc status1c=0 pixel_dma=0
+Z50_PPC_FRAME seq=810 phase=3 bank0_edge=0x40 set=0x40 enable0=0x10000079 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005100000000000000000b00500601e48ff0000000000ff1e1eb6
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xb0 rx_len=0 reply=0x02 seq=0 queued=1 hypothesis=1
+Z50_EXMCU_TEST_TX channel=10 length=151 command=1 checksum=ff valid=1 data=01000000000005011600000000000000a0000000000000000000000000000000
+Z50_EXMCU_LV_ACK channel=10 request=0x01 sub=0xa0 rx_len=22 reply=0x02 seq=0 queued=1 hypothesis=1

@@ -1,0 +1,321 @@
+{
+  "control": {
+    "capture": {
+      "n": 56,
+      "allocated_hz": 30.0349,
+      "retired_proxy_hz": 29.9297,
+      "growth_hz": 0.1052,
+      "pending": [
+        5,
+        6
+      ],
+      "seconds": 3.2862
+    },
+    "iip": [
+      5,
+      6
+    ],
+    "in_ring": [
+      2,
+      5
+    ],
+    "out_ring": [
+      0,
+      0
+    ],
+    "attempt_minus_done": [
+      9,
+      10
+    ],
+    "attempt_hz": 29.9827,
+    "done_hz": 29.992,
+    "jobs_hz": 29.9891,
+    "mov_hz": 30.2018,
+    "mov_steps": [
+      0,
+      15
+    ],
+    "max_poll_span_ms": 159.05
+  },
+  "video": {
+    "profile": "High",
+    "level_idc": 51,
+    "pps": "68ce1f2c",
+    "entropy": "CAVLC",
+    "keyframes": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120
+    ],
+    "video_mbps": 136.964
+  },
+  "physical": {
+    "samples": 25,
+    "first_s": 0.09399999999732245,
+    "last_s": 10.125,
+    "transport_error": "WPD command HRESULT 0x800701B1",
+    "rec_values": [
+      1
+    ],
+    "rec_active_every_sample": true,
+    "stop_mask_zero_every_sample": true,
+    "iip": [
+      59,
+      98
+    ],
+    "pending": [
+      77,
+      126
+    ],
+    "iip_growth_per_s": 3.8879473631731223,
+    "pending_growth_per_s": 4.884856943473923,
+    "avc_first_last": [
+      [
+        53,
+        229
+      ],
+      [
+        100,
+        477
+      ]
+    ],
+    "counter_order_violation": 25,
+    "output_ring_equal_samples": 25,
+    "mov_first_last": [
+      [
+        228,
+        437760,
+        129337659
+      ],
+      [
+        468,
+        898560,
+        202845218
+      ]
+    ],
+    "stalled_before_drain": true
+  },
+  "before_stop": [
+    0,
+    0,
+    20
+  ],
+  "og25": {
+    "preview": {
+      "source": [
+        {
+          "kind": 2,
+          "width": 4176
+        }
+      ],
+      "copies": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "missing": [
+        "0x190000",
+        "0x180000",
+        "0x100000",
+        "0x0"
+      ]
+    },
+    "stop": {
+      "rec_pending": 3,
+      "reset_pending": 0,
+      "first_encoder_gap": 0,
+      "drain_pending": 2,
+      "drain_jobs": 2,
+      "drain_gap": 0,
+      "outcome": "lv_return",
+      "observed_after_drain_s": 52.219
+    },
+    "released": true,
+    "frames": 54,
+    "geometry": {
+      "file": "s214-evidence/og25/fat-001.mov",
+      "tkhd": [
+        4176.0,
+        2784.0
+      ],
+      "avc1": [
+        4176,
+        2784
+      ],
+      "avc_decoded": [
+        4176,
+        2784
+      ],
+      "pasp": null,
+      "rate": "25/1",
+      "previews": {
+        "NCTH": [
+          160,
+          120
+        ],
+        "NCVW": [
+          3840,
+          2160
+        ],
+        "NCM1": [
+          640,
+          360
+        ]
+      },
+      "geometry_equal": true,
+      "level": 60
+    },
+    "registers": {
+      "e0c": [
+        25
+      ],
+      "e10": [
+        12
+      ],
+      "e14": [
+        12
+      ],
+      "e34": [
+        52
+      ],
+      "c80": [
+        45414
+      ],
+      "c84": [
+        41472
+      ],
+      "c88": [
+        0
+      ]
+    },
+    "pcm": 103680,
+    "irq": {
+      "events": 54,
+      "min_ns": 39590280,
+      "median_ns": 39992088,
+      "max_ns": 40422664,
+      "mean_ns": 39999872.60377359,
+      "intervals_outside_1pct": 2,
+      "cadence_25p_within_1pct": false
+    },
+    "strict_pass": false,
+    "failures": [
+      "virtual_interval"
+    ]
+  },
+  "og30": {
+    "preview": {
+      "source": [
+        {
+          "kind": 2,
+          "width": 4176
+        }
+      ],
+      "copies": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "missing": [
+        "0x190000",
+        "0x180000",
+        "0x100000",
+        "0x0"
+      ]
+    },
+    "stop": {
+      "rec_pending": 3,
+      "reset_pending": 1,
+      "first_encoder_gap": 0,
+      "drain_pending": 2,
+      "drain_jobs": 2,
+      "drain_gap": 0,
+      "outcome": "lv_return",
+      "observed_after_drain_s": 44.219
+    },
+    "released": true,
+    "frames": 57,
+    "geometry": {
+      "file": "s214-evidence/og30/fat-001.mov",
+      "tkhd": [
+        4176.0,
+        2784.0
+      ],
+      "avc1": [
+        4176,
+        2784
+      ],
+      "avc_decoded": [
+        4176,
+        2784
+      ],
+      "pasp": null,
+      "rate": "30000/1001",
+      "previews": {
+        "NCTH": [
+          160,
+          120
+        ],
+        "NCVW": [
+          3840,
+          2160
+        ],
+        "NCM1": [
+          640,
+          360
+        ]
+      },
+      "geometry_equal": true,
+      "level": 60
+    },
+    "registers": {
+      "e0c": [
+        29
+      ],
+      "e10": [
+        15
+      ],
+      "e14": [
+        15
+      ],
+      "e34": [
+        52
+      ],
+      "c80": [
+        45414
+      ],
+      "c84": [
+        34594
+      ],
+      "c88": [
+        0
+      ]
+    },
+    "pcm": 91288,
+    "irq": {
+      "events": 57,
+      "min_ns": 33323664,
+      "median_ns": 33360044.0,
+      "max_ns": 33394920,
+      "mean_ns": 33366698.57142857,
+      "intervals_outside_1pct": 0,
+      "cadence_30000/1001p_within_1pct": true
+    },
+    "strict_pass": false,
+    "failures": [
+      "stop_accounting"
+    ]
+  }
+}

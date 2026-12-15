@@ -1,0 +1,48 @@
+{
+  "original": "ef3b2f3fd22455449ef2ebf14c7cc787b4b0c14a6aa462b230a6c94892d2b824",
+  "copy": "c59d652516a55d4af705f6bf854b314fa1fca48ce00eec5f5120dbb7e4c567b1",
+  "byte_offsets": [
+    233,
+    470,
+    565
+  ],
+  "same_video_packets": true,
+  "container": {
+    "file": "s229-evidence/4224m/DSC_0046-4096-diagnostic.MOV",
+    "tkhd": [
+      4096.0,
+      2816.0
+    ],
+    "avc1": [
+      4096,
+      2816
+    ],
+    "avc_decoded": [
+      4096,
+      2816
+    ],
+    "pasp": null,
+    "rate": "25/1",
+    "previews": null,
+    "geometry_equal": true,
+    "level": 51,
+    "preview_error": "broken data stream when reading image file"
+  },
+  "decoding": {
+    "codec": "h264",
+    "rate": "25/1",
+    "frames": 12,
+    "duration": 0.48,
+    "size": [
+      4096,
+      2816
+    ],
+    "decoded": true,
+    "all_pts": true,
+    "audio": "pcm_s16le",
+    "rate_hz": 48000,
+    "channels": 2,
+    "samples": 23040,
+    "delta": 0.0
+  }
+}

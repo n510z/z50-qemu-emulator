@@ -1,0 +1,46 @@
+{
+  "camera": {
+    "samples": 12,
+    "advance": 99,
+    "first": 60315,
+    "last": 60414,
+    "min_pending": 5,
+    "max_pending": 5,
+    "growth": 0,
+    "max_queue": 0,
+    "modes": [
+      25
+    ]
+  },
+  "runs": [
+    {
+      "samples": 22,
+      "advance": 221,
+      "first": 76,
+      "last": 297,
+      "min_pending": 85,
+      "max_pending": 306,
+      "growth": 221,
+      "max_queue": 1,
+      "modes": [
+        24
+      ],
+      "start": 199.375,
+      "end": 283.75,
+      "within_reference_span": false
+    }
+  ],
+  "output_events": {
+    "comparisons": 0,
+    "matched_skips": 0,
+    "matched_waits": 0,
+    "excess": 0,
+    "skip_hits": 0,
+    "wait_hits": 0,
+    "output_callback_hits": 0,
+    "max_input_balance": 257,
+    "max_output_balance": 768,
+    "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+  },
+  "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+}

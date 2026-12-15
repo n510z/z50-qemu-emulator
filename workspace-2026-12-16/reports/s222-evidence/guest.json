@@ -1,0 +1,229 @@
+{
+  "s215-evidence\\div1\\trace.json": {
+    "sha256": "a9f87f4192da70155a978fcec07bd0b726ef55e009d1d3d15813b3d51da2c853",
+    "pre_rec_samples": 16,
+    "polls": 85,
+    "max_depth": 3,
+    "pending_minus_iip": {
+      "0": 85
+    }
+  },
+  "s215-evidence\\fault2\\trace.json": {
+    "sha256": "7352a4770dc8ada504a3852e6b5457eb606b2aafb541c5de470978654e00022f",
+    "pre_rec_samples": 15,
+    "polls": 118,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 118
+    }
+  },
+  "s215-evidence\\fault5\\trace.json": {
+    "sha256": "4edc0095c5a07b96d92049c81fa696767139054d0412f8de2e1b799a1327d470",
+    "pre_rec_samples": 17,
+    "polls": 111,
+    "max_depth": 26,
+    "pending_minus_iip": {
+      "0": 111
+    }
+  },
+  "s215-evidence\\guard5\\trace.json": {
+    "sha256": "bba28fe32649db56a2bb61cc8eb5132ae420f2d44236bcd3b20b2dad6a49bbfc",
+    "pre_rec_samples": 18,
+    "polls": 38,
+    "max_depth": 6,
+    "pending_minus_iip": {
+      "0": 38
+    }
+  },
+  "s215-evidence\\hold1\\trace.json": {
+    "sha256": "b4a938ca9f962597592efae439e57208bff4391b014e83c1b1a4f169f53414d2",
+    "pre_rec_samples": 6,
+    "polls": 84,
+    "max_depth": 3,
+    "pending_minus_iip": {
+      "0": 84
+    }
+  },
+  "s215-evidence\\hold5\\trace.json": {
+    "sha256": "01b00f28c60467516630d9de33149f0a92662230d2315336ba1d7367139f76c2",
+    "pre_rec_samples": 8,
+    "polls": 42,
+    "max_depth": 14,
+    "pending_minus_iip": {
+      "0": 42
+    }
+  },
+  "s216-evidence\\base\\trace.json": {
+    "sha256": "c3d7426e71f9d59a788d73d68c35a28ea00e74ab02bc1db99509abaf065ded43",
+    "pre_rec_samples": 8,
+    "polls": 170,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 170
+    }
+  },
+  "s216-evidence\\diagnostic\\trace.json": {
+    "sha256": "ca6b1505bade3a28bcf05640cb2c6b8e6447a0c90518708c729aeaf45a41b6df",
+    "pre_rec_samples": 2,
+    "polls": 135,
+    "max_depth": 3,
+    "pending_minus_iip": {
+      "0": 135
+    }
+  },
+  "s216-evidence\\fast\\trace.json": {
+    "sha256": "ab2ec9fed91d842d2651d7fe8eb3257603572867401ab3bd53acff16acc239dd",
+    "pre_rec_samples": 13,
+    "polls": 118,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 118
+    }
+  },
+  "s216-evidence\\grid20\\trace.json": {
+    "sha256": "70eeb360fffe2aeb642c2e1d95bf6980915f058394f0a99691f1bdcfb96d8127",
+    "pre_rec_samples": 13,
+    "polls": 170,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 170
+    }
+  },
+  "s217-evidence\\clean40\\trace.json": {
+    "sha256": "893d2b9e05ea43869b1cbf773c210fb76937c2421ba03eaca58dbc5bc93e3542",
+    "pre_rec_samples": 28,
+    "polls": 131,
+    "max_depth": 3,
+    "pending_minus_iip": {
+      "0": 80,
+      "1": 51
+    }
+  },
+  "s217-evidence\\repeat25\\trace.json": {
+    "sha256": "03e57eb301a4a2546fb3398f5b500d0f18c49a5553e5b1cb18eb4c97906641d6",
+    "pre_rec_samples": 21,
+    "polls": 117,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 117
+    }
+  },
+  "s217-evidence\\repeat40\\trace.json": {
+    "sha256": "5527eaf3c5a8e789db18a92c22b3e200118d964c698bbed61c57ad455412b9f9",
+    "pre_rec_samples": 16,
+    "polls": 126,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 125,
+      "1": 1
+    }
+  },
+  "s217-evidence\\uhd\\trace.json": {
+    "sha256": "f1d5cbe2cfce9c65300d37a7aed6ea9b3c3c062d7c2dfbba5bc0cdc5d0a3f006",
+    "pre_rec_samples": 29,
+    "polls": 125,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 63,
+      "1": 62
+    }
+  },
+  "s217-evidence\\wide\\trace.json": {
+    "sha256": "d0e945546a2192d49dcbec471b710226198e92d332414a522746d54c8a0308b6",
+    "pre_rec_samples": 17,
+    "polls": 119,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 119
+    }
+  },
+  "s218-evidence\\redo25\\trace.json": {
+    "sha256": "09fcf57774a0ccfc1220dbee568f0cb2190e91d652b449e89a2fba9945286be7",
+    "pre_rec_samples": 29,
+    "polls": 182,
+    "max_depth": 3,
+    "pending_minus_iip": {
+      "0": 167,
+      "1": 15
+    }
+  },
+  "s218-evidence\\redo40\\trace.json": {
+    "sha256": "e42120230262bf23c636e8bd8c762fc3067533c17b29ac2a24505be1277e10c8",
+    "pre_rec_samples": 39,
+    "polls": 189,
+    "max_depth": 3,
+    "pending_minus_iip": {
+      "0": 120,
+      "1": 69
+    }
+  },
+  "s218-evidence\\wait25\\trace.json": {
+    "sha256": "47b40eaeb491f5ebe681f949413d6d54b23fde0186594c470e2148945f6438a9",
+    "pre_rec_samples": 27,
+    "polls": 176,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 174,
+      "1": 2
+    }
+  },
+  "s218-evidence\\wait40\\trace.json": {
+    "sha256": "a4884f2040407f57e90df75874f2bb11eb0369140cd8b442c137a347c199a834",
+    "pre_rec_samples": 34,
+    "polls": 180,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 144,
+      "1": 36
+    }
+  },
+  "s220-evidence\\b16\\trace.json": {
+    "sha256": "7be5ddcc351253c311c6ffb93f4efd832f8e2573b2e8450d2cd160b48aacda8a",
+    "pre_rec_samples": 19,
+    "polls": 160,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 160
+    }
+  },
+  "s220-evidence\\p16\\trace.json": {
+    "sha256": "85f8617c8cc3fb7f3bf79af401d063e8b69fc706611876342f51e438b1738ef4",
+    "pre_rec_samples": 19,
+    "polls": 175,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 152,
+      "1": 23
+    }
+  },
+  "s220-evidence\\p20\\trace.json": {
+    "sha256": "dbc91a6b3f81e0beb1e337ec50bc64c40785dc3971c1b320bf85a4085842d6a1",
+    "pre_rec_samples": 16,
+    "polls": 187,
+    "max_depth": 17,
+    "pending_minus_iip": {
+      "0": 168,
+      "1": 19
+    }
+  },
+  "s221-evidence\\minute25\\trace.json": {
+    "sha256": "67fc9f82383dd976d21a5c5838045fc2635de7a9b4d052ae10ec058dfe0cfec8",
+    "pre_rec_samples": 10,
+    "polls": 6028,
+    "max_depth": 3,
+    "pending_minus_iip": {
+      "0": 6027,
+      "1": 1
+    }
+  },
+  "s221-evidence\\minute40\\trace.json": {
+    "sha256": "fcaf3bccfa33310848f5d5b8dd3772bf47397cbc20790cc73792f048b9d79ee1",
+    "pre_rec_samples": 12,
+    "polls": 9633,
+    "max_depth": 3,
+    "pending_minus_iip": {
+      "0": 6749,
+      "1": 2884
+    }
+  }
+}

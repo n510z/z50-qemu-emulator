@@ -1,0 +1,485 @@
+test_06_dispatcher_bit3_registers_retained (test_2016_model.T2016IrqDelivery.test_06_dispatcher_bit3_registers_retained)
+0x20160420 and 0x201605c0 bank extension: dispatcher bit-3 path ... ok
+test_07_live_go_trigger_sets_sub_bit1 (test_2016_model.T2016IrqDelivery.test_07_live_go_trigger_sets_sub_bit1)
+LIVE path (lv-step42 runs): FUN_10269708 f810 |= 0x20 waits event ... ok
+test_sound_off_and_keys_from_the_settings_file (test_apps_s142.Nes.test_sound_off_and_keys_from_the_settings_file)
+Sound off: no message to the driver. ISO is A: sprite 1 of the test cartridge moves up one line per frame. ... ok
+test_pad_dpad_and_stick_in_the_menus (test_apps_s145.Gamepad.test_pad_dpad_and_stick_in_the_menus)
+No learning asked again (A is learned); hat down and stick down move the cursor, B leaves settings. ... ok
+test_bounded_dma_ring_interrupts_and_failures (test_frame_device.FrameDeviceTests.test_bounded_dma_ring_interrupts_and_failures) ... ok
+test_lcd_untouched_by_firmware (test_lcd_camera_layout.CameraLayout.test_lcd_untouched_by_firmware)
+Documents the gate: the stock boot leaves the LCD controller unprogrammed. ... ok
+test_native_playback_uv_plane_offset_and_stride (test_open_gate_s120.OpenGateS120Tests.test_native_playback_uv_plane_offset_and_stride)
+Run native 0x104f441e..0x104f4432 (including bl 0x104f519a + 0x104f4426 hook). ... ok
+test_record_request_is_stable_once_applied (test_open_gate_s134.Plane.test_record_request_is_stable_once_applied)
+After the stock code applied it: globals 600, registers 6/5. Every later request is still accepted. ... ok
+test_s132_state_is_rejected_by_stock_validation (test_open_gate_s134.Plane.test_s132_state_is_rejected_by_stock_validation)
+The slideshow: registers 6/5 written behind the driver, request still 720 wide. ... ok
+test_open_gate_hand_off_is_transparent (test_open_gate_s135.Sites.test_open_gate_hand_off_is_transparent)
+In Open Gate every wrapper reaches the S134 stub with the registers, flags and stack of the hook site. ... ok
+test_open_gate_hand_off_is_transparent (test_open_gate_s136.Sites.test_open_gate_hand_off_is_transparent)
+In Open Gate every wrapper reaches the S134 stub with the registers, flags and stack of the hook site. ... ok
+test_early_labels (test_open_gate_s136.SizePage.test_early_labels)
+Ours only into empty slots, then the S13 routine exactly as before. ... ok
+test_intermediate_size_is_a_stock_row (test_open_gate_s136.SizePage.test_intermediate_size_is_a_stock_row)
+The 1080p triple of the kick is exactly what a stock 1080p row stores. ... ok
+test_snake_application (test_open_gate_s138.S138.test_snake_application)
+SNAKE.NKA loads through the loader fixture and leaves at once when the overlay is not recognised. ... ok
+test_stock_letterbox_same_mechanism (test_open_gate_s143.ClipStill.test_stock_letterbox_same_mechanism)
+Stock job 4 (640x360 -> 160x120, fit): the negative start that gives the black rows of stock thumbnails. ... ok
+test_camera_reading_reproduced (test_open_gate_s143.FrameAtX.test_camera_reading_reproduced)
+S139 path with the frame at x 128 gives the register image read on the camera: x 128, 1:1, 3840x2160. ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s81.S81Bytes.test_exact_rebuild_and_bounded_changes) ... ok
+test_other_codes_fall_back (test_open_gate_s81.S81Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s81.S81Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s81.S81Commands.test_write_in_movie) ... ok
+test_armed_single_forces_zero (test_open_gate_s81.S81Decision.test_armed_single_forces_zero) ... ok
+test_unarmed_and_wrong_flag_equal_s79 (test_open_gate_s81.S81Decision.test_unarmed_and_wrong_flag_equal_s79) ... ok
+test_armed_patches_b_only (test_open_gate_s81.S81Filter.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s81.S81Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s81.S81Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s81.S81Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s81.S81Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s81.S81Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s81.S81ReleaseSnapshot.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s81.S81ReleaseSnapshot.test_snapshot_only_when_armed_dual_first) ... ok
+test_group0_unarmed_and_full_log_untouched (test_open_gate_s81.S81Wrappers.test_group0_unarmed_and_full_log_untouched) ... ok
+test_logs_dual_or_forced_single_and_reaches_original (test_open_gate_s81.S81Wrappers.test_logs_dual_or_forced_single_and_reaches_original) ... ok
+test_other_codes_fall_back (test_open_gate_s82.S82Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s82.S82Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s82.S82Commands.test_write_in_movie) ... ok
+test_armed_single_forces_zero (test_open_gate_s82.S82Decision.test_armed_single_forces_zero) ... ok
+test_unarmed_and_wrong_flag_equal_s79 (test_open_gate_s82.S82Decision.test_unarmed_and_wrong_flag_equal_s79) ... ok
+test_decodes_entries_and_marks_partial (test_open_gate_s82.S82Decoder.test_decodes_entries_and_marks_partial) ... ok
+test_armed_patches_b_only (test_open_gate_s82.S82Filter.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s82.S82Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s82.S82Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s82.S82Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_every_group_logged_with_state_registers (test_open_gate_s82.S82Journal.test_every_group_logged_with_state_registers) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s82.S82Journal.test_exact_rebuild_and_bounded_changes) ... ok
+test_unarmed_and_full_do_not_write (test_open_gate_s82.S82Journal.test_unarmed_and_full_do_not_write) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s82.S82Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s82.S82Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s82.S82Release.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s82.S82Release.test_snapshot_only_when_armed_dual_first) ... ok
+test_armed_patches_b_only (test_open_gate_s82.S82cFilter.test_armed_patches_b_only) ... ok
+test_noop_arm_keeps_stock_registers_and_counts_hit (test_open_gate_s82.S82cFilter.test_noop_arm_keeps_stock_registers_and_counts_hit) ... ok
+test_too_many_patches_is_stock (test_open_gate_s82.S82cFilter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s82.S82cFilter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s82.S82cFilter.test_wrong_identity_or_magic_is_stock) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s82.S82cPrestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s82.S82cPrestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_width_4000_chain (test_open_gate_s82.S82cWidth.test_width_4000_chain) ... ok
+test_exact_rebuild_and_only_width_sites (test_open_gate_s83.S83Bytes.test_exact_rebuild_and_only_width_sites) ... ok
+test_other_codes_fall_back (test_open_gate_s83.S83Commands.test_other_codes_fall_back) ... ok
+test_refused_photo_and_bounds (test_open_gate_s83.S83Commands.test_refused_photo_and_bounds) ... ok
+test_write_in_movie (test_open_gate_s83.S83Commands.test_write_in_movie) ... ok
+test_armed_single_forces_zero (test_open_gate_s83.S83Decision.test_armed_single_forces_zero) ... ok
+test_unarmed_and_wrong_flag_equal_s79 (test_open_gate_s83.S83Decision.test_unarmed_and_wrong_flag_equal_s79) ... ok
+test_every_group_logged_with_state_registers (test_open_gate_s83.S83Journal.test_every_group_logged_with_state_registers) ... ok
+test_unarmed_and_full_do_not_write (test_open_gate_s83.S83Journal.test_unarmed_and_full_do_not_write) ... ok
+test_buffer_and_horizontal_resizer (test_open_gate_s83.S83NativeChain.test_buffer_and_horizontal_resizer) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s83.S83Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s83.S83Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s83.S83Release.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s83.S83Release.test_snapshot_only_when_armed_dual_first) ... ok
+test_tiles (test_open_gate_s83.S83Tiles.test_tiles) ... ok
+test_live_b_changes_only_filter_word (test_open_gate_s83.S83VerticalHook.test_live_b_changes_only_filter_word) ... ok
+test_unarmed_differs_from_s82_only_in_width (test_open_gate_s83.S83VerticalHook.test_unarmed_differs_from_s82_only_in_width) ... ok
+test_stock_and_override (test_open_gate_s84.S84Buffer.test_stock_and_override) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s84.S84Bytes.test_exact_rebuild_and_bounded_changes) ... ok
+test_armed_single_forces_zero (test_open_gate_s84.S84Decision.test_armed_single_forces_zero) ... ok
+test_unarmed_and_wrong_flag_equal_s79 (test_open_gate_s84.S84Decision.test_unarmed_and_wrong_flag_equal_s79) ... ok
+test_armed_patches_b_only (test_open_gate_s84.S84Filter.test_armed_patches_b_only) ... ok
+test_too_many_patches_is_stock (test_open_gate_s84.S84Filter.test_too_many_patches_is_stock) ... ok
+test_unarmed_equals_s72 (test_open_gate_s84.S84Filter.test_unarmed_equals_s72) ... ok
+test_wrong_identity_or_magic_is_stock (test_open_gate_s84.S84Filter.test_wrong_identity_or_magic_is_stock) ... ok
+test_every_group_logged_with_state_registers (test_open_gate_s84.S84Journal.test_every_group_logged_with_state_registers) ... ok
+test_unarmed_and_full_do_not_write (test_open_gate_s84.S84Journal.test_unarmed_and_full_do_not_write) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s84.S84Lookups.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s84.S84Lookups.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_capture_and_activation_preserve_native_state (test_open_gate_s84.S84Prestart.test_capture_and_activation_preserve_native_state) ... ok
+test_inactive_gates_do_not_read_mmio_or_write_snapshot (test_open_gate_s84.S84Prestart.test_inactive_gates_do_not_read_mmio_or_write_snapshot) ... ok
+test_same_state_as_s75 (test_open_gate_s84.S84Release.test_same_state_as_s75) ... ok
+test_snapshot_only_when_armed_dual_first (test_open_gate_s84.S84Release.test_snapshot_only_when_armed_dual_first) ... ok
+test_accessors (test_open_gate_s84.S84SizeTable.test_accessors) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s84.S84Write.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s84.S84Write.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s84.S84Write.test_writes_p_and_isp_rows) ... ok
+test_stock_and_override (test_open_gate_s85.on_s85.<locals>.Wrapped.test_stock_and_override) ... ok
+test_exact_rebuild_and_only_split_entry (test_open_gate_s85.S85Bytes.test_exact_rebuild_and_only_split_entry) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s85.on_s85.<locals>.Wrapped.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s85.on_s85.<locals>.Wrapped.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_accessors (test_open_gate_s85.on_s85.<locals>.Wrapped.test_accessors) ... ok
+test_armed_six_tiles_match_s72 (test_open_gate_s85.S85Split.test_armed_six_tiles_match_s72) ... ok
+test_unarmed_equals_original (test_open_gate_s85.S85Split.test_unarmed_equals_original) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s85.on_s85.<locals>.Wrapped.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s85.on_s85.<locals>.Wrapped.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s85.on_s85.<locals>.Wrapped.test_writes_p_and_isp_rows) ... ok
+test_stock_and_override (test_open_gate_s86.on_s86.<locals>.Wrapped.test_stock_and_override) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s86.on_s86.<locals>.Wrapped.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s86.on_s86.<locals>.Wrapped.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_armed_six_tiles_match_s72 (test_open_gate_s86.on_s86.<locals>.Wrapped.test_armed_six_tiles_match_s72) ... ok
+test_unarmed_equals_original (test_open_gate_s86.on_s86.<locals>.Wrapped.test_unarmed_equals_original) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s86.S86Whitelist.test_exact_rebuild_and_bounded_changes) ... ok
+test_new_blocks_read (test_open_gate_s86.S86Whitelist.test_new_blocks_read) ... ok
+test_old_ranges_and_exclusions (test_open_gate_s86.S86Whitelist.test_old_ranges_and_exclusions) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s86.on_s86.<locals>.Wrapped.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s86.on_s86.<locals>.Wrapped.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s86.on_s86.<locals>.Wrapped.test_writes_p_and_isp_rows) ... ok
+test_stock_and_override (test_open_gate_s87.on_s87.<locals>.Wrapped.test_stock_and_override) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s87.on_s87.<locals>.Wrapped.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s87.on_s87.<locals>.Wrapped.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_armed_substitutes_only_4k_record (test_open_gate_s87.S87Record.test_armed_substitutes_only_4k_record) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s87.S87Record.test_exact_rebuild_and_bounded_changes) ... ok
+test_selector_and_record_2_matches_camera (test_open_gate_s87.S87Record.test_selector_and_record_2_matches_camera) ... ok
+test_unarmed_equals_s86 (test_open_gate_s87.S87Record.test_unarmed_equals_s86) ... ok
+test_armed_six_tiles_match_s72 (test_open_gate_s87.on_s87.<locals>.Wrapped.test_armed_six_tiles_match_s72) ... ok
+test_unarmed_equals_original (test_open_gate_s87.on_s87.<locals>.Wrapped.test_unarmed_equals_original) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s87.on_s87.<locals>.Wrapped.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s87.on_s87.<locals>.Wrapped.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s87.on_s87.<locals>.Wrapped.test_writes_p_and_isp_rows) ... ok
+test_stock_and_override (test_open_gate_s88.on_s88.<locals>.Wrapped.test_stock_and_override) ... ok
+test_stock_4k_record_reachable_and_substituted (test_open_gate_s88.on_s88.<locals>.Wrapped.test_stock_4k_record_reachable_and_substituted) ... ok
+test_unarmed_equals_s82c_and_registers_kept (test_open_gate_s88.on_s88.<locals>.Wrapped.test_unarmed_equals_s82c_and_registers_kept) ... ok
+test_armed_replaces_only_4k_rect (test_open_gate_s88.S88Rect.test_armed_replaces_only_4k_rect) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s88.S88Rect.test_exact_rebuild_and_bounded_changes) ... ok
+test_s87_matches_camera_registers (test_open_gate_s88.S88Rect.test_s87_matches_camera_registers) ... ok
+test_unarmed_equals_s87 (test_open_gate_s88.S88Rect.test_unarmed_equals_s87) ... ok
+test_armed_six_tiles_match_s72 (test_open_gate_s88.on_s88.<locals>.Wrapped.test_armed_six_tiles_match_s72) ... ok
+test_unarmed_equals_original (test_open_gate_s88.on_s88.<locals>.Wrapped.test_unarmed_equals_original) ... ok
+test_fee3_and_others_still_dispatched (test_open_gate_s88.on_s88.<locals>.Wrapped.test_fee3_and_others_still_dispatched) ... ok
+test_refusals (test_open_gate_s88.on_s88.<locals>.Wrapped.test_refusals) ... ok
+test_writes_p_and_isp_rows (test_open_gate_s88.on_s88.<locals>.Wrapped.test_writes_p_and_isp_rows) ... ok
+test_armed_replaces_only_4k (test_open_gate_s89.S89Buffers.test_armed_replaces_only_4k) ... ok
+test_exact_rebuild_and_bounded_changes (test_open_gate_s89.S89Buffers.test_exact_rebuild_and_bounded_changes) ... ok
+test_s88_4k_values (test_open_gate_s89.S89Buffers.test_s88_4k_values) ... ok
+test_unarmed_equals_s88 (test_open_gate_s89.S89Buffers.test_unarmed_equals_s88) ... ok
+test_equivalent_service_sequence_and_arguments (test_open_gate_s90.FinishTrace.test_equivalent_service_sequence_and_arguments) ... ok
+test_exact_saved_build (test_open_gate_s90.FinishTrace.test_exact_saved_build) ... ok
+test_metadata_lock_and_builder_boundaries_preserve_arguments (test_open_gate_s90.FinishTrace.test_metadata_lock_and_builder_boundaries_preserve_arguments) ... ok
+test_stalled_service_is_logged_without_fake_completion (test_open_gate_s90.FinishTrace.test_stalled_service_is_logged_without_fake_completion) ... ok
+test_equivalent_native_calls_and_wait_arguments (test_open_gate_s90r1.DrainTrace.test_equivalent_native_calls_and_wait_arguments) ... ok
+test_every_blocked_boundary_remains_blocked (test_open_gate_s90r1.DrainTrace.test_every_blocked_boundary_remains_blocked) ... ok
+test_exact_build_and_inherited_finish (test_open_gate_s90r1.DrainTrace.test_exact_build_and_inherited_finish) ... ok
+test_callback_prologue_equal_and_rec_decoded (test_open_gate_s91.Journal.test_callback_prologue_equal_and_rec_decoded) ... ok
+test_decrement_equal (test_open_gate_s91.Journal.test_decrement_equal) ... ok
+test_exact_build (test_open_gate_s91.Journal.test_exact_build) ... ok
+test_journal_only_when_armed_and_below_cap (test_open_gate_s91.Journal.test_journal_only_when_armed_and_below_cap) ... ok
+test_mask_functions_equal_source_armed_or_not (test_open_gate_s91.Journal.test_mask_functions_equal_source_armed_or_not) ... ok
+test_revision_has_no_exclusive_access (test_open_gate_s91.Journal.test_revision_has_no_exclusive_access) ... ok
+test_armed_without_trigger_only_journals (test_open_gate_s92.IspHook.test_armed_without_trigger_only_journals) ... ok
+test_exact_build (test_open_gate_s92.IspHook.test_exact_build) ... ok
+test_substitute_needs_trigger_and_backlog (test_open_gate_s92.IspHook.test_substitute_needs_trigger_and_backlog) ... ok
+test_unarmed_equals_source (test_open_gate_s92.IspHook.test_unarmed_equals_source) ... ok
+test_armed_stop_message_dispatches_status (test_open_gate_s93.StopSubstitute.test_armed_stop_message_dispatches_status) ... ok
+test_exact_build (test_open_gate_s93.StopSubstitute.test_exact_build) ... ok
+test_no_dispatch_otherwise (test_open_gate_s93.StopSubstitute.test_no_dispatch_otherwise) ... ok
+test_resume_state_equals_s92 (test_open_gate_s93.StopSubstitute.test_resume_state_equals_s92) ... ok
+test_encoder_table_width_and_size_table_stock (test_open_gate_s94.S94.test_encoder_table_width_and_size_table_stock) ... ok
+test_exact_build (test_open_gate_s94.S94.test_exact_build) ... ok
+test_native_buffer_width_only_for_4k_record (test_open_gate_s94.S94.test_native_buffer_width_only_for_4k_record) ... ok
+test_pasp_runs_equal_s54 (test_open_gate_s94.S94.test_pasp_runs_equal_s54) ... ok
+test_t1_and_t2_widths (test_open_gate_s94.S94.test_t1_and_t2_widths) ... ok
+test_exact_build (test_open_gate_s95.S95.test_exact_build) ... ok
+test_t1_filter_matches_t2_and_sums (test_open_gate_s95.S95.test_t1_filter_matches_t2_and_sums) ... ok
+test_t1_output_consumes_whole_line (test_open_gate_s95.S95.test_t1_output_consumes_whole_line) ... ok
+test_widths (test_open_gate_s95.S95.test_widths) ... ok
+test_empty_table_keeps_s50_rewrite (test_open_gate_s96.SensorPatch.test_empty_table_keeps_s50_rewrite) ... ok
+test_exact_build (test_open_gate_s96.SensorPatch.test_exact_build) ... ok
+test_other_register_untouched_and_other_patch (test_open_gate_s96.SensorPatch.test_other_register_untouched_and_other_patch) ... ok
+test_stock_window_can_be_kept (test_open_gate_s96.SensorPatch.test_stock_window_can_be_kept) ... ok
+test_unarmed_ignores_table (test_open_gate_s96.SensorPatch.test_unarmed_ignores_table) ... ok
+test_window_patch_is_exact_and_buffer_untouched (test_open_gate_s96.SensorPatch.test_window_patch_is_exact_and_buffer_untouched) ... ok
+test_4k_window_rewritten_to_26 (test_open_gate_s97.S97.test_4k_window_rewritten_to_26) ... ok
+test_exact_build_one_byte (test_open_gate_s97.S97.test_exact_build_one_byte) ... ok
+test_other_windows_and_registers_untouched (test_open_gate_s97.S97.test_other_windows_and_registers_untouched) ... ok
+test_4k_window_rewritten_to_26 (test_open_gate_s98.S98.test_4k_window_rewritten_to_26) ... ok
+test_exact_build_one_byte (test_open_gate_s98.S98.test_exact_build_one_byte) ... ok
+test_movie_widths_stay_stock (test_open_gate_s98.S98.test_movie_widths_stay_stock) ... ok
+test_other_windows_untouched (test_open_gate_s98.S98.test_other_windows_untouched) ... ok
+test_4k_window_stays_stock (test_open_gate_s99.S99.test_4k_window_stays_stock) ... ok
+test_chain_bytes_equal_s13 (test_open_gate_s99.S99.test_chain_bytes_equal_s13) ... ok
+test_exact_build (test_open_gate_s99.S99.test_exact_build) ... ok
+test_bridge_writes_encoder_registers (test_open_gate_v10.EncoderGeometryBridge.test_bridge_writes_encoder_registers) ... ok
+test_native_size_table (test_open_gate_v10.EncoderGeometryBridge.test_native_size_table) ... ok
+test_unaligned_geometry_is_refused (test_open_gate_v10.EncoderGeometryBridge.test_unaligned_geometry_is_refused) ... ok
+test_frame_updates_progress_and_returns_done_bits (test_open_gate_v10.ImpDeviceModel.test_frame_updates_progress_and_returns_done_bits) ... ok
+test_rectangle_overflow_replaces_exact_configuration_replay (test_open_gate_v10.ImpDeviceModel.test_rectangle_overflow_replaces_exact_configuration_replay) ... ok
+test_register_file_readback_and_dual_word (test_open_gate_v10.ImpDeviceModel.test_register_file_readback_and_dual_word) ... ok
+test_register_model_does_not_imply_pixel_completion (test_open_gate_v10.ImpDeviceModel.test_register_model_does_not_imply_pixel_completion) ... ok
+test_unconfigured_imp1_reports_nothing (test_open_gate_v10.ImpDeviceModel.test_unconfigured_imp1_reports_nothing) ... ok
+test_unknown_rectangle_does_not_complete_and_vertical_overflow_blocks (test_open_gate_v10.ImpDeviceModel.test_unknown_rectangle_does_not_complete_and_vertical_overflow_blocks) ... ok
+test_size_writer_packs_width_height (test_open_gate_v10.ImpNativeWriters.test_size_writer_packs_width_height) ... ok
+test_tile_split_matches_camera_dumps (test_open_gate_v10.ImpNativeWriters.test_tile_split_matches_camera_dumps) ... ok
+test_tile_writer_matches_camera_registers (test_open_gate_v10.ImpNativeWriters.test_tile_writer_matches_camera_registers) ... ok
+test_fhd_record_paths_stay_accepted (test_open_gate_v10.ResizerBPairs.test_fhd_record_paths_stay_accepted) ... ok
+test_s77_width_3446_with_b_492_refuses_like_camera (test_open_gate_v10.ResizerBPairs.test_s77_width_3446_with_b_492_refuses_like_camera) ... ok
+test_s77_with_camera_b_738_override_transfers_frames (test_open_gate_v10.ResizerBPairs.test_s77_with_camera_b_738_override_transfers_frames) ... ok
+test_stock_and_verified_builds_transfer_frames (test_open_gate_v10.ResizerBPairs.test_stock_and_verified_builds_transfer_frames) ... ok
+test_narrow_t2_3446_with_camera_b_738_transfers_frames_but_loses_bit6 (test_open_gate_v10.ResizerBPredictedS115.test_narrow_t2_3446_with_camera_b_738_transfers_frames_but_loses_bit6) ... ok
+test_off_line_b_stays_unknown_even_with_optin (test_open_gate_v10.ResizerBPredictedS115.test_off_line_b_stays_unknown_even_with_optin) ... ok
+test_standing_s114_split_stage_t1_3446_t2_4000_b_492_is_accepted_like_camera (test_open_gate_v10.ResizerBPredictedS115.test_standing_s114_split_stage_t1_3446_t2_4000_b_492_is_accepted_like_camera) ... ok
+test_unvisited_line_points_still_need_the_optin (test_open_gate_v10.ResizerBPredictedS115.test_unvisited_line_points_still_need_the_optin) ... ok
+test_width_3248_narrow_t2_transfers_resizer_lines_but_flags_isp_bit6_hang (test_open_gate_v10.ResizerBPredictedS115.test_width_3248_narrow_t2_transfers_resizer_lines_but_flags_isp_bit6_hang) ... ok
+test_generated_controller_and_sensor (test_orientation_device.OrientationDevice.test_generated_controller_and_sensor) ... ok
+test_native_gpio_reader_matches_camera_variant (test_orientation_variant.OrientationVariant.test_native_gpio_reader_matches_camera_variant) ... ok
+test_one_pattern_two_periods (test_period_mechanism_s111.TResiduePeriodMechanism.test_one_pattern_two_periods) ... ok
+test_4k_and_photo_untouched (test_pipeline_consistency.PipelineConsistency.test_4k_and_photo_untouched) ... ok
+test_matches_hardware_reports (test_pipeline_consistency.PipelineConsistency.test_matches_hardware_reports) ... ok
+test_no_emulation_errors (test_pipeline_consistency.PipelineConsistency.test_no_emulation_errors) ... ok
+test_s18_record_uses_photo_lv_statistics (test_pipeline_consistency.PipelineConsistency.test_s18_record_uses_photo_lv_statistics) ... ok
+test_sensor_chain_matches_camera_registers (test_pipeline_consistency.PipelineConsistency.test_sensor_chain_matches_camera_registers) ... ok
+test_extent_contracts_have_no_mode_or_build_heuristics (test_pipeline_v9.PipelineV9Tests.test_extent_contracts_have_no_mode_or_build_heuristics) ... ok
+test_native_new_buffer_geometry_is_independent_of_filter_cycle (test_pipeline_v9.PipelineV9Tests.test_native_new_buffer_geometry_is_independent_of_filter_cycle) ... ok
+test_native_sensor_hook_and_horizontal_consumer_contract (test_pipeline_v9.PipelineV9Tests.test_native_sensor_hook_and_horizontal_consumer_contract) ... ok
+test_native_window_override_is_not_a_name_lookup (test_pipeline_v9.PipelineV9Tests.test_native_window_override_is_not_a_name_lookup) ... ok
+test_split_stage_open_gate_clean_vs_s115_s118_hang_class (test_pipeline_v9.PipelineV9Tests.test_split_stage_open_gate_clean_vs_s115_s118_hang_class) ... ok
+test_unmodeled_fhd_path_is_unknown_not_a_success (test_pipeline_v9.PipelineV9Tests.test_unmodeled_fhd_path_is_unknown_not_a_success) ... ok
+test_constant_preserved_by_camera_coefficients (test_pixel_fidelity_s110.CameraFilterFidelity.test_constant_preserved_by_camera_coefficients) ... ok
+test_z50_records_present (test_pixel_fidelity_s110.CameraFilterFidelity.test_z50_records_present) ... ok
+test_all_states_retained_and_accepted (test_pixel_fidelity_s110.CameraStateReplay.test_all_states_retained_and_accepted) ... ok
+test_device_info_shape (test_ptp_socket_server.TBridgeProtocol.test_device_info_shape) ... ok
+test_fee1_maps_to_debugclient_shape (test_ptp_socket_server.TBridgeProtocol.test_fee1_maps_to_debugclient_shape) ... ok
+test_property_read_packs_u32 (test_ptp_socket_server.TBridgeProtocol.test_property_read_packs_u32) ... ok
+test_service_race_maps_to_general_error (test_ptp_socket_server.TBridgeProtocol.test_service_race_maps_to_general_error) ... ok
+test_shutdown_sent_on_exit (test_ptp_socket_server.TBridgeProtocol.test_shutdown_sent_on_exit) ... ok
+test_unsupported_is_honest (test_ptp_socket_server.TBridgeProtocol.test_unsupported_is_honest) ... ok
+test_fee1_wire_params_captured (test_ptp_virtual_session.PtpVirtualSession.test_fee1_wire_params_captured) ... ok
+test_gate_value_photo_at_boot (test_ptp_virtual_session.PtpVirtualSession.test_gate_value_photo_at_boot) ... ok
+test_gated_commands_honest_status (test_ptp_virtual_session.PtpVirtualSession.test_gated_commands_honest_status) ... ok
+test_lookup (test_ptp_virtual_session.PtpVirtualSession.test_lookup) ... ok
+test_probe_passed (test_ptp_virtual_session.PtpVirtualSession.test_probe_passed) ... FAIL
+test_range_checker (test_ptp_virtual_session.PtpVirtualSession.test_range_checker) ... ok
+test_virtual_sender_return (test_ptp_virtual_session.PtpVirtualSession.test_virtual_sender_return) ... ok
+test_evidence_table_agrees (test_pyramid_contract.PyramidContractTests.test_evidence_table_agrees) ... ok
+test_live_hook_window_of_s89_line (test_pyramid_contract.PyramidContractTests.test_live_hook_window_of_s89_line) ... ok
+test_native_pitch_formula (test_pyramid_contract.PyramidContractTests.test_native_pitch_formula) ... ok
+test_s122_beat_matches_camera (test_pyramid_contract.PyramidContractTests.test_s122_beat_matches_camera) ... ok
+test_stock_and_s126_have_no_beat (test_pyramid_contract.PyramidContractTests.test_stock_and_s126_have_no_beat) ... ok
+test_full_frame_offsets (test_readout_geometry_lab.ReadoutGeometryTest.test_full_frame_offsets) ... ok
+test_movie_selector (test_readout_geometry_lab.ReadoutGeometryTest.test_movie_selector) ... ok
+test_no_emulation_errors (test_readout_geometry_lab.ReadoutGeometryTest.test_no_emulation_errors) ... ok
+test_video_geometry (test_readout_geometry_lab.ReadoutGeometryTest.test_video_geometry) ... ok
+test_actual_start_boundaries (test_recording_lab.NativeRecordingTests.test_actual_start_boundaries) ... ok
+test_historical_failure_and_small_card_exception (test_recording_lab.NativeRecordingTests.test_historical_failure_and_small_card_exception) ... ok
+test_image_guards (test_recording_lab.NativeRecordingTests.test_image_guards) ... ok
+test_no_card_and_full_card (test_recording_lab.NativeRecordingTests.test_no_card_and_full_card) ... ok
+test_other_start_flags_not_bypassed (test_recording_lab.NativeRecordingTests.test_other_start_flags_not_bypassed) ... ok
+test_qemu_catalog_supports_ladder_and_custom (test_recording_lab.NativeRecordingTests.test_qemu_catalog_supports_ladder_and_custom) ... ok
+test_quality_chain_distinguishes_s7_s8_s9 (test_recording_lab.NativeRecordingTests.test_quality_chain_distinguishes_s7_s8_s9) ... ok
+test_quality_contract_4k_vs_1080p (test_recording_lab.NativeRecordingTests.test_quality_contract_4k_vs_1080p) ... ok
+test_s11_keeps_native_4k_quality_property (test_recording_lab.NativeRecordingTests.test_s11_keeps_native_4k_quality_property) ... ok
+test_s12_low_value_never_reaches_0x151c (test_recording_lab.NativeRecordingTests.test_s12_low_value_never_reaches_0x151c) ... ok
+test_s13_early_labels_once (test_recording_lab.NativeRecordingTests.test_s13_early_labels_once) ... ok
+test_s8_selection_does_not_leak (test_recording_lab.NativeRecordingTests.test_s8_selection_does_not_leak) ... ok
+test_unmodeled_memory_is_error (test_recording_lab.NativeRecordingTests.test_unmodeled_memory_is_error) ... ok
+test_fat32_geometry_backup_and_no_overwrite (test_recording_lab.SdImageTests.test_fat32_geometry_backup_and_no_overwrite) ... ok
+test_loaded_source_is_not_a_delivered_frame (test_recording_lab.SensorSourceTests.test_loaded_source_is_not_a_delivered_frame) ... ok
+test_raw_contract_does_not_invent_completion (test_recording_lab.SensorSourceTests.test_raw_contract_does_not_invent_completion) ... ok
+test_e3_height_margin_applies_too (test_resizer_rules_lab.ResizerRuleTests.test_e3_height_margin_applies_too) ... ok
+test_e3_mode_b_reproduces_0x2000 (test_resizer_rules_lab.ResizerRuleTests.test_e3_mode_b_reproduces_0x2000) ... ok
+test_e3_s88_shrunk_rectangle_clears_0x2000 (test_resizer_rules_lab.ResizerRuleTests.test_e3_s88_shrunk_rectangle_clears_0x2000) ... ok
+test_e3_stock_4k_working_word (test_resizer_rules_lab.ResizerRuleTests.test_e3_stock_4k_working_word) ... ok
+test_e3_unconfigured_unit_reports_no_word (test_resizer_rules_lab.ResizerRuleTests.test_e3_unconfigured_unit_reports_no_word) ... ok
+test_e4_b_window_3446 (test_resizer_rules_lab.ResizerRuleTests.test_e4_b_window_3446) ... ok
+test_e4_b_window_4000_and_interior_is_hypothesis (test_resizer_rules_lab.ResizerRuleTests.test_e4_b_window_4000_and_interior_is_hypothesis) ... ok
+test_e4_extent_s54_passes_s52_s53_s55_fail (test_resizer_rules_lab.ResizerRuleTests.test_e4_extent_s54_passes_s52_s53_s55_fail) ... ok
+test_e4_phase_limit (test_resizer_rules_lab.ResizerRuleTests.test_e4_phase_limit) ... ok
+test_e4_unknown_width_is_refused_not_accepted (test_resizer_rules_lab.ResizerRuleTests.test_e4_unknown_width_is_refused_not_accepted) ... ok
+test_full_battery_frame_decodes_to_4_bars_9000mv (test_s168_upgrades.S168UpgradesTests.test_full_battery_frame_decodes_to_4_bars_9000mv) ... ok
+test_h264_model_emits_ffprobe_valid_1080p_4k_and_opengate_streams (test_s168_upgrades.S168UpgradesTests.test_h264_model_emits_ffprobe_valid_1080p_4k_and_opengate_streams) ... ok
+test_shooting_env_and_build_manifest_consistency (test_s168_upgrades.S168UpgradesTests.test_shooting_env_and_build_manifest_consistency) ... ok
+test_synthetic_video_source_has_motion_and_valid_header (test_s168_upgrades.S168UpgradesTests.test_synthetic_video_source_has_motion_and_valid_header) ... ok
+test_build_manifest_source_and_binary_match (test_s169_upgrades.S169UpgradesTests.test_build_manifest_source_and_binary_match) ... FAIL
+test_h264_expeed6_protocol_and_s144_3248x2160_ffprobe (test_s169_upgrades.S169UpgradesTests.test_h264_expeed6_protocol_and_s144_3248x2160_ffprobe) ... ok
+test_prepare_z50_has_optin_copy_fill_and_opaque_osd_guard (test_s169_upgrades.S169UpgradesTests.test_prepare_z50_has_optin_copy_fill_and_opaque_osd_guard) ... ok
+test_session_copy_fill_model_defaults_false_for_stock_parity (test_s169_upgrades.S169UpgradesTests.test_session_copy_fill_model_defaults_false_for_stock_parity) ... ok
+test_cube_fit_and_c_python_parity (test_s170_mipu_lut.S170MipuLutTests.test_cube_fit_and_c_python_parity) ... ok
+test_session_mipu_lut_defaults_off_and_manifest_matches (test_s170_mipu_lut.S170MipuLutTests.test_session_mipu_lut_defaults_off_and_manifest_matches) ... FAIL
+test_native_mmio (test_s174_devices.DeviceTests.test_native_mmio) ... ok
+test_lrsz_bank_geometry (test_s174_jdsdisp.JdsDisplay.test_lrsz_bank_geometry) ... ok
+test_nv12_nv16_edges (test_s174_jdsdisp.JdsDisplay.test_nv12_nv16_edges) ... ok
+test_overlay_alpha_q14 (test_s174_jdsdisp.JdsDisplay.test_overlay_alpha_q14) ... ok
+test_vsync (test_s174_jdsdisp.JdsDisplay.test_vsync) ... ok
+test_console_dial_retains_idle_profile (test_s174_selector.SelectorTest.test_console_dial_retains_idle_profile) ... ok
+test_diagnostic_interrupts_require_explicit_profile (test_s174_selector.SelectorTest.test_diagnostic_interrupts_require_explicit_profile) ... ok
+test_dial_and_lever_change_independently (test_s174_selector.SelectorTest.test_dial_and_lever_change_independently) ... ok
+test_invalid_dial_never_submits (test_s174_selector.SelectorTest.test_invalid_dial_never_submits) ... ok
+test_invalid_input_rejected (test_s174_selector.SelectorTest.test_invalid_input_rejected) ... ok
+test_live_dials_preserve_selector_and_held_keys (test_s174_selector.SelectorTest.test_live_dials_preserve_selector_and_held_keys) ... ok
+test_mode_dial_changes_only_exposure_byte (test_s174_selector.SelectorTest.test_mode_dial_changes_only_exposure_byte) ... ok
+test_mode_dial_matches_stock_control_tables (test_s174_selector.SelectorTest.test_mode_dial_matches_stock_control_tables) ... ok
+test_observe_separate_key_setting_and_capture_mode (test_s174_selector.SelectorTest.test_observe_separate_key_setting_and_capture_mode) ... ok
+test_original_boot_profile (test_s174_selector.SelectorTest.test_original_boot_profile) ... ok
+test_selector_edges_only_change_channel_two (test_s174_selector.SelectorTest.test_selector_edges_only_change_channel_two) ... ok
+test_bad_shift_is_rejected_before_boot (test_s175_channels.ChannelTests.test_bad_shift_is_rejected_before_boot) ... ok
+test_route (test_s175_channels.ChannelTests.test_route) ... ERROR
+test_replay_disclosed_and_restricted (test_s175_stats.StatsReplay.test_replay_disclosed_and_restricted) ... FAIL
+test_replay_matches_camera_words (test_s175_stats.StatsReplay.test_replay_matches_camera_words) ... ok
+test_short_file_is_rejected (test_sensor_blob.SensorBlobModel.test_short_file_is_rejected) ... ok
+test_unloaded_blob_reports_no_match_and_keeps_windows (test_sensor_blob.SensorBlobModel.test_unloaded_blob_reports_no_match_and_keeps_windows) ... ok
+test_window_crosscheck_names_modes_and_alters_nothing (test_sensor_blob.SensorBlobModel.test_window_crosscheck_names_modes_and_alters_nothing) ... ok
+test_window_without_matching_mode_reports_none (test_sensor_blob.SensorBlobModel.test_window_without_matching_mode_reports_none) ... ok
+test_cfa_phase_letterbox_padding_and_identity (test_sensor_image.SensorImage.test_cfa_phase_letterbox_padding_and_identity) ... ok
+test_color_survives_packed_raw_preview (test_sensor_image.SensorImage.test_color_survives_packed_raw_preview) ... ok
+test_full_frame_midgray_is_linear_light (test_sensor_image.SensorImage.test_full_frame_midgray_is_linear_light) ... ok
+test_native_82_header_and_three_word_turnaround (test_sensor_read_contract.SensorReadContractTests.test_native_82_header_and_three_word_turnaround) ... ok
+test_all_known_images_are_distinguished (test_sequence_capture.FirmwareIdentityTest.test_all_known_images_are_distinguished) ... ok
+test_modified_sample_does_not_match (test_sequence_capture.FirmwareIdentityTest.test_modified_sample_does_not_match) ... ok
+test_descendant_magic_is_not_baseline_identity (test_sequence_capture.SequenceTest.test_descendant_magic_is_not_baseline_identity) ... ok
+test_experiment_captures_irq_and_disarms_before_stop (test_sequence_capture.SequenceTest.test_experiment_captures_irq_and_disarms_before_stop) ... ok
+test_experiment_failed_arm_disarms_without_starting_movie (test_sequence_capture.SequenceTest.test_experiment_failed_arm_disarms_without_starting_movie) ... ok
+test_experiment_failed_irq_read_disarms_and_stops (test_sequence_capture.SequenceTest.test_experiment_failed_irq_read_disarms_and_stops) ... ok
+test_experiment_rejects_wrong_movie_mode_without_changes (test_sequence_capture.SequenceTest.test_experiment_rejects_wrong_movie_mode_without_changes) ... ok
+test_failed_frame_read_stops_owned_recording (test_sequence_capture.SequenceTest.test_failed_frame_read_stops_owned_recording) ... ok
+test_failed_initial_read_never_starts_movie (test_sequence_capture.SequenceTest.test_failed_initial_read_never_starts_movie) ... ok
+test_filter_retention_is_only_until_stop_snapshot (test_sequence_capture.SequenceTest.test_filter_retention_is_only_until_stop_snapshot) ... ok
+test_photo_never_sends_state_changes (test_sequence_capture.SequenceTest.test_photo_never_sends_state_changes) ... ok
+test_rejected_start_is_error_and_cleanup_runs (test_sequence_capture.SequenceTest.test_rejected_start_is_error_and_cleanup_runs) ... ok
+test_rejected_stop_never_claims_capture (test_sequence_capture.SequenceTest.test_rejected_stop_never_claims_capture) ... ok
+test_s78_experiment_is_explicit_and_identified (test_sequence_capture.SequenceTest.test_s78_experiment_is_explicit_and_identified) ... ok
+test_s79_resets_prestart_flag_and_collects_block (test_sequence_capture.SequenceTest.test_s79_resets_prestart_flag_and_collects_block) ... ok
+test_s80_control_arms_native_b_and_reads_early (test_sequence_capture.SequenceTest.test_s80_control_arms_native_b_and_reads_early) ... ok
+test_s80_imp_full_reads_both_blocks_after_prestart (test_sequence_capture.SequenceTest.test_s80_imp_full_reads_both_blocks_after_prestart) ... ok
+test_s81_sets_single_flag_after_arm_and_before_start (test_sequence_capture.SequenceTest.test_s81_sets_single_flag_after_arm_and_before_start) ... ok
+test_s82_clears_count_reads_journal_first (test_sequence_capture.SequenceTest.test_s82_clears_count_reads_journal_first) ... ok
+test_s83_uses_live_b_and_wide_journal (test_sequence_capture.SequenceTest.test_s83_uses_live_b_and_wide_journal) ... ok
+test_s84_parameter_plan (test_sequence_capture.SequenceTest.test_s84_parameter_plan) ... ok
+test_s84_pushes_params_before_b_and_disarms (test_sequence_capture.SequenceTest.test_s84_pushes_params_before_b_and_disarms) ... ok
+test_s85_tiles_in_plan (test_sequence_capture.SequenceTest.test_s85_tiles_in_plan) ... ok
+test_s86_mmio_scan_after_journal (test_sequence_capture.SequenceTest.test_s86_mmio_scan_after_journal) ... ok
+test_s87_unit_record_follows_width (test_sequence_capture.SequenceTest.test_s87_unit_record_follows_width) ... ok
+test_s88_imp_rect_follows_buffer_width (test_sequence_capture.SequenceTest.test_s88_imp_rect_follows_buffer_width) ... ok
+test_s89_quarter_widths_follow_resizer (test_sequence_capture.SequenceTest.test_s89_quarter_widths_follow_resizer) ... ok
+test_s90_invalidates_old_trace_and_reads_finish_first (test_sequence_capture.SequenceTest.test_s90_invalidates_old_trace_and_reads_finish_first) ... ok
+test_success_restores_original_video_properties (test_sequence_capture.SequenceTest.test_success_restores_original_video_properties) ... ok
+test_s117_flagged_with_the_camera_proven_codes (test_sibling_contracts.ImpCouplingPrediction.test_s117_flagged_with_the_camera_proven_codes) ... ok
+test_s118_and_stock_clean (test_sibling_contracts.ImpCouplingPrediction.test_s118_and_stock_clean) ... ok
+test_p4_gate_shape (test_sibling_contracts.SelectorContracts.test_p4_gate_shape) ... ok
+test_s118_selectors_unchanged (test_sibling_contracts.SelectorContracts.test_s118_selectors_unchanged) ... ok
+test_stock_selectors_match_oracle (test_sibling_contracts.SelectorContracts.test_stock_selectors_match_oracle) ... ok
+test_actual_read_change_is_not_hidden_by_equal_write_counts (test_trace_evidence.TraceEvidence.test_actual_read_change_is_not_hidden_by_equal_write_counts) ... ok
+test_debug_rejection_remains_visible (test_trace_evidence.TraceEvidence.test_debug_rejection_remains_visible) ... ok
+test_missing_truncated_or_reordered_stream_is_not_a_pass (test_trace_evidence.TraceEvidence.test_missing_truncated_or_reordered_stream_is_not_a_pass) ... ok
+test_stage_slots_contain_the_native_thumb_receiver (test_trace_evidence.TraceEvidence.test_stage_slots_contain_the_native_thumb_receiver) ... ok
+test_timestamp_differences_do_not_change_transaction_semantics (test_trace_evidence.TraceEvidence.test_timestamp_differences_do_not_change_transaction_semantics) ... ok
+test_calibration_resolves_only_documented_pointers (test_usb_debug_host.DebugHostTests.test_calibration_resolves_only_documented_pointers) ... ok
+test_exact_protocol_and_nested_response (test_usb_debug_host.DebugHostTests.test_exact_protocol_and_nested_response) ... ok
+test_gate_failure_is_not_outer_ptp_success (test_usb_debug_host.DebugHostTests.test_gate_failure_is_not_outer_ptp_success) ... ok
+test_invalid_ranges_never_reach_transport (test_usb_debug_host.DebugHostTests.test_invalid_ranges_never_reach_transport) ... ok
+test_mode_rechecked_between_transactions (test_usb_debug_host.DebugHostTests.test_mode_rechecked_between_transactions) ... ok
+test_photo_mode_never_issues_memory_request (test_usb_debug_host.DebugHostTests.test_photo_mode_never_issues_memory_request) ... ok
+test_unknown_identity_and_short_transfer_stop_without_retry (test_usb_debug_host.DebugHostTests.test_unknown_identity_and_short_transfer_stop_without_retry) ... ok
+test_chk_ranges (test_usb_debug_s69.S69Native.test_chk_ranges) ... ok
+test_lookup_finds_stock_and_new_codes (test_usb_debug_s69.S69Native.test_lookup_finds_stock_and_new_codes) ... ok
+test_new_records_point_at_handlers (test_usb_debug_s69.S69Native.test_new_records_point_at_handlers) ... ok
+test_probe_reports_identity_and_gate_without_gating (test_usb_debug_s69.S69Native.test_probe_reports_identity_and_gate_without_gating) ... ok
+test_read_begin_accepts_ram_without_answering (test_usb_debug_s69.S69Native.test_read_begin_accepts_ram_without_answering) ... ok
+test_read_begin_refusals (test_usb_debug_s69.S69Native.test_read_begin_refusals) ... ok
+test_read_data_sends_and_answers (test_usb_debug_s69.S69Native.test_read_data_sends_and_answers) ... ok
+test_stock_getter_returns_relocated_table (test_usb_debug_s69.S69Native.test_stock_getter_returns_relocated_table) ... ok
+test_words_ram_and_mmio_when_gate_open (test_usb_debug_s69.S69Native.test_words_ram_and_mmio_when_gate_open) ... ok
+test_words_refused_when_gate_closed (test_usb_debug_s69.S69Native.test_words_refused_when_gate_closed) ... ok
+test_words_refuses_unaligned_and_outside (test_usb_debug_s69.S69Native.test_words_refuses_unaligned_and_outside) ... ok
+test_only_table_pointer_changes_in_s57_body (test_usb_debug_s69.S69Static.test_only_table_pointer_changes_in_s57_body) ... ok
+test_rebuild_is_identical (test_usb_debug_s69.S69Static.test_rebuild_is_identical) ... ok
+test_relocated_table_reproduces_stock_records (test_usb_debug_s69.S69Static.test_relocated_table_reproduces_stock_records) ... ok
+test_body_and_stock_service_records_preserved (test_usb_debug_s70r.S70ReadOnlyTests.test_body_and_stock_service_records_preserved) ... ok
+test_custom_routes_do_not_use_stock_service_precondition (test_usb_debug_s70r.S70ReadOnlyTests.test_custom_routes_do_not_use_stock_service_precondition) ... ok
+test_data_phase_revalidates_address_length_and_mode (test_usb_debug_s70r.S70ReadOnlyTests.test_data_phase_revalidates_address_length_and_mode) ... ok
+test_malformed_containers_keep_native_validation (test_usb_debug_s70r.S70ReadOnlyTests.test_malformed_containers_keep_native_validation) ... ok
+test_new_identity_queries_measured_setting (test_usb_debug_s70r.S70ReadOnlyTests.test_new_identity_queries_measured_setting) ... ok
+test_operation_table_routes_exact_commands_and_preserves_stock_args (test_usb_debug_s70r.S70ReadOnlyTests.test_operation_table_routes_exact_commands_and_preserves_stock_args) ... ok
+test_photo_rejects_words_begin_and_data_before_source_access (test_usb_debug_s70r.S70ReadOnlyTests.test_photo_rejects_words_begin_and_data_before_source_access) ... ok
+test_video_data_send_and_failure (test_usb_debug_s70r.S70ReadOnlyTests.test_video_data_send_and_failure) ... ok
+test_fee0_bulk_read_wire_format (test_usb_fee_bench.FeeBenchTests.test_fee0_bulk_read_wire_format) ... ok
+test_fee0_too_long_refused_locally (test_usb_fee_bench.FeeBenchTests.test_fee0_too_long_refused_locally) ... ok
+test_fee1_probe_wire_format (test_usb_fee_bench.FeeBenchTests.test_fee1_probe_wire_format) ... ok
+test_fee2_words_wire_format (test_usb_fee_bench.FeeBenchTests.test_fee2_words_wire_format) ... ok
+test_fee3_override_wire_format_and_bounds (test_usb_fee_bench.FeeBenchTests.test_fee3_override_wire_format_and_bounds) ... ok
+test_fee4_absent_everywhere (test_usb_fee_bench.FeeBenchTests.test_fee4_absent_everywhere) ... ok
+test_fee5_mismatched_readback_raises (test_usb_fee_bench.FeeBenchTests.test_fee5_mismatched_readback_raises) ... ok
+test_fee5_param_write_wire_format (test_usb_fee_bench.FeeBenchTests.test_fee5_param_write_wire_format) ... ok
+test_fee6_wire_format_from_sequence_capture (test_usb_fee_bench.FeeBenchTests.test_fee6_wire_format_from_sequence_capture) ... ok
+test_firmware_dispatch_answers_fee1 (test_usb_fee_bench.FeeBenchTests.test_firmware_dispatch_answers_fee1) ... ok
+test_photo_mode_blocks_every_acquisition_before_sending (test_usb_fee_bench.FeeBenchTests.test_photo_mode_blocks_every_acquisition_before_sending) ... ok
+test_irq_decoder_preserves_publication_and_capacity_uncertainty (test_v10_import_audit.ImportedEvidenceTests.test_irq_decoder_preserves_publication_and_capacity_uncertainty) ... ok
+test_ram_via_words_avoids_bulk_and_checks_photo_gate (test_v10_import_audit.ImportedEvidenceTests.test_ram_via_words_avoids_bulk_and_checks_photo_gate) ... ok
+test_svd_has_correct_native_filter_addresses_and_no_invented_cpu_reset (test_v10_import_audit.ImportedEvidenceTests.test_svd_has_correct_native_filter_addresses_and_no_invented_cpu_reset) ... ok
+test_all_camera_anchors_match (test_window_rule_lab.WindowRuleTests.test_all_camera_anchors_match) ... ok
+test_rule_is_not_a_movie (test_window_rule_lab.WindowRuleTests.test_rule_is_not_a_movie) ... ok
+test_s96_image_emits_flagged_s50_window (test_window_rule_lab.WindowRuleTests.test_s96_image_emits_flagged_s50_window) ... ok
+test_s97_image_emits_clean_window (test_window_rule_lab.WindowRuleTests.test_s97_image_emits_clean_window) ... ok
+test_tz_acceptance_marks_32_and_passes_26_and_308 (test_window_rule_lab.WindowRuleTests.test_tz_acceptance_marks_32_and_passes_26_and_308) ... ok
+test_disarm_does_not_clear_counter_offsets (test_z122_session_fetch.TransferIntegrity.test_disarm_does_not_clear_counter_offsets) ... ok
+test_existing_files_are_never_overwritten (test_z122_session_fetch.TransferIntegrity.test_existing_files_are_never_overwritten) ... ok
+test_failed_parameter_read_is_not_reported_as_zero_hits (test_z122_session_fetch.TransferIntegrity.test_failed_parameter_read_is_not_reported_as_zero_hits) ... ok
+test_interruption_preserves_partial_never_movie (test_z122_session_fetch.TransferIntegrity.test_interruption_preserves_partial_never_movie) ... ok
+test_larger_than_old_limit_is_complete_and_hashed (test_z122_session_fetch.TransferIntegrity.test_larger_than_old_limit_is_complete_and_hashed) ... ok
+test_parameter_reader_uses_declared_counter_offsets (test_z122_session_fetch.TransferIntegrity.test_parameter_reader_uses_declared_counter_offsets) ... ok
+test_short_nonempty_chunks_continue_from_actual_offset (test_z122_session_fetch.TransferIntegrity.test_short_nonempty_chunks_continue_from_actual_offset) ... ok
+test_unknown_or_empty_object_size_is_rejected (test_z122_session_fetch.TransferIntegrity.test_unknown_or_empty_object_size_is_rejected) ... ok
+test_cache_middle_clean_and_slot_reuse (test_z50_c_models.Z50CModelsTest.test_cache_middle_clean_and_slot_reuse) ... ok
+test_cache_top_address_and_zero_length_clean (test_z50_c_models.Z50CModelsTest.test_cache_top_address_and_zero_length_clean) ... ok
+test_execution_requires_unicorn_and_valid_mode (test_z50_c_models.Z50CModelsTest.test_execution_requires_unicorn_and_valid_mode) ... ok
+test_identity_filter_packs_every_pixel_and_guards_output (test_z50_c_models.Z50CModelsTest.test_identity_filter_packs_every_pixel_and_guards_output) ... ok
+test_missing_images_cannot_be_replaced_by_synthetic_firmware (test_z50_c_models.Z50CModelsTest.test_missing_images_cannot_be_replaced_by_synthetic_firmware) ... ok
+test_native_stages_do_not_claim_recording (test_z50_c_models.Z50CModelsTest.test_native_stages_do_not_claim_recording) ... ok
+test_no_sensor_window_or_codec_completion_at_reset (test_z50_c_models.Z50CModelsTest.test_no_sensor_window_or_codec_completion_at_reset) ... ok
+test_prepare_z50_and_gcc_compile_nikon_z50_display_c (test_z50_c_models.Z50CModelsTest.test_prepare_z50_and_gcc_compile_nikon_z50_display_c)
+prepare_z50.py generates nikon-z50-display.c and nikon-z50-isp.h that compile cleanly with gcc -Werror. ... ok
+test_t1_z6_isp_dummy_drain_ported (test_z50_c_models.Z50CModelsTest.test_t1_z6_isp_dummy_drain_ported)
+nikon-z50-isp.h implements the 448-byte format-2 dummy drain from upstream/z6-qemu. ... ok
+test_t2_sensor_channel8_wire_order_and_reg_0000_window (test_z50_c_models.Z50CModelsTest.test_t2_sensor_channel8_wire_order_and_reg_0000_window)
+Channel 8 parses 0x81,reg_hi,reg_lo,data... and extracts window from register 0x0000 (+10, +12). ... ok
+test_t7_cache_coherency_s28_violation_vs_s29_clean (test_z50_c_models.Z50CModelsTest.test_t7_cache_coherency_s28_violation_vs_s29_clean)
+Isolated cache contract detects dirty DMA; this does not test CP15 integration. ... ok
+test_real_fill_dma_and_single_spi_packet_dispatch (test_z50_device_dispatch.GeneratedDeviceDispatchTests.test_real_fill_dma_and_single_spi_packet_dispatch) ... ok
+
+======================================================================
+ERROR: test_route (test_s175_channels.ChannelTests.test_route)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\test_s175_channels.py", line 95, in test_route
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\msys64\\mingw64\\bin\\gcc.exe', '-B%USERPROFILE%/AppData/Local/Temp/z50-gcc-gls2u38y/', '-Wall', '-Werror', '-std=c11', 'check.c', '-o', 'check.exe']' returned non-zero exit status 1.
+
+======================================================================
+FAIL: test_probe_passed (test_ptp_virtual_session.PtpVirtualSession.test_probe_passed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\test_ptp_virtual_session.py", line 42, in test_probe_passed
+    self.assertTrue(self.report['passed'], json.dumps(
+AssertionError: False is not true : {"outcome": "completed", "error": null, "guest_faults": {"source": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\ptp-virtual-session-test-20261212-045643-020506\\uart.log", "exceptions": [], "scope": "native UART exception markers only; absence is not proof of successful execution"}, "unverified_build": ["source_matches_build_manifest"]}
+
+======================================================================
+FAIL: test_build_manifest_source_and_binary_match (test_s169_upgrades.S169UpgradesTests.test_build_manifest_source_and_binary_match)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\test_s169_upgrades.py", line 237, in test_build_manifest_source_and_binary_match
+    self.assertTrue(info['source_matches_build_manifest'], info)
+AssertionError: False is not true : {'firmware': {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin', 'bytes': 31404090, 'sha256': '57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1'}, 'qemu': {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe', 'bytes': 10033492, 'sha256': '0db276d79a99b583c671cc46ddfc0abd081bb8c889dc66189519da296bccb9a6'}, 'generator': {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py', 'bytes': 159778, 'sha256': 'c39ccfb774066204a74c011c571768065f012ba74571be8f52720c6b8bdfd402'}, 'overlay': {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c', 'bytes': 275213, 'sha256': '34f8ef6da52da458e419ab4a2f07477529c0069d960077f1756c11d13cf45d09'}, 'python': '3.12.10', 'scope': 'Source hashes identify files present at run time; binary hash identifies executed QEMU.', 'overlays': [{'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h', 'bytes': 11928, 'sha256': '30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c', 'bytes': 275213, 'sha256': '34f8ef6da52da458e419ab4a2f07477529c0069d960077f1756c11d13cf45d09'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h', 'bytes': 19059, 'sha256': '561035fdb7da0832ceb02271f510ef9f0c0e92c7f775b5472255cd62f958750b'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h', 'bytes': 28417, 'sha256': '81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-h264.h', 'bytes': 22647, 'sha256': '70dbc915e5e836b31b1e2b5bc46214c4a4d6664b6f178c0005843036afbf5881'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h', 'bytes': 4723, 'sha256': 'f6fed66f7fca56adfe5a133d347371c73020e56424cd195d89ecdb8f38e9376f'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-stats.h', 'bytes': 2519, 'sha256': 'a54ea01e75fb35cc2be4cef39da80f8194fe0811b5ebafdc6ff4a5515fc1db4b'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h', 'bytes': 9295, 'sha256': 'c35288829453e627b7a460e1fd6768ef909b203fdee2be8bc618da40e24d5bdd'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-jdsdisp.h', 'bytes': 5658, 'sha256': '076f8016eb6fc80eaa66a1ea1aab8bc2c9502b47e41e98f741fff66fab9b87c7'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-lens-dma.h', 'bytes': 2710, 'sha256': 'a12f31d9e12e390c277c4b9841f10c34444607fcf7a054b97f8077008fddbc73'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-lens.h', 'bytes': 5431, 'sha256': '03584b64d7950fac7bd7592c46f15160350e1cd65385ba6bfb29e3a7f1957e03'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-mipu-lut.h', 'bytes': 16060, 'sha256': '77995a690610d79e6a2fcbbfb1fd0856d5fe640db70e532c58e17c2eea781620'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-orientation.h', 'bytes': 4798, 'sha256': 'dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-usb-idle.h', 'bytes': 4248, 'sha256': '1f95cc0435f3c6f0b513148fedf7655cf6625f6ac32fcc21e57802891f83fed5'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h', 'bytes': 97971, 'sha256': '4347136f404f7222334fcc4dade54f8bb42f3672e7f4bb9bcbd20d2013ae77d7'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h', 'bytes': 1708, 'sha256': 'dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10'}], 'build_manifest': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json', 'binary_matches_build_manifest': True, 'source_matches_build_manifest': False}
+
+======================================================================
+FAIL: test_session_mipu_lut_defaults_off_and_manifest_matches (test_s170_mipu_lut.S170MipuLutTests.test_session_mipu_lut_defaults_off_and_manifest_matches)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\test_s170_mipu_lut.py", line 134, in test_session_mipu_lut_defaults_off_and_manifest_matches
+    self.assertTrue(info['source_matches_build_manifest'], info)
+AssertionError: False is not true : {'firmware': {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin', 'bytes': 31404090, 'sha256': '57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1'}, 'qemu': {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe', 'bytes': 10033492, 'sha256': '0db276d79a99b583c671cc46ddfc0abd081bb8c889dc66189519da296bccb9a6'}, 'generator': {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py', 'bytes': 159778, 'sha256': 'c39ccfb774066204a74c011c571768065f012ba74571be8f52720c6b8bdfd402'}, 'overlay': {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c', 'bytes': 275213, 'sha256': '34f8ef6da52da458e419ab4a2f07477529c0069d960077f1756c11d13cf45d09'}, 'python': '3.12.10', 'scope': 'Source hashes identify files present at run time; binary hash identifies executed QEMU.', 'overlays': [{'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h', 'bytes': 11928, 'sha256': '30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c', 'bytes': 275213, 'sha256': '34f8ef6da52da458e419ab4a2f07477529c0069d960077f1756c11d13cf45d09'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h', 'bytes': 19059, 'sha256': '561035fdb7da0832ceb02271f510ef9f0c0e92c7f775b5472255cd62f958750b'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h', 'bytes': 28417, 'sha256': '81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-h264.h', 'bytes': 22647, 'sha256': '70dbc915e5e836b31b1e2b5bc46214c4a4d6664b6f178c0005843036afbf5881'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h', 'bytes': 4723, 'sha256': 'f6fed66f7fca56adfe5a133d347371c73020e56424cd195d89ecdb8f38e9376f'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-stats.h', 'bytes': 2519, 'sha256': 'a54ea01e75fb35cc2be4cef39da80f8194fe0811b5ebafdc6ff4a5515fc1db4b'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h', 'bytes': 9295, 'sha256': 'c35288829453e627b7a460e1fd6768ef909b203fdee2be8bc618da40e24d5bdd'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-jdsdisp.h', 'bytes': 5658, 'sha256': '076f8016eb6fc80eaa66a1ea1aab8bc2c9502b47e41e98f741fff66fab9b87c7'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-lens-dma.h', 'bytes': 2710, 'sha256': 'a12f31d9e12e390c277c4b9841f10c34444607fcf7a054b97f8077008fddbc73'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-lens.h', 'bytes': 5431, 'sha256': '03584b64d7950fac7bd7592c46f15160350e1cd65385ba6bfb29e3a7f1957e03'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-mipu-lut.h', 'bytes': 16060, 'sha256': '77995a690610d79e6a2fcbbfb1fd0856d5fe640db70e532c58e17c2eea781620'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-orientation.h', 'bytes': 4798, 'sha256': 'dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-usb-idle.h', 'bytes': 4248, 'sha256': '1f95cc0435f3c6f0b513148fedf7655cf6625f6ac32fcc21e57802891f83fed5'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h', 'bytes': 97971, 'sha256': '4347136f404f7222334fcc4dade54f8bb42f3672e7f4bb9bcbd20d2013ae77d7'}, {'path': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h', 'bytes': 1708, 'sha256': 'dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10'}], 'build_manifest': '\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json', 'binary_matches_build_manifest': True, 'source_matches_build_manifest': False}
+
+======================================================================
+FAIL: test_replay_disclosed_and_restricted (test_s175_stats.StatsReplay.test_replay_disclosed_and_restricted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\test_s175_stats.py", line 80, in test_replay_disclosed_and_restricted
+    # 17 samples, a second journal access from the TCG block and one command.
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 19 != 18
+
+----------------------------------------------------------------------
+Ran 419 tests in 2621.373s
+
+FAILED (failures=4, errors=1)

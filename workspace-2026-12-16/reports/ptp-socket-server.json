@@ -1,0 +1,123 @@
+{
+ "firmware": "%USERPROFILE%\\Desktop\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+ "usb_transport_modeled": false,
+ "captured_at": "SEND_RESP breakpoint",
+ "transport_stub": "SEND_RESP returns 0 (memory-only patch)",
+ "commands": [
+  {
+   "op": "send",
+   "sub": "0xfee1",
+   "status": "responded_then_blocked"
+  }
+ ],
+ "provenance": {
+  "firmware": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+   "bytes": 31407562,
+   "sha256": "1c3f76fbbc65246ccae8aebc7fbdbeaa65b1385f985e51ede5394838c0fc70db"
+  },
+  "qemu": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 9962283,
+   "sha256": "485fd50a0e1d0ca97fb127bff6c5e1da0703b669d63767ed822786434aaf3c03"
+  },
+  "generator": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 67893,
+   "sha256": "b782dcf2d17a7ef74e195d71189550ff30c599c52f0ed5b5a36955d4c68749de"
+  },
+  "overlay": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 206169,
+   "sha256": "330878bd449eebfa45c82f4c25e278e5f7cf930191ed2351a7e96c9281373ba1"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 206169,
+    "sha256": "330878bd449eebfa45c82f4c25e278e5f7cf930191ed2351a7e96c9281373ba1"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 10785,
+    "sha256": "027a4065662c1c46425dd33cc3487bdf71fce3d8e13b52796d6214fd2923cdca"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4246,
+    "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 8104,
+    "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 91638,
+    "sha256": "fc7cb816df74142830ab05d5df4f67873da39ee103ee1b27d79a5cff7aa7b453"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": true,
+  "source_matches_build_manifest": true,
+  "command": [
+   "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\ptp-socket-server-20261106-130244-539769\\uart.log",
+   "-bios",
+   "%USERPROFILE%\\Desktop\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:63057",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\sd-lab.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\ptp-socket-server-20261106-130244-539769\\graphics",
+   "Z50_RESEARCH_SHA256": "1c3f76fbbc65246ccae8aebc7fbdbeaa65b1385f985e51ede5394838c0fc70db",
+   "Z50_RESEARCH_LENGTH": "31407562"
+  }
+ },
+ "settings_cache": {
+  "0x158e": 0,
+  "0xd1a6": 0,
+  "0xd1f0": 0,
+  "0xd0a0": 0,
+  "0xd0a4": 0
+ },
+ "outcome": "closed"
+}

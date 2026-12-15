@@ -1,0 +1,43 @@
+{
+  "ages": {
+    "7": 151,
+    "8": 151,
+    "9": 150,
+    "10": 154
+  },
+  "frames": 606,
+  "anomalies": [],
+  "unused_preloads": [],
+  "wi_inputs": {
+    "matched": 606,
+    "unused_after_stop": 6,
+    "duplicates": []
+  },
+  "guest_reads": {
+    "max_phase_ns": 355360,
+    "end_phase_ns": -1304,
+    "outliers": [
+      {
+        "frame": 22,
+        "error_ns": 340568
+      },
+      {
+        "frame": 23,
+        "error_ns": -354508
+      }
+    ]
+  },
+  "attempts": 1,
+  "fps": 40,
+  "seconds": 15.15,
+  "qemu": "ea068aadcc8f0dbafb63b9ed026f07d6a2e973df82edf6c3bf12aaed201e2214",
+  "guest": "4971bab395960040b1fcf56fbf6979ec35f600e758c5d96daa05bc533d579806",
+  "mov": "46fb75549827d9aa0768fb01cdf36ed1ba12123249a8013265caee5def8c8b88",
+  "preview_ns": "66666668",
+  "cpu_shift": "2",
+  "movie_and_input_verified": true,
+  "failures": [
+    "virtual_interval"
+  ],
+  "passed": false
+}

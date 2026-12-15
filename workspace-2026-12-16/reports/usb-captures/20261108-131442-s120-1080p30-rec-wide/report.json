@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "kind": "imp_wide_capture",
+  "label": "s120-1080p30-rec-wide",
+  "read_only_memory": true,
+  "length": "0x1400",
+  "snapshots": [
+    {
+      "stage": "preview",
+      "utc": "2026-11-08T10:14:45.629876+00:00",
+      "blocks": {
+        "imp0": {
+          "address": "0x20380000",
+          "bytes": 5120,
+          "sha256": "8fbe7258d0fce5686e2b26b435973850d10eedcfcb8067cfe2793c352828893c"
+        },
+        "imp1": {
+          "address": "0x203c0000",
+          "bytes": 5120,
+          "sha256": "a11937f356a9b0ba592c82f5290bac8016cb33a3f9bc68d3490147c158ebb10d"
+        }
+      },
+      "seconds": 9.28
+    },
+    {
+      "stage": "rec",
+      "utc": "2026-11-08T10:15:00.254111+00:00",
+      "blocks": {
+        "imp0": {
+          "address": "0x20380000",
+          "bytes": 5120,
+          "sha256": "fc3ef8b1ef78edf6dad6f0d5dd62f3115fe1737bf1ba71e89c587473dccf63ef"
+        },
+        "imp1": {
+          "address": "0x203c0000",
+          "bytes": 5120,
+          "sha256": "a11937f356a9b0ba592c82f5290bac8016cb33a3f9bc68d3490147c158ebb10d"
+        }
+      },
+      "seconds": 8.81
+    }
+  ],
+  "steps": [
+    {
+      "utc": "2026-11-08T10:14:43.067439+00:00",
+      "step": "identify",
+      "value": {
+        "build": "S70R",
+        "magic": "0x53373052",
+        "gate": 1,
+        "gate_setting": "0x158e",
+        "gate_predicate_has_camera_evidence": true
+      }
+    },
+    {
+      "utc": "2026-11-08T10:14:43.085633+00:00",
+      "step": "set_D0A0",
+      "value": [
+        7,
+        "0x2001"
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:14:45.627851+00:00",
+      "step": "props_before",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 1,
+        "0xd0a0": 7,
+        "0xd0a4": 0
+      }
+    },
+    {
+      "utc": "2026-11-08T10:14:54.906708+00:00",
+      "step": "preview_dump",
+      "value": 9.28
+    },
+    {
+      "utc": "2026-11-08T10:14:54.912905+00:00",
+      "step": "set_D1F0",
+      "value": "0x2001"
+    },
+    {
+      "utc": "2026-11-08T10:14:54.942420+00:00",
+      "step": "StartLiveView",
+      "value": "0x2001"
+    },
+    {
+      "utc": "2026-11-08T10:14:55.456444+00:00",
+      "step": "D0A4",
+      "value": 0
+    },
+    {
+      "utc": "2026-11-08T10:14:57.250126+00:00",
+      "step": "StartMovieRecord",
+      "value": [
+        "0x2001",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:15:09.062335+00:00",
+      "step": "rec_dump",
+      "value": 8.81
+    },
+    {
+      "utc": "2026-11-08T10:15:09.734099+00:00",
+      "step": "EndMovieRecord",
+      "value": [
+        "0x2001",
+        [],
+        12.48
+      ]
+    },
+    {
+      "utc": "2026-11-08T10:15:12.779428+00:00",
+      "step": "props_after",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 1,
+        "0xd0a0": 7,
+        "0xd0a4": 0
+      }
+    }
+  ],
+  "outcome": "done",
+  "camera": {
+    "model": "Z 50",
+    "version": "V2.60"
+  }
+}

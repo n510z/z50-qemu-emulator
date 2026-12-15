@@ -1,0 +1,34 @@
+{
+  "model": "Z 50",
+  "version": "V2.60",
+  "ident": {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 1,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+  },
+  "props": {
+    "0xd1a6": 1,
+    "0xd1a2": 0,
+    "0xd0a0": 0,
+    "0xd0a4": 0,
+    "0xd1f0": 1
+  },
+  "rom_checks": {
+    "unit_0x2020": "d71b0000d71b0000d71b000000000207",
+    "imp_rect": "9c0cc0089c0cc0089c0cc0089c0cc008",
+    "size_table": "b00c70080005d00280073804b00c7008",
+    "t1_tail": "00000000b00c9e140a080d0022040000",
+    "t2_out": "0000b00c040303030000000004030303",
+    "t2_b": "11000d003a0308000100000000000000"
+  },
+  "p4_magic": "0x314a3450",
+  "p4_count": 6,
+  "p4_seq": 6,
+  "handles_count": 2,
+  "last_handles": [
+    "0x11004000",
+    "0x11190000"
+  ]
+}

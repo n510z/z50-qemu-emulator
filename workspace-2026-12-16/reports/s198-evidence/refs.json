@@ -1,0 +1,432 @@
+{
+  "input_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "sample": "emulator/reports/s197-evidence/minute/w2/20261213-092327-c2b-2688-2656-3840x2560-s26-i2-p668-x5.json",
+  "methods": {
+    "refs": "0x102935dc -> 0x102936e8/0x102936ec, literal 0x10293954, context 0x102aab60",
+    "input": "0x10293114 -> 0x102931b6..0x102931ce saves input byte count at 0xc1d77258",
+    "mmio": "0x102ab3d6 -> 0x102ab3e6..0x102ab434, reference bases and input pitch",
+    "secondary": "0x10127b68 + PRM1 size index 2, pool record 0x1136a964. Also test 0x100b2f40..0x10127408 before allocation and replay its selected index."
+  },
+  "limitations": [
+    "Synthetic queue, allocator, lock and RTOS boundaries. MMIO backed by RAM, no DMA.",
+    "No reference size in the two base registers. Margins are models, not measured writes.",
+    "Pool 2E use during REC is not established. Its margins assume contiguous YUV420.",
+    "Geometry fixture only. No camera or QEMU runs, no flash or image output."
+  ],
+  "cases": [
+    {
+      "width": 3840,
+      "height": 2160,
+      "pitch": 3984,
+      "moved": false,
+      "refs": [
+        "0xf5553400",
+        "0xf6130c00"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf6130c00",
+        "0x24070480": "0x40000f90"
+      },
+      "packed_input_bytes": 12908160,
+      "packed_input_hex": "0xc4f680",
+      "available_bytes": [
+        12441600,
+        12441600
+      ],
+      "assumed_tight_ref_bytes": 12441600,
+      "assumed_tight_margin": [
+        0,
+        0
+      ],
+      "pitch_based_margin": [
+        -466560,
+        -466560
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 3840,
+        "index": 2,
+        "stride": 3840,
+        "height": 2160,
+        "margin": 4147200
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba066000",
+        "stride": 3840,
+        "height": 2160,
+        "yuv420_bytes": 12441600,
+        "margin": 4147200
+      }
+    },
+    {
+      "width": 3840,
+      "height": 2560,
+      "pitch": 3984,
+      "moved": true,
+      "refs": [
+        "0xf5553400",
+        "0xf236b000"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf236b000",
+        "0x24070480": "0x40000f90"
+      },
+      "packed_input_bytes": 15298560,
+      "packed_input_hex": "0xe97000",
+      "available_bytes": [
+        24883200,
+        35695616
+      ],
+      "assumed_tight_ref_bytes": 14745600,
+      "assumed_tight_margin": [
+        10137600,
+        20950016
+      ],
+      "pitch_based_margin": [
+        9584640,
+        20397056
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 3840,
+        "index": 2,
+        "stride": 3840,
+        "height": 2560,
+        "margin": 1843200
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba1dd000",
+        "stride": 3840,
+        "height": 2560,
+        "yuv420_bytes": 14745600,
+        "margin": 1843200
+      }
+    },
+    {
+      "width": 3856,
+      "height": 2560,
+      "pitch": 3984,
+      "moved": true,
+      "refs": [
+        "0xf5553400",
+        "0xf236b000"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf236b000",
+        "0x24070480": "0x40000f90"
+      },
+      "packed_input_bytes": 15298560,
+      "packed_input_hex": "0xe97000",
+      "available_bytes": [
+        24883200,
+        35695616
+      ],
+      "assumed_tight_ref_bytes": 14807040,
+      "assumed_tight_margin": [
+        10076160,
+        20888576
+      ],
+      "pitch_based_margin": [
+        9584640,
+        20397056
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 3856,
+        "index": 1,
+        "stride": 1920,
+        "height": 1080,
+        "margin": 13478400
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba1e7000",
+        "stride": 3856,
+        "height": 2560,
+        "yuv420_bytes": 14807040,
+        "margin": 1781760
+      }
+    },
+    {
+      "width": 3968,
+      "height": 2656,
+      "pitch": 4096,
+      "moved": true,
+      "refs": [
+        "0xf5553400",
+        "0xf236b000"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf236b000",
+        "0x24070480": "0x40001000"
+      },
+      "packed_input_bytes": 16318464,
+      "packed_input_hex": "0xf90000",
+      "available_bytes": [
+        24883200,
+        35695616
+      ],
+      "assumed_tight_ref_bytes": 15808512,
+      "assumed_tight_margin": [
+        9074688,
+        19887104
+      ],
+      "pitch_based_margin": [
+        8564736,
+        19377152
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 3968,
+        "index": 1,
+        "stride": 1920,
+        "height": 1080,
+        "margin": 13478400
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba28a000",
+        "stride": 3968,
+        "height": 2656,
+        "yuv420_bytes": 15808512,
+        "margin": 780288
+      }
+    },
+    {
+      "width": 4080,
+      "height": 2720,
+      "pitch": 4208,
+      "moved": true,
+      "refs": [
+        "0xf5553400",
+        "0xf236b000"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf236b000",
+        "0x24070480": "0x40001070"
+      },
+      "packed_input_bytes": 17168640,
+      "packed_input_hex": "0x105f900",
+      "available_bytes": [
+        24883200,
+        35695616
+      ],
+      "assumed_tight_ref_bytes": 16646400,
+      "assumed_tight_margin": [
+        8236800,
+        19049216
+      ],
+      "pitch_based_margin": [
+        7714560,
+        18526976
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 4080,
+        "index": 1,
+        "stride": 1920,
+        "height": 1080,
+        "margin": 13478400
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba312600",
+        "stride": 4080,
+        "height": 2720,
+        "yuv420_bytes": 16646400,
+        "margin": -57600
+      }
+    },
+    {
+      "width": 4096,
+      "height": 2736,
+      "pitch": 4224,
+      "moved": true,
+      "refs": [
+        "0xf5553400",
+        "0xf236b000"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf236b000",
+        "0x24070480": "0x40001080"
+      },
+      "packed_input_bytes": 17335296,
+      "packed_input_hex": "0x1088400",
+      "available_bytes": [
+        24883200,
+        35695616
+      ],
+      "assumed_tight_ref_bytes": 16809984,
+      "assumed_tight_margin": [
+        8073216,
+        18885632
+      ],
+      "pitch_based_margin": [
+        7547904,
+        18360320
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 4096,
+        "index": 1,
+        "stride": 1920,
+        "height": 1080,
+        "margin": 13478400
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba32d000",
+        "stride": 4096,
+        "height": 2736,
+        "yuv420_bytes": 16809984,
+        "margin": -221184
+      }
+    },
+    {
+      "width": 4096,
+      "height": 2736,
+      "pitch": 4224,
+      "moved": false,
+      "refs": [
+        "0xf5553400",
+        "0xf6130c00"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf6130c00",
+        "0x24070480": "0x40001080"
+      },
+      "packed_input_bytes": 17335296,
+      "packed_input_hex": "0x1088400",
+      "available_bytes": [
+        12441600,
+        12441600
+      ],
+      "assumed_tight_ref_bytes": 16809984,
+      "assumed_tight_margin": [
+        -4368384,
+        -4368384
+      ],
+      "pitch_based_margin": [
+        -4893696,
+        -4893696
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 4096,
+        "index": 1,
+        "stride": 1920,
+        "height": 1080,
+        "margin": 13478400
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba32d000",
+        "stride": 4096,
+        "height": 2736,
+        "yuv420_bytes": 16809984,
+        "margin": -221184
+      }
+    },
+    {
+      "width": 4096,
+      "height": 2736,
+      "pitch": 4240,
+      "moved": true,
+      "refs": [
+        "0xf5553400",
+        "0xf236b000"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf236b000",
+        "0x24070480": "0x40001090"
+      },
+      "packed_input_bytes": 17400960,
+      "packed_input_hex": "0x1098480",
+      "available_bytes": [
+        24883200,
+        35695616
+      ],
+      "assumed_tight_ref_bytes": 16809984,
+      "assumed_tight_margin": [
+        8073216,
+        18885632
+      ],
+      "pitch_based_margin": [
+        7482240,
+        18294656
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 4096,
+        "index": 1,
+        "stride": 1920,
+        "height": 1080,
+        "margin": 13478400
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba32d000",
+        "stride": 4096,
+        "height": 2736,
+        "yuv420_bytes": 16809984,
+        "margin": -221184
+      }
+    },
+    {
+      "width": 4200,
+      "height": 2816,
+      "pitch": 4352,
+      "moved": true,
+      "refs": [
+        "0xf5553400",
+        "0xf236b000"
+      ],
+      "avc_mmio": {
+        "0x24070404": "0xf5553400",
+        "0x24070408": "0xf236b000",
+        "0x24070480": "0x40001100"
+      },
+      "packed_input_bytes": 18382848,
+      "packed_input_hex": "0x1188000",
+      "available_bytes": [
+        24883200,
+        35695616
+      ],
+      "assumed_tight_ref_bytes": 17740800,
+      "assumed_tight_margin": [
+        7142400,
+        17954816
+      ],
+      "pitch_based_margin": [
+        6500352,
+        17312768
+      ],
+      "pool_2e_if_caller_width_equals_output": {
+        "caller_width": 4200,
+        "index": 1,
+        "stride": 1920,
+        "height": 1080,
+        "margin": 13478400
+      },
+      "pool_2e": {
+        "slot": 16588800,
+        "base": "0xb987d000",
+        "chroma": "0xba3ca000",
+        "stride": 4208,
+        "height": 2816,
+        "yuv420_bytes": 17774592,
+        "margin": -1185792
+      }
+    }
+  ]
+}

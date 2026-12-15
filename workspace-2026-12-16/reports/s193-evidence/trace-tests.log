@@ -1,0 +1,313 @@
+test_split_bursts (test_s175_summary.ProbeTests.test_split_bursts) ... ok
+test_stop_on_bad_data (test_s175_summary.ProbeTests.test_stop_on_bad_data) ... ok
+test_wrap_and_missing_sequence (test_s175_summary.ProbeTests.test_wrap_and_missing_sequence) ... ok
+test_card_permission_is_independent_of_movie_and_menu (test_s179_check.LiveViewTraceTests.test_card_permission_is_independent_of_movie_and_menu) ... ok
+test_guest_output (test_s179_check.LiveViewTraceTests.test_guest_output) ... ok
+test_needs_callback_unlock_and_empty_queue (test_s179_check.LiveViewTraceTests.test_needs_callback_unlock_and_empty_queue) ... ok
+test_numbering_alone_is_insufficient (test_s179_check.LiveViewTraceTests.test_numbering_alone_is_insufficient) ... ok
+test_order_and_counter_progress (test_s179_check.LiveViewTraceTests.test_order_and_counter_progress) ... ok
+test_card_status_measured_with_and_without_media (test_s179_ui.UiCoverageTests.test_card_status_measured_with_and_without_media) ... ok
+test_empty_entry (test_s179_ui.UiCoverageTests.test_empty_entry) ... ok
+test_fat_creation_fraction_survives_extraction (test_s179_ui.UiCoverageTests.test_fat_creation_fraction_survives_extraction) ... ok
+test_preview_without_new_movie (test_s179_ui.UiCoverageTests.test_preview_without_new_movie) ... ERROR
+test_same_size_overwrite_without_decoder (test_s179_ui.UiCoverageTests.test_same_size_overwrite_without_decoder) ... ok
+test_synthetic_fat_mov_roundtrip (test_s179_ui.UiCoverageTests.test_synthetic_fat_mov_roundtrip) ... ERROR
+test_wi_movie_directory_dates (test_s179_ui.UiCoverageTests.test_wi_movie_directory_dates) ... ok
+test_first_job_is_not_a_skip (test_s180_buffers.BufferTests.test_first_job_is_not_a_skip) ... ok
+test_reference_and_leak (test_s180_buffers.BufferTests.test_reference_and_leak) ... ok
+test_release_and_restart_split (test_s180_buffers.BufferTests.test_release_and_restart_split) ... ok
+test_wrap_and_reset (test_s180_buffers.BufferTests.test_wrap_and_reset) ... ok
+test_replay_camera_layout (test_s181_ptp.PtpTests.test_replay_camera_layout) ... ok
+test_requires_complete_matching_payload (test_s181_ptp.PtpTests.test_requires_complete_matching_payload) ... ok
+test_wi_guest_dispatch_replay (test_s181_ptp.PtpTests.test_wi_guest_dispatch_replay) ... ok
+test_keep_raw_balances (test_s182_jobs.JobTests.test_keep_raw_balances) ... ok
+test_menu_does_not_imply_a_complete_stop (test_s182_jobs.JobTests.test_menu_does_not_imply_a_complete_stop) ... ok
+test_missing_measurements (test_s182_jobs.JobTests.test_missing_measurements) ... ok
+test_ring_and_job (test_s182_jobs.JobTests.test_ring_and_job) ... ok
+test_waits_and_arming (test_s182_jobs.JobTests.test_waits_and_arming) ... ok
+test_wi_queue_depths_are_list_lengths (test_s182_jobs.JobTests.test_wi_queue_depths_are_list_lengths) ... ok
+test_dispatch_without_movie (test_s183_rec.RecordTests.test_dispatch_without_movie) ... ok
+test_optional_usb_words (test_s183_rec.RecordTests.test_optional_usb_words) ... ok
+test_rec_matches_usb_without_passing_live_check (test_s183_rec.RecordTests.test_rec_matches_usb_without_passing_live_check) ... ok
+test_no_progress (test_s184_buffers.Samples.test_no_progress) ... ok
+test_restart (test_s184_buffers.Samples.test_restart) ... ok
+test_usb (test_s184_buffers.Samples.test_usb) ... ok
+test_wait (test_s184_buffers.Samples.test_wait) ... ok
+test_wi_recording_returns_to_preview (test_s184_buffers.Samples.test_wi_recording_returns_to_preview) ... ok
+test_invalid_evidence (test_s184_camera.CameraModes.test_invalid_evidence) ... ok
+test_record_stop_and_usb (test_s184_camera.CameraModes.test_record_stop_and_usb) ... ok
+test_verified_profiles (test_s184_camera.CameraModes.test_verified_profiles) ... ok
+test_s184_mode (unittest.loader._FailedTest.test_s184_mode) ... ERROR
+test_default_profile_and_optional_ftz (test_s185_movie.MovieTests.test_default_profile_and_optional_ftz) ... ok
+test_fat_creation_time_matches_wi (test_s185_movie.MovieTests.test_fat_creation_time_matches_wi) ... ok
+test_fat_fraction_at_rollover_keeps_strict_comparison (test_s185_movie.MovieTests.test_fat_fraction_at_rollover_keeps_strict_comparison) ... ok
+test_full_decode_and_truncation (test_s185_movie.MovieTests.test_full_decode_and_truncation) ... ok
+test_missing_or_changed_extraction (test_s185_movie.MovieTests.test_missing_or_changed_extraction) ... ok
+test_paced_ftz_is_opt_in (test_s185_movie.MovieTests.test_paced_ftz_is_opt_in) ... ok
+test_pcm_length_and_silence (test_s185_movie.MovieTests.test_pcm_length_and_silence) ... ok
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmp8vq5oku4\output\run-1
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": true
+}
+WI, FTZ=True, attempt 2, output %USERPROFILE%\AppData\Local\Temp\tmp8vq5oku4\output\run-2
+{
+  "keys": [],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 2,
+  "will_retry": false
+}
+WI, FTZ=True, attempt 1, output %USERPROFILE%\AppData\Local\Temp\tmp7b1hrvtq\output\run-1
+{
+  "keys": [
+    60
+  ],
+  "multiple_frames": false,
+  "cycle": {
+    "passed": false,
+    "failures": [
+      "ready_timeout",
+      "recording_not_bracketed_by_rec",
+      "incomplete_command_cycle",
+      "dcf_not_confirmed",
+      "expected_one_new_mov",
+      "live_view_progress_not_confirmed"
+    ],
+    "idle_frame_advance": null,
+    "start_barrier": null,
+    "startup_last": null,
+    "startup_peak_queue": null,
+    "observed_start_s": null,
+    "rec_to_start_s": null,
+    "last": null
+  },
+  "attempt": 1,
+  "will_retry": false
+}
+test_retry_only_before_first_rec (test_s185_movie.MovieTests.test_retry_only_before_first_rec) ... ok
+test_sd_trace_separates_close_from_input_stall (test_s185_movie.MovieTests.test_sd_trace_separates_close_from_input_stall) ... ok
+test_sensor_input_and_barrier (test_s185_movie.MovieTests.test_sensor_input_and_barrier) ... ok
+test_stop_after_40_irqs_and_two_idle_samples (test_s185_movie.MovieTests.test_stop_after_40_irqs_and_two_idle_samples) ... ok
+test_wi_irq_and_bank_refill_timing (test_s185_movie.MovieTests.test_wi_irq_and_bank_refill_timing) ... ok
+test_s185_rtc (unittest.loader._FailedTest.test_s185_rtc) ... ERROR
+test_dates_roll_over_midnight_and_preserve_all_other_bytes (test_s186_date.DateTest.test_dates_roll_over_midnight_and_preserve_all_other_bytes) ... ok
+test_invalid_boxes (test_s186_date.DateTest.test_invalid_boxes) ... ok
+test_mismatch_or_ambiguous_evidence (test_s186_date.DateTest.test_mismatch_or_ambiguous_evidence) ... ok
+test_missing_offset_or_trace_and_existing_target (test_s186_date.DateTest.test_missing_offset_or_trace_and_existing_target) ... ok
+test_native_dates_must_agree_across_all_tracks_and_nikon_tags (test_s186_date.DateTest.test_native_dates_must_agree_across_all_tracks_and_nikon_tags) ... ok
+test_nikon_metadata_and_existing_dates_are_preserved (test_s186_date.DateTest.test_nikon_metadata_and_existing_dates_are_preserved) ... ok
+test_before_rec_timeout_keeps_peak_queue_and_last_blockers (test_s186_record.RecordTests.test_before_rec_timeout_keeps_peak_queue_and_last_blockers) ... ok
+test_complete_decode_and_fat_calendar_required (test_s186_record.RecordTests.test_complete_decode_and_fat_calendar_required) ... ok
+test_delayed_recording_and_forward_progress (test_s186_record.RecordTests.test_delayed_recording_and_forward_progress) ... ok
+test_early_stop_recovers_but_does_not_pass (test_s186_record.RecordTests.test_early_stop_recovers_but_does_not_pass) ... ok
+test_failed_trace_preserves_partial_report_without_retry (test_s186_record.RecordTests.test_failed_trace_preserves_partial_report_without_retry) ... ok
+test_frozen_or_restarted_live_view (test_s186_record.RecordTests.test_frozen_or_restarted_live_view) ... ok
+test_metadata_checks_are_independent_of_fat_and_decoding (test_s186_record.RecordTests.test_metadata_checks_are_independent_of_fat_and_decoding) ... ok
+test_not_enough_room_for_disposable_copy (test_s186_record.RecordTests.test_not_enough_room_for_disposable_copy) ... ok
+test_partial_cycle_is_not_success (test_s186_record.RecordTests.test_partial_cycle_is_not_success) ... ok
+test_saturated_boot_needs_no_progress_and_no_rec (test_s186_record.RecordTests.test_saturated_boot_needs_no_progress_and_no_rec) ... ok
+test_startup_backlog_is_sustained_and_before_rec_only (test_s186_record.RecordTests.test_startup_backlog_is_sustained_and_before_rec_only) ... ok
+test_stop_waiting_on_mux_is_visible (test_s186_record.RecordTests.test_stop_waiting_on_mux_is_visible) ... ok
+test_s189_motion (unittest.loader._FailedTest.test_s189_motion) ... ERROR
+test_bad_source (test_s190_uhd.TestUhd.test_bad_source) ... ok
+test_decoded_chart_requires_both_axes (test_s190_uhd.TestUhd.test_decoded_chart_requires_both_axes) ... ok
+test_disposable_profiles_and_request (test_s190_uhd.TestUhd.test_disposable_profiles_and_request) ... ok
+test_equal_height_wrong_origin (test_s190_uhd.TestUhd.test_equal_height_wrong_origin) ... ok
+test_full_pyramid_slot (test_s190_uhd.TestUhd.test_full_pyramid_slot) ... ok
+test_noise_band_rejects_isolated_edges (test_s190_uhd.TestUhd.test_noise_band_rejects_isolated_edges) ... ERROR
+test_offset_tall_crop_can_miss_bottom_of_photo (test_s190_uhd.TestUhd.test_offset_tall_crop_can_miss_bottom_of_photo) ... ERROR
+test_uhd_order_checks_both_planes (test_s190_uhd.TestUhd.test_uhd_order_checks_both_planes) ... ok
+test_s191_fov (unittest.loader._FailedTest.test_s191_fov) ... ERROR
+test_s192_static (unittest.loader._FailedTest.test_s192_static) ... ERROR
+test_s193_band (unittest.loader._FailedTest.test_s193_band) ... ERROR
+test_actual_thumb_arguments (test_s193_pool.Pyramid.test_actual_thumb_arguments) ... ERROR
+test_layout (test_s193_pool.Pyramid.test_layout) ... ok
+test_overlap_rejected (test_s193_pool.Pyramid.test_overlap_rejected) ... ok
+test_probe (test_s193_pool.Pyramid.test_probe) ... ok
+
+======================================================================
+ERROR: test_preview_without_new_movie (test_s179_ui.UiCoverageTests.test_preview_without_new_movie)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s179_ui.py", line 59, in test_preview_without_new_movie
+    folder, description = chart_source(self.base)
+                          ~~~~~~~~~~~~^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\s178_ui.py", line 18, in chart_source
+    from og_coverage import chart
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\og_coverage.py", line 18, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+======================================================================
+ERROR: test_synthetic_fat_mov_roundtrip (test_s179_ui.UiCoverageTests.test_synthetic_fat_mov_roundtrip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s179_ui.py", line 111, in test_synthetic_fat_mov_roundtrip
+    folder, _ = chart_source(self.base)
+                ~~~~~~~~~~~~^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\s178_ui.py", line 18, in chart_source
+    from og_coverage import chart
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\og_coverage.py", line 18, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+======================================================================
+ERROR: test_s184_mode (unittest.loader._FailedTest.test_s184_mode)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s184_mode
+Traceback (most recent call last):
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s184_mode.py", line 4, in <module>
+    from s184_mode import DESC, WI, ModeLab, hardware, report
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\s184_mode.py", line 13, in <module>
+    from unicorn import Uc, UC_ARCH_ARM, UC_MODE_THUMB, UC_HOOK_CODE
+ModuleNotFoundError: No module named 'unicorn'
+
+
+======================================================================
+ERROR: test_s185_rtc (unittest.loader._FailedTest.test_s185_rtc)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s185_rtc
+Traceback (most recent call last):
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s185_rtc.py", line 12, in <module>
+    from unicorn import UC_HOOK_CODE
+ModuleNotFoundError: No module named 'unicorn'
+
+
+======================================================================
+ERROR: test_s189_motion (unittest.loader._FailedTest.test_s189_motion)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s189_motion
+Traceback (most recent call last):
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s189_motion.py", line 6, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+
+======================================================================
+ERROR: test_noise_band_rejects_isolated_edges (test_s190_uhd.TestUhd.test_noise_band_rejects_isolated_edges)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s190_uhd.py", line 72, in test_noise_band_rejects_isolated_edges
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+======================================================================
+ERROR: test_offset_tall_crop_can_miss_bottom_of_photo (test_s190_uhd.TestUhd.test_offset_tall_crop_can_miss_bottom_of_photo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s190_uhd.py", line 37, in test_offset_tall_crop_can_miss_bottom_of_photo
+    from s191_edges import axis_edges
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\s191_edges.py", line 8, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+======================================================================
+ERROR: test_s191_fov (unittest.loader._FailedTest.test_s191_fov)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s191_fov
+Traceback (most recent call last):
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s191_fov.py", line 3, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+
+======================================================================
+ERROR: test_s192_static (unittest.loader._FailedTest.test_s192_static)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s192_static
+Traceback (most recent call last):
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s192_static.py", line 3, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+
+======================================================================
+ERROR: test_s193_band (unittest.loader._FailedTest.test_s193_band)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s193_band
+Traceback (most recent call last):
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\msys64\mingw64\lib\python3.14\unittest\loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s193_band.py", line 4, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+
+======================================================================
+ERROR: test_actual_thumb_arguments (test_s193_pool.Pyramid.test_actual_thumb_arguments)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\s174-tools\test_s193_pool.py", line 72, in test_actual_thumb_arguments
+    from unicorn import Uc, UC_ARCH_ARM, UC_MODE_THUMB
+ModuleNotFoundError: No module named 'unicorn'
+
+----------------------------------------------------------------------
+Ran 87 tests in 61.649s
+
+FAILED (errors=11)

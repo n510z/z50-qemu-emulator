@@ -1,0 +1,314 @@
+{
+ "label": "e1-noop",
+ "arm": "self",
+ "steps": [
+  [
+   1794152839.96,
+   "identify",
+   {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 1,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+   }
+  ],
+  [
+   1794152839.98,
+   "D1A6/D0A0/D0A4",
+   [
+    1,
+    0,
+    16384
+   ]
+  ],
+  [
+   1794152840.03,
+   "rom_s122",
+   {
+    "0x104f4420": true,
+    "0x1136b1b0": true,
+    "0x1136d2b8": true
+   }
+  ],
+  [
+   1794152840.04,
+   "events_flush",
+   [
+    [
+     "0x4008",
+     "0x0"
+    ]
+   ]
+  ],
+  [
+   1794152841.49,
+   "arm",
+   {
+    "width": 3446,
+    "t1_out_w": 3446,
+    "t1_in_w": 5600,
+    "t2_b": 492,
+    "predicted_b": 738,
+    "stride": 5184,
+    "height": 2268,
+    "flags": 1,
+    "tiles": null,
+    "source": "Z:\\proshivka\\emulator\\output\\open-gate-s122\\EG1630VW.BIN",
+    "writes": 165
+   }
+  ],
+  [
+   1794152841.65,
+   "prm",
+   {
+    "magic": "0x314d5250",
+    "flags": 1,
+    "stride": 5184,
+    "width": 3446,
+    "height": 2268,
+    "hit_t1": 0,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 3446,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xd62000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1ae035d",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794152841.7,
+   "D1F0",
+   "0x2001"
+  ],
+  [
+   1794152841.73,
+   "StartLiveView",
+   "0x2001"
+  ],
+  [
+   1794152842.76,
+   "lv_preview",
+   26201
+  ],
+  [
+   1794152844.09,
+   "StartMovieRecord",
+   "0x2001"
+  ],
+  [
+   1794152846.11,
+   "lv_rec",
+   25799
+  ],
+  [
+   1794152846.18,
+   "regs_rec",
+   {
+    "0x20069540": "00000000000000004905000000000000",
+    "0x20069e70": "e015760d0d080a000000900e0000a00f",
+    "0x20069ed0": "00000000dc080000f013000022220000",
+    "0x20380040": "0500000000000000dc08a00f00000000",
+    "0x2038040c": "0a008c0f000000000000000000000000",
+    "0x203c040c": "0a008c0f000000000000000000000000",
+    "0x20068210": "00000000000000000000000000000000"
+   }
+  ],
+  [
+   1794152846.43,
+   "prm_rec",
+   {
+    "magic": "0x314d5250",
+    "flags": 1,
+    "stride": 5184,
+    "width": 3446,
+    "height": 2268,
+    "hit_t1": 137,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 3446,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xd62000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1ae035d",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794152850.72,
+   "EndMovieRecord",
+   [
+    "0x2001",
+    6.62
+   ]
+  ],
+  [
+   1794152852.22,
+   "events",
+   [
+    [
+     "0x4006",
+     "0xd1a2"
+    ],
+    [
+     "0x4006",
+     "0xd1bb"
+    ],
+    [
+     "0x4006",
+     "0xd1b4"
+    ],
+    [
+     "0x4002",
+     "0x59190084"
+    ],
+    [
+     "0xc108",
+     "0x0"
+    ],
+    [
+     "0x4006",
+     "0x5013"
+    ],
+    [
+     "0x4006",
+     "0x501c"
+    ],
+    [
+     "0x4006",
+     "0xd030"
+    ],
+    [
+     "0x4006",
+     "0xd0a0"
+    ],
+    [
+     "0x4006",
+     "0xd0a4"
+    ],
+    [
+     "0x4006",
+     "0xd0bc"
+    ],
+    [
+     "0x4006",
+     "0xd0c1"
+    ],
+    [
+     "0x4006",
+     "0xd0c2"
+    ],
+    [
+     "0x4006",
+     "0xd0f8"
+    ],
+    [
+     "0x4006",
+     "0xd17a"
+    ],
+    [
+     "0x4006",
+     "0xd1af"
+    ],
+    [
+     "0x4006",
+     "0xd1f1"
+    ]
+   ]
+  ],
+  [
+   1794152852.42,
+   "disarm",
+   {
+    "magic": "0x0",
+    "flags": 1,
+    "stride": 5184,
+    "width": 3446,
+    "height": 2268,
+    "hit_t1": 407,
+    "hit_t2": 0,
+    "hit_size": 0,
+    "hit_buf": 0,
+    "tiles": 0,
+    "tile_width": 3446,
+    "hit_tiles": 0,
+    "hit_unit": 0,
+    "imp_rect": "0xd62000a",
+    "hit_imp_rect": 0,
+    "quarter": "0x1ae035d",
+    "hit_quarter": 0,
+    "isp_row5": [
+     4000,
+     2268,
+     6,
+     8,
+     3976,
+     2236,
+     3976,
+     2236
+    ]
+   }
+  ],
+  [
+   1794152852.43,
+   "D0A4_after",
+   0
+  ],
+  [
+   1794152856.67,
+   "fetch",
+   {
+    "name": "DSC_0132.MOV",
+    "size": 133392725,
+    "fetched": 110000000,
+    "path": "%USERPROFILE%\\AppData\\Local\\Temp\\claude\\Z--proshivka\\bf3ab924-f56f-48b4-bfc9-27be2a85122b\\scratchpad\\s122\\cam\\184719-e1-noop\\DSC_0132.MOV"
+   }
+  ],
+  [
+   1794152858.86,
+   "measure",
+   {
+    "width": 5456,
+    "height": 1376,
+    "frames": 30,
+    "sar": "0/1",
+    "p28": 0.0,
+    "p28_period": 29.6,
+    "col_ripple": 0.0,
+    "col_period": 30.0,
+    "corr_centre": 0.998,
+    "corr_right": 1.0,
+    "right_mean": 27.3,
+    "centre_mean": 27.8
+   }
+  ]
+ ]
+}

@@ -1,0 +1,102 @@
+{
+  "applied": {
+    "name": "c2b-2688-2656-3936x2624-s26-i2-p670-x3",
+    "flags": 15,
+    "armed": true,
+    "journal": [
+      {
+        "kind": "lit",
+        "addr": 269633452,
+        "old": 13608000,
+        "new": 16128000,
+        "note": "resizer frame bytes 0x101247AC"
+      },
+      {
+        "kind": "ram",
+        "addr": 3247417428,
+        "old": 2268,
+        "new": 2688,
+        "note": "ISP row 5 input H"
+      },
+      {
+        "kind": "ram",
+        "addr": 3247417444,
+        "old": 2236,
+        "new": 2656,
+        "note": "ISP row 5 crop H"
+      },
+      {
+        "kind": "ram",
+        "addr": 3247417452,
+        "old": 2236,
+        "new": 2656,
+        "note": "ISP row 5 out H"
+      },
+      {
+        "kind": "ram",
+        "addr": 3247417432,
+        "old": 6,
+        "new": 3,
+        "note": "ISP row 5 offX"
+      },
+      {
+        "kind": "ram",
+        "addr": 3247417440,
+        "old": 3976,
+        "new": 3988,
+        "note": "ISP row 5 crop W"
+      },
+      {
+        "kind": "ram",
+        "addr": 3247417448,
+        "old": 3976,
+        "new": 3988,
+        "note": "ISP row 5 out W"
+      },
+      {
+        "kind": "lit",
+        "addr": 269627544,
+        "old": 288789532,
+        "new": 3493389372,
+        "note": "geometry table literal 0x10123098"
+      },
+      {
+        "kind": "lit",
+        "addr": 269636616,
+        "old": 288789532,
+        "new": 3493389372,
+        "note": "geometry table literal 0x10125408"
+      },
+      {
+        "kind": "lit",
+        "addr": 269640932,
+        "old": 288789532,
+        "new": 3493389372,
+        "note": "geometry table literal 0x101264e4"
+      },
+      {
+        "kind": "lit",
+        "addr": 271137108,
+        "old": 12441600,
+        "new": 4242635776,
+        "note": "encoder ref step 0x10293954"
+      },
+      {
+        "kind": "lit",
+        "addr": 269638732,
+        "old": 288788612,
+        "new": 3493390336,
+        "note": "Guard pyramid"
+      },
+      {
+        "kind": "lit",
+        "addr": 269639784,
+        "old": 288788612,
+        "new": 3493390336,
+        "note": "Guard pyramid"
+      }
+    ],
+    "time": "2026-12-13T20:00:27",
+    "split_stop": true
+  }
+}

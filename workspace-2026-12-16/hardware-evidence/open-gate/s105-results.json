@@ -1,0 +1,38 @@
+{
+ "a": {
+  "outcome": "captured",
+  "error": null,
+  "restored": true,
+  "closed": true,
+  "width": 3840,
+  "height": 2160,
+  "decoded": 120,
+  "dup": 0,
+  "mbps": 153.6,
+  "ripple": 1.444,
+  "p7": 0.54,
+  "p8": 0.52,
+  "sar": "56/65"
+ },
+ "b": {
+  "outcome": "captured",
+  "error": null,
+  "restored": true,
+  "closed": true,
+  "width": 3280,
+  "height": 2160,
+  "decoded": 120,
+  "dup": 0,
+  "mbps": 149.6,
+  "ripple": 1.489,
+  "p7": 0.56,
+  "p8": 0.53,
+  "sar": "0/1"
+ },
+ "c": {
+  "outcome": "error",
+  "error": "OSError('WPD command HRESULT 0x800703E3')",
+  "restored": false,
+  "closed": false
+ }
+}

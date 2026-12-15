@@ -1,0 +1,17 @@
+Enabling the Z50 JPEG encoder with C:\msys64\mingw64\lib\libjpeg.a
+Enabling the Z50 x264 encoder with C:\msys64\mingw64\lib\libx264.a
+Prepared experimental Z50 QEMU overlay
+Compiling nikon-z50-display.c ...
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6319:13: warning: 'z50_drivers64_class_init' defined but not used [-Wunused-function]
+ 6319 | static void z50_drivers64_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6293:13: warning: 'z50_platform_no_heap_machine_class_init' defined but not used [-Wunused-function]
+ 6293 | static void z50_platform_no_heap_machine_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6280:13: warning: 'z50_platform_pattern_machine_class_init' defined but not used [-Wunused-function]
+ 6280 | static void z50_platform_pattern_machine_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linking qemu-system-arm.exe (471 objects) ...
+QEMU emulator version 10.2.4
+Copyright (c) 2003-2025 Fabrice Bellard and the QEMU Project developers
+Build evidence: \\vmware-host\Shared Folders\proshivka\emulator\emulator\.build\build\z50-build.json; QEMU SHA256 fc78deee20430c4b76577ffafc51f9bcd5df2aa7a33b10d082d11162ca72231c

@@ -1,0 +1,570 @@
+{
+  "profile": "lab-full-4096",
+  "decoded": 27,
+  "distinct": 26,
+  "contains": 27,
+  "lower_bound_contains": 0,
+  "min_slack": [
+    2.68,
+    2.77,
+    6.18,
+    4.96
+  ],
+  "max_error": [
+    3.44,
+    3.44,
+    3.51,
+    3.51
+  ],
+  "frames": [
+    {
+      "frame": 0,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.96
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 1,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.96
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 2,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.96
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 3,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.96
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 4,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 5,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 6,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 7,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 8,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 9,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 10,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 11,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.51,
+        3.51
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 12,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 13,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 14,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 15,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 16,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 17,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 18,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 19,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 20,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 21,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 22,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 23,
+      "duplicate_of": 21,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.98
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 24,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 25,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    },
+    {
+      "frame": 26,
+      "duplicate_of": null,
+      "slack_lrtb": [
+        2.68,
+        2.77,
+        6.18,
+        4.97
+      ],
+      "tolerance": [
+        3.44,
+        3.44,
+        3.5,
+        3.5
+      ],
+      "contains": true,
+      "lower_bound_contains": false
+    }
+  ],
+  "crop": "Z50_IIP_CROP sensor=26+3780 T2=4/3 in=3780 out=2816 ISP=4200/2816/8/2792 valid=1 T1=5600/4200 cycle=16 offX=5 width=4180",
+  "output": [
+    4096,
+    2736
+  ],
+  "D08_reads": 0,
+  "input_path": {
+    "transfers": 27,
+    "wi_order": true,
+    "m3_handshake": true,
+    "phase_frames": 0,
+    "phase_order": false,
+    "synthetic_noise_frames": 0,
+    "noise_bands": [],
+    "noise_order": false,
+    "repeated_buffers": 0,
+    "grids": 0,
+    "distinct_slots": 27,
+    "contiguous": true,
+    "input_frames": 1,
+    "windows": [
+      1
+    ],
+    "geometries": [
+      "4096x2736"
+    ],
+    "sensor_spans": [
+      [
+        2,
+        3723
+      ]
+    ],
+    "submitted_only": 23,
+    "x264": true,
+    "errors": 0
+  },
+  "audio": {
+    "decoded_stereo_samples_48k": 51840,
+    "silent": true,
+    "duration_s": 1.08,
+    "video_s": 1.08,
+    "delta_samples": 0.0,
+    "expected_wi_samples": 51840,
+    "length_match": true
+  },
+  "preview": {
+    "NCTH": [
+      160,
+      120
+    ],
+    "NCVW": [
+      3840,
+      2160
+    ],
+    "NCM1": [
+      640,
+      360
+    ]
+  },
+  "sha256": "0a847515957a326a0f26f62c9bc5573734a658990bf912b29b58237fffd7c39f",
+  "warnings": [
+    "Z50_H264_ENCODE frame=0 size=4096x2736 mb=43776 mbs_sec=1094400 au_bytes=229831 mode=X264_IDR silicon_budget=OVER_LIMIT width_gt_3840_camera_crash_risk=1 hypothesis=1"
+  ]
+}

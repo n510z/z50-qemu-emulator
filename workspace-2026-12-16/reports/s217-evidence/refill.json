@@ -1,0 +1,354 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "wakeups": {
+    "25": {
+      "push": 6,
+      "done": 6,
+      "bank": 9
+    },
+    "40": {
+      "push": 6,
+      "done": 6,
+      "bank": 9
+    }
+  },
+  "rows": [
+    {
+      "fps": 25,
+      "size": [
+        4176,
+        2784
+      ],
+      "schedule": "normal",
+      "extra": 0,
+      "wait": false,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 0,
+      "ticks": 60,
+      "delays": [],
+      "peak_depth": 5,
+      "extra_bytes": 0,
+      "elapsed_ms": 2400.0
+    },
+    {
+      "fps": 25,
+      "size": [
+        4176,
+        2784
+      ],
+      "schedule": "burst",
+      "extra": 0,
+      "wait": false,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 13,
+      "ticks": 60,
+      "delays": [],
+      "peak_depth": 5,
+      "extra_bytes": 0,
+      "elapsed_ms": 2400.0
+    },
+    {
+      "fps": 25,
+      "size": [
+        4176,
+        2784
+      ],
+      "schedule": "burst",
+      "extra": 0,
+      "wait": true,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 0,
+      "ticks": 73,
+      "delays": [
+        21,
+        21,
+        21,
+        24,
+        24,
+        24,
+        27,
+        27,
+        27,
+        30,
+        30,
+        30,
+        33
+      ],
+      "peak_depth": 5,
+      "extra_bytes": 0,
+      "elapsed_ms": 2920.0
+    },
+    {
+      "fps": 25,
+      "size": [
+        4176,
+        2784
+      ],
+      "schedule": "burst",
+      "extra": 12,
+      "wait": false,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 1,
+      "ticks": 60,
+      "delays": [],
+      "peak_depth": 17,
+      "extra_bytes": 216483840,
+      "elapsed_ms": 2400.0
+    },
+    {
+      "fps": 25,
+      "size": [
+        4176,
+        2784
+      ],
+      "schedule": "burst",
+      "extra": 13,
+      "wait": false,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 0,
+      "ticks": 60,
+      "delays": [],
+      "peak_depth": 18,
+      "extra_bytes": 234524160,
+      "elapsed_ms": 2400.0
+    },
+    {
+      "fps": 25,
+      "size": [
+        4176,
+        2784
+      ],
+      "schedule": "sustained",
+      "extra": 13,
+      "wait": false,
+      "notifications": 120,
+      "queued": 126,
+      "cached": 9,
+      "ticks": 120,
+      "delays": [],
+      "peak_depth": 18,
+      "extra_bytes": 234524160,
+      "elapsed_ms": 4800.0
+    },
+    {
+      "fps": 25,
+      "size": [
+        4176,
+        2784
+      ],
+      "schedule": "sustained",
+      "extra": 0,
+      "wait": true,
+      "notifications": 120,
+      "queued": 126,
+      "cached": 0,
+      "ticks": 147,
+      "delays": [
+        15,
+        21,
+        24,
+        27,
+        33,
+        36,
+        39,
+        45,
+        48,
+        51,
+        57,
+        60,
+        63,
+        69,
+        72,
+        75,
+        81,
+        84,
+        87,
+        93,
+        96,
+        99,
+        105,
+        108,
+        111,
+        117,
+        120
+      ],
+      "peak_depth": 5,
+      "extra_bytes": 0,
+      "elapsed_ms": 5880.0
+    },
+    {
+      "fps": 40,
+      "size": [
+        3840,
+        2160
+      ],
+      "schedule": "normal",
+      "extra": 0,
+      "wait": false,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 0,
+      "ticks": 60,
+      "delays": [],
+      "peak_depth": 5,
+      "extra_bytes": 0,
+      "elapsed_ms": 1500.0
+    },
+    {
+      "fps": 40,
+      "size": [
+        3840,
+        2160
+      ],
+      "schedule": "burst",
+      "extra": 0,
+      "wait": false,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 13,
+      "ticks": 60,
+      "delays": [],
+      "peak_depth": 5,
+      "extra_bytes": 0,
+      "elapsed_ms": 1500.0
+    },
+    {
+      "fps": 40,
+      "size": [
+        3840,
+        2160
+      ],
+      "schedule": "burst",
+      "extra": 0,
+      "wait": true,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 0,
+      "ticks": 73,
+      "delays": [
+        21,
+        21,
+        21,
+        24,
+        24,
+        24,
+        27,
+        27,
+        27,
+        30,
+        30,
+        30,
+        33
+      ],
+      "peak_depth": 5,
+      "extra_bytes": 0,
+      "elapsed_ms": 1825.0
+    },
+    {
+      "fps": 40,
+      "size": [
+        3840,
+        2160
+      ],
+      "schedule": "burst",
+      "extra": 12,
+      "wait": false,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 1,
+      "ticks": 60,
+      "delays": [],
+      "peak_depth": 17,
+      "extra_bytes": 154897920,
+      "elapsed_ms": 1500.0
+    },
+    {
+      "fps": 40,
+      "size": [
+        3840,
+        2160
+      ],
+      "schedule": "burst",
+      "extra": 13,
+      "wait": false,
+      "notifications": 60,
+      "queued": 66,
+      "cached": 0,
+      "ticks": 60,
+      "delays": [],
+      "peak_depth": 18,
+      "extra_bytes": 167806080,
+      "elapsed_ms": 1500.0
+    },
+    {
+      "fps": 40,
+      "size": [
+        3840,
+        2160
+      ],
+      "schedule": "sustained",
+      "extra": 13,
+      "wait": false,
+      "notifications": 120,
+      "queued": 126,
+      "cached": 9,
+      "ticks": 120,
+      "delays": [],
+      "peak_depth": 18,
+      "extra_bytes": 167806080,
+      "elapsed_ms": 3000.0
+    },
+    {
+      "fps": 40,
+      "size": [
+        3840,
+        2160
+      ],
+      "schedule": "sustained",
+      "extra": 0,
+      "wait": true,
+      "notifications": 120,
+      "queued": 126,
+      "cached": 0,
+      "ticks": 147,
+      "delays": [
+        15,
+        21,
+        24,
+        27,
+        33,
+        36,
+        39,
+        45,
+        48,
+        51,
+        57,
+        60,
+        63,
+        69,
+        72,
+        75,
+        81,
+        84,
+        87,
+        93,
+        96,
+        99,
+        105,
+        108,
+        111,
+        117,
+        120
+      ],
+      "peak_depth": 5,
+      "extra_bytes": 0,
+      "elapsed_ms": 3675.0
+    }
+  ],
+  "scope": "Unicorn WI code, synthetic tags, state 4 and IRQs. Six lookahead tags included. No DMA, timing model, buffer allocation, storage or proof of physical throughput. Extra bytes exclude padding, references and metadata."
+}

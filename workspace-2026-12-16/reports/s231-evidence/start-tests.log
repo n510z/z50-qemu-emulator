@@ -1,0 +1,35 @@
+﻿python : test_changed_disk_journal_is_preserved (test_adjacent_stop.AdjacentStopTest.test_changed_disk_journal_is_prese
+rved) ... ok
+At line:1 char:1053
++ ... \apps\live; python -B -m unittest -v @snames *> "$log\start-tests.log ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_changed_di...eserved) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_disarm_retry (test_adjacent_stop.AdjacentStopTest.test_disarm_retry) ... ok
+test_exact_order (test_adjacent_stop.AdjacentStopTest.test_exact_order) ... ok
+test_foreign_word (test_adjacent_stop.AdjacentStopTest.test_foreign_word) ... ok
+test_keep_refused_before_writes (test_adjacent_stop.AdjacentStopTest.test_keep_refused_before_writes) ... ok
+test_original_order_by_default (test_adjacent_stop.AdjacentStopTest.test_original_order_by_default) ... ok
+test_partial_revert (test_adjacent_stop.AdjacentStopTest.test_partial_revert) ... ok
+test_replay_s191_journals (test_adjacent_stop.AdjacentStopTest.test_replay_s191_journals) ... ok
+test_snapshot_failure (test_adjacent_stop.AdjacentStopTest.test_snapshot_failure) ... ok
+test_a004_but_active (test_split_stop.Split.test_a004_but_active) ... ok
+test_a004_closing (test_split_stop.Split.test_a004_closing) ... ok
+test_a004_idle (test_split_stop.Split.test_a004_idle) ... ok
+test_foreign_word (test_split_stop.Split.test_foreign_word) ... ok
+test_lost_ack_and_exception (test_split_stop.Split.test_lost_ack_and_exception) ... ok
+test_no_progress (test_split_stop.Split.test_no_progress) ... ok
+test_order (test_split_stop.Split.test_order) ... ok
+test_ready_alone_insufficient (test_split_stop.Split.test_ready_alone_insufficient) ... ok
+test_unknown_profile (test_split_stop.Split.test_unknown_profile) ... ok
+test_guard_independent_of_w2 (test_wide_stop.Wide.test_guard_independent_of_w2) ... ok
+test_mismatched_slot (test_wide_stop.Wide.test_mismatched_slot) ... ok
+test_profile_and_stop (test_wide_stop.Wide.test_profile_and_stop) ... ok
+test_same_geometry_as_guest (test_wide_stop.Wide.test_same_geometry_as_guest) ... ok
+test_unknown_profiles_rejected (test_wide_stop.Wide.test_unknown_profiles_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.412s
+
+OK

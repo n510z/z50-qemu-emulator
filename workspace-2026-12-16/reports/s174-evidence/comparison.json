@@ -1,0 +1,620 @@
+{
+  "scope": "Limited breakpoints and MMIO diagnostics. Event counts are capped per PC, up to 2048 MMIO faults and 96 USB accesses logged per boot. No claim of successful capture.",
+  "runs": {
+    "diag": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "e2fdb7e1731c4ecabbbf73df2cb8244e94a09565fd91b24b9c17e135485e7f03",
+      "recorded_faults": 2048,
+      "recorded_usb_faults": 36,
+      "first_fault": [
+        "R 2aa20008",
+        "10369858"
+      ],
+      "distinct_faults": [
+        [
+          "R 2aa20008",
+          "10369858"
+        ],
+        [
+          "W 2aa20008",
+          "1036988c"
+        ],
+        [
+          "R 2aa0c714",
+          "1036948a"
+        ],
+        [
+          "W 2aa0c714",
+          "103694aa"
+        ],
+        [
+          "R 2aa0c714",
+          "103694b0"
+        ],
+        [
+          "R 2aa0c11c",
+          "10369908"
+        ],
+        [
+          "W 2aa0c11c",
+          "1036991e"
+        ],
+        [
+          "W 2aa0c80c",
+          "10369578"
+        ],
+        [
+          "R 2aa0c80c",
+          "1036957e"
+        ],
+        [
+          "W 2aa0c808",
+          "103695b0"
+        ],
+        [
+          "W 2aa0c804",
+          "103695bc"
+        ],
+        [
+          "W 2aa0c800",
+          "103695c8"
+        ],
+        [
+          "W 2aa0c818",
+          "103695b0"
+        ],
+        [
+          "W 2aa0c814",
+          "103695bc"
+        ],
+        [
+          "W 2aa0c810",
+          "103695c8"
+        ],
+        [
+          "W 2aa0c81c",
+          "10369578"
+        ],
+        [
+          "R 2aa0c81c",
+          "1036957e"
+        ],
+        [
+          "R 2aa0c70c",
+          "10369536"
+        ],
+        [
+          "R 2aa0c80c",
+          "10369708"
+        ],
+        [
+          "R 20068140",
+          "11e15690"
+        ],
+        [
+          "R 2006bf00",
+          "101160e0"
+        ],
+        [
+          "R 2006bf04",
+          "101160f2"
+        ],
+        [
+          "R 2006bf08",
+          "10116104"
+        ],
+        [
+          "R 2006bf0c",
+          "1011610e"
+        ],
+        [
+          "R 2006bf10",
+          "10116118"
+        ],
+        [
+          "R 2006bf14",
+          "10116122"
+        ],
+        [
+          "R 2006bf18",
+          "1011612c"
+        ],
+        [
+          "R 2006bf1c",
+          "1011613e"
+        ],
+        [
+          "R 2006bf20",
+          "10116150"
+        ],
+        [
+          "R 2006bf24",
+          "1011615a"
+        ]
+      ],
+      "events": {
+        "checkpoint": 2,
+        "lv_publish": 8,
+        "sample": 16,
+        "usb_read": 1,
+        "svc15_event": 16,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 1,
+        "applv_lock": 1
+      },
+      "transitions": {},
+      "queue60_s": 40.313,
+      "lock_s": 53.141,
+      "last": {
+        "t": 90.016,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "ready": null,
+        "event1": 0,
+        "queue": 60,
+        "keys": "0300000000000100"
+      }
+    },
+    "usb-ready10": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "8524ab9e8846c8a95148091a0d748648c7515350c6dafbd4208c8aa238e010f6",
+      "recorded_faults": 2048,
+      "recorded_usb_faults": 0,
+      "first_fault": [
+        "R 20068140",
+        "11e15690"
+      ],
+      "distinct_faults": [
+        [
+          "R 20068140",
+          "11e15690"
+        ],
+        [
+          "R 2006bf00",
+          "101160e0"
+        ],
+        [
+          "R 2006bf04",
+          "101160f2"
+        ],
+        [
+          "R 2006bf08",
+          "10116104"
+        ],
+        [
+          "R 2006bf0c",
+          "1011610e"
+        ],
+        [
+          "R 2006bf10",
+          "10116118"
+        ],
+        [
+          "R 2006bf14",
+          "10116122"
+        ],
+        [
+          "R 2006bf18",
+          "1011612c"
+        ],
+        [
+          "R 2006bf1c",
+          "1011613e"
+        ],
+        [
+          "R 2006bf20",
+          "10116150"
+        ],
+        [
+          "R 2006bf24",
+          "1011615a"
+        ],
+        [
+          "R 2006bf28",
+          "10116164"
+        ],
+        [
+          "R 2006bf2c",
+          "1011616e"
+        ],
+        [
+          "R 2006a3e0",
+          "10117094"
+        ],
+        [
+          "W 2006b400",
+          "10116552"
+        ],
+        [
+          "R 20068140",
+          "11e1567c"
+        ],
+        [
+          "R 2006bf24",
+          "10116154"
+        ]
+      ],
+      "events": {
+        "checkpoint": 2,
+        "lv_publish": 8,
+        "sample": 17,
+        "usb_read": 1,
+        "svc15_transition": 16,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 1,
+        "wait5_result": 2,
+        "0x10145294": 16,
+        "frame_result": 2,
+        "bit2": 16,
+        "msg_check": 16,
+        "applv_lock": 1
+      },
+      "transitions": {
+        "(0, 0, 1)": 1,
+        "(1, 1, 2)": 1,
+        "(2, 18, 2)": 14
+      },
+      "queue60_s": 37.266,
+      "lock_s": 47.828,
+      "last": {
+        "t": 95.016,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "ready": 0,
+        "event1": 0,
+        "queue": 60,
+        "keys": "0a00000000000100"
+      }
+    },
+    "stock-ready10": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "8524ab9e8846c8a95148091a0d748648c7515350c6dafbd4208c8aa238e010f6",
+      "recorded_faults": 90,
+      "recorded_usb_faults": 0,
+      "first_fault": [
+        "W 2c0a0328",
+        "100697ca"
+      ],
+      "distinct_faults": [
+        [
+          "W 2c0a0328",
+          "100697ca"
+        ],
+        [
+          "R 2c0a0314",
+          "1006925c"
+        ],
+        [
+          "R 2c0a0304",
+          "10069268"
+        ],
+        [
+          "R 2c0a0314",
+          "10069276"
+        ]
+      ],
+      "events": {
+        "checkpoint": 2,
+        "lv_publish": 16,
+        "sample": 18,
+        "usb_read": 1,
+        "svc15_transition": 2,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 1,
+        "wait5_result": 1
+      },
+      "transitions": {
+        "(0, 0, 1)": 1,
+        "(1, 1, 2)": 1
+      },
+      "queue60_s": null,
+      "lock_s": null,
+      "last": {
+        "t": 85.016,
+        "lock": 0,
+        "mode": 2,
+        "setting": 1,
+        "ready": 0,
+        "event1": 0,
+        "queue": 11,
+        "keys": "0a00000000000100"
+      }
+    },
+    "wo-no-ppc": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "8524ab9e8846c8a95148091a0d748648c7515350c6dafbd4208c8aa238e010f6",
+      "recorded_faults": 0,
+      "recorded_usb_faults": 0,
+      "first_fault": null,
+      "distinct_faults": [],
+      "events": {
+        "checkpoint": 2,
+        "lv_publish": 8,
+        "sample": 16,
+        "usb_read": 1,
+        "svc15_transition": 16,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "bit_write": 1,
+        "wait5_result": 2,
+        "frame_result": 2,
+        "applv_lock": 1
+      },
+      "transitions": {
+        "(0, 0, 1)": 1,
+        "(1, 1, 2)": 1,
+        "(2, 18, 2)": 14
+      },
+      "queue60_s": 31.125,
+      "lock_s": 36.547,
+      "last": {
+        "t": 80.016,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "ready": 0,
+        "event1": 0,
+        "queue": 60,
+        "keys": "0a00000000000100"
+      }
+    },
+    "stock-spi3": {
+      "firmware": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "qemu": "c724f57771b47f8d92870c5aac69a31492f5f818dfed07b8f006c966be438df3",
+      "recorded_faults": 685,
+      "recorded_usb_faults": 0,
+      "first_fault": [
+        "R 2006bf00",
+        "101160e0"
+      ],
+      "distinct_faults": [
+        [
+          "R 2006bf00",
+          "101160e0"
+        ],
+        [
+          "R 2006bf04",
+          "101160f2"
+        ],
+        [
+          "R 2006bf08",
+          "10116104"
+        ],
+        [
+          "R 2006bf0c",
+          "1011610e"
+        ],
+        [
+          "R 2006bf10",
+          "10116118"
+        ],
+        [
+          "R 2006bf14",
+          "10116122"
+        ],
+        [
+          "R 2006bf18",
+          "1011612c"
+        ],
+        [
+          "R 2006bf1c",
+          "1011613e"
+        ],
+        [
+          "R 2006bf20",
+          "10116150"
+        ],
+        [
+          "R 2006bf24",
+          "1011615a"
+        ],
+        [
+          "R 2006bf28",
+          "10116164"
+        ],
+        [
+          "R 2006bf2c",
+          "1011616e"
+        ],
+        [
+          "R 2006a3e0",
+          "10117094"
+        ],
+        [
+          "W 2006b400",
+          "10116552"
+        ],
+        [
+          "R 2006bf04",
+          "101160e4"
+        ],
+        [
+          "R 2006bf0c",
+          "10116108"
+        ]
+      ],
+      "events": {
+        "checkpoint": 1,
+        "lv_publish": 8,
+        "sample": 16,
+        "usb_read": 1,
+        "svc15_transition": 16,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 1,
+        "wait5_result": 2,
+        "0x10145294": 16,
+        "frame_result": 2,
+        "bit2": 16,
+        "msg_check": 16,
+        "applv_lock": 1
+      },
+      "transitions": {
+        "(0, 0, 1)": 1,
+        "(1, 1, 2)": 1,
+        "(2, 18, 2)": 14
+      },
+      "queue60_s": 44.5,
+      "lock_s": 55.359,
+      "last": {
+        "t": 90.016,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "ready": 0,
+        "event1": 0,
+        "queue": 60,
+        "keys": "0a00000000000100"
+      }
+    },
+    "wo-key3": {
+      "firmware": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "qemu": "c724f57771b47f8d92870c5aac69a31492f5f818dfed07b8f006c966be438df3",
+      "recorded_faults": 2048,
+      "recorded_usb_faults": 0,
+      "first_fault": [
+        "W 2c0a0328",
+        "100697ca"
+      ],
+      "distinct_faults": [
+        [
+          "W 2c0a0328",
+          "100697ca"
+        ],
+        [
+          "R 2c0a0314",
+          "1006925c"
+        ],
+        [
+          "R 2c0a0304",
+          "10069268"
+        ],
+        [
+          "R 2c0a0314",
+          "10069276"
+        ],
+        [
+          "R 20068140",
+          "11e15690"
+        ],
+        [
+          "R 2006bf00",
+          "101160e0"
+        ],
+        [
+          "R 2006bf04",
+          "101160f2"
+        ],
+        [
+          "R 2006bf08",
+          "10116104"
+        ],
+        [
+          "R 2006bf0c",
+          "1011610e"
+        ],
+        [
+          "R 2006bf10",
+          "10116118"
+        ],
+        [
+          "R 2006bf14",
+          "10116122"
+        ],
+        [
+          "R 2006bf18",
+          "1011612c"
+        ],
+        [
+          "R 2006bf1c",
+          "1011613e"
+        ],
+        [
+          "R 2006bf20",
+          "10116150"
+        ],
+        [
+          "R 2006bf24",
+          "1011615a"
+        ],
+        [
+          "R 2006bf28",
+          "10116164"
+        ],
+        [
+          "R 2006bf2c",
+          "1011616e"
+        ],
+        [
+          "R 2006a3e0",
+          "10117094"
+        ],
+        [
+          "W 2006b400",
+          "10116552"
+        ]
+      ],
+      "events": {
+        "checkpoint": 2,
+        "lv_publish": 16,
+        "sample": 14,
+        "usb_read": 1,
+        "svc15_transition": 16,
+        "svc15_start": 1,
+        "svc15_submit": 1,
+        "sdes_state": 1,
+        "sdes_enable": 1,
+        "sdes_select": 1,
+        "irq94": 2,
+        "bit_write": 1,
+        "wait5_result": 2,
+        "0x10145294": 16,
+        "frame_result": 2,
+        "bit2": 16,
+        "msg_check": 16,
+        "applv_lock": 1
+      },
+      "transitions": {
+        "(0, 0, 1)": 1,
+        "(1, 1, 2)": 1,
+        "(2, 18, 2)": 14
+      },
+      "queue60_s": 42.781,
+      "lock_s": 79.766,
+      "last": {
+        "t": 95.016,
+        "lock": 1,
+        "mode": 2,
+        "setting": 1,
+        "ready": 0,
+        "event1": 0,
+        "queue": 60,
+        "keys": "0300000000000100"
+      }
+    }
+  }
+}

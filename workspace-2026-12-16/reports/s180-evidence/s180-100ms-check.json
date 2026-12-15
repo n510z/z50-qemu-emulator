@@ -1,0 +1,59 @@
+{
+  "live_view_observed": false,
+  "pending_stop": null,
+  "target": {
+    "cap_sm": 2,
+    "ready": 3,
+    "queue": 0,
+    "lock": 0,
+    "service": 9
+  },
+  "sdes": {
+    "first_end": null,
+    "first_stop": null,
+    "wait_return": [],
+    "driver_return": [],
+    "masks": [],
+    "err_reads": null,
+    "sequence_pass": false,
+    "first_reference_state": null
+  },
+  "first_verified_s": null,
+  "card_allowed_times_s": [],
+  "times_s": [],
+  "output_numbers": [],
+  "first_callback": null,
+  "release_times": [],
+  "coverage_verified": false,
+  "recording_verified": false,
+  "scope": "Five sampled service fields plus output callback. No pixel or file validation.",
+  "buffers": {
+    "camera": {
+      "samples": 12,
+      "advance": 113,
+      "first": 1301,
+      "last": 1414,
+      "min_pending": 5,
+      "max_pending": 6,
+      "growth": 0,
+      "max_queue": 0,
+      "modes": [
+        25
+      ]
+    },
+    "runs": [],
+    "output_events": {
+      "comparisons": 0,
+      "matched_skips": 0,
+      "matched_waits": 0,
+      "excess": 0,
+      "skip_hits": 0,
+      "wait_hits": 0,
+      "output_callback_hits": 0,
+      "max_input_balance": 0,
+      "max_output_balance": 0,
+      "scope": "Breakpoint counts are capped. Zero hits can also mean a probe was not armed."
+    },
+    "scope": "Sampled C2.60 counters only. Different modes can have different buffer depths."
+  }
+}

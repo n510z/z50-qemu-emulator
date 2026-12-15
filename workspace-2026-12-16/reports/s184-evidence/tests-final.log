@@ -1,0 +1,183 @@
+test_bounded_dma_ring_interrupts_and_failures (test_frame_device.FrameDeviceTests.test_bounded_dma_ring_interrupts_and_failures) ... ok
+test_fee1_wire_params_captured (test_ptp_virtual_session.PtpVirtualSession.test_fee1_wire_params_captured) ... ok
+test_gate_value_photo_at_boot (test_ptp_virtual_session.PtpVirtualSession.test_gate_value_photo_at_boot) ... ok
+test_gated_commands_honest_status (test_ptp_virtual_session.PtpVirtualSession.test_gated_commands_honest_status) ... ok
+test_lookup (test_ptp_virtual_session.PtpVirtualSession.test_lookup) ... ok
+test_probe_passed (test_ptp_virtual_session.PtpVirtualSession.test_probe_passed) ... ok
+test_range_checker (test_ptp_virtual_session.PtpVirtualSession.test_range_checker) ... ok
+test_virtual_sender_return (test_ptp_virtual_session.PtpVirtualSession.test_virtual_sender_return) ... ok
+test_build_manifest_source_and_binary_match (test_s169_upgrades.S169UpgradesTests.test_build_manifest_source_and_binary_match) ... ok
+test_h264_expeed6_protocol_and_s144_3248x2160_ffprobe (test_s169_upgrades.S169UpgradesTests.test_h264_expeed6_protocol_and_s144_3248x2160_ffprobe) ... %USERPROFILE%\AppData\Local\Temp\tmphiwdn2kr\s169_h264.c:56:13: warning: 'timer_del' defined but not used [-Wunused-function]
+   56 | static void timer_del(QEMUTimer *t) { (void)t; }
+      |             ^~~~~~~~~
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=29.97 hypothesis=1
+Z50_FINISH_CHAIN event=start coded_w=3248 coded_h=1080 state=recording
+Z50_H264_ENCODE frame=0 size=3248x2160 mb=27405 mbs_sec=821328 au_bytes=10578368 mode=IDR_PCM silicon_budget=OK hypothesis=1
+Z50_H264_STOP frames=4 bank=0 bank_off=0xa169f6 hypothesis=1
+ok
+test_prepare_z50_has_optin_copy_fill_and_opaque_osd_guard (test_s169_upgrades.S169UpgradesTests.test_prepare_z50_has_optin_copy_fill_and_opaque_osd_guard) ... ok
+test_session_copy_fill_model_defaults_false_for_stock_parity (test_s169_upgrades.S169UpgradesTests.test_session_copy_fill_model_defaults_false_for_stock_parity) ... ok
+test_cube_fit_and_c_python_parity (test_s170_mipu_lut.S170MipuLutTests.test_cube_fit_and_c_python_parity) ... Z50_MIPU_LUT_MODEL base=0x20380000 awaiting_mmio=1 hypothesis=1
+Z50_MIPU_LUT loaded name="WarmFilmTest" tone_max=4095 cmat0=992 cmat4=1008 cmat8=998 hypothesis=1
+ok
+test_session_mipu_lut_defaults_off_and_manifest_matches (test_s170_mipu_lut.S170MipuLutTests.test_session_mipu_lut_defaults_off_and_manifest_matches) ... ok
+test_native_mmio (test_s174_devices.DeviceTests.test_native_mmio) ... Z50_USB_IDLE W 2aa20000 value=00000003 hypothesis=1
+Z50_USB_IDLE W 2aa0c408 value=00000400 hypothesis=1
+Z50_USB_IDLE W 2aa0c708 value=00000400 hypothesis=1
+Z50_USB_IDLE W 2aa0c704 value=40000000 hypothesis=1
+Z50_USB_IDLE R 2aa0c704 value=00000000 hypothesis=1
+Z50_USB_IDLE R 2aa0c708 value=00000000 hypothesis=1
+Z50_USB_IDLE R 2aa0c408 value=00000400 hypothesis=1
+Z50_USB_IDLE R 2aa20000 value=00000003 hypothesis=1
+Z50_USB_IDLE W 2aa20008 value=00000010 hypothesis=1
+Z50_USB_IDLE R 2aa20008 value=00000010 hypothesis=1
+Z50_USB_IDLE W 2aa0c714 value=0000040a hypothesis=1
+Z50_USB_IDLE R 2aa0c714 value=0000000a hypothesis=1
+Z50_USB_IDLE W 2aa0c80c value=00000409 hypothesis=1
+Z50_USB_IDLE W 2aa0c808 value=00001000 hypothesis=1
+Z50_USB_IDLE W 2aa0c804 value=00000500 hypothesis=1
+Z50_USB_IDLE W 2aa0c80c value=00000401 hypothesis=1
+Z50_USB_IDLE W 2aa0c808 value=00000001 hypothesis=1
+Z50_USB_IDLE W 2aa0c804 value=00000000 hypothesis=1
+Z50_USB_IDLE W 2aa0c80c value=00000402 hypothesis=1
+Z50_USB_IDLE W 2aa0c818 value=00001000 hypothesis=1
+Z50_USB_IDLE W 2aa0c814 value=02000500 hypothesis=1
+Z50_USB_IDLE W 2aa0c81c value=00000401 hypothesis=1
+Z50_USB_IDLE W 2aa0c818 value=00000001 hypothesis=1
+Z50_USB_IDLE W 2aa0c814 value=00000000 hypothesis=1
+Z50_USB_IDLE W 2aa0c81c value=00000402 hypothesis=1
+Z50_USB_IDLE W 2aa0c808 value=00000000 hypothesis=1
+Z50_USB_IDLE W 2aa0c804 value=c95c7420 hypothesis=1
+Z50_USB_IDLE W 2aa0c80c value=00000406 hypothesis=1
+Z50_USB_IDLE R 2aa0c80c value=00010006 hypothesis=1
+Z50_USB_IDLE R 2aa0c40c value=00000000 hypothesis=1
+Z50_USB_IDLE W 2aa0c704 value=40000000 hypothesis=1
+Z50_SDES_PREARM enable=f3 irq=0 hypothesis=1
+Z50_SDES_ARMED at mode request
+Z50_SDES_CONFIG value=0 pc=00000000 mode_unchanged=1 hypothesis=1
+Z50_SDES_CONFIG value=1 pc=00000000 mode_unchanged=1 hypothesis=1
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8001
+Z50_SDES_CONFIG value=8000 pc=00000000 mode_unchanged=1 hypothesis=1
+Z50_SDES_MODE_REQUEST bank=1 mode=0 value=0
+Z50_SDES_MODE_REQUEST bank=1 mode=0 value=0
+Z50_SDES_MODE_REQUEST bank=1 mode=0 value=0
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8000
+Z50_SDES_CONFIG value=1 pc=100d9bd6 mode_unchanged=1 hypothesis=1
+Z50_SDES_MODE_REQUEST bank=1 mode=2 value=8001
+ok
+test_lrsz_bank_geometry (test_s174_jdsdisp.JdsDisplay.test_lrsz_bank_geometry) ... ok
+test_nv12_nv16_edges (test_s174_jdsdisp.JdsDisplay.test_nv12_nv16_edges) ... ok
+test_overlay_alpha_q14 (test_s174_jdsdisp.JdsDisplay.test_overlay_alpha_q14) ... ok
+test_vsync (test_s174_jdsdisp.JdsDisplay.test_vsync) ... ok
+test_console_dial_retains_idle_profile (test_s174_selector.SelectorTest.test_console_dial_retains_idle_profile) ... ok
+test_custom_attach_time (test_s174_selector.SelectorTest.test_custom_attach_time) ... ok
+test_diagnostic_interrupts_require_explicit_profile (test_s174_selector.SelectorTest.test_diagnostic_interrupts_require_explicit_profile) ... ok
+test_dial_and_lever_change_independently (test_s174_selector.SelectorTest.test_dial_and_lever_change_independently) ... ok
+test_early_switch_frame_preserves_power_and_lens_timing (test_s174_selector.SelectorTest.test_early_switch_frame_preserves_power_and_lens_timing) ... Z50_EXMCU_SELECTOR scheduled=1 relative_ms=200 selector=movie key_word8=3 hypothesis=1
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=750 selector=photo key_word8=3 hypothesis=1
+ok
+test_invalid_dial_never_submits (test_s174_selector.SelectorTest.test_invalid_dial_never_submits) ... ok
+test_invalid_input_rejected (test_s174_selector.SelectorTest.test_invalid_input_rejected) ... ok
+test_live_dials_preserve_selector_and_held_keys (test_s174_selector.SelectorTest.test_live_dials_preserve_selector_and_held_keys) ... ok
+test_mode_dial_changes_only_exposure_byte (test_s174_selector.SelectorTest.test_mode_dial_changes_only_exposure_byte) ... ok
+test_mode_dial_matches_stock_control_tables (test_s174_selector.SelectorTest.test_mode_dial_matches_stock_control_tables) ... ok
+test_observe_separate_key_setting_and_capture_mode (test_s174_selector.SelectorTest.test_observe_separate_key_setting_and_capture_mode) ... ok
+test_original_boot_profile (test_s174_selector.SelectorTest.test_original_boot_profile) ... ok
+test_selector_edges_only_change_channel_two (test_s174_selector.SelectorTest.test_selector_edges_only_change_channel_two) ... ok
+test_stock_lens_notice_waits_for_service (test_s174_selector.SelectorTest.test_stock_lens_notice_waits_for_service) ... ok
+test_virtual_lens_notice_preserves_boot_timeline (test_s174_selector.SelectorTest.test_virtual_lens_notice_preserves_boot_timeline) ... Z50_EXMCU_SELECTOR scheduled=1 relative_ms=1300 selector=movie key_word8=3 hypothesis=1
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=500 selector=photo key_word8=3 hypothesis=1
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=14000 selector=movie key_word8=3 hypothesis=1
+ok
+test_bad_shift_is_rejected_before_boot (test_s175_channels.ChannelTests.test_bad_shift_is_rejected_before_boot) ... ok
+test_route (test_s175_channels.ChannelTests.test_route) ... ok
+test_replay_disclosed_and_restricted (test_s175_stats.StatsReplay.test_replay_disclosed_and_restricted) ... ok
+test_replay_matches_camera_words (test_s175_stats.StatsReplay.test_replay_matches_camera_words) ... ok
+test_ftz_camera_packets (test_s176_lens.LensTests.test_ftz_camera_packets) ... ok
+test_ftz_three_phase_requests (test_s176_lens.LensTests.test_ftz_three_phase_requests) ... ok
+test_identity_and_calibration_sizes (test_s176_lens.LensTests.test_identity_and_calibration_sizes) ... ok
+test_independent_deadlines_and_anchor (test_s176_lens.LensTests.test_independent_deadlines_and_anchor) ... ok
+test_malformed_packets_and_recovery (test_s176_lens.LensTests.test_malformed_packets_and_recovery) ... ok
+test_motor_travel_limits_and_overlaps (test_s176_lens.LensTests.test_motor_travel_limits_and_overlaps) ... ok
+test_split_probe_and_busy (test_s176_lens.LensTests.test_split_probe_and_busy) ... ok
+test_card_live_view_matches_usb_before_rec (test_s177_usb.Reference.test_card_live_view_matches_usb_before_rec) ... ok
+test_file_and_completion (test_s177_usb.Reference.test_file_and_completion) ... ok
+test_frame_path (test_s177_usb.Reference.test_frame_path) ... ok
+test_ftz_buffers (test_s177_usb.Reference.test_ftz_buffers) ... ok
+test_movie_fnumber (test_s177_usb.Reference.test_movie_fnumber) ... ok
+test_count_once_even_when_line_split (test_s178_live.LiveStatusTests.test_count_once_even_when_line_split) ... ok
+test_geometry_is_not_sensor_mode (test_s178_live.LiveStatusTests.test_geometry_is_not_sensor_mode) ... ok
+test_invalid_layout_is_not_created (test_s179_card.CardLayoutTests.test_invalid_layout_is_not_created) ... ok
+test_live_view_and_legacy (test_s179_card.CardLayoutTests.test_live_view_and_legacy) ... ok
+test_asymmetric_crop_with_bars_and_compression (test_s179_coverage.CoverageTests.test_asymmetric_crop_with_bars_and_compression) ... ok
+test_cropped_and_stretched_to_lcd (test_s179_coverage.CoverageTests.test_cropped_and_stretched_to_lcd) ... ok
+test_full_stretched_to_uhd (test_s179_coverage.CoverageTests.test_full_stretched_to_uhd) ... ok
+test_rejects_unknown_or_insufficient_content (test_s179_coverage.CoverageTests.test_rejects_unknown_or_insufficient_content) ... ok
+test_video_and_sensor_bayer_inputs (test_s179_coverage.CoverageTests.test_video_and_sensor_bayer_inputs) ... ok
+test_common_stop_irq (test_s179_drain.DrainTests.test_common_stop_irq) ... Z50_CAPTURE_DRAINED raw_batches=0 common_cause=0x80 new_frame=0
+Z50_CAPTURE_DRAINED raw_batches=0 common_cause=0x80 new_frame=0
+Z50_CAPTURE_DRAINED raw_batches=0 common_cause=0x80 new_frame=0
+Z50_CAPTURE_DRAINED raw_batches=0 common_cause=0x80 new_frame=0
+Z50_CAPTURE_DRAINED raw_batches=0 common_cause=0x80 new_frame=0
+Z50_CAPTURE_DRAINED raw_batches=1 common_cause=0x80 new_frame=0
+Z50_CAPTURE_DRAINED raw_batches=1 common_cause=0x80 new_frame=0
+Z50_CAPTURE_DRAINED raw_batches=1 common_cause=0x80 new_frame=0
+Z50_CAPTURE_DRAINED raw_batches=1 common_cause=0x80 new_frame=0
+ok
+test_live_irq_and_banks (test_s179_iip.IipTests.test_live_irq_and_banks) ... Z50_IIP_ROW seq=28 ch=0 bank=0 row=1 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=2 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=3 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=4 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=5 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=6 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=7 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=0 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=1 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=2 mask=2 valid=1ff dirty=4 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=3 mask=2 valid=1fd dirty=2 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=4 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=5 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=6 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=7 mask=2 valid=1ff dirty=0 fresh=0
+ok
+test_file_to_generated_exmcu_packets (test_s179_mcu.McuKeyTests.test_file_to_generated_exmcu_packets) ... Z50_EXMCU_KEY index=0 queued=2
+Z50_EXMCU_KEY index=1 queued=2
+Z50_EXMCU_KEY index=2 queued=2
+Z50_EXMCU_KEY index=3 queued=2
+ok
+test_invalid_schedule_and_incomplete_queue_are_unchanged (test_s179_mcu.McuKeyTests.test_invalid_schedule_and_incomplete_queue_are_unchanged) ... ok
+test_schedule_after_lens_uses_last_dial_and_selector (test_s179_mcu.McuKeyTests.test_schedule_after_lens_uses_last_dial_and_selector) ... Z50_EXMCU_SELECTOR scheduled=1 relative_ms=1300 selector=movie key_word8=3 hypothesis=1
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=300 selector=photo key_word8=2 hypothesis=1
+ok
+test_stages_ack_and_reset (test_s179_mvd.MvdTests.test_stages_ack_and_reset) ... ok
+test_lens_response_retry (test_s181_usb.StorageAndLens.test_lens_response_retry) ... ok
+test_storage_change (test_s181_usb.StorageAndLens.test_storage_change) ... ok
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay
+Experimental IIP row timing. MENU can stall capture. REC is unverified.
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+%USERPROFILE%\AppData\Local\Temp\tmp1jb2chc6
+test_disposable (test_s183_live.IipLaunchTests.test_disposable) ... ok
+Experimental IIP row timing. MENU can stall capture. REC is unverified.
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+test_failure_cleanup (test_s183_live.IipLaunchTests.test_failure_cleanup) ... ok
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+%USERPROFILE%\AppData\Local\Temp\tmp17mj9e4d
+test_previous_profile (test_s183_live.IipLaunchTests.test_previous_profile) ... ok
+Experimental WI stream timing. REC is unverified.
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+%USERPROFILE%\AppData\Local\Temp\tmpwwb3625o
+Experimental WI stream timing. REC is unverified.
+Experimental Live View, fixed ISP statistics. Wait for Ready 3 and Lock 0.
+test_stream (test_s183_live.IipLaunchTests.test_stream) ... ok
+test_real_fill_dma_and_single_spi_packet_dispatch (test_z50_device_dispatch.GeneratedDeviceDispatchTests.test_real_fill_dma_and_single_spi_packet_dispatch) ... ok
+
+----------------------------------------------------------------------
+Ran 72 tests in 82.388s
+
+OK
+Prepared experimental Z50 QEMU overlay

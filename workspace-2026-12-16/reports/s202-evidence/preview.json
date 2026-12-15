@@ -1,0 +1,419 @@
+{
+  "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "guest_sha256": "f133e472b152d3ac9b10e5a64b175b52bf69105160cd7342f47aabef9f62d52d",
+  "entry": "0x100b2f40 -> 0x10127408 -> 0x10127b68, return at 0x100b2f76",
+  "stubs": [
+    "0x101222e2: available",
+    "0x100e4dcc: pool descriptor",
+    "0x101db080: post-allocation service"
+  ],
+  "limitation": "Isolated WI ARM instructions with fixture PRM, selector input, region and stubbed services. No proof of run-time caller, chroma format or DMA writes. S201 observed pool capacity in LV only.",
+  "cases": [
+    {
+      "case": "4176-active",
+      "slot_index": 0,
+      "slot_bytes": 17440768,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 2,
+      "index": 2,
+      "visible": [
+        4176,
+        2784
+      ],
+      "pitch_y_uv": [
+        4176,
+        4176
+      ],
+      "plane_rows": 2784,
+      "base": "0xb96dd000",
+      "luma": "0xb96dd000",
+      "chroma": "0xba1f3600",
+      "chroma_offset": 11625984,
+      "end_exclusive": "0xba77f000",
+      "margin_if_420": 1792,
+      "margin_if_422": -5811200,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100501050105010e00a5010e00a00000000000000d06db900361fba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "4176-active",
+      "slot_index": 1,
+      "slot_bytes": 17440768,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 2,
+      "index": 2,
+      "visible": [
+        4176,
+        2784
+      ],
+      "pitch_y_uv": [
+        4176,
+        4176
+      ],
+      "plane_rows": 2784,
+      "base": "0xba77f000",
+      "luma": "0xba77f000",
+      "chroma": "0xbb295600",
+      "chroma_offset": 11625984,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": 1792,
+      "margin_if_422": -5811200,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100501050105010e00a5010e00a00000000000000f077ba005629bb00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "4176-split-stop",
+      "slot_index": 0,
+      "slot_bytes": 17440768,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": false,
+      "downstream_class_if_unmodified": 1,
+      "index": 2,
+      "visible": [
+        3840,
+        2160
+      ],
+      "pitch_y_uv": [
+        3840,
+        3840
+      ],
+      "plane_rows": 2160,
+      "base": "0xb96dd000",
+      "luma": "0xb96dd000",
+      "chroma": "0xb9ec6000",
+      "chroma_offset": 8294400,
+      "end_exclusive": "0xba77f000",
+      "margin_if_420": 4999168,
+      "margin_if_422": 851968,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000d06db90060ecb900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "4176-split-stop",
+      "slot_index": 1,
+      "slot_bytes": 17440768,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": false,
+      "downstream_class_if_unmodified": 1,
+      "index": 2,
+      "visible": [
+        3840,
+        2160
+      ],
+      "pitch_y_uv": [
+        3840,
+        3840
+      ],
+      "plane_rows": 2160,
+      "base": "0xba77f000",
+      "luma": "0xba77f000",
+      "chroma": "0xbaf68000",
+      "chroma_offset": 8294400,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": 4999168,
+      "margin_if_422": 851968,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000f077ba0080f6ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "3840-caller-after-split",
+      "slot_index": 0,
+      "slot_bytes": 17440768,
+      "caller": [
+        3840,
+        2160
+      ],
+      "prm": false,
+      "downstream_class_if_unmodified": 1,
+      "index": 1,
+      "visible": [
+        1920,
+        1080
+      ],
+      "pitch_y_uv": [
+        1920,
+        1920
+      ],
+      "plane_rows": 1080,
+      "base": "0xb96dd000",
+      "luma": "0xb96dd000",
+      "chroma": "0xb98d7400",
+      "chroma_offset": 2073600,
+      "end_exclusive": "0xba77f000",
+      "margin_if_420": 14330368,
+      "margin_if_422": 13293568,
+      "descriptor_hex": "000000000051005000000000000000000000000000000000010080078007800738048007380400000000000000d06db900748db900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "3840-caller-after-split",
+      "slot_index": 1,
+      "slot_bytes": 17440768,
+      "caller": [
+        3840,
+        2160
+      ],
+      "prm": false,
+      "downstream_class_if_unmodified": 1,
+      "index": 1,
+      "visible": [
+        1920,
+        1080
+      ],
+      "pitch_y_uv": [
+        1920,
+        1920
+      ],
+      "plane_rows": 1080,
+      "base": "0xba77f000",
+      "luma": "0xba77f000",
+      "chroma": "0xba979400",
+      "chroma_offset": 2073600,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": 14330368,
+      "margin_if_422": 13293568,
+      "descriptor_hex": "000000000051005000000000000000000000000000000000010080078007800738048007380400000000000000f077ba009497ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "WI-stock",
+      "slot_index": 0,
+      "slot_bytes": 16588800,
+      "caller": [
+        3840,
+        2160
+      ],
+      "prm": false,
+      "downstream_class_if_unmodified": 2,
+      "index": 2,
+      "visible": [
+        3840,
+        2160
+      ],
+      "pitch_y_uv": [
+        3840,
+        3840
+      ],
+      "plane_rows": 2160,
+      "base": "0xb987d000",
+      "luma": "0xb987d000",
+      "chroma": "0xba066000",
+      "chroma_offset": 8294400,
+      "end_exclusive": "0xba84f000",
+      "margin_if_420": 4147200,
+      "margin_if_422": 0,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000d087b9006006ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "WI-stock",
+      "slot_index": 1,
+      "slot_bytes": 16588800,
+      "caller": [
+        3840,
+        2160
+      ],
+      "prm": false,
+      "downstream_class_if_unmodified": 2,
+      "index": 2,
+      "visible": [
+        3840,
+        2160
+      ],
+      "pitch_y_uv": [
+        3840,
+        3840
+      ],
+      "plane_rows": 2160,
+      "base": "0xba84f000",
+      "luma": "0xba84f000",
+      "chroma": "0xbb038000",
+      "chroma_offset": 8294400,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": 4147200,
+      "margin_if_422": 0,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100000f000f000f7008000f700800000000000000f084ba008003bb00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "WI-active-wide-table-only",
+      "slot_index": 0,
+      "slot_bytes": 16588800,
+      "caller": [
+        3840,
+        2160
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 1,
+      "index": 2,
+      "visible": [
+        4176,
+        2784
+      ],
+      "pitch_y_uv": [
+        4176,
+        4176
+      ],
+      "plane_rows": 2784,
+      "base": "0xb987d000",
+      "luma": "0xb987d000",
+      "chroma": "0xba393600",
+      "chroma_offset": 11625984,
+      "end_exclusive": "0xba84f000",
+      "margin_if_420": -850176,
+      "margin_if_422": -6663168,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100501050105010e00a5010e00a00000000000000d087b9003639ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "WI-active-wide-table-only",
+      "slot_index": 1,
+      "slot_bytes": 16588800,
+      "caller": [
+        3840,
+        2160
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 1,
+      "index": 2,
+      "visible": [
+        4176,
+        2784
+      ],
+      "pitch_y_uv": [
+        4176,
+        4176
+      ],
+      "plane_rows": 2784,
+      "base": "0xba84f000",
+      "luma": "0xba84f000",
+      "chroma": "0xbb365600",
+      "chroma_offset": 11625984,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": -850176,
+      "margin_if_422": -6663168,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100501050105010e00a5010e00a00000000000000f084ba005636bb00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "WI-wide-caller-only",
+      "slot_index": 0,
+      "slot_bytes": 16588800,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 1,
+      "index": 1,
+      "visible": [
+        1920,
+        1080
+      ],
+      "pitch_y_uv": [
+        1920,
+        1920
+      ],
+      "plane_rows": 1080,
+      "base": "0xb987d000",
+      "luma": "0xb987d000",
+      "chroma": "0xb9a77400",
+      "chroma_offset": 2073600,
+      "end_exclusive": "0xba84f000",
+      "margin_if_420": 13478400,
+      "margin_if_422": 12441600,
+      "descriptor_hex": "000000000051005000000000000000000000000000000000010080078007800738048007380400000000000000d087b90074a7b900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "WI-wide-caller-only",
+      "slot_index": 1,
+      "slot_bytes": 16588800,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 1,
+      "index": 1,
+      "visible": [
+        1920,
+        1080
+      ],
+      "pitch_y_uv": [
+        1920,
+        1920
+      ],
+      "plane_rows": 1080,
+      "base": "0xba84f000",
+      "luma": "0xba84f000",
+      "chroma": "0xbaa49400",
+      "chroma_offset": 2073600,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": 13478400,
+      "margin_if_422": 12441600,
+      "descriptor_hex": "000000000051005000000000000000000000000000000000010080078007800738048007380400000000000000f084ba0094a4ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "hypothetical-full-uv",
+      "slot_index": 0,
+      "slot_bytes": 23252992,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 2,
+      "index": 2,
+      "visible": [
+        4176,
+        2784
+      ],
+      "pitch_y_uv": [
+        4176,
+        4176
+      ],
+      "plane_rows": 2784,
+      "base": "0xb8bc7000",
+      "luma": "0xb8bc7000",
+      "chroma": "0xb96dd600",
+      "chroma_offset": 11625984,
+      "end_exclusive": "0xba1f4000",
+      "margin_if_420": 5814016,
+      "margin_if_422": 1024,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100501050105010e00a5010e00a0000000000000070bcb800d66db900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    {
+      "case": "hypothetical-full-uv",
+      "slot_index": 1,
+      "slot_bytes": 23252992,
+      "caller": [
+        4176,
+        2784
+      ],
+      "prm": true,
+      "downstream_class_if_unmodified": 2,
+      "index": 2,
+      "visible": [
+        4176,
+        2784
+      ],
+      "pitch_y_uv": [
+        4176,
+        4176
+      ],
+      "plane_rows": 2784,
+      "base": "0xba1f4000",
+      "luma": "0xba1f4000",
+      "chroma": "0xbad0a600",
+      "chroma_offset": 11625984,
+      "end_exclusive": "0xbb821000",
+      "margin_if_420": 5814016,
+      "margin_if_422": 1024,
+      "descriptor_hex": "0000000000510050000000000000000000000000000000000100501050105010e00a5010e00a00000000000000401fba00a6d0ba00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    }
+  ]
+}

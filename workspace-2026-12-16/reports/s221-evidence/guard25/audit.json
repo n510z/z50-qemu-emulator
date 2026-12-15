@@ -1,0 +1,200 @@
+{
+  "qemu_only": true,
+  "fps": 25,
+  "original_failures": [
+    "unread_buffers_before_second_stream",
+    "diagnostic_fault_injection"
+  ],
+  "clips": [
+    {
+      "frames": 54,
+      "seconds": 2.16,
+      "pcm_pairs": 103680,
+      "clock": {
+        "frames": 54,
+        "min_ns": 40000000,
+        "max_ns": 40000000,
+        "max_read_delay_ns": 120568,
+        "outside_1pct": 0,
+        "draining": [
+          53,
+          54
+        ]
+      },
+      "ordered_inputs": [
+        0,
+        53
+      ],
+      "pre_roll": [],
+      "preload": [],
+      "grid": {
+        "submits": 73,
+        "releases": 53,
+        "blocks": 20,
+        "without_grid": 1,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 49,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 18,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 54,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 63,
+        "fresh": 60,
+        "max_delay_ticks": 4
+      }
+    },
+    {
+      "frames": 51,
+      "seconds": 2.04,
+      "pcm_pairs": 97920,
+      "clock": {
+        "frames": 51,
+        "min_ns": 40000000,
+        "max_ns": 40000000,
+        "max_read_delay_ns": 1801952,
+        "outside_1pct": 0,
+        "draining": []
+      },
+      "ordered_inputs": [
+        71,
+        121
+      ],
+      "pre_roll": [
+        28,
+        29,
+        30
+      ],
+      "preload": [],
+      "grid": {
+        "submits": 73,
+        "releases": 53,
+        "blocks": 20,
+        "without_grid": 1,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 51,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 16,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 51,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 61,
+        "fresh": 57,
+        "max_delay_ticks": 5
+      }
+    }
+  ],
+  "schedule": {
+    "extra_control_ticks": 0,
+    "ticks": 30,
+    "skipped": 15,
+    "complete": true,
+    "divisor": 2
+  },
+  "recovery": {
+    "scheduled": 15,
+    "events": {
+      "4": 15
+    },
+    "outputs": {
+      "f1": 15
+    },
+    "completed_both": 0
+  },
+  "reevaluated_pair_failures": [],
+  "restart": {
+    "start_seq": 288,
+    "first_order": 71,
+    "last_order": 121,
+    "replaced_before_first_order": [
+      28,
+      29,
+      30
+    ],
+    "retired_entries": 14,
+    "old_addresses": [
+      "8c054480/8cbe1a80",
+      "8d1a8880/8dd35e80",
+      "8e2fcc80/8ee8a280",
+      "a1ae9480/a2676a80",
+      "a2c3d880/a37cae80",
+      "a3d91c80/a491f280",
+      "a4ee6080/a5a73680",
+      "a603a480/a6bc7a80",
+      "a718e880/a7d1be80",
+      "a82e2c80/a8e70280",
+      "a9437080/a9fc4680",
+      "aa58b480/ab118a80",
+      "ab6df880/ac26ce80",
+      "ac833c80/ad3c1280"
+    ],
+    "reused_addresses": [
+      "8c054480/8cbe1a80",
+      "8d1a8880/8dd35e80",
+      "a1ae9480/a2676a80",
+      "a2c3d880/a37cae80",
+      "a3d91c80/a491f280",
+      "a4ee6080/a5a73680",
+      "a603a480/a6bc7a80",
+      "a718e880/a7d1be80",
+      "a82e2c80/a8e70280",
+      "a9437080/a9fc4680",
+      "aa58b480/ab118a80",
+      "ab6df880/ac26ce80",
+      "ac833c80/ad3c1280"
+    ],
+    "preview_overwrites": 0,
+    "proof": {
+      "discarded_before_wi": 3,
+      "verified_slots": 51,
+      "replacement_frames": [
+        28,
+        29,
+        30
+      ]
+    },
+    "stop": {
+      "rec_pending": 1,
+      "reset_pending": 1,
+      "first_encoder_gap": 1,
+      "drain_pending": 2,
+      "drain_jobs": 2,
+      "drain_gap": 0,
+      "outcome": "lv_return",
+      "observed_after_drain_s": 30.688
+    }
+  },
+  "warnings": [
+    "8af00080/8ba8d680",
+    "8c054480/8cbe1a80",
+    "8d1a8880/8dd35e80"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "keys": [
+    40.657
+  ],
+  "return_to_live_view_s": null,
+  "ready_timed_out": false,
+  "fault_task": "H264DINT",
+  "fault_pc": "104D5676",
+  "stop_irq": null,
+  "timestamps": [
+    [
+      2026,
+      12,
+      12,
+      16,
+      10,
+      20,
+      0,
+      500
+    ]
+  ],
+  "dcf_results": [
+    1
+  ],
+  "commands": [
+    1,
+    2,
+    3
+  ],
+  "drained_from": [],
+  "encoder_stops": [],
+  "fat_error": null,
+  "movies": [],
+  "multiple_frames": false,
+  "scope": "Full video decode with normalized PTS. No timing, audio, sensor or Open Gate validation."
+}

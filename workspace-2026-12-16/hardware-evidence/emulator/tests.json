@@ -1,0 +1,383 @@
+{
+  "command": [
+    "%USERPROFILE%\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "emulator\\run_tests.py",
+    "--output",
+    "reports\\accept-tests.json"
+  ],
+  "passed": true,
+  "skipped": 0,
+  "libraries": {
+    "capstone": {
+      "version": "5.0.7",
+      "file": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\python-libs\\capstone\\__init__.py"
+    },
+    "keystone": {
+      "version": "0.9.2",
+      "file": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\python-libs\\keystone\\__init__.py"
+    },
+    "unicorn": {
+      "version": "2.1.4",
+      "file": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\python-libs\\unicorn\\__init__.py"
+    }
+  },
+  "qemu": {
+    "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+    "bytes": 9931172,
+    "sha256": "1704d8533db3356fccb1ea92004150c93f734e250546d8549b2d3b1df64eb48a"
+  },
+  "firmware_inputs": [
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\firmware\\extracted\\_tpt01_0091.bin",
+      "bytes": 43700,
+      "sha256": "3e5636be910e3659884fcf145880d068ad2d74817490698e4460880bb81be9b6"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\firmware\\extracted\\z30-eg-stock.bin",
+      "bytes": 33939514,
+      "sha256": "8a99ced2d8220729ba067587b0624bf30c81757abc5d728768134b1c7fd457fa"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\firmware\\extracted\\z50-eg-stock.bin",
+      "bytes": 31404090,
+      "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\firmware\\extracted\\z7-eg-stock.bin",
+      "bytes": 33052088,
+      "sha256": "e6df1764323fb1c287159dd3ce1c84ac93c72b96ba6eb09c070295c093fecbff"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s20\\EG1630SM.BIN",
+      "bytes": 31406490,
+      "sha256": "6b818f756752e5b2401c82fef9838e3912557b067d595f3f96c2871779133822"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s20-r1\\EG1630SN.BIN",
+      "bytes": 31406490,
+      "sha256": "2d77abdbebd8dd877bf03221aa25642a860784a62686f9d752ae2d41fcdb0f16"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s21\\EG1630SO.BIN",
+      "bytes": 31408870,
+      "sha256": "6039e4e70c50070bd1922a9f27278b299fcbb17693155e15812099d2db8148e0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s22\\EG1630SP.BIN",
+      "bytes": 31406590,
+      "sha256": "d6c97dafc449cd1b71e6a615819e78fc02c1c408acd6f9baa8b928f4659b85ed"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s23\\EG1630SR.BIN",
+      "bytes": 31407210,
+      "sha256": "a733ca2e2035904a8d1eb712b95bb0ce2357a946590491182e647476697e9173"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s24\\EG1630SU.BIN",
+      "bytes": 31406646,
+      "sha256": "a0e4141caa215fbdf07e03fc6a961d817b8787b850ff729c09ed7561f855ae2b"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s26\\EG1630SV.BIN",
+      "bytes": 31407318,
+      "sha256": "72553e2aae6fad394838982f196c5b9b3ba219dfb9eb76b62efa37c2d2980cae"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s26-start-test\\EG1630SV-start-test.BIN",
+      "bytes": 31407318,
+      "sha256": "28e56222d477de8274515352921966eb726b932cd703c2a0a721187f5f1b5cc5"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s27\\EG1630SW.BIN",
+      "bytes": 31408298,
+      "sha256": "beaedc250309d9e9c458a7ef8903bbe650baf12b4483e0b3d455208e72d230e5"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s28\\EG1630SX.BIN",
+      "bytes": 31408666,
+      "sha256": "942e36032cbda8cdd05a7f440bcb14e765f530b9eecebc1bdf28e5a7b212c0f6"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s29\\EG1630SY.BIN",
+      "bytes": 31408362,
+      "sha256": "bb2d1082712fe615f88af34e7bf52a88c18c3130f500de975293758d81fc0609"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s30\\EG1630SZ.BIN",
+      "bytes": 31407550,
+      "sha256": "b9ee2b1cefb5b809c54640040dbcb1ac822bee937c93b071274f749eeaad067e"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s31\\EG1630T0.BIN",
+      "bytes": 31407642,
+      "sha256": "13ac684ba62a57b59f81327ab3dae8fea656f689b688c92df9d073e026fc5ce1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s32\\EG1630T1.BIN",
+      "bytes": 31411142,
+      "sha256": "2267273c402b631d0beeecd2cac52680b697fbff1b7339b9f20da7eaa0882f29"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s33\\EG1630T3.BIN",
+      "bytes": 31406714,
+      "sha256": "59d1a67d595b51848e15f150ee0f787db672295c80014f8534836be8046bfaeb"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s34\\EG1630T5.BIN",
+      "bytes": 31406722,
+      "sha256": "1b863a7d903d6d94d67a47c780e33de8f5835b4651ba7335cfa3a7fee8ea20fe"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s35\\EG1630T7.BIN",
+      "bytes": 31406722,
+      "sha256": "3d3cd86e12db1ff67537e09be5766503550780cf564188f73c783e84ef16f3b5"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s36\\EG1630T8.BIN",
+      "bytes": 31406606,
+      "sha256": "d8126be2df157b0b7c2e73ec76b0ea17d5b0de80f7bdd1e5d6770705ceec2ce1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\diag-s37\\EG1630TA.BIN",
+      "bytes": 31406942,
+      "sha256": "76f4a5f92590870ad439e346d2d4e24fecd0ae90b6289ad90c34ab681f22a464"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630D1.BIN",
+      "bytes": 31404090,
+      "sha256": "99e725077d7f59306ac2d510aa6454b2952ab30acd803083b91de09596f6a20b"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630D2.BIN",
+      "bytes": 31404090,
+      "sha256": "fe81498c5e6d98a786a98d542dfa434ee35bfa3c15710c57c7e5a096dfe10c59"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S0.BIN",
+      "bytes": 31404090,
+      "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S1.BIN",
+      "bytes": 31404090,
+      "sha256": "090b109b2527d980c5418057b0252a12e4f3c54d76373f6edc93c91965fa7e35"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S2.BIN",
+      "bytes": 31404090,
+      "sha256": "544d9c3d9f11a46b5314277baa275c62c3f2821d39e0466ab8fb1e0bd0fefdac"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S3.BIN",
+      "bytes": 31404090,
+      "sha256": "68866510e66212b33c3034e49c025a6d4460c3436dd193046237931ac43a942a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S4.BIN",
+      "bytes": 31404090,
+      "sha256": "2ec80041a5d50c38f3196692240443335e56b113229a2f937e2e2ff495d26bef"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S5.BIN",
+      "bytes": 31404090,
+      "sha256": "9af714b8e4f54e0d3945e041496cdde468fd24cf235579d38c3b1ce263bc6186"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S6.BIN",
+      "bytes": 31404090,
+      "sha256": "16b9f237ffc5f8634e3854c38334b90caaa815ae244c8efe5209fda968823cfc"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S7.BIN",
+      "bytes": 31404090,
+      "sha256": "709e933808c2bb3ee7ae4d72cbc60c4a3b94d7d3cd1fb754d1ab5452965f0203"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S8.BIN",
+      "bytes": 31404346,
+      "sha256": "a5c5a819251ee87a4427c56e6a377af76925f1909c3abf307485beb158d10a5a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630S9.BIN",
+      "bytes": 31404090,
+      "sha256": "22e7a9820c05fe6efc6f4c5065eccc88b66ca79002ae4ff355ced287c3f16058"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630SA.BIN",
+      "bytes": 31404090,
+      "sha256": "03eef9b5f69ebf8f0d903a7af3345bb6f62f0da664adba0116a9be8a24b80820"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630SB.BIN",
+      "bytes": 31404346,
+      "sha256": "b32b747f8a386ae4276c472e62bc75a660b0840ad227295ed58d1003bd56daea"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630SC.BIN",
+      "bytes": 31406138,
+      "sha256": "135a489c8d53010021073f883cd10e09e3a5ea7ed476e305506bb9d3c32bd30d"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630SD.BIN",
+      "bytes": 31406138,
+      "sha256": "b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-safe\\EG1630SE.BIN",
+      "bytes": 31406138,
+      "sha256": "44bd4e23fac39e980e281879df765864cfab117859cdd880b45b98d78d2834a0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-v5\\EG1630V5.BIN",
+      "bytes": 31406138,
+      "sha256": "76ae9d2d0f3b83cb1e8d0b3677093b59167a9f926019fc057b2caccba8a36880"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-v6\\EG1630V6.BIN",
+      "bytes": 31406138,
+      "sha256": "58a4b0da28cd4ee9a7e3952f486df2b915095d3a0e722c5f2bba1b3d179f0609"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\install-v7\\EG1630V7.BIN",
+      "bytes": 31406138,
+      "sha256": "2942a033af40b8667abf67c07e50f53a80a65705b62be4c1447140e6cdf15cb0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s15\\EG1630SF.BIN",
+      "bytes": 31406138,
+      "sha256": "d4cff55b4d5f0dc6c8034e42eca3df5673cda9d949306fb555f5d58886e45450"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s16\\EG1630SG.BIN",
+      "bytes": 31406138,
+      "sha256": "305a683b8ec5d3577133a1b8b538968cd5a80ebd8a805e391c303ad0e45c3501"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s16-r1\\EG1630SG.BIN",
+      "bytes": 31406138,
+      "sha256": "aeb9739c8e54e5fe7f90cfbc412ac7b9e0a5d221d336edf72193f9dd8cb9e70a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s17\\EG1630SJ.BIN",
+      "bytes": 31406138,
+      "sha256": "81fb83ba23fe2e7aad71a7431ab96f77498763ed3a0dacb5652abc3caa0acce0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s18\\EG1630SK.BIN",
+      "bytes": 31406138,
+      "sha256": "5272590ccb7f0f64c5c5b158181136d6641875fb56738f5ff0e2e1fae6629a9c"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s19\\EG1630SL.BIN",
+      "bytes": 31406138,
+      "sha256": "ebdf01ff797d2480915675286e90ab24d4b18b58aebc517aa5111c3afd050519"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s23\\EG1630SQ.BIN",
+      "bytes": 31406138,
+      "sha256": "5f993000e945f2a2a178345360b5ac141975653928648899521eae097fd2cb9e"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s24\\EG1630SS.BIN",
+      "bytes": 31406138,
+      "sha256": "568bd592ed03e9cded386dc5e8fc4756fd88190cc6577d961016b10a6515dbfa"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s25\\EG1630ST.BIN",
+      "bytes": 31406338,
+      "sha256": "fbbb7f7ba20e281c0883f095035f768f4322b11488a3f31baa59eda78842cbd3"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s33\\EG1630T2.BIN",
+      "bytes": 31406138,
+      "sha256": "b527ffac4864eb75c05e1057655d3cb3590ccb28bea3750a09c96cec60c6c0ac"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s34\\EG1630T4.BIN",
+      "bytes": 31406138,
+      "sha256": "acb5e8588186c3de36bef98d8d46fd949c9ef635a6450a3e9ae9ac4ab8b5d9c3"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s35\\EG1630T6.BIN",
+      "bytes": 31406138,
+      "sha256": "f0938ac8e516563e21d4f55f0f9d11c26ad1afd05dc50b39a8f1991556577e5f"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s37\\EG1630T9.BIN",
+      "bytes": 31406358,
+      "sha256": "037afd4dbe73d099a898d8a6297a069cc60dcfdef259fe2d87eafcb6b1ebda52"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\s14-split\\S14A\\EG1630SH.BIN",
+      "bytes": 31406138,
+      "sha256": "f7c774c0722e944079bd438af8c95c46d77f2b046d85808f327ea9323877a824"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\s14-split\\S14B\\EG1630SI.BIN",
+      "bytes": 31406138,
+      "sha256": "f3b0380c2dd1b5e413b602067f9157e368b72142541e920ecbf55a552ab8a718"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v2\\quality-unlock-60min.experimental.eg.bin",
+      "bytes": 31404090,
+      "sha256": "9be6e673828e72798abcd56236d81b11694882253dbe509f8c57ed5ad947babe"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v2\\quality-unlock.experimental.eg.bin",
+      "bytes": 31404090,
+      "sha256": "faad0830a4bf2a122be457ee538c3914f8dd0c8fb2a2829f9c0d3ec8ffd965e8"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v2\\three-profiles.arm-lab.bin",
+      "bytes": 1024,
+      "sha256": "324099a0604c4bb364bcdcec1483b290eb7e5e4832ccf60a157920e58aa5d9eb"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v3\\z50-c260-video-v3.experimental.eg.bin",
+      "bytes": 31405114,
+      "sha256": "73d9175f681bb95a0fe30c8c32989b262dfa9d34a88fc14937635ffb30db155a"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v4\\z50-c260-video-v4.experimental.eg.bin",
+      "bytes": 31405114,
+      "sha256": "491aaf539cfda6eee9f966dc9e127373dd90f35eabcfff92edfa3bb35476c909"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v5\\z50-c260-video-v5.experimental.eg.bin",
+      "bytes": 31406138,
+      "sha256": "76ae9d2d0f3b83cb1e8d0b3677093b59167a9f926019fc057b2caccba8a36880"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v6\\z50-c260-video-v6.experimental.eg.bin",
+      "bytes": 31406138,
+      "sha256": "58a4b0da28cd4ee9a7e3952f486df2b915095d3a0e722c5f2bba1b3d179f0609"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v7\\z50-c260-video-v7.experimental.eg.bin",
+      "bytes": 31406138,
+      "sha256": "2942a033af40b8667abf67c07e50f53a80a65705b62be4c1447140e6cdf15cb0"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\video-v8\\z50-c260-video-v8.experimental.eg.bin",
+      "bytes": 31406138,
+      "sha256": "8c462cca32ab05a9fe1b3443ca0c7eeb173979b446ea57e1a22c3477f1bffd6d"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\z50-c260-balanced.experimental.eg.bin",
+      "bytes": 31404090,
+      "sha256": "5e50ba3a132ff4470ef2057d9fbcf3490f15016c4d413dc92f34d98d2de7c598"
+    },
+    {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\z50-c260-high.experimental.eg.bin",
+      "bytes": 31404090,
+      "sha256": "944579152e8983c59cc2e55cb047e5b48f96780fce225a9efd913f941f64b170"
+    }
+  ],
+  "tests_run": 114,
+  "skipped_tests": [],
+  "failures": [],
+  "errors": [],
+  "expected_failures": [],
+  "unexpected_successes": [],
+  "elapsed_seconds": 294.687
+}

@@ -1,0 +1,194 @@
+{
+  "qemu_only": true,
+  "fps": 40,
+  "original_failures": [],
+  "clips": [
+    {
+      "frames": 90,
+      "seconds": 2.25,
+      "pcm_pairs": 108000,
+      "clock": {
+        "frames": 90,
+        "min_ns": 25000000,
+        "max_ns": 25000000,
+        "max_read_delay_ns": 150744,
+        "outside_1pct": 0,
+        "draining": [
+          89,
+          90
+        ]
+      },
+      "ordered_inputs": [
+        0,
+        89
+      ],
+      "pre_roll": [],
+      "preload": [],
+      "grid": {
+        "submits": 110,
+        "releases": 90,
+        "blocks": 20,
+        "without_grid": 1,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 85,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 20,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 90,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 98,
+        "fresh": 96,
+        "max_delay_ticks": 4
+      }
+    },
+    {
+      "frames": 87,
+      "seconds": 2.175,
+      "pcm_pairs": 104400,
+      "clock": {
+        "frames": 87,
+        "min_ns": 25000000,
+        "max_ns": 25000000,
+        "max_read_delay_ns": 285016,
+        "outside_1pct": 0,
+        "draining": []
+      },
+      "ordered_inputs": [
+        169,
+        255
+      ],
+      "pre_roll": [
+        26,
+        27,
+        28,
+        29,
+        40
+      ],
+      "preload": [],
+      "grid": {
+        "submits": 114,
+        "releases": 94,
+        "blocks": 20,
+        "without_grid": 1,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 88,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 18,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 87,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 96,
+        "fresh": 93,
+        "max_delay_ticks": 5
+      }
+    }
+  ],
+  "schedule": {
+    "extra_control_ticks": 0,
+    "ticks": 30,
+    "skipped": 0,
+    "complete": true,
+    "divisor": 1
+  },
+  "recovery": null,
+  "reevaluated_pair_failures": [],
+  "restart": {
+    "start_seq": 327,
+    "first_order": 169,
+    "last_order": 255,
+    "replaced_before_first_order": [
+      26,
+      27,
+      28,
+      29,
+      40
+    ],
+    "retired_entries": 74,
+    "old_addresses": [
+      "8c7d9880/8d021f80",
+      "8d446480/8dc8eb80",
+      "8e0b3080/8e8fb780",
+      "8ed1fc80/8f568380",
+      "a23be880/a2c06f80",
+      "a302b480/a3873b80",
+      "a3c98080/a44e0780",
+      "a4904c80/a514d380",
+      "a5571880/a5db9f80",
+      "a61de480/a6a26b80",
+      "a6e4b080/a7693780",
+      "a7ab7c80/a8300380",
+      "a8724880/a8f6cf80",
+      "a9391480/a9bd9b80",
+      "cfdd2200/d061a900",
+      "d00d6600/d091ed00",
+      "ede3b000/ee683700",
+      "eeaa7c00/ef2f0300",
+      "ef714800/eff5cf00",
+      "f0381400/f0bc9b00",
+      "f0fee000/f1836700",
+      "f3470400/f3cb8b00"
+    ],
+    "reused_addresses": [
+      "8c7d9880/8d021f80",
+      "8d446480/8dc8eb80",
+      "8e0b3080/8e8fb780",
+      "a23be880/a2c06f80",
+      "a302b480/a3873b80",
+      "a3c98080/a44e0780",
+      "a4904c80/a514d380",
+      "a5571880/a5db9f80",
+      "a61de480/a6a26b80",
+      "a6e4b080/a7693780",
+      "a7ab7c80/a8300380",
+      "a8724880/a8f6cf80",
+      "a9391480/a9bd9b80"
+    ],
+    "preview_overwrites": 52,
+    "proof": {
+      "discarded_before_wi": 5,
+      "verified_slots": 87,
+      "replacement_frames": [
+        26,
+        27,
+        28,
+        29,
+        40
+      ]
+    }
+  },
+  "warnings": [
+    "8af00080/8b748780",
+    "8bb6cc80/8c3b5380",
+    "8c7d9880/8d021f80",
+    "8d446480/8dc8eb80",
+    "8e0b3080/8e8fb780"
+  ]
+}

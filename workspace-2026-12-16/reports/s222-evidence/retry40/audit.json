@@ -1,0 +1,312 @@
+{
+  "qemu_only": true,
+  "windows": [
+    {
+      "first_tick": 15,
+      "late": true,
+      "uses": 30,
+      "distinct_fe": 30,
+      "iip_depth": [
+        3,
+        3
+      ],
+      "pending_minus_iip": [
+        0,
+        0
+      ]
+    },
+    {
+      "first_tick": 45,
+      "late": false,
+      "uses": 30,
+      "distinct_fe": 30,
+      "iip_depth": [
+        3,
+        3
+      ],
+      "pending_minus_iip": [
+        0,
+        0
+      ]
+    },
+    {
+      "first_tick": 75,
+      "late": true,
+      "uses": 30,
+      "distinct_fe": 30,
+      "iip_depth": [
+        3,
+        3
+      ],
+      "pending_minus_iip": [
+        0,
+        0
+      ]
+    },
+    {
+      "first_tick": 105,
+      "late": false,
+      "uses": 30,
+      "distinct_fe": 30,
+      "iip_depth": [
+        3,
+        3
+      ],
+      "pending_minus_iip": [
+        0,
+        0
+      ]
+    },
+    {
+      "first_tick": 135,
+      "late": true,
+      "uses": 30,
+      "distinct_fe": 30,
+      "iip_depth": [
+        3,
+        3
+      ],
+      "pending_minus_iip": [
+        0,
+        0
+      ]
+    },
+    {
+      "first_tick": 165,
+      "late": false,
+      "uses": 30,
+      "distinct_fe": 30,
+      "iip_depth": [
+        3,
+        3
+      ],
+      "pending_minus_iip": [
+        0,
+        0
+      ]
+    }
+  ],
+  "fps": 40,
+  "original_failures": [
+    "diagnostic_fault_injection"
+  ],
+  "clips": [
+    {
+      "frames": 210,
+      "seconds": 5.25,
+      "pcm_pairs": 252000,
+      "clock": {
+        "frames": 210,
+        "min_ns": 25000000,
+        "max_ns": 25000000,
+        "max_read_delay_ns": 457488,
+        "outside_1pct": 0,
+        "draining": [
+          209,
+          210
+        ]
+      },
+      "ordered_inputs": [
+        0,
+        209
+      ],
+      "pre_roll": [],
+      "preload": [],
+      "grid": {
+        "submits": 229,
+        "releases": 209,
+        "blocks": 20,
+        "without_grid": 2,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 205,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 19,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 210,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 218,
+        "fresh": 216,
+        "max_delay_ticks": 4
+      }
+    },
+    {
+      "frames": 207,
+      "seconds": 5.175,
+      "pcm_pairs": 248400,
+      "clock": {
+        "frames": 207,
+        "min_ns": 25000000,
+        "max_ns": 25000000,
+        "max_read_delay_ns": 302488,
+        "outside_1pct": 0,
+        "draining": []
+      },
+      "ordered_inputs": [
+        294,
+        500
+      ],
+      "pre_roll": [
+        25,
+        26,
+        27,
+        28,
+        39,
+        40
+      ],
+      "preload": [],
+      "grid": {
+        "submits": 235,
+        "releases": 215,
+        "blocks": 20,
+        "without_grid": 1,
+        "max_age": 0,
+        "released_by_finish": [],
+        "3": {
+          "uses": 209,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        },
+        "4": {
+          "uses": 18,
+          "bad": [],
+          "early": [],
+          "changed_prefix": [],
+          "changed_block": []
+        }
+      },
+      "wi": {
+        "matched": 207,
+        "unused_after_stop": 6,
+        "duplicates": [],
+        "pushes": 216,
+        "fresh": 213,
+        "max_delay_ticks": 5
+      }
+    }
+  ],
+  "schedule": {
+    "extra_control_ticks": 0,
+    "ticks": 90,
+    "skipped": 45,
+    "complete": true,
+    "divisor": 2
+  },
+  "recovery": {
+    "scheduled": 45,
+    "events": {
+      "4": 45
+    },
+    "outputs": {
+      "f1": 45
+    },
+    "completed_both": 0
+  },
+  "reevaluated_pair_failures": [],
+  "restart": {
+    "start_seq": 448,
+    "first_order": 294,
+    "last_order": 500,
+    "replaced_before_first_order": [
+      25,
+      26,
+      27,
+      28,
+      39,
+      40
+    ],
+    "retired_entries": 78,
+    "old_addresses": [
+      "8e0b3080/8e8fb780",
+      "8ed1fc80/8f568380",
+      "8f98c880/901d4f80",
+      "905f9480/90e41b80",
+      "a23be880/a2c06f80",
+      "a302b480/a3873b80",
+      "a3c98080/a44e0780",
+      "a4904c80/a514d380",
+      "a5571880/a5db9f80",
+      "a61de480/a6a26b80",
+      "a6e4b080/a7693780",
+      "a7ab7c80/a8300380",
+      "a8724880/a8f6cf80",
+      "a9391480/a9bd9b80",
+      "cfdd2200/d061a900",
+      "cff54400/d079cb00",
+      "d00d6600/d091ed00",
+      "ede3b000/ee683700",
+      "eeaa7c00/ef2f0300",
+      "ef714800/eff5cf00",
+      "f0381400/f0bc9b00",
+      "f0fee000/f1836700",
+      "f21a6c00/f29ef300"
+    ],
+    "reused_addresses": [
+      "8e0b3080/8e8fb780",
+      "8ed1fc80/8f568380",
+      "905f9480/90e41b80",
+      "a23be880/a2c06f80",
+      "a302b480/a3873b80",
+      "a3c98080/a44e0780",
+      "a4904c80/a514d380",
+      "a5571880/a5db9f80",
+      "a61de480/a6a26b80",
+      "a6e4b080/a7693780",
+      "a7ab7c80/a8300380",
+      "a8724880/a8f6cf80",
+      "a9391480/a9bd9b80"
+    ],
+    "preview_overwrites": 55,
+    "proof": {
+      "discarded_before_wi": 6,
+      "verified_slots": 207,
+      "replacement_frames": [
+        25,
+        26,
+        27,
+        28,
+        39,
+        40
+      ]
+    }
+  },
+  "warnings": [
+    "8af00080/8b748780",
+    "8bb6cc80/8c3b5380",
+    "8c7d9880/8d021f80",
+    "8d446480/8dc8eb80",
+    "8e0b3080/8e8fb780",
+    "8ed1fc80/8f568380"
+  ],
+  "levels": [
+    {
+      "wi_level": 52,
+      "sps_level": 52,
+      "macroblocks": 32400,
+      "wi_size_rate_fit": true,
+      "stream_size_rate_fit": true
+    },
+    {
+      "wi_level": 52,
+      "sps_level": 52,
+      "macroblocks": 32400,
+      "wi_size_rate_fit": true,
+      "stream_size_rate_fit": true
+    }
+  ]
+}

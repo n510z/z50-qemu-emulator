@@ -1,0 +1,1663 @@
+{
+  "wi": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "cases": [
+    {
+      "layout": {
+        "width": 3840,
+        "height": 2160,
+        "pitch": 3984,
+        "delta": 8685312,
+        "slot": 13028352,
+        "macroblocks": 32400,
+        "pitch_over_4095": false,
+        "slot_over_16MiB": false,
+        "y_to_uv_margin": 79888,
+        "uv_tail_margin": 40336,
+        "row_margin": 16
+      },
+      "original": {
+        "output": [
+          3840,
+          2160
+        ],
+        "driver_type": 2,
+        "step": 3984,
+        "slot": 13028352,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x8f00",
+          "0xe04": "0x870",
+          "0x480": "0x40000f90",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x7e90",
+          "0xc84": "0x4ccc",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 51,
+        "c80": 32400,
+        "blocks": 32400,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 32400,
+          "per_second": 810000,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "aligned": {
+        "output": [
+          3840,
+          2160
+        ],
+        "driver_type": 2,
+        "step": 3984,
+        "slot": 13028352,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x8f00",
+          "0xe04": "0x870",
+          "0x480": "0x40000f90",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x7e90",
+          "0xc84": "0x4ccc",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 51,
+        "c80": 32400,
+        "blocks": 32400,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 32400,
+          "per_second": 810000,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "stock_refs": {
+        "width": 3840,
+        "height": 2160,
+        "pitch": 3984,
+        "moved": false,
+        "refs": [
+          "0xf5553400",
+          "0xf6130c00"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf6130c00",
+          "0x24070480": "0x40000f90"
+        },
+        "packed_input_bytes": 12908160,
+        "packed_input_hex": "0xc4f680",
+        "available_bytes": [
+          12441600,
+          12441600
+        ],
+        "assumed_tight_ref_bytes": 12441600,
+        "assumed_tight_margin": [
+          0,
+          0
+        ],
+        "pitch_based_margin": [
+          -466560,
+          -466560
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 3840,
+          "index": 2,
+          "stride": 3840,
+          "height": 2160,
+          "margin": 4147200
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba066000",
+          "stride": 3840,
+          "height": 2160,
+          "yuv420_bytes": 12441600,
+          "margin": 4147200
+        }
+      },
+      "moved_refs": {
+        "width": 3840,
+        "height": 2160,
+        "pitch": 3984,
+        "moved": true,
+        "refs": [
+          "0xf5553400",
+          "0xf236b000"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf236b000",
+          "0x24070480": "0x40000f90"
+        },
+        "packed_input_bytes": 12908160,
+        "packed_input_hex": "0xc4f680",
+        "available_bytes": [
+          24883200,
+          35695616
+        ],
+        "assumed_tight_ref_bytes": 12441600,
+        "assumed_tight_margin": [
+          12441600,
+          23254016
+        ],
+        "pitch_based_margin": [
+          11975040,
+          22787456
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 3840,
+          "index": 2,
+          "stride": 3840,
+          "height": 2160,
+          "margin": 4147200
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba066000",
+          "stride": 3840,
+          "height": 2160,
+          "yuv420_bytes": 12441600,
+          "margin": 4147200
+        }
+      },
+      "ring_margin": 182396928,
+      "slots": 34,
+      "host_movie": {
+        "frames": 9,
+        "max_error_yuv": [
+          0,
+          0,
+          0
+        ],
+        "level": 51,
+        "fps": 25
+      }
+    },
+    {
+      "layout": {
+        "width": 4096,
+        "height": 2032,
+        "pitch": 4240,
+        "delta": 8700672,
+        "slot": 13051904,
+        "macroblocks": 32512,
+        "pitch_over_4095": true,
+        "slot_over_16MiB": false,
+        "y_to_uv_margin": 85008,
+        "uv_tail_margin": 43408,
+        "row_margin": 16
+      },
+      "original": {
+        "output": [
+          4096,
+          2032
+        ],
+        "driver_type": 2,
+        "step": 4240,
+        "slot": 13051904,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x9000",
+          "0xe04": "0x7f0",
+          "0x480": "0x40001090",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x7f00",
+          "0xc84": "0x1333",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 41,
+        "c80": 32512,
+        "blocks": 32512,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 32512,
+          "per_second": 812800,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "aligned": {
+        "output": [
+          4096,
+          2032
+        ],
+        "driver_type": 2,
+        "step": 4240,
+        "slot": 13051904,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x9000",
+          "0xe04": "0x7f0",
+          "0x480": "0x40001090",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x7f00",
+          "0xc84": "0x4ccc",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 51,
+        "c80": 32512,
+        "blocks": 32512,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 32512,
+          "per_second": 812800,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "stock_refs": {
+        "width": 4096,
+        "height": 2032,
+        "pitch": 4240,
+        "moved": false,
+        "refs": [
+          "0xf5553400",
+          "0xf6130c00"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf6130c00",
+          "0x24070480": "0x40001090"
+        },
+        "packed_input_bytes": 12923520,
+        "packed_input_hex": "0xc53280",
+        "available_bytes": [
+          12441600,
+          12441600
+        ],
+        "assumed_tight_ref_bytes": 12484608,
+        "assumed_tight_margin": [
+          -43008,
+          -43008
+        ],
+        "pitch_based_margin": [
+          -481920,
+          -481920
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 4096,
+          "index": 1,
+          "stride": 1920,
+          "height": 1080,
+          "margin": 13478400
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba06d000",
+          "stride": 4096,
+          "height": 2032,
+          "yuv420_bytes": 12484608,
+          "margin": 4104192
+        }
+      },
+      "moved_refs": {
+        "width": 4096,
+        "height": 2032,
+        "pitch": 4240,
+        "moved": true,
+        "refs": [
+          "0xf5553400",
+          "0xf236b000"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf236b000",
+          "0x24070480": "0x40001090"
+        },
+        "packed_input_bytes": 12923520,
+        "packed_input_hex": "0xc53280",
+        "available_bytes": [
+          24883200,
+          35695616
+        ],
+        "assumed_tight_ref_bytes": 12484608,
+        "assumed_tight_margin": [
+          12398592,
+          23211008
+        ],
+        "pitch_based_margin": [
+          11959680,
+          22772096
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 4096,
+          "index": 1,
+          "stride": 1920,
+          "height": 1080,
+          "margin": 13478400
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba06d000",
+          "stride": 4096,
+          "height": 2032,
+          "yuv420_bytes": 12484608,
+          "margin": 4104192
+        }
+      },
+      "ring_margin": 181596160,
+      "slots": 34,
+      "host_movie": {
+        "frames": 9,
+        "max_error_yuv": [
+          0,
+          0,
+          0
+        ],
+        "level": 51,
+        "fps": 25
+      }
+    },
+    {
+      "layout": {
+        "width": 4160,
+        "height": 2000,
+        "pitch": 4304,
+        "delta": 8694272,
+        "slot": 13041664,
+        "macroblocks": 32500,
+        "pitch_over_4095": true,
+        "slot_over_16MiB": false,
+        "y_to_uv_margin": 86288,
+        "uv_tail_margin": 43408,
+        "row_margin": 16
+      },
+      "original": {
+        "output": [
+          4160,
+          2000
+        ],
+        "driver_type": 2,
+        "step": 4304,
+        "slot": 13041664,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x9040",
+          "0xe04": "0x7d0",
+          "0x480": "0x400010d0",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x7ef4",
+          "0xc84": "0x1333",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 41,
+        "c80": 32500,
+        "blocks": 32500,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 32500,
+          "per_second": 812500,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "aligned": {
+        "output": [
+          4160,
+          2000
+        ],
+        "driver_type": 2,
+        "step": 4304,
+        "slot": 13041664,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x9040",
+          "0xe04": "0x7d0",
+          "0x480": "0x400010d0",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x7ef4",
+          "0xc84": "0x4ccc",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 51,
+        "c80": 32500,
+        "blocks": 32500,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 32500,
+          "per_second": 812500,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "stock_refs": {
+        "width": 4160,
+        "height": 2000,
+        "pitch": 4304,
+        "moved": false,
+        "refs": [
+          "0xf5553400",
+          "0xf6130c00"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf6130c00",
+          "0x24070480": "0x400010d0"
+        },
+        "packed_input_bytes": 12912000,
+        "packed_input_hex": "0xc50580",
+        "available_bytes": [
+          12441600,
+          12441600
+        ],
+        "assumed_tight_ref_bytes": 12480000,
+        "assumed_tight_margin": [
+          -38400,
+          -38400
+        ],
+        "pitch_based_margin": [
+          -470400,
+          -470400
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 4160,
+          "index": 1,
+          "stride": 1920,
+          "height": 1080,
+          "margin": 13478400
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba06c400",
+          "stride": 4160,
+          "height": 2000,
+          "yuv420_bytes": 12480000,
+          "margin": 4108800
+        }
+      },
+      "moved_refs": {
+        "width": 4160,
+        "height": 2000,
+        "pitch": 4304,
+        "moved": true,
+        "refs": [
+          "0xf5553400",
+          "0xf236b000"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf236b000",
+          "0x24070480": "0x400010d0"
+        },
+        "packed_input_bytes": 12912000,
+        "packed_input_hex": "0xc50580",
+        "available_bytes": [
+          24883200,
+          35695616
+        ],
+        "assumed_tight_ref_bytes": 12480000,
+        "assumed_tight_margin": [
+          12403200,
+          23215616
+        ],
+        "pitch_based_margin": [
+          11971200,
+          22783616
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 4160,
+          "index": 1,
+          "stride": 1920,
+          "height": 1080,
+          "margin": 13478400
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba06c400",
+          "stride": 4160,
+          "height": 2000,
+          "yuv420_bytes": 12480000,
+          "margin": 4108800
+        }
+      },
+      "ring_margin": 181944320,
+      "slots": 34,
+      "host_movie": {
+        "frames": 9,
+        "max_error_yuv": [
+          0,
+          0,
+          0
+        ],
+        "level": 51,
+        "fps": 25
+      }
+    },
+    {
+      "layout": {
+        "width": 4176,
+        "height": 1984,
+        "pitch": 4320,
+        "delta": 8657408,
+        "slot": 12986368,
+        "macroblocks": 32364,
+        "pitch_over_4095": true,
+        "slot_over_16MiB": false,
+        "y_to_uv_margin": 86544,
+        "uv_tail_margin": 43536,
+        "row_margin": 16
+      },
+      "original": {
+        "output": [
+          4176,
+          1984
+        ],
+        "driver_type": 2,
+        "step": 4320,
+        "slot": 12986368,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x9050",
+          "0xe04": "0x7c0",
+          "0x480": "0x400010e0",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x7e6c",
+          "0xc84": "0x1333",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 41,
+        "c80": 32364,
+        "blocks": 32364,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 32364,
+          "per_second": 809100,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "aligned": {
+        "output": [
+          4176,
+          1984
+        ],
+        "driver_type": 2,
+        "step": 4320,
+        "slot": 12986368,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x9050",
+          "0xe04": "0x7c0",
+          "0x480": "0x400010e0",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x7e6c",
+          "0xc84": "0x4ccc",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 51,
+        "c80": 32364,
+        "blocks": 32364,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 32364,
+          "per_second": 809100,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "stock_refs": {
+        "width": 4176,
+        "height": 1984,
+        "pitch": 4320,
+        "moved": false,
+        "refs": [
+          "0xf5553400",
+          "0xf6130c00"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf6130c00",
+          "0x24070480": "0x400010e0"
+        },
+        "packed_input_bytes": 12856320,
+        "packed_input_hex": "0xc42c00",
+        "available_bytes": [
+          12441600,
+          12441600
+        ],
+        "assumed_tight_ref_bytes": 12427776,
+        "assumed_tight_margin": [
+          13824,
+          13824
+        ],
+        "pitch_based_margin": [
+          -414720,
+          -414720
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 4176,
+          "index": 1,
+          "stride": 1920,
+          "height": 1080,
+          "margin": 13478400
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba063c00",
+          "stride": 4176,
+          "height": 1984,
+          "yuv420_bytes": 12427776,
+          "margin": 4161024
+        }
+      },
+      "moved_refs": {
+        "width": 4176,
+        "height": 1984,
+        "pitch": 4320,
+        "moved": true,
+        "refs": [
+          "0xf5553400",
+          "0xf236b000"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf236b000",
+          "0x24070480": "0x400010e0"
+        },
+        "packed_input_bytes": 12856320,
+        "packed_input_hex": "0xc42c00",
+        "available_bytes": [
+          24883200,
+          35695616
+        ],
+        "assumed_tight_ref_bytes": 12427776,
+        "assumed_tight_margin": [
+          12455424,
+          23267840
+        ],
+        "pitch_based_margin": [
+          12026880,
+          22839296
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 4176,
+          "index": 1,
+          "stride": 1920,
+          "height": 1080,
+          "margin": 13478400
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba063c00",
+          "stride": 4176,
+          "height": 1984,
+          "yuv420_bytes": 12427776,
+          "margin": 4161024
+        }
+      },
+      "ring_margin": 183824384,
+      "slots": 34,
+      "host_movie": {
+        "frames": 9,
+        "max_error_yuv": [
+          0,
+          0,
+          0
+        ],
+        "level": 51,
+        "fps": 25
+      }
+    },
+    {
+      "layout": {
+        "width": 4176,
+        "height": 2176,
+        "pitch": 4320,
+        "delta": 9486848,
+        "slot": 14230528,
+        "macroblocks": 35496,
+        "pitch_over_4095": true,
+        "slot_over_16MiB": false,
+        "y_to_uv_margin": 86544,
+        "uv_tail_margin": 43536,
+        "row_margin": 16
+      },
+      "original": {
+        "output": [
+          4176,
+          2176
+        ],
+        "driver_type": 2,
+        "step": 4320,
+        "slot": 14230528,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x9050",
+          "0xe04": "0x880",
+          "0x480": "0x400010e0",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x8aa8",
+          "0xc84": "0x4ccc",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 51,
+        "c80": 35496,
+        "blocks": 35496,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 35496,
+          "per_second": 887400,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "aligned": {
+        "output": [
+          4176,
+          2176
+        ],
+        "driver_type": 2,
+        "step": 4320,
+        "slot": 14230528,
+        "reads": [
+          [
+            "start",
+            "0x4f0"
+          ],
+          [
+            "start",
+            "0x490"
+          ],
+          [
+            "start",
+            "0x498"
+          ],
+          [
+            "nal",
+            "0xea4"
+          ],
+          [
+            "stop",
+            "0x4ac"
+          ],
+          [
+            "stop",
+            "0x4a4"
+          ]
+        ],
+        "hits": [
+          "0x102ab4c0",
+          "0x102aac10",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356",
+          "0x10293552",
+          "0x104d5356"
+        ],
+        "regs": {
+          "0xe00": "0x9050",
+          "0xe04": "0x880",
+          "0x480": "0x400010e0",
+          "0x440": "0x3000",
+          "0x454": "0x2",
+          "0xc80": "0x8aa8",
+          "0xc84": "0x4ccc",
+          "0xc88": "0x0"
+        },
+        "callbacks": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "signals": [
+          "0x40"
+        ],
+        "nal": [
+          1,
+          5,
+          74565,
+          "0x8af00080"
+        ],
+        "level": 51,
+        "c80": 35496,
+        "blocks": 35496,
+        "difference": 0,
+        "exact_3_2": false,
+        "aligned": true,
+        "budget": {
+          "blocks": 35496,
+          "per_second": 887400,
+          "exceeds_51_frame": false,
+          "exceeds_51_rate": false,
+          "exceeds_52_frame": false
+        }
+      },
+      "stock_refs": {
+        "width": 4176,
+        "height": 2176,
+        "pitch": 4320,
+        "moved": false,
+        "refs": [
+          "0xf5553400",
+          "0xf6130c00"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf6130c00",
+          "0x24070480": "0x400010e0"
+        },
+        "packed_input_bytes": 14100480,
+        "packed_input_hex": "0xd72800",
+        "available_bytes": [
+          12441600,
+          12441600
+        ],
+        "assumed_tight_ref_bytes": 13630464,
+        "assumed_tight_margin": [
+          -1188864,
+          -1188864
+        ],
+        "pitch_based_margin": [
+          -1658880,
+          -1658880
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 4176,
+          "index": 1,
+          "stride": 1920,
+          "height": 1080,
+          "margin": 13478400
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba127800",
+          "stride": 4176,
+          "height": 2176,
+          "yuv420_bytes": 13630464,
+          "margin": 2958336
+        }
+      },
+      "moved_refs": {
+        "width": 4176,
+        "height": 2176,
+        "pitch": 4320,
+        "moved": true,
+        "refs": [
+          "0xf5553400",
+          "0xf236b000"
+        ],
+        "avc_mmio": {
+          "0x24070404": "0xf5553400",
+          "0x24070408": "0xf236b000",
+          "0x24070480": "0x400010e0"
+        },
+        "packed_input_bytes": 14100480,
+        "packed_input_hex": "0xd72800",
+        "available_bytes": [
+          24883200,
+          35695616
+        ],
+        "assumed_tight_ref_bytes": 13630464,
+        "assumed_tight_margin": [
+          11252736,
+          22065152
+        ],
+        "pitch_based_margin": [
+          10782720,
+          21595136
+        ],
+        "pool_2e_if_caller_width_equals_output": {
+          "caller_width": 4176,
+          "index": 1,
+          "stride": 1920,
+          "height": 1080,
+          "margin": 13478400
+        },
+        "pool_2e": {
+          "slot": 16588800,
+          "base": "0xb987d000",
+          "chroma": "0xba127800",
+          "stride": 4176,
+          "height": 2176,
+          "yuv420_bytes": 13630464,
+          "margin": 2958336
+        }
+      },
+      "ring_margin": 141522944,
+      "slots": 34,
+      "host_movie": {
+        "frames": 9,
+        "max_error_yuv": [
+          0,
+          0,
+          0
+        ],
+        "level": 51,
+        "fps": 25
+      }
+    }
+  ],
+  "boundary": [
+    {
+      "output": [
+        3840,
+        1984
+      ],
+      "level": 41,
+      "blocks": 29760,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x8f00",
+        "0xe04": "0x7c0",
+        "0x480": "0x40000f90",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x7440",
+        "0xc84": "0x1333",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        3840,
+        2144
+      ],
+      "level": 41,
+      "blocks": 32160,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x8f00",
+        "0xe04": "0x860",
+        "0x480": "0x40000f90",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x7da0",
+        "0xc84": "0x1333",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        3840,
+        2160
+      ],
+      "level": 51,
+      "blocks": 32400,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x8f00",
+        "0xe04": "0x870",
+        "0x480": "0x40000f90",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x7e90",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        3840,
+        2176
+      ],
+      "level": 51,
+      "blocks": 32640,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x8f00",
+        "0xe04": "0x880",
+        "0x480": "0x40000f90",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x7f80",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        3840,
+        2784
+      ],
+      "level": 51,
+      "blocks": 41760,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x8f00",
+        "0xe04": "0xae0",
+        "0x480": "0x40000f90",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xa320",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        4176,
+        1984
+      ],
+      "level": 41,
+      "blocks": 32364,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x9050",
+        "0xe04": "0x7c0",
+        "0x480": "0x400010e0",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x7e6c",
+        "0xc84": "0x1333",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        4176,
+        2144
+      ],
+      "level": 41,
+      "blocks": 34974,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x9050",
+        "0xe04": "0x860",
+        "0x480": "0x400010e0",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x889e",
+        "0xc84": "0x1333",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        4176,
+        2160
+      ],
+      "level": 51,
+      "blocks": 35235,
+      "difference": -1,
+      "regs": {
+        "0xe00": "0x9050",
+        "0xe04": "0x870",
+        "0x480": "0x400010e0",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x89a2",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        4176,
+        2176
+      ],
+      "level": 51,
+      "blocks": 35496,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x9050",
+        "0xe04": "0x880",
+        "0x480": "0x400010e0",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0x8aa8",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      }
+    },
+    {
+      "output": [
+        4176,
+        2784
+      ],
+      "level": 51,
+      "blocks": 45414,
+      "difference": 0,
+      "regs": {
+        "0xe00": "0x9050",
+        "0xe04": "0xae0",
+        "0x480": "0x400010e0",
+        "0x440": "0x3000",
+        "0x454": "0x2",
+        "0xc80": "0xb166",
+        "0xc84": "0x4ccc",
+        "0xc88": "0x0"
+      }
+    }
+  ],
+  "scope": "Separate WI runs with synthetic IRQs, model x264 from padded test NV12, host FFmpeg mux. No IIP, camera, live DMA, WI mux or timing proof."
+}

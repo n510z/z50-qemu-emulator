@@ -1,0 +1,35 @@
+Z50_PPC_FRAME seq=1 phase=0 bank0_edge=0x21 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=1 bank0_edge=0x8 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=2 bank0_edge=0x10 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=1 phase=3 bank0_edge=0x40 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_PREROLL active=1 seq=1 period_ns=40000000 hypothesis=1
+Z50_PPC_PREROLL active=0 seq=2 period_ns=40000000 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=0 bank0_edge=0x21 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=1 bank0_edge=0x8 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=2 bank0_edge=0x10 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_FRAME seq=30 phase=3 bank0_edge=0x40 set=0x0 enable0=0x0 unacked_before=0x0 bank7=0x0 hypothesis=1
+Z50_PPC_PREROLL active=1 seq=36 period_ns=40000000 hypothesis=1
+Z50_PPC_PREROLL active=0 seq=37 period_ns=40000000 hypothesis=1
+Z50_PPC_PREROLL active=1 seq=38 period_ns=40000000 hypothesis=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=1 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=2 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=3 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=4 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=5 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=6 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=7 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=0 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=1 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=2 mask=2 valid=1ff dirty=4 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=3 mask=2 valid=1fd dirty=2 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=4 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=5 mask=2 valid=1ff dirty=0 fresh=0
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=6 mask=2 valid=1ff dirty=2 fresh=1
+Z50_IIP_ROW seq=28 ch=0 bank=0 row=7 mask=2 valid=1ff dirty=0 fresh=0
+...
+----------------------------------------------------------------------
+Ran 3 tests in 7.839s
+
+OK
+Prepared experimental Z50 QEMU overlay
+Prepared experimental Z50 QEMU overlay

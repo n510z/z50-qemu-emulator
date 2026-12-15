@@ -1,0 +1,173 @@
+{
+  "schema": 2,
+  "kind": "record_capture",
+  "outcome": "error",
+  "snapshots": [],
+  "steps": [],
+  "memory_read_only": false,
+  "snapshot_atomic": false,
+  "recording_verified": false,
+  "firmware_written": false,
+  "restoration": [],
+  "host_started_utc": "2026-11-08T11:42:15.456497+00:00",
+  "camera": {
+    "model": "Z 50",
+    "version": "V2.60"
+  },
+  "debugger": {
+    "build": "S70R",
+    "magic": "0x53373052",
+    "gate": 1,
+    "gate_setting": "0x158e",
+    "gate_predicate_has_camera_evidence": true
+  },
+  "properties_original": {
+    "0xd1a6": 1,
+    "0xd1a2": 1,
+    "0xd0a0": 2,
+    "0xd0a4": 0,
+    "0xd1f0": 1
+  },
+  "error": "RuntimeError('Require video mode with Live View initially stopped; do not interrupt an existing session')",
+  "properties_final": {
+    "0xd1a6": 1,
+    "0xd1a2": 1,
+    "0xd0a0": 2,
+    "0xd0a4": 0,
+    "0xd1f0": 1
+  },
+  "settings_restored": true,
+  "transactions": [
+    {
+      "utc": "2026-11-08T11:42:15.479291+00:00",
+      "operation": "0x94fd",
+      "params": [
+        65249,
+        0,
+        0,
+        0,
+        0
+      ],
+      "response": 8193,
+      "response_params": [
+        8193,
+        1396125778,
+        1,
+        0,
+        0
+      ],
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "utc": "2026-11-08T11:42:15.487684+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.494555+00:00",
+      "operation": "0x1015",
+      "params": [
+        53666
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.507689+00:00",
+      "operation": "0x1015",
+      "params": [
+        53408
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.512078+00:00",
+      "operation": "0x1015",
+      "params": [
+        53412
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 4,
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.521123+00:00",
+      "operation": "0x1015",
+      "params": [
+        53744
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.525523+00:00",
+      "operation": "0x1015",
+      "params": [
+        53670
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.543699+00:00",
+      "operation": "0x1015",
+      "params": [
+        53666
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.547995+00:00",
+      "operation": "0x1015",
+      "params": [
+        53408
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.556113+00:00",
+      "operation": "0x1015",
+      "params": [
+        53412
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 4,
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "utc": "2026-11-08T11:42:15.558351+00:00",
+      "operation": "0x1015",
+      "params": [
+        53744
+      ],
+      "response": 8193,
+      "response_params": [],
+      "bytes": 1,
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    }
+  ]
+}

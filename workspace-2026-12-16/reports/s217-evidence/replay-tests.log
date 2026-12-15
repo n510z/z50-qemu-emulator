@@ -1,0 +1,22 @@
+test_bad_sample (test_s215_counters.CountersTest.test_bad_sample) ... ok
+test_emulated_bank_lead (test_s215_counters.CountersTest.test_emulated_bank_lead) ... ok
+test_one_missing (test_s215_counters.CountersTest.test_one_missing) ... ok
+test_physical_replay (test_s215_counters.CountersTest.test_physical_replay) ... ok
+test_descriptor_origin (test_s215_planes.Planes.test_descriptor_origin) ... ok
+test_end_slots (test_s215_planes.Planes.test_end_slots) ... ok
+test_narrow_register (test_s215_planes.Planes.test_narrow_register) ... ok
+test_staged (test_s215_planes.Planes.test_staged) ... ok
+test_wrong_origin (test_s215_planes.Planes.test_wrong_origin) ... ok
+test_control_episode (test_s215_trace.Trace.test_control_episode) ... ok
+test_full_pipeline_vs_decoded_mov (test_s215_trace.Trace.test_full_pipeline_vs_decoded_mov) ... ok
+test_instruction (test_s215_trace.Trace.test_instruction) ... ok
+test_invalid_schedule (test_s215_trace.Trace.test_invalid_schedule) ... ok
+test_measured_div1 (test_s215_trace.Trace.test_measured_div1) ... ok
+test_no_null_read (test_s215_trace.Trace.test_no_null_read) ... ok
+test_pointer_period (test_s215_trace.Trace.test_pointer_period) ... ok
+test_stall (test_s215_trace.Trace.test_stall) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 37.997s
+
+OK

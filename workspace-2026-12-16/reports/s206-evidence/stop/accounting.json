@@ -1,0 +1,80 @@
+{
+  "25-boot-fault": {
+    "outcome": "unknown",
+    "reason": "Expected one REC and one STOP"
+  },
+  "25-boot-timeout": {
+    "outcome": "unknown",
+    "reason": "Expected one REC and one STOP"
+  },
+  "25-control": {
+    "rec_pending": 3,
+    "reset_pending": 0,
+    "first_encoder_gap": 0,
+    "drain_pending": 2,
+    "drain_jobs": 2,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 66.641
+  },
+  "25-native/qemu": {
+    "rec_pending": 6,
+    "reset_pending": 0,
+    "first_encoder_gap": 0,
+    "drain_pending": 2,
+    "drain_jobs": 2,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 125.438
+  },
+  "25-paced/qemu": {
+    "rec_pending": 2,
+    "reset_pending": 0,
+    "first_encoder_gap": 0,
+    "drain_pending": 2,
+    "drain_jobs": 2,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 124.875
+  },
+  "25-restored/qemu": {
+    "rec_pending": 6,
+    "reset_pending": 0,
+    "first_encoder_gap": 0,
+    "drain_pending": 3,
+    "drain_jobs": 3,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 87.516
+  },
+  "25-restored-paced/qemu": {
+    "rec_pending": 3,
+    "reset_pending": 0,
+    "first_encoder_gap": 0,
+    "drain_pending": 2,
+    "drain_jobs": 2,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 69.593
+  },
+  "25-selector/qemu": {
+    "rec_pending": 8,
+    "reset_pending": 0,
+    "first_encoder_gap": 0,
+    "drain_pending": 3,
+    "drain_jobs": 3,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 52.828
+  },
+  "25-stop-wait": {
+    "rec_pending": 12,
+    "reset_pending": 1,
+    "first_encoder_gap": 1,
+    "drain_pending": 3,
+    "drain_jobs": 2,
+    "drain_gap": 1,
+    "outcome": "pending_after_drain",
+    "observed_after_drain_s": 447.781
+  }
+}

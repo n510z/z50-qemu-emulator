@@ -1,0 +1,63 @@
+{
+  "ages": {
+    "6": 1,
+    "7": 11,
+    "8": 13,
+    "9": 13,
+    "10": 14,
+    "11": 2
+  },
+  "frames": 54,
+  "anomalies": [],
+  "unused_preloads": [
+    {
+      "frame": 30,
+      "old_order": 0,
+      "new_order": 30,
+      "y": "8af00080"
+    }
+  ],
+  "wi_inputs": {
+    "matched": 54,
+    "unused_after_stop": 6,
+    "duplicates": []
+  },
+  "guest_reads": {
+    "max_phase_ns": 428224,
+    "end_phase_ns": -6752,
+    "outliers": [
+      {
+        "frame": 33,
+        "error_ns": 422664
+      },
+      {
+        "frame": 34,
+        "error_ns": -409720
+      }
+    ]
+  },
+  "stop": {
+    "rec_pending": 3,
+    "reset_pending": 0,
+    "first_encoder_gap": 0,
+    "drain_pending": 2,
+    "drain_jobs": 2,
+    "drain_gap": 0,
+    "outcome": "lv_return",
+    "observed_after_drain_s": 52.219
+  },
+  "released": true,
+  "attempts": 1,
+  "fps": 25,
+  "seconds": 2.16,
+  "qemu": "74923d0f23d3c1a9ed786bb44d7368639a33443f6ac8657c3e1feccd0465a9ca",
+  "guest": "4daf73d0dec78b2914877f1eb473f0bf80909a86fa9012957ed583f28ce23d46",
+  "mov": "6f56862b9d3544df52176d6e95f952f554df4f912b9ffceb440f82aba1ccf97b",
+  "preview_ns": "66666668",
+  "cpu_shift": "3",
+  "movie_and_input_verified": true,
+  "failures": [
+    "virtual_interval"
+  ],
+  "passed": false
+}

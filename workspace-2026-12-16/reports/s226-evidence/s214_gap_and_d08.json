@@ -1,0 +1,263 @@
+{
+  "wi_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "s214_physical_forensics": {
+    "samples_total": 26,
+    "frozen_workers_all_26": true,
+    "frozen_request_all_26": true,
+    "pending_minus_sequence_values": [
+      3,
+      4
+    ],
+    "pending_minus_sequence_hist": {
+      "3": 24,
+      "4": 2
+    },
+    "zero_pending_decrements_consistent": true,
+    "live_iip_dequeues_without_pending_dec": [
+      {
+        "t0": 0.391,
+        "t1": 0.563,
+        "seq": [
+          76,
+          76
+        ],
+        "pending": [
+          79,
+          79
+        ],
+        "iip": [
+          61,
+          60
+        ],
+        "gap": [
+          18,
+          19
+        ]
+      }
+    ],
+    "sequential_usb_poll_inversions": [
+      {
+        "t0": 4.875,
+        "t1": 5.344,
+        "d_pending": 2,
+        "d_iip": 3,
+        "gap": [
+          24,
+          23
+        ]
+      },
+      {
+        "t0": 8.547,
+        "t1": 9.032,
+        "d_pending": 2,
+        "d_iip": 3,
+        "gap": [
+          28,
+          27
+        ]
+      }
+    ],
+    "ols_rates_hz": {
+      "sequence": 4.869801,
+      "pending": 4.877513,
+      "iip": 3.884043,
+      "pending_minus_iip": 0.99347,
+      "attempt": 4.832704,
+      "output_notification": 24.887211,
+      "mov_frames": 24.568324
+    },
+    "implied_iip_drain_period_s": 1.0066,
+    "mov_audio_stereo_pairs_per_frame": [
+      1920.0
+    ],
+    "iip_eventflag_patterns": [
+      "0x25600000",
+      "0x65600000"
+    ],
+    "final_pending_before_usb_loss": 126,
+    "usb_error": "WPD command HRESULT 0x800701B1"
+  },
+  "unicorn_models": {
+    "model_A_slow_iip_only": {
+      "final": {
+        "pending": 101,
+        "iip": 101,
+        "gap": 0
+      },
+      "matches_s214_gap_28": false,
+      "verdict": "FALSIFIED: slow IIP with normal bit-1 release keeps gap == 0 even at depth 100+"
+    },
+    "model_B_stalled_bit1_plus_1hz_iip_dequeue": {
+      "milestones": {
+        "seq_25": {
+          "pending": 28,
+          "iip": 20,
+          "gap": 8,
+          "sequence": 25,
+          "pending_minus_sequence": 3
+        },
+        "seq_74": {
+          "pending": 77,
+          "iip": 59,
+          "gap": 18,
+          "sequence": 74,
+          "pending_minus_sequence": 3
+        },
+        "seq_123": {
+          "pending": 126,
+          "iip": 98,
+          "gap": 28,
+          "sequence": 123,
+          "pending_minus_sequence": 3
+        }
+      },
+      "final": {
+        "pending": 126,
+        "iip": 98,
+        "gap": 28
+      },
+      "matches_s214_exact": true,
+      "verdict": "CONSISTENT: reproduces seq=25/74/123, pending=28/77/126, iip=20/59/98, gap=8/18/28, and pending-seq=3 natively in EG1630WI.BIN"
+    },
+    "model_C_bounded_bit1_delay": {
+      "final": {
+        "pending": 104,
+        "iip": 99,
+        "gap": 5,
+        "max_gap": 5
+      },
+      "matches_s214_gap_28": false,
+      "verdict": "FALSIFIED unless delay >= entire 20s recording (i.e. effective stall/leak), because pending-seq stays 3 with 0 decrements"
+    }
+  },
+  "avc_d08_8bit_width_check": [
+    {
+      "mode": "UHD 4K (stock)",
+      "size": [
+        3840,
+        2160
+      ],
+      "w_mb": 240,
+      "h_mb": 135,
+      "w_mb_minus_1_hex": "0xef",
+      "overflows_8bit_w_mb": false,
+      "d08_reg_8bit": "0x86ef",
+      "decoded_w_mb": 240,
+      "true_yuv420_bytes": 12441600,
+      "fun_104d5842_computed_bytes": 12441600,
+      "size_match": true
+    },
+    {
+      "mode": "Guard Open Gate",
+      "size": [
+        3840,
+        2560
+      ],
+      "w_mb": 240,
+      "h_mb": 160,
+      "w_mb_minus_1_hex": "0xef",
+      "overflows_8bit_w_mb": false,
+      "d08_reg_8bit": "0x9fef",
+      "decoded_w_mb": 240,
+      "true_yuv420_bytes": 14745600,
+      "fun_104d5842_computed_bytes": 14745600,
+      "size_match": true
+    },
+    {
+      "mode": "S208 width1",
+      "size": [
+        4080,
+        2720
+      ],
+      "w_mb": 255,
+      "h_mb": 170,
+      "w_mb_minus_1_hex": "0xfe",
+      "overflows_8bit_w_mb": false,
+      "d08_reg_8bit": "0xa9fe",
+      "decoded_w_mb": 255,
+      "true_yuv420_bytes": 16646400,
+      "fun_104d5842_computed_bytes": 16646400,
+      "size_match": true
+    },
+    {
+      "mode": "Alt Open Gate 4096x2720",
+      "size": [
+        4096,
+        2720
+      ],
+      "w_mb": 256,
+      "h_mb": 170,
+      "w_mb_minus_1_hex": "0xff",
+      "overflows_8bit_w_mb": false,
+      "d08_reg_8bit": "0xa9ff",
+      "decoded_w_mb": 256,
+      "true_yuv420_bytes": 16711680,
+      "fun_104d5842_computed_bytes": 16711680,
+      "size_match": true
+    },
+    {
+      "mode": "Alt Open Gate 4096x2736",
+      "size": [
+        4096,
+        2736
+      ],
+      "w_mb": 256,
+      "h_mb": 171,
+      "w_mb_minus_1_hex": "0xff",
+      "overflows_8bit_w_mb": false,
+      "d08_reg_8bit": "0xaaff",
+      "decoded_w_mb": 256,
+      "true_yuv420_bytes": 16809984,
+      "fun_104d5842_computed_bytes": 16809984,
+      "size_match": true
+    },
+    {
+      "mode": "S225 width probe 4176x1984",
+      "size": [
+        4176,
+        1984
+      ],
+      "w_mb": 261,
+      "h_mb": 124,
+      "w_mb_minus_1_hex": "0x104",
+      "overflows_8bit_w_mb": true,
+      "d08_reg_8bit": "0x7b04",
+      "decoded_w_mb": 5,
+      "true_yuv420_bytes": 12427776,
+      "fun_104d5842_computed_bytes": 238080,
+      "size_match": false
+    },
+    {
+      "mode": "S225 width probe 4176x2176",
+      "size": [
+        4176,
+        2176
+      ],
+      "w_mb": 261,
+      "h_mb": 136,
+      "w_mb_minus_1_hex": "0x104",
+      "overflows_8bit_w_mb": true,
+      "d08_reg_8bit": "0x8704",
+      "decoded_w_mb": 5,
+      "true_yuv420_bytes": 13630464,
+      "fun_104d5842_computed_bytes": 261120,
+      "size_match": false
+    },
+    {
+      "mode": "S214 Open Gate 4176x2784",
+      "size": [
+        4176,
+        2784
+      ],
+      "w_mb": 261,
+      "h_mb": 174,
+      "w_mb_minus_1_hex": "0x104",
+      "overflows_8bit_w_mb": true,
+      "d08_reg_8bit": "0xad04",
+      "decoded_w_mb": 5,
+      "true_yuv420_bytes": 17438976,
+      "fun_104d5842_computed_bytes": 334080,
+      "size_match": false
+    }
+  ]
+}

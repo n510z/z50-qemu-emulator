@@ -1,0 +1,157 @@
+{
+ "firmware": "%USERPROFILE%\\Desktop\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+ "usb_transport_modeled": false,
+ "captured_at": "SEND_RESP breakpoint",
+ "transport_stub": "SEND_RESP returns 0 (memory-only patch, EG file untouched)",
+ "gate_setting": "0x158e",
+ "passed": true,
+ "directory": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\ptp-virtual-session-s110",
+ "provenance": {
+  "firmware": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+   "bytes": 31407562,
+   "sha256": "1c3f76fbbc65246ccae8aebc7fbdbeaa65b1385f985e51ede5394838c0fc70db"
+  },
+  "qemu": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 9959660,
+   "sha256": "85cdbafe5c3720cfb73b23fa19d4691d2719204139f88370ed9e691d53cf7dda"
+  },
+  "generator": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 67000,
+   "sha256": "d7a059939f34c2edc526d2100b4e3839e285ca9ab40e73039b3cd9645f64e8bb"
+  },
+  "overlay": {
+   "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 205568,
+   "sha256": "b4aec9bb23a3448a7c3d67b8ff389f9ca12a179145ce98f9afba9a0c8999f0f7"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 205568,
+    "sha256": "b4aec9bb23a3448a7c3d67b8ff389f9ca12a179145ce98f9afba9a0c8999f0f7"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 10785,
+    "sha256": "027a4065662c1c46425dd33cc3487bdf71fce3d8e13b52796d6214fd2923cdca"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4246,
+    "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 8104,
+    "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 84394,
+    "sha256": "a24beb730a589502459c00eb03f034b14002ec1458a2eb308f703f0aed0261be"
+   },
+   {
+    "path": "%USERPROFILE%\\Desktop\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": true,
+  "source_matches_build_manifest": true,
+  "command": [
+   "%USERPROFILE%\\Desktop\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\ptp-virtual-session-s110\\uart.log",
+   "-bios",
+   "%USERPROFILE%\\Desktop\\emulator\\output\\usb-debug-s70r\\EG1630UC.BIN",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:59352",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\sd-lab.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\ptp-virtual-session-s110\\graphics",
+   "Z50_RESEARCH_SHA256": "1c3f76fbbc65246ccae8aebc7fbdbeaa65b1385f985e51ede5394838c0fc70db",
+   "Z50_RESEARCH_LENGTH": "31407562"
+  }
+ },
+ "gate_value": 0,
+ "range_checker": {
+  "eg_pass": 1,
+  "block2016_refused": 0,
+  "ok": true
+ },
+ "lookup": {
+  "f02d_found": true,
+  "fd01_refused": true,
+  "f02d": "0x1138a314",
+  "fd01": "0x0"
+ },
+ "stub_readback": "00204770",
+ "req_readback": "200000000100fd9451000000e1fe000000000000000000000000000000000000",
+ "FEE1": {
+  "ret": null,
+  "params": [
+   "0x2001",
+   "0x53373052",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "status": "responded_then_blocked",
+  "params_addr": "0xc512f980",
+  "read_error": null,
+  "ok": true
+ },
+ "FEE2": {
+  "ret": null,
+  "params": null,
+  "status": "no_response (service race)",
+  "gate_response_uncaptured": true
+ },
+ "FEE0_begin": {
+  "ret": null,
+  "params": null,
+  "status": "no_response (service race)",
+  "gate_response_uncaptured": true
+ },
+ "outcome": "completed",
+ "guest_faults": {
+  "source": "%USERPROFILE%\\Desktop\\emulator\\emulator\\.local\\ptp-virtual-session-s110\\uart.log",
+  "exceptions": [],
+  "scope": "native UART exception markers only; absence is not proof of successful execution"
+ }
+}

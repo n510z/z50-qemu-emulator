@@ -1,0 +1,58 @@
+{
+ "camera_layout": {
+  "osd": "720x480 0x30006",
+  "live": "720x404 NV12 stride 768",
+  "position": "0x260000"
+ },
+ "gadget": "01607047",
+ "lcd_before": {
+  "0x110": 0,
+  "0x2110": 0,
+  "0x2204": 0
+ },
+ "planes_written_s": 0.7,
+ "lcd_after": {
+  "0x200": "0x300004",
+  "0x204": "0x19402d0",
+  "0x210": "0xf4400000",
+  "0x220": "0xf4500000",
+  "0x240": "0x300",
+  "0x250": "0x300",
+  "0x260": "0x0",
+  "0x600": "0x260000",
+  "0x2200": "0x30006",
+  "0x2204": "0x1e002d0",
+  "0x2440": "0xf4000000",
+  "0x24c0": "0xf4200000",
+  "0x2500": "0x5a0",
+  "0x2540": "0x2d0",
+  "0x110": "0x1",
+  "0x2110": "0x1"
+ },
+ "frames": {
+  "overlay+live": {
+   "size": [
+    720,
+    480
+   ],
+   "pixels": 345600,
+   "mismatched": 0,
+   "first": null
+  },
+  "overlay-only": {
+   "size": [
+    720,
+    480
+   ],
+   "pixels": 345600,
+   "mismatched": 0,
+   "first": null
+  }
+ },
+ "scanout_log": [
+  "Z50_LCD_SCANOUT frame=1 layout=camera overlay=0xf4000000 alpha=0xf4200000 size=720x480 live=1 live_y=0xf4400000 live_uv=0xf4500000 live_size=720x404 position=0,38 bit_accurate=0",
+  "Z50_LCD_SCANOUT frame=31 layout=camera overlay=0xf4000000 alpha=0xf4200000 size=720x480 live=0 live_y=0xf4400000 live_uv=0xf4500000 live_size=720x404 position=0,38 bit_accurate=0"
+ ],
+ "directory": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\lcd-camera-layout-s154-20261212-042323-539933",
+ "passed": true
+}

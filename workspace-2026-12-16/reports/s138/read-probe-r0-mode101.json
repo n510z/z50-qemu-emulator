@@ -1,0 +1,668 @@
+{
+  "firmware": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\diag-s138-read\\EG1630WR.BIN",
+  "firmware_sha256": "db5000401d14ed57016ea60b3b76acf64f8474bdbfdcf98da4ddb85a6cdcfca1",
+  "fixture": "Debugger calls logger with synthetic descriptor from existing task on CPU 02",
+  "kernel_stubs": [],
+  "file_stubs": [],
+  "capture_pipeline_executed": false,
+  "movie_written": false,
+  "hits": [
+    {
+      "r0": "0xc512f8e0",
+      "r1": "0x00000000",
+      "r2": "0x0000558f",
+      "r3": "0x00000001",
+      "r12": "0x80520100",
+      "r13": "0xc512f8e0",
+      "r14": "0x100200ac",
+      "r15": "0x11e179a4",
+      "stage": "spawner entry"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00000030",
+      "r2": "0x0000558f",
+      "r3": "0x00000001",
+      "r12": "0x10173019",
+      "r13": "0xc512f858",
+      "r14": "0x100200ac",
+      "r15": "0x11e179b4",
+      "stage": "payload call",
+      "target": "0x10173018"
+    },
+    {
+      "r0": "0xc512f888",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc512f858",
+      "r14": "0x11e179b7",
+      "r15": "0x11e179b6",
+      "stage": "payload call returned",
+      "returned_from": "0x10173018"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x11e17784",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3643",
+      "r13": "0xc512f858",
+      "r14": "0x11e179b7",
+      "r15": "0x11e179c8",
+      "stage": "payload call",
+      "target": "0x102e3642",
+      "path": "A:\\WDSRC.BIN"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x11e17784",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3643",
+      "r13": "0xc512f858",
+      "r14": "0x11e179cb",
+      "r15": "0x11e179ca",
+      "stage": "payload call returned",
+      "returned_from": "0x102e3642"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00000301",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3647",
+      "r13": "0xc512f858",
+      "r14": "0x11e179cb",
+      "r15": "0x11e179da",
+      "stage": "payload call",
+      "target": "0x102e3646"
+    },
+    {
+      "r0": "0x04390080",
+      "r1": "0x00000301",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x80240200",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e179dc",
+      "stage": "payload call returned",
+      "returned_from": "0x102e3646"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x11e177a4",
+      "r2": "0x00000200",
+      "r3": "0xc512f8b8",
+      "r12": "0x102924fb",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e179f4",
+      "stage": "payload call",
+      "target": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x80240200",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e179f6",
+      "stage": "payload call returned",
+      "returned_from": "0x102924fa"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x102e36d3",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e17a00",
+      "stage": "payload call",
+      "target": "0x102e36d2"
+    },
+    {
+      "r0": "0x04390080",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0xc512f870",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a03",
+      "r15": "0x11e17a02",
+      "stage": "payload call returned",
+      "returned_from": "0x102e36d2"
+    },
+    {
+      "r0": "0x00000200",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x10172349",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a03",
+      "r15": "0x11e17a10",
+      "stage": "payload call",
+      "target": "0x10172348"
+    },
+    {
+      "r0": "0xc2b4d870",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0xc2b4d870",
+      "r12": "0x80470400",
+      "r13": "0xc512f858",
+      "r14": "0x101723ff",
+      "r15": "0x11e17a12",
+      "stage": "payload call returned",
+      "returned_from": "0x10172348"
+    },
+    {
+      "r0": "0xc2b4d870",
+      "r1": "0x00000200",
+      "r2": "0x60000013",
+      "r3": "0xc2b4d870",
+      "r12": "0x10173019",
+      "r13": "0xc512f858",
+      "r14": "0x101723ff",
+      "r15": "0x11e17a22",
+      "stage": "payload call",
+      "target": "0x10173018"
+    },
+    {
+      "r0": "0xc2b4da70",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a25",
+      "r15": "0x11e17a24",
+      "stage": "payload call returned",
+      "returned_from": "0x10173018"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00000030",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x10173019",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a25",
+      "r15": "0x11e17a30",
+      "stage": "payload call",
+      "target": "0x10173018"
+    },
+    {
+      "r0": "0xc512f888",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a33",
+      "r15": "0x11e17a32",
+      "stage": "payload call returned",
+      "returned_from": "0x10173018"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x11e17784",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3643",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a33",
+      "r15": "0x11e17a48",
+      "stage": "payload call",
+      "target": "0x102e3642",
+      "path": "A:\\WDSRC.BIN"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x11e17784",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3643",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a4b",
+      "r15": "0x11e17a4a",
+      "stage": "payload call returned",
+      "returned_from": "0x102e3642"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00000101",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3647",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a4b",
+      "r15": "0x11e17a5a",
+      "stage": "payload call",
+      "target": "0x102e3646"
+    },
+    {
+      "r0": "0x0439008c",
+      "r1": "0x80000002",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x80240200",
+      "r13": "0xc512f858",
+      "r14": "0x102e35c7",
+      "r15": "0x11e17a5c",
+      "stage": "payload call returned",
+      "returned_from": "0x102e3646"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0xc2b4d870",
+      "r2": "0x00000200",
+      "r3": "0xc512f8b8",
+      "r12": "0x102e37b9",
+      "r13": "0xc512f858",
+      "r14": "0x102e35c7",
+      "r15": "0x11e17a70",
+      "stage": "payload call",
+      "target": "0x102e37b8"
+    },
+    {
+      "r0": "0x04390089",
+      "r1": "0x00001000",
+      "r2": "0x7fffff9f",
+      "r3": "0x00001fc0",
+      "r12": "0x80240200",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a73",
+      "r15": "0x11e17a72",
+      "stage": "payload call returned",
+      "returned_from": "0x102e37b8"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00001000",
+      "r2": "0x7fffff9f",
+      "r3": "0x00001fc0",
+      "r12": "0x102e36d3",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a73",
+      "r15": "0x11e17a7e",
+      "stage": "payload call",
+      "target": "0x102e36d2"
+    },
+    {
+      "r0": "0x04390089",
+      "r1": "0x00001000",
+      "r2": "0x7fffff9f",
+      "r3": "0x00001fc0",
+      "r12": "0xc512f870",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a81",
+      "r15": "0x11e17a80",
+      "stage": "payload call returned",
+      "returned_from": "0x102e36d2"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00000030",
+      "r2": "0x7fffff9f",
+      "r3": "0x00001fc0",
+      "r12": "0x10173019",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a81",
+      "r15": "0x11e17a92",
+      "stage": "payload call",
+      "target": "0x10173018"
+    },
+    {
+      "r0": "0xc512f888",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x00000000",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a95",
+      "r15": "0x11e17a94",
+      "stage": "payload call returned",
+      "returned_from": "0x10173018"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x11e17794",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3643",
+      "r13": "0xc512f858",
+      "r14": "0x11e17a95",
+      "r15": "0x11e17aac",
+      "stage": "payload call",
+      "target": "0x102e3642",
+      "path": "A:\\WDCPY.BIN"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x11e17794",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3643",
+      "r13": "0xc512f858",
+      "r14": "0x11e17aaf",
+      "r15": "0x11e17aae",
+      "stage": "payload call returned",
+      "returned_from": "0x102e3642"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00000301",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x102e3647",
+      "r13": "0xc512f858",
+      "r14": "0x11e17aaf",
+      "r15": "0x11e17abe",
+      "stage": "payload call",
+      "target": "0x102e3646"
+    },
+    {
+      "r0": "0x04390080",
+      "r1": "0x00000301",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x80240200",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e17ac0",
+      "stage": "payload call returned",
+      "returned_from": "0x102e3646"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0xc512f8a0",
+      "r2": "0x0000000c",
+      "r3": "0xc512f8b8",
+      "r12": "0x102924fb",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e17ad0",
+      "stage": "payload call",
+      "target": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x80240200",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e17ad2",
+      "stage": "payload call returned",
+      "returned_from": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0xc2b4d870",
+      "r2": "0x00000200",
+      "r3": "0xc512f8b8",
+      "r12": "0x102924fb",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e17ae4",
+      "stage": "payload call",
+      "target": "0x102924fa"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x80240200",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e17ae6",
+      "stage": "payload call returned",
+      "returned_from": "0x102924fa"
+    },
+    {
+      "r0": "0xc512f858",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000001",
+      "r12": "0x102e36d3",
+      "r13": "0xc512f858",
+      "r14": "0x101f3dbb",
+      "r15": "0x11e17af0",
+      "stage": "payload call",
+      "target": "0x102e36d2"
+    },
+    {
+      "r0": "0x04390080",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0xc512f870",
+      "r13": "0xc512f858",
+      "r14": "0x11e17af3",
+      "r15": "0x11e17af2",
+      "stage": "payload call returned",
+      "returned_from": "0x102e36d2"
+    },
+    {
+      "r0": "0xc2b4d870",
+      "r1": "0x00000000",
+      "r2": "0x00000000",
+      "r3": "0x00000000",
+      "r12": "0x1017235b",
+      "r13": "0xc512f858",
+      "r14": "0x11e17af3",
+      "r15": "0x11e17afc",
+      "stage": "payload call",
+      "target": "0x1017235a"
+    },
+    {
+      "r0": "0x00000000",
+      "r1": "0x00000000",
+      "r2": "0x60000013",
+      "r3": "0x00000000",
+      "r12": "0x80480200",
+      "r13": "0xc512f858",
+      "r14": "0x11e17aff",
+      "r15": "0x11e17afe",
+      "stage": "payload call returned",
+      "returned_from": "0x1017235a"
+    }
+  ],
+  "synthetic_pixels": false,
+  "directory": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\read-probe",
+  "provenance": {
+    "firmware": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\diag-s138-read\\EG1630WR.BIN",
+      "bytes": 31423238,
+      "sha256": "db5000401d14ed57016ea60b3b76acf64f8474bdbfdcf98da4ddb85a6cdcfca1"
+    },
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 9970143,
+      "sha256": "3cf3878b8d375781aa77b86367c722365abcb7738af13f3b963558fc73075ff0"
+    },
+    "generator": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+      "bytes": 80296,
+      "sha256": "82e903462d6db66a5908a8ac35ab8ba9c0eb601c4a6b1b746ce02423d0c107a0"
+    },
+    "overlay": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 210882,
+      "sha256": "165e4dd6e923191e9cee076cda7ca7280276323ca57920f2bd04e70119ede262"
+    },
+    "python": "3.12.14",
+    "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+    "overlays": [
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+        "bytes": 11928,
+        "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+        "bytes": 210882,
+        "sha256": "165e4dd6e923191e9cee076cda7ca7280276323ca57920f2bd04e70119ede262"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+        "bytes": 10755,
+        "sha256": "c644ab48e170d3ec85247a53a8e0c0fcba4b38545094434cebb0f2e553c06f4f"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+        "bytes": 28417,
+        "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+        "bytes": 4246,
+        "sha256": "28476fb3531ff0eff8d9bc7884308a8f7e801d0ac14a58a7e28cc6f49da6d99e"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+        "bytes": 8104,
+        "sha256": "7c34bb0b7abd75f3ed3e88c9c4e02d182094fb36de9da44ce73170a2d9c8e16b"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+        "bytes": 97360,
+        "sha256": "7e1de3f3aacfdbeb06d60a62aef12a9ba093a0e421c23cbe6eb3985f568a6612"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+        "bytes": 1708,
+        "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+      }
+    ],
+    "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+    "binary_matches_build_manifest": true,
+    "source_matches_build_manifest": false,
+    "command": [
+      "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\read-probe\\uart.log",
+      "-bios",
+      "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\output\\diag-s138-read\\EG1630WR.BIN",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:61830",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors",
+      "-drive",
+      "file=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\read-probe-n7qp0hpu.img,if=sd,format=raw"
+    ],
+    "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\read-probe\\graphics",
+      "Z50_RESEARCH_SHA256": "db5000401d14ed57016ea60b3b76acf64f8474bdbfdcf98da4ddb85a6cdcfca1",
+      "Z50_RESEARCH_LENGTH": "31423238",
+      "Z50_EXMCU_TEST_DEVICE": "1",
+      "Z50_EXMCU_SYSTEM": "1"
+    }
+  },
+  "card_slot_before": "01000000",
+  "spawns": [
+    {
+      "iteration": 0,
+      "return": "0x0"
+    }
+  ],
+  "outcome": "native_probe_completed",
+  "sd_copy": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\read-probe-n7qp0hpu.img",
+  "files_before": [],
+  "files_after": [
+    {
+      "path": "/NIKON001.DSC",
+      "directory": false,
+      "size": 512,
+      "cluster": 3
+    },
+    {
+      "path": "/DCIM",
+      "directory": true,
+      "size": 0,
+      "cluster": 4
+    },
+    {
+      "path": "/NIKON",
+      "directory": true,
+      "size": 0,
+      "cluster": 5
+    },
+    {
+      "path": "/NIKON/Z_50",
+      "directory": true,
+      "size": 0,
+      "cluster": 6
+    },
+    {
+      "path": "/WDSRC.BIN",
+      "directory": false,
+      "size": 512,
+      "cluster": 7
+    },
+    {
+      "path": "/WDCPY.BIN",
+      "directory": false,
+      "size": 524,
+      "cluster": 8
+    }
+  ],
+  "extracted_logs": [
+    {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\read-probe\\WDSRC.BIN",
+      "bytes": 512,
+      "sha256": "c9d8e3352f9f790d8b0be13cb1c18ed7963009888be04acc065ee5efbd934076"
+    },
+    {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\read-probe\\WDCPY.BIN",
+      "bytes": 524,
+      "sha256": "d755e3e1acb33222969fd4e4eeda57b7548b6701a339af1d20c3fcc9183ffe08"
+    }
+  ],
+  "sd_copy_deleted": true,
+  "guest_faults": {
+    "source": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\read-probe\\uart.log",
+    "exceptions": [],
+    "scope": "native UART exception markers only; absence is not proof of successful execution"
+  },
+  "task_body_observed": false,
+  "file_open_observed": true,
+  "task_entries": 0,
+  "exit_delete_calls": 0,
+  "closed_wt_log_verified": false,
+  "cache_contract": {
+    "applies": false
+  },
+  "required_log_passed": false,
+  "logger_outcome": "task_not_started"
+}

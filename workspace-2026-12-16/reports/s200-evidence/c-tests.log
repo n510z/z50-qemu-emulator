@@ -1,0 +1,146 @@
+test_jpeg_dma_and_irq (test_s186_jpeg.JpegTests.test_jpeg_dma_and_irq) ... Z50_JPEG_JOB size=160x90 dst=0xcea73500 bytes=967 synthetic_isp=0
+Z50_JPEG_JOB size=160x90 dst=0xcea73500 bytes=0 synthetic_isp=0
+Z50_JPEG_HUFFMAN original=967 limit=512 optimized=421 ok=1 synthetic_isp=1
+Z50_JPEG_JOB size=160x90 dst=0xcea73500 bytes=421 synthetic_isp=1
+Z50_JPEG_JOB size=160x90 dst=0xffffff00 bytes=0 synthetic_isp=0
+Z50_JPEG_JOB size=160x90 dst=0xcea73500 bytes=967 synthetic_isp=0
+ok
+test_capture_c2_verified_tall (test_s190_readout.MovieReadoutTests.test_capture_c2_verified_tall) ... ok
+test_inconsistent_windows_never_publish_a_crop (test_s190_readout.MovieReadoutTests.test_inconsistent_windows_never_publish_a_crop) ... ok
+test_stock_and_extended_isp (test_s190_readout.MovieReadoutTests.test_stock_and_extended_isp) ... ok
+test_transmitted_and_physical_rows (test_s190_readout.MovieReadoutTests.test_transmitted_and_physical_rows) ... ok
+test_moving_nv12_1080_and_open_gate (test_s189_x264.EncoderTests.test_moving_nv12_1080_and_open_gate) ... Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=10.00 hypothesis=1
+Z50_IIP_VIDEO input=1400x932 frames=1 linear=1 deferred=1
+Z50_FINISH_CHAIN event=start coded_w=1920 coded_h=1080 state=recording
+Z50_H264_STREAM setup=0x00000003 period_ns=100000000 hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=3 mask=8 y=80000000 delta=00202b00
+Z50_IIP_VIDEO_DMA n=1 seq=0 input=0 win=3 y=80000000 uv=80202b00 size=1920x1080 pitch=1952 top=276 rows=3174 sensor=1058 raw=00000000/00000000 deferred=1 submitted=1 order=0 age=0 repeat=0 replaced_unread=0
+Z50_H264_TIMING coded=1920x1080 fps=60000/1001
+Z50_H264_NV12 frame=0 y=80000000 uv=80202b00 stride=1952 pitch480=400007a0 e08=00000000 sample=69/128/128 bytes=96496
+Z50_H264_ENCODE frame=0 size=1920x1080 mb=8160 mbs_sec=81600 au_bytes=96496 mode=X264_IDR silicon_budget=OK hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=1 slot=3 mask=8 y=80000000 delta=00202b00
+Z50_IIP_VIDEO_DMA n=2 seq=0 input=0 win=3 y=80000000 uv=80202b00 size=1920x1080 pitch=1952 top=276 rows=3174 sensor=1058 raw=00000000/00000000 deferred=1 submitted=1 order=1 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=1 y=80000000 uv=80202b00 stride=1952 pitch480=400007a0 e08=00000000 sample=69/128/128 bytes=74
+Z50_IIP_VIDEO_SLOT seq=0 row=2 slot=3 mask=8 y=80000000 delta=00202b00
+Z50_IIP_VIDEO_DMA n=3 seq=0 input=0 win=3 y=80000000 uv=80202b00 size=1920x1080 pitch=1952 top=276 rows=3174 sensor=1058 raw=00000000/00000000 deferred=1 submitted=1 order=2 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=2 y=80000000 uv=80202b00 stride=1952 pitch480=400007a0 e08=00000000 sample=69/128/128 bytes=303
+Z50_H264_STOP frames=3 bank=1 bank_off=0x17a49 hypothesis=1
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=10.00 hypothesis=1
+Z50_IIP_VIDEO input=1400x932 frames=1 linear=1 deferred=1
+Z50_FINISH_CHAIN event=start coded_w=3248 coded_h=1080 state=recording
+Z50_H264_STREAM setup=0x00000003 period_ns=100000000 hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=3 mask=8 y=80000000 delta=006c1b00
+Z50_IIP_VIDEO_DMA n=1 seq=0 input=0 win=3 y=80000000 uv=806c1b00 size=3248x2160 pitch=3280 top=0 rows=3728 sensor=3728 raw=00000000/00000000 deferred=1 submitted=1 order=0 age=0 repeat=0 replaced_unread=0
+Z50_H264_TIMING coded=3248x2160 fps=30000/1001
+Z50_H264_NV12 frame=0 y=80000000 uv=806c1b00 stride=3280 pitch480=40000cd0 e08=00000000 sample=69/128/128 bytes=176597
+Z50_H264_ENCODE frame=0 size=3248x2160 mb=27405 mbs_sec=274050 au_bytes=176597 mode=X264_IDR silicon_budget=OK hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=1 slot=3 mask=8 y=80000000 delta=006c1b00
+Z50_IIP_VIDEO_DMA n=2 seq=0 input=0 win=3 y=80000000 uv=806c1b00 size=3248x2160 pitch=3280 top=0 rows=3728 sensor=3728 raw=00000000/00000000 deferred=1 submitted=1 order=1 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=1 y=80000000 uv=806c1b00 stride=3280 pitch480=40000cd0 e08=00000000 sample=69/128/128 bytes=1016
+Z50_IIP_VIDEO_SLOT seq=0 row=2 slot=3 mask=8 y=80000000 delta=006c1b00
+Z50_IIP_VIDEO_DMA n=3 seq=0 input=0 win=3 y=80000000 uv=806c1b00 size=3248x2160 pitch=3280 top=0 rows=3728 sensor=3728 raw=00000000/00000000 deferred=1 submitted=1 order=2 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=2 y=80000000 uv=806c1b00 stride=3280 pitch480=40000cd0 e08=00000000 sample=69/128/128 bytes=2509
+Z50_H264_STOP frames=3 bank=1 bank_off=0x2bf7a hypothesis=1
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=10.00 hypothesis=1
+Z50_IIP_VIDEO input=1400x932 frames=1 linear=1 deferred=1
+Z50_FINISH_CHAIN event=start coded_w=3840 coded_h=1080 state=recording
+Z50_H264_STREAM setup=0x00000003 period_ns=100000000 hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=3 mask=8 y=80000000 delta=00974000
+Z50_IIP_VIDEO_DMA n=1 seq=0 input=0 win=3 y=80000000 uv=80974000 size=3840x2560 pitch=3872 top=0 rows=3728 sensor=3728 raw=00000000/00000000 deferred=1 submitted=1 order=0 age=0 repeat=0 replaced_unread=0
+Z50_H264_TIMING coded=3840x2560 fps=30000/1001
+Z50_H264_NV12 frame=0 y=80000000 uv=80974000 stride=3872 pitch480=40000f20 e08=00000000 sample=69/128/128 bytes=220447
+Z50_H264_ENCODE frame=0 size=3840x2560 mb=38400 mbs_sec=384000 au_bytes=220447 mode=X264_IDR silicon_budget=OK hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=1 slot=3 mask=8 y=80000000 delta=00974000
+Z50_IIP_VIDEO_DMA n=2 seq=0 input=0 win=3 y=80000000 uv=80974000 size=3840x2560 pitch=3872 top=0 rows=3728 sensor=3728 raw=00000000/00000000 deferred=1 submitted=1 order=1 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=1 y=80000000 uv=80974000 stride=3872 pitch480=40000f20 e08=00000000 sample=69/128/128 bytes=2216
+Z50_IIP_VIDEO_SLOT seq=0 row=2 slot=3 mask=8 y=80000000 delta=00974000
+Z50_IIP_VIDEO_DMA n=3 seq=0 input=0 win=3 y=80000000 uv=80974000 size=3840x2560 pitch=3872 top=0 rows=3728 sensor=3728 raw=00000000/00000000 deferred=1 submitted=1 order=2 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=2 y=80000000 uv=80974000 stride=3872 pitch480=40000f20 e08=00000000 sample=69/128/128 bytes=3967
+Z50_H264_STOP frames=3 bank=1 bank_off=0x37526 hypothesis=1
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=10.00 hypothesis=1
+Z50_IIP_VIDEO input=1400x932 frames=1 linear=1 deferred=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000000 delta=00848600
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000080 delta=00848700
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=0 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=0 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=1 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=1 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=2 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=2 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_VIDEO_SLOT seq=0 row=4 slot=1 mask=2 y=80000000 delta=00848700
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_FINISH_CHAIN event=start coded_w=3840 coded_h=1080 state=recording
+Z50_H264_STREAM setup=0x00000003 period_ns=100000000 hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000000 delta=00848700
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=1 seq=0 input=0 win=1 y=80000080 uv=80848780 size=3840x2160 pitch=3984 top=298 rows=3131 sensor=3174 raw=00000000/00000000 deferred=1 submitted=1 order=0 age=0 repeat=0 replaced_unread=0
+Z50_H264_TIMING coded=3840x2160 fps=25/1
+Z50_H264_NV12 frame=0 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=141/128/128 bytes=174996
+Z50_H264_ENCODE frame=0 size=3840x2160 mb=32400 mbs_sec=810000 au_bytes=174996 mode=X264_IDR silicon_budget=OK hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=1 slot=1 mask=2 y=80000000 delta=00848700
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=2 seq=0 input=0 win=1 y=80000080 uv=80848780 size=3840x2160 pitch=3984 top=298 rows=3131 sensor=3174 raw=00000000/00000000 deferred=1 submitted=1 order=1 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=1 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=141/128/128 bytes=2301
+Z50_IIP_VIDEO_SLOT seq=0 row=2 slot=1 mask=2 y=80000000 delta=00848700
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=3 seq=0 input=0 win=1 y=80000080 uv=80848780 size=3840x2160 pitch=3984 top=298 rows=3131 sensor=3174 raw=00000000/00000000 deferred=1 submitted=1 order=2 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=2 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=141/128/128 bytes=8795
+Z50_H264_STOP frames=3 bank=1 bank_off=0x2d6cc hypothesis=1
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=10.00 hypothesis=1
+Z50_IIP_VIDEO input=1400x932 frames=1 linear=1 deferred=1
+Z50_IIP_NOISE order=0 first=2548 rows=12 synthetic=1
+Z50_IIP_LUMA order=0 synthetic=1
+Z50_IIP_NOISE order=0 first=2548 rows=12 synthetic=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000000 delta=009cd700
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000080 delta=009cd800
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=0 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+Z50_IIP_IMP ready=1 origin=12/16 rect=000e0a54/0f8c000a other=000e0a54/0f8c000a
+Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=0 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=1 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+Z50_IIP_IMP ready=1 origin=12/16 rect=000e0a54/0f8c000a other=000e0a54/0f8c000a
+Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=1 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=2 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+Z50_IIP_IMP ready=1 origin=12/16 rect=000e0a54/0f8c000a other=000e0a54/0f8c000a
+Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=2 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+Z50_IIP_IMP ready=1 origin=12/16 rect=000e0a54/0f8c000a other=000e0a54/0f8c000a
+Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=26+3780 raw=00000000/00000000
+Z50_IIP_VIDEO_SLOT seq=0 row=4 slot=1 mask=2 y=80000000 delta=009cd800
+Z50_IIP_IMP ready=1 origin=12/16 rect=000e0a54/0f8c000a other=000e0a54/0f8c000a
+Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_FINISH_CHAIN event=start coded_w=3840 coded_h=1080 state=recording
+Z50_H264_STREAM setup=0x00000003 period_ns=100000000 hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000000 delta=009cd800
+Z50_IIP_IMP ready=1 origin=12/16 rect=000e0a54/0f8c000a other=000e0a54/0f8c000a
+Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=1 seq=0 input=0 win=1 y=80000080 uv=809cd880 size=3840x2560 pitch=3984 top=16 rows=3696 sensor=3780 raw=00000000/00000000 deferred=1 submitted=1 order=0 age=0 repeat=0 replaced_unread=0
+Z50_H264_TIMING coded=3840x2560 fps=25/1
+Z50_H264_NV12 frame=0 y=80000080 uv=809cd880 stride=3984 pitch480=40000f90 e08=00000000 sample=69/128/128 bytes=206644
+Z50_H264_ENCODE frame=0 size=3840x2560 mb=38400 mbs_sec=960000 au_bytes=206644 mode=X264_IDR silicon_budget=OK hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=1 slot=1 mask=2 y=80000000 delta=009cd800
+Z50_IIP_IMP ready=1 origin=12/16 rect=000e0a54/0f8c000a other=000e0a54/0f8c000a
+Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=2 seq=0 input=0 win=1 y=80000080 uv=809cd880 size=3840x2560 pitch=3984 top=16 rows=3696 sensor=3780 raw=00000000/00000000 deferred=1 submitted=1 order=1 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=1 y=80000080 uv=809cd880 stride=3984 pitch480=40000f90 e08=00000000 sample=69/128/128 bytes=2598
+Z50_IIP_VIDEO_SLOT seq=0 row=2 slot=1 mask=2 y=80000000 delta=009cd800
+Z50_IIP_IMP ready=1 origin=12/16 rect=000e0a54/0f8c000a other=000e0a54/0f8c000a
+Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=3 seq=0 input=0 win=1 y=80000080 uv=809cd880 size=3840x2560 pitch=3984 top=16 rows=3696 sensor=3780 raw=00000000/00000000 deferred=1 submitted=1 order=2 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=2 y=80000080 uv=809cd880 stride=3984 pitch480=40000f90 e08=00000000 sample=69/128/128 bytes=11341
+Z50_H264_STOP frames=3 bank=1 bank_off=0x35d87 hypothesis=1
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 21.891s
+
+OK

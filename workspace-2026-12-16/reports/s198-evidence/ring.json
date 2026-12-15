@@ -1,0 +1,254 @@
+{
+  "cases": [
+    {
+      "profile": "c2-live-w2",
+      "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+      "imp_x": 8,
+      "experimental": true,
+      "photo_alignment_verified": false,
+      "isp_row": [
+        4000,
+        2688,
+        5,
+        8,
+        3980,
+        2656,
+        3980,
+        2656
+      ],
+      "pyramid": [
+        668,
+        334
+      ],
+      "imp_y": 2,
+      "pool34": {
+        "base": 2999181312,
+        "slot": 3517440,
+        "bytes": 14069760
+      },
+      "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "prm_sha256": "2436c98c98d8928a38abd40b85baca1d9872c0260e5ba27583e31a4d4eeb3ea1",
+      "lab_sha256": "dd90b1a078b29246d75efad349da4b8f637ae337225d428841c072e7a111cdb8",
+      "imp": {
+        "rect": [
+          8,
+          2,
+          3984,
+          2660
+        ],
+        "pitch": 3984,
+        "slot": 21417984,
+        "free": 223104,
+        "quarter": [
+          1000,
+          668,
+          4512
+        ],
+        "eighth": [
+          500,
+          334,
+          1504
+        ]
+      },
+      "region": {
+        "base": 2330984448,
+        "total": 616734720,
+        "capacity": 625360896,
+        "slot": 15418368,
+        "count": 40,
+        "free": 8626176
+      },
+      "output": [
+        3840,
+        2560
+      ],
+      "descriptor": {
+        "pitch": 3984,
+        "row_tail": 16,
+        "plane_rows": 2576,
+        "chroma_delta": 10278912,
+        "active_tail_bytes": [
+          79888,
+          39952
+        ]
+      },
+      "slots_checked": 40,
+      "secondary": {
+        "start": 3112685568,
+        "total": 33177600,
+        "slot": 16588800
+      }
+    },
+    {
+      "profile": "lab-4096",
+      "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+      "imp_x": 8,
+      "experimental": true,
+      "photo_alignment_verified": false,
+      "isp_row": [
+        4000,
+        2688,
+        5,
+        8,
+        3980,
+        2656,
+        3980,
+        2656
+      ],
+      "pyramid": [
+        668,
+        334
+      ],
+      "imp_y": 2,
+      "pool34": {
+        "base": 2999181312,
+        "slot": 3517440,
+        "bytes": 14069760
+      },
+      "output_experiment": {
+        "pitch": 4240,
+        "offset": 128,
+        "slot": 17528832,
+        "slots": 35,
+        "scaled_from": [
+          3980,
+          2656
+        ],
+        "camera_verified": false,
+        "reference_capacity_verified": false
+      },
+      "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "prm_sha256": "e4c89968f73047ee7a6f99182f0d986889d077e50b431d54fdd5ce4322abefd5",
+      "lab_sha256": "3efddbbc36a1fa0f8e4b75b559a526ffaa1133ba289ca86027e0514857cef45b",
+      "imp": {
+        "rect": [
+          8,
+          2,
+          3984,
+          2660
+        ],
+        "pitch": 3984,
+        "slot": 21417984,
+        "free": 223104,
+        "quarter": [
+          1000,
+          668,
+          4512
+        ],
+        "eighth": [
+          500,
+          334,
+          1504
+        ]
+      },
+      "region": {
+        "base": 2330984448,
+        "total": 613509120,
+        "capacity": 625360896,
+        "slot": 17528832,
+        "count": 35,
+        "free": 11851776
+      },
+      "output": [
+        4096,
+        2736
+      ],
+      "descriptor": {
+        "pitch": 4240,
+        "row_tail": 16,
+        "plane_rows": 2752,
+        "chroma_delta": 11685632,
+        "active_tail_bytes": [
+          85008,
+          42896
+        ]
+      },
+      "slots_checked": 35,
+      "secondary": {
+        "start": 3112243200,
+        "total": 33619968,
+        "slot": 16809984
+      }
+    },
+    {
+      "profile": "lab-field",
+      "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+      "imp_x": 4,
+      "experimental": true,
+      "photo_alignment_verified": false,
+      "isp_row": [
+        4000,
+        2688,
+        3,
+        8,
+        3988,
+        2660,
+        3988,
+        2660
+      ],
+      "pyramid": [
+        670,
+        335
+      ],
+      "imp_y": 2,
+      "pool34": {
+        "base": 2999181312,
+        "slot": 3528704,
+        "bytes": 14114816
+      },
+      "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "prm_sha256": "2436c98c98d8928a38abd40b85baca1d9872c0260e5ba27583e31a4d4eeb3ea1",
+      "lab_sha256": "bedc3f482e31e10ed698318c8b4535e35175fe64f7506078fbdaec011aa0d7a7",
+      "imp": {
+        "rect": [
+          4,
+          2,
+          3992,
+          2664
+        ],
+        "pitch": 4000,
+        "slot": 21417984,
+        "free": 105984,
+        "quarter": [
+          1000,
+          670,
+          4512
+        ],
+        "eighth": [
+          500,
+          335,
+          1504
+        ]
+      },
+      "region": {
+        "base": 2330984448,
+        "total": 616734720,
+        "capacity": 625360896,
+        "slot": 15418368,
+        "count": 40,
+        "free": 8626176
+      },
+      "output": [
+        3840,
+        2560
+      ],
+      "descriptor": {
+        "pitch": 3984,
+        "row_tail": 16,
+        "plane_rows": 2576,
+        "chroma_delta": 10278912,
+        "active_tail_bytes": [
+          79888,
+          39952
+        ]
+      },
+      "slots_checked": 40,
+      "secondary": {
+        "start": 3112685568,
+        "total": 33177600,
+        "slot": 16588800
+      }
+    }
+  ],
+  "note": "Unicorn 101272aa and 101271c4. Fixture pool availability, locks and OS allocator. No DMA."
+}

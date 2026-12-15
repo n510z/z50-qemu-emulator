@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "scope": "native helpers with explicit service/state fixtures",
+  "full_camera_emulation": false,
+  "images": [
+    {
+      "name": "WI-ref",
+      "path": "%USERPROFILE%\\AppData\\Local\\Temp\\s174\\WI-ref.bin",
+      "cases": [
+        {
+          "mode": "4k30",
+          "requested_quality": 1,
+          "card": {
+            "kind": "capacity fixture",
+            "free_bytes": 137438953472,
+            "present": true
+          },
+          "sensor": {
+            "kind": "unmodeled boundary",
+            "frames_delivered": 0
+          },
+          "recording_started": null,
+          "movie_written": false,
+          "effective_property": 1,
+          "native_mode": [
+            0,
+            2,
+            0
+          ],
+          "recorder_config_hex": "010000000002020000000000000000000000000001000000",
+          "mode_record_hex": "000f700830750000e90300000000000001000f000095ba0a80d1f008",
+          "bitrate_max_average_mbps": [
+            180.0,
+            150.0
+          ],
+          "encoder_parameters_hex": "000201000f0000000095ba0a80d1f00800000000",
+          "encoder_max_average_mbps": [
+            180.0,
+            150.0
+          ],
+          "recordable_ms": 6101000,
+          "files_per_recording": 8,
+          "start": {
+            "status": "gate_passed",
+            "pc": "0x1026cc4a",
+            "reasons": [],
+            "trace": [
+              "0x1026cb6e",
+              "0x1026cb70",
+              "0x1026cb72",
+              "0x1026cb74",
+              "0x1026cb76",
+              "0x1026cb78",
+              "0x1026cb7c",
+              "0x1026cb7e",
+              "0x1026cb80",
+              "0x1026cb82",
+              "0x1026cb86",
+              "0x1026cb88",
+              "0x1026cb96",
+              "0x1026cb98",
+              "0x1026cb9a",
+              "0x1026cb9c",
+              "0x1026cba0",
+              "0x1026cba2",
+              "0x1026cbb0",
+              "0x1026cbb2",
+              "0x1026cbb6",
+              "0x1026cbc0",
+              "0x1026cbc2",
+              "0x1026cbde",
+              "0x1026cbe2",
+              "0x1026cbe4",
+              "0x1026cbe8",
+              "0x1026cbec",
+              "0x1026cbee",
+              "0x1026cbf0",
+              "0x1026cbf2",
+              "0x1026cbf4",
+              "0x1026cbf6",
+              "0x1026cc10",
+              "0x1026cc12",
+              "0x1026cc14",
+              "0x1026cc16",
+              "0x1026cc18",
+              "0x1026cc1a",
+              "0x1026cc1c",
+              "0x1026cc1e",
+              "0x1026cc20",
+              "0x1026cc22",
+              "0x1026cc24",
+              "0x1026cc26",
+              "0x1026cc28",
+              "0x1026cc2a",
+              "0x1026cc34",
+              "0x1026cc4a"
+            ],
+            "recording_started": null,
+            "downstream_executed": false
+          },
+          "verdict": "unknown_after_start_gate",
+          "substitutions": [
+            {
+              "address": "0x10172f44",
+              "kind": "RTOS mutex fixture"
+            },
+            {
+              "address": "0x10172f3e",
+              "kind": "RTOS mutex fixture"
+            },
+            {
+              "address": "0x10463ace",
+              "kind": "record-start lock fixture"
+            },
+            {
+              "address": "0x10149ef0",
+              "kind": "capture property event, deliver value to RAM fixture"
+            },
+            {
+              "kind": "recorder configuration, card capacity and start state supplied by harness"
+            }
+          ]
+        },
+        {
+          "mode": "4k30",
+          "requested_quality": 0,
+          "card": {
+            "kind": "capacity fixture",
+            "free_bytes": 137438953472,
+            "present": true
+          },
+          "sensor": {
+            "kind": "unmodeled boundary",
+            "frames_delivered": 0
+          },
+          "recording_started": null,
+          "movie_written": false,
+          "effective_property": 1,
+          "native_mode": [
+            0,
+            2,
+            0
+          ],
+          "recorder_config_hex": "010000000002020000000000000000000000000001000000",
+          "mode_record_hex": "000f700830750000e90300000000000001000f0000449508000e2707",
+          "bitrate_max_average_mbps": [
+            144.0,
+            120.0
+          ],
+          "encoder_parameters_hex": "000201000f00000000449508000e270700000000",
+          "encoder_max_average_mbps": [
+            144.0,
+            120.0
+          ],
+          "recordable_ms": 7500000,
+          "files_per_recording": 8,
+          "start": {
+            "status": "gate_passed",
+            "pc": "0x1026cc4a",
+            "reasons": [],
+            "trace": [
+              "0x1026cb6e",
+              "0x1026cb70",
+              "0x1026cb72",
+              "0x1026cb74",
+              "0x1026cb76",
+              "0x1026cb78",
+              "0x1026cb7c",
+              "0x1026cb7e",
+              "0x1026cb80",
+              "0x1026cb82",
+              "0x1026cb86",
+              "0x1026cb88",
+              "0x1026cb96",
+              "0x1026cb98",
+              "0x1026cb9a",
+              "0x1026cb9c",
+              "0x1026cba0",
+              "0x1026cba2",
+              "0x1026cbb0",
+              "0x1026cbb2",
+              "0x1026cbb6",
+              "0x1026cbc0",
+              "0x1026cbc2",
+              "0x1026cbde",
+              "0x1026cbe2",
+              "0x1026cbe4",
+              "0x1026cbe8",
+              "0x1026cbec",
+              "0x1026cbee",
+              "0x1026cbf0",
+              "0x1026cbf2",
+              "0x1026cbf4",
+              "0x1026cbf6",
+              "0x1026cc10",
+              "0x1026cc12",
+              "0x1026cc14",
+              "0x1026cc16",
+              "0x1026cc18",
+              "0x1026cc1a",
+              "0x1026cc1c",
+              "0x1026cc1e",
+              "0x1026cc20",
+              "0x1026cc22",
+              "0x1026cc24",
+              "0x1026cc26",
+              "0x1026cc28",
+              "0x1026cc2a",
+              "0x1026cc34",
+              "0x1026cc4a"
+            ],
+            "recording_started": null,
+            "downstream_executed": false
+          },
+          "verdict": "unknown_after_start_gate",
+          "substitutions": [
+            {
+              "address": "0x10172f44",
+              "kind": "RTOS mutex fixture"
+            },
+            {
+              "address": "0x10172f3e",
+              "kind": "RTOS mutex fixture"
+            },
+            {
+              "address": "0x10463ace",
+              "kind": "record-start lock fixture"
+            },
+            {
+              "address": "0x10149ef0",
+              "kind": "capture property event, deliver value to RAM fixture"
+            },
+            {
+              "kind": "recorder configuration, card capacity and start state supplied by harness"
+            }
+          ]
+        }
+      ],
+      "sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180"
+    }
+  ]
+}

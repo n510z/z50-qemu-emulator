@@ -1,0 +1,171 @@
+{
+  "wi_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+  "rows": [
+    {
+      "input": [
+        30000,
+        1001
+      ],
+      "gop": 15,
+      "reverse_index": 2,
+      "recorder_scale_rate": [
+        1001,
+        30000
+      ],
+      "metadata_rate1": [
+        60000,
+        1001
+      ],
+      "metadata_rate2": [
+        60000,
+        1001
+      ],
+      "pcm_idx_bytes": 96096,
+      "pcm_scale_bytes": 96096,
+      "pcm_gop_bytes": 96096,
+      "codec_input_code": 29,
+      "codec_rate": [
+        30000,
+        1001
+      ],
+      "stop_original_generic_expected": {
+        "14": [
+          22422,
+          22422,
+          22422
+        ],
+        "15": [
+          24024,
+          24024,
+          24024
+        ],
+        "16": [
+          25625,
+          25625,
+          25625
+        ],
+        "30": [
+          48048,
+          48048,
+          48048
+        ],
+        "2400": [
+          3843840,
+          3843840,
+          3843840
+        ]
+      }
+    },
+    {
+      "input": [
+        25000,
+        1000
+      ],
+      "gop": 12,
+      "reverse_index": 3,
+      "recorder_scale_rate": [
+        1000,
+        25000
+      ],
+      "metadata_rate1": [
+        50000,
+        1000
+      ],
+      "metadata_rate2": [
+        50000,
+        1000
+      ],
+      "pcm_idx_bytes": 92160,
+      "pcm_scale_bytes": 92160,
+      "pcm_gop_bytes": 92160,
+      "codec_input_code": 25,
+      "codec_rate": [
+        25,
+        1
+      ],
+      "stop_original_generic_expected": {
+        "11": [
+          21120,
+          21120,
+          21120
+        ],
+        "12": [
+          23040,
+          23040,
+          23040
+        ],
+        "13": [
+          24960,
+          24960,
+          24960
+        ],
+        "24": [
+          46080,
+          46080,
+          46080
+        ],
+        "2400": [
+          4608000,
+          4608000,
+          4608000
+        ]
+      }
+    },
+    {
+      "input": [
+        40000,
+        1000
+      ],
+      "gop": 20,
+      "reverse_index": 2,
+      "recorder_scale_rate": [
+        1000,
+        40000
+      ],
+      "metadata_rate1": [
+        60000,
+        1001
+      ],
+      "metadata_rate2": [
+        60000,
+        1001
+      ],
+      "pcm_idx_bytes": 96096,
+      "pcm_scale_bytes": 92160,
+      "pcm_gop_bytes": 96000,
+      "codec_input_code": 40,
+      "codec_rate": [
+        40,
+        1
+      ],
+      "stop_original_generic_expected": {
+        "19": [
+          22800,
+          22800,
+          22800
+        ],
+        "20": [
+          23040,
+          24000,
+          24000
+        ],
+        "21": [
+          25200,
+          25200,
+          25200
+        ],
+        "40": [
+          46080,
+          48000,
+          48000
+        ],
+        "2400": [
+          2764800,
+          2880000,
+          2880000
+        ]
+      }
+    }
+  ],
+  "scope": "Isolated Thumb execution with fixture register and RAM inputs. Runtime selection, actual codec code, MOV output and PCM use remain unverified. The recorder order is scale/rate. Other pairs are rate/scale."
+}

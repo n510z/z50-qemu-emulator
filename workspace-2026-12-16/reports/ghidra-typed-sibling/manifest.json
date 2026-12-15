@@ -1,0 +1,48 @@
+{
+ "functions.jsonl": {
+  "bytes": 8887074,
+  "sha256": "693e94fae308e9c7d300b95a330a2ccac0d41eb84b63cba820d7917628f82bf9"
+ },
+ "refs.jsonl": {
+  "bytes": 25419962,
+  "sha256": "ca67100145b3b9512b1eeefa9ce3b373d4e77b2ffff684f0b6bf9e932022bc9e"
+ },
+ "entries.tsv": {
+  "bytes": 552560,
+  "sha256": "67e6d44ec32ca56d5583389791f10d2716bc0238e3e6acd978c80c3eb70cfbde"
+ },
+ "callgraph.json": {
+  "bytes": 16599129,
+  "sha256": "9b63207e27e318ddcb5111de76698be46667fb8c1f509f187b668a00e69ae27e"
+ },
+ "symbols-verified.json": {
+  "bytes": 49973,
+  "sha256": "467629a867f0ee16ea78ae369f91fed96f53b9e7b851dabac6790742b463e842"
+ },
+ "symbols.json": {
+  "bytes": 604179,
+  "sha256": "efd8518ca22dd56d1fd4bf1acfa6b83a4928d62993ac585991eb61d51b223c76"
+ },
+ "functions_count": 47065,
+ "first_function": {
+  "entry": 268566776,
+  "name": "FUN_100200f8",
+  "size": 40,
+  "ok": true,
+  "callees": [],
+  "callers": [],
+  "signature": "undefined FUN_100200f8(void)"
+ },
+ "callgraph_keys": [
+  "meta",
+  "nodes",
+  "irq",
+  "tasks",
+  "messages"
+ ],
+ "strings.jsonl": {
+  "bytes": 624035,
+  "sha256": "ed06934a8c87a6b5747839cfaf9a309bc3bb4893d6113a3a697136346d408230"
+ },
+ "provenance": "Copied 2026-11-08 from %USERPROFILE%/Desktop/firewere (personal Nikon-derived archive). Data files are LOCAL-ONLY (not git-tracked, same policy as reports/ghidra-full); regenerate by re-copying from the sibling tree using docs/research/FIREWERE-SIBLING-RU.md."
+}

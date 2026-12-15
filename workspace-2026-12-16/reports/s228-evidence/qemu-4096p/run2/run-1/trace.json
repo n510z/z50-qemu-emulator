@@ -1,0 +1,133 @@
+{
+  "events": [],
+  "free": false,
+  "wall_seconds": 480,
+  "watch_err": false,
+  "stop_points": [
+    270584166,
+    270570782,
+    270570786,
+    269140302,
+    269140380,
+    269140384,
+    270571288,
+    270570840
+  ],
+  "rtc": "2026-12-15T02:59:36",
+  "rtc_ms": 6100,
+  "iip_jobs": true,
+  "ready_queue_limit": 0,
+  "ready_sequence": 60,
+  "require_card": true,
+  "require_lens": true,
+  "ready_keys": [
+    "rec",
+    "rec"
+  ],
+  "ready_timeout": 210,
+  "key_gap": 1,
+  "record_seconds": 1,
+  "record_irqs": 12,
+  "mcu_keys": [],
+  "key_output": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\reports\\s228-evidence\\qemu-4096p\\run2\\run-1",
+  "ready_points": [
+    268875024,
+    268874816,
+    268874840,
+    268875040,
+    271580200,
+    269728898,
+    269729758,
+    270883908,
+    272010294,
+    270883970,
+    270983428,
+    271019178,
+    271521744,
+    270978878,
+    271020782,
+    273506474,
+    270888722,
+    271142708,
+    273506402,
+    270978964,
+    270978974,
+    270978998,
+    271580358,
+    269783196,
+    270983804,
+    269780068,
+    270550132,
+    270521266,
+    270542594,
+    269764818,
+    272683066,
+    271020884,
+    273506490,
+    271314194,
+    273504200,
+    271020896,
+    269783496,
+    270887466,
+    271043674,
+    270888992,
+    271020046,
+    271016498,
+    271024068,
+    270983828,
+    269647330
+  ],
+  "uhd25": {
+    "profile": "lab-guard-4096p",
+    "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+    "imp_x": 4,
+    "experimental": true,
+    "photo_alignment_verified": false,
+    "isp_row": [
+      4000,
+      2688,
+      3,
+      8,
+      3988,
+      2656,
+      3988,
+      2656
+    ],
+    "pyramid": [
+      670,
+      335
+    ],
+    "imp_y": 2,
+    "pool34": {
+      "base": 2999181312,
+      "slot": 3528704,
+      "bytes": 14114816
+    },
+    "output_experiment": {
+      "pitch": 4096,
+      "offset": 0,
+      "slot": 16932864,
+      "slots": 36,
+      "scaled_from": [
+        3988,
+        2656
+      ],
+      "camera_step": "s228 4096p",
+      "camera_verified": false
+    },
+    "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+    "prm_sha256": "e4c89968f73047ee7a6f99182f0d986889d077e50b431d54fdd5ce4322abefd5",
+    "lab_sha256": "252e288f7c98e38a7d5a804c38d1fb0756d4790c1ca8f37814189bbdc1650da5",
+    "split_stop": true
+  },
+  "target": {
+    "chart": "OG1",
+    "seed": 0,
+    "lcd_live_bridge": true
+  },
+  "sd_copy": true,
+  "compact": true,
+  "log": [
+    "Z50_ISP_STATS_MODEL replay=stdW1 measured_this_frame=0 hypothesis=1"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "Z50_S214_control": {
+    "width": 3840,
+    "height": 2160,
+    "fps": "30000/1001",
+    "codec": "h264",
+    "profile": "High",
+    "format": "yuvj420p",
+    "bits": [
+      8,
+      8,
+      8
+    ]
+  },
+  "base": {
+    "QEMU": {
+      "Y": "0xa4ee6080",
+      "UV": "0xa5a73680",
+      "pair_programmed_line": 5519,
+      "index_pairs": [
+        {
+          "y_index": 4,
+          "uv_index": 5,
+          "last_status": {
+            "line": 5507,
+            "value": "0x00011080"
+          }
+        },
+        {
+          "y_index": 8,
+          "uv_index": 9,
+          "last_status": {
+            "line": 5507,
+            "value": "0x00011080"
+          }
+        }
+      ],
+      "first_slot_line": 5617,
+      "first_request_line": 5611,
+      "kind": "Z50_IIP_VIDEO_MISS",
+      "requested_before_slot": true,
+      "pitch": 4320,
+      "min_linear_10_bit_luma": 5220
+    },
+    "stream": {
+      "width": 4176,
+      "height": 2784,
+      "fps": "25/1",
+      "codec": "h264",
+      "profile": "High",
+      "format": "yuv420p",
+      "bits": [
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "fast": {
+    "QEMU": {
+      "Y": "0xa4ee6080",
+      "UV": "0xa5a73680",
+      "pair_programmed_line": 5860,
+      "index_pairs": [
+        {
+          "y_index": 32,
+          "uv_index": 33,
+          "last_status": {
+            "line": 5852,
+            "value": "0x00021080"
+          }
+        }
+      ],
+      "first_slot_line": 5906,
+      "first_request_line": 5957,
+      "kind": "Z50_IIP_VIDEO_DMA",
+      "requested_before_slot": false,
+      "pitch": 4320,
+      "min_linear_10_bit_luma": 5220
+    },
+    "stream": {
+      "width": 4176,
+      "height": 2784,
+      "fps": "25/1",
+      "codec": "h264",
+      "profile": "High",
+      "format": "yuv420p",
+      "bits": [
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "grid20": {
+    "QEMU": {
+      "Y": "0xa4ee6080",
+      "UV": "0xa5a73680",
+      "pair_programmed_line": 6573,
+      "index_pairs": [
+        {
+          "y_index": 4,
+          "uv_index": 5,
+          "last_status": {
+            "line": 6561,
+            "value": "0x00011080"
+          }
+        },
+        {
+          "y_index": 8,
+          "uv_index": 9,
+          "last_status": {
+            "line": 6561,
+            "value": "0x00011080"
+          }
+        }
+      ],
+      "first_slot_line": 6676,
+      "first_request_line": 6670,
+      "kind": "Z50_IIP_VIDEO_MISS",
+      "requested_before_slot": true,
+      "pitch": 4320,
+      "min_linear_10_bit_luma": 5220
+    },
+    "stream": {
+      "width": 4176,
+      "height": 2784,
+      "fps": "25/1",
+      "codec": "h264",
+      "profile": "High",
+      "format": "yuv420p",
+      "bits": [
+        8,
+        8,
+        8
+      ]
+    }
+  }
+}

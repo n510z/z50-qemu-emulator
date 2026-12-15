@@ -1,0 +1,96 @@
+{
+  "sf4k": {
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 12978698,
+      "sha256": "cdc71dacf8f1a3db780cfe78bae1c27e2d3f9f711adada19c502ba5c06e1cd6d"
+    },
+    "profile": {
+      "profile": "control",
+      "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+      "lab_sha256": "b54d0e8e2748b192b4f7e6ab584f77bf263d13501370741c9937c33ec2aa94a2"
+    },
+    "descriptor": "0200900f900f900f8008000f700880000000000000ccb68b00533b8c",
+    "mode": 16,
+    "row5": [
+      4000,
+      2268,
+      6,
+      8,
+      3976,
+      2236,
+      3976,
+      2236
+    ],
+    "act": [
+      0,
+      0
+    ],
+    "movie_ui": [
+      2,
+      5,
+      0,
+      0
+    ],
+    "prm_hits": null,
+    "registers": {},
+    "messages": [
+      null,
+      "Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1",
+      "Z50_IIP_VIDEO_MISS n=1 candidates=71 y=8bb6cc80 uv=8c3b5380 size=3840x2160 pitch=3984",
+      "Z50_H264_ERROR frame=0 size=3840x2160 stride=3984 input_or_codec=1",
+      "Z50_H264_STOP frames=0 bank=0 bank_off=0x0 hypothesis=1"
+    ]
+  },
+  "sfc2": {
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 12978698,
+      "sha256": "cdc71dacf8f1a3db780cfe78bae1c27e2d3f9f711adada19c502ba5c06e1cd6d"
+    },
+    "profile": {
+      "profile": "c2",
+      "source_sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+      "stock_sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "prm_sha256": "2436c98c98d8928a38abd40b85baca1d9872c0260e5ba27583e31a4d4eeb3ea1",
+      "lab_sha256": "4c214e23254e2fac6733ae69c731e9207fea757062a1a68c661112338fb2e74f",
+      "requested_at": 31.829
+    },
+    "descriptor": "0200900f900f900f100a000f000a8000000000000000f08a00d88c8b",
+    "mode": 16,
+    "row5": [
+      4000,
+      2688,
+      6,
+      8,
+      3976,
+      2640,
+      3976,
+      2640
+    ],
+    "act": [
+      827606863,
+      827606863
+    ],
+    "movie_ui": [
+      2,
+      5,
+      0,
+      0
+    ],
+    "prm_hits": [
+      8,
+      1,
+      40,
+      10
+    ],
+    "registers": {},
+    "messages": [
+      null,
+      "Z50_IIP_CROP sensor=26+3780 T2=7/5 in=3780 out=2688 ISP=4000/2688/8/2640 valid=1",
+      "Z50_IIP_VIDEO_MISS n=1 candidates=20 y=8af00080 uv=8b8cd880 size=3840x2560 pitch=3984",
+      "Z50_H264_ERROR frame=0 size=3840x2560 stride=3984 input_or_codec=1",
+      "Z50_H264_STOP frames=0 bank=0 bank_off=0x0 hypothesis=1"
+    ]
+  }
+}

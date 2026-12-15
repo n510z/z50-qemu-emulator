@@ -1,0 +1,225 @@
+{
+  "hold": 10.0,
+  "telemetry": "S230",
+  "order": [
+    "rec",
+    "error",
+    "pending",
+    "depth",
+    "avc"
+  ],
+  "gap": 2.0,
+  "abort": "backlog approaching DSC_0049",
+  "samples": 3,
+  "elapsed": 5.157000000000153,
+  "telemetry_data": {
+    "rows": [
+      [
+        0.172,
+        {
+          "status": {
+            "rec": 1,
+            "error": 0
+          },
+          "pending": 6,
+          "depth": 5,
+          "avc": [
+            0,
+            0
+          ],
+          "times": [
+            0.157,
+            0.157,
+            0.157,
+            0.172,
+            0.172
+          ]
+        }
+      ],
+      [
+        2.188,
+        {
+          "status": {
+            "rec": 1,
+            "error": 0
+          },
+          "pending": 7,
+          "depth": 7,
+          "avc": [
+            47,
+            39
+          ],
+          "times": [
+            2.172,
+            2.172,
+            2.188,
+            2.188,
+            2.188
+          ]
+        }
+      ],
+      [
+        5.157,
+        {
+          "status": {
+            "rec": 1,
+            "error": 0
+          },
+          "pending": 13,
+          "depth": 13,
+          "avc": [
+            119,
+            111
+          ],
+          "times": [
+            4.969,
+            5.11,
+            5.141,
+            5.157,
+            5.157
+          ]
+        }
+      ]
+    ],
+    "early": {
+      "widths": [
+        1376290,
+        1376290,
+        138870784,
+        138870784,
+        138936322,
+        138936322
+      ]
+    },
+    "during": {
+      "regions_2d": [
+        [
+          "0x12d0000",
+          "0x8af00000",
+          "0x23361000",
+          "0xfa6400",
+          "0x24",
+          "0x0"
+        ]
+      ],
+      "refs": [
+        "0xf5553400",
+        "0xf236b000",
+        "0x0",
+        "0xf87000"
+      ],
+      "input3": [
+        "0x3",
+        "0xf87000",
+        "0x95b24c80",
+        "0x96593880",
+        "0xf87000",
+        "0x96acb080",
+        "0x97539c80",
+        "0xf87000",
+        "0x97a71480",
+        "0x984e0080",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0xf87000",
+        "0x1090",
+        "0x1"
+      ],
+      "input5": [
+        "0x3",
+        "0xf87000",
+        "0x92c32080",
+        "0x936a0c80",
+        "0xf87000",
+        "0x93bd8480",
+        "0x94647080",
+        "0xf87000",
+        "0x94b7e880",
+        "0x955ed480",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0xf87000",
+        "0x1090",
+        "0x0"
+      ],
+      "coded": [
+        4096,
+        2560
+      ],
+      "size_probe_words": 4
+    }
+  },
+  "steps": {
+    "before_split": [
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 287,
+        "ms": 31
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 290,
+        "ms": 125
+      }
+    ],
+    "d0a0_before": 1,
+    "d0a0": 1,
+    "start": "0x2001",
+    "stop": "0xa004",
+    "revert_to_stop_ms": 15.0,
+    "adjacent_stop": true,
+    "disarm_ack_to_stop_ms": 0.0,
+    "split_stop": true,
+    "preview_return": [
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 243,
+        "ms": 16
+      },
+      {
+        "mode": 25,
+        "service": 9,
+        "prep": 0,
+        "ready": 3,
+        "rec": 0,
+        "lock": 0,
+        "error": 0,
+        "sequence": 246,
+        "ms": 125
+      }
+    ],
+    "revert": "words restored, PRM1 disarmed, journal closed after STOP"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "kind": "record_capture",
+  "label": "s120-4k24-control",
+  "read_only_memory": true,
+  "snapshots": [
+    {
+      "stage": "preview",
+      "utc": "2026-11-08T11:38:59.159952+00:00",
+      "blocks": {
+        "tg": {
+          "address": "0x20061230",
+          "length": 96,
+          "access": "words",
+          "sha256": "78bb5a966f7c0a20443cdd49eed94f57ebcc76393180cb72fa3ef6e89d397b01",
+          "words": {
+            "0x20061230": "0x401",
+            "0x20061234": "0x15e01618",
+            "0x20061238": "0xbe0038",
+            "0x2006123c": "0xe90",
+            "0x20061240": "0x0",
+            "0x20061244": "0xc",
+            "0x20061248": "0x352001c",
+            "0x2006124c": "0x0",
+            "0x20061250": "0x1",
+            "0x20061254": "0x0",
+            "0x20061258": "0x0",
+            "0x2006125c": "0x15e00038",
+            "0x20061260": "0x0",
+            "0x20061264": "0x80541bb0",
+            "0x20061268": "0x1ef0",
+            "0x2006126c": "0x3000b",
+            "0x20061270": "0x0",
+            "0x20061274": "0x70002",
+            "0x20061278": "0xc00c00c",
+            "0x2006127c": "0x11d",
+            "0x20061280": "0x0",
+            "0x20061284": "0x0",
+            "0x20061288": "0x0",
+            "0x2006128c": "0x0"
+          }
+        },
+        "raw": {
+          "address": "0x20068500",
+          "length": 32,
+          "access": "words",
+          "sha256": "2e33c505f1567894bf16afbf9db7814b644936211e19878d1039bf924dc3b848",
+          "words": {
+            "0x20068500": "0x2606",
+            "0x20068504": "0x5c083b9b",
+            "0x20068508": "0xbe0038",
+            "0x2006850c": "0xe9015e0",
+            "0x20068510": "0x0",
+            "0x20068514": "0x1",
+            "0x20068518": "0x0",
+            "0x2006851c": "0x0"
+          }
+        },
+        "raw_duplicate": {
+          "address": "0x20068810",
+          "length": 16,
+          "access": "words",
+          "sha256": "9c7203bd3a8caa835b9a552877a91653354936c802511a82161515fc857cdc79",
+          "words": {
+            "0x20068810": "0x0",
+            "0x20068814": "0xbe",
+            "0x20068818": "0x0",
+            "0x2006881c": "0x0"
+          }
+        },
+        "isp_status": {
+          "address": "0x20068210",
+          "length": 16,
+          "access": "words",
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "words": {
+            "0x20068210": "0x0",
+            "0x20068214": "0x0",
+            "0x20068218": "0x0",
+            "0x2006821c": "0x0"
+          }
+        },
+        "line_count": {
+          "address": "0x20069540",
+          "length": 16,
+          "access": "words",
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "words": {
+            "0x20069540": "0x0",
+            "0x20069544": "0x0",
+            "0x20069548": "0x0",
+            "0x2006954c": "0x0"
+          }
+        },
+        "horizontal": {
+          "address": "0x20069e70",
+          "length": 16,
+          "access": "words",
+          "sha256": "ed109c9fca04be3d7a9914543383ec90e09d55146ad73df225d3dd4ab8c17822",
+          "words": {
+            "0x20069e70": "0x57815e0",
+            "0x20069e74": "0xc0810",
+            "0x20069e78": "0x5574545d",
+            "0x20069e7c": "0x5d5555dd"
+          }
+        },
+        "vertical": {
+          "address": "0x20069ed0",
+          "length": 32,
+          "access": "words",
+          "sha256": "9838b905754a988acb95041ddbc75bf7aaa0226604cd0da0dccecf330d667b37",
+          "words": {
+            "0x20069ed0": "0x5754d513",
+            "0x20069ed4": "0x0",
+            "0x20069ed8": "0x457",
+            "0x20069edc": "0x22b6",
+            "0x20069ee0": "0x5a44",
+            "0x20069ee4": "0x2290",
+            "0x20069ee8": "0xdd5508",
+            "0x20069eec": "0xd7"
+          }
+        },
+        "imp0_size": {
+          "address": "0x20380040",
+          "length": 16,
+          "access": "words",
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "words": {
+            "0x20380040": "0x0",
+            "0x20380044": "0x0",
+            "0x20380048": "0x0",
+            "0x2038004c": "0x0"
+          }
+        },
+        "imp0_tiles": {
+          "address": "0x203800b0",
+          "length": 32,
+          "access": "words",
+          "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925",
+          "words": {
+            "0x203800b0": "0x0",
+            "0x203800b4": "0x0",
+            "0x203800b8": "0x0",
+            "0x203800bc": "0x0",
+            "0x203800c0": "0x0",
+            "0x203800c4": "0x0",
+            "0x203800c8": "0x0",
+            "0x203800cc": "0x0"
+          }
+        },
+        "imp1_size": {
+          "address": "0x203c0040",
+          "length": 16,
+          "access": "words",
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "words": {
+            "0x203c0040": "0x0",
+            "0x203c0044": "0x0",
+            "0x203c0048": "0x0",
+            "0x203c004c": "0x0"
+          }
+        },
+        "imp1_tiles": {
+          "address": "0x203c00b0",
+          "length": 32,
+          "access": "words",
+          "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925",
+          "words": {
+            "0x203c00b0": "0x0",
+            "0x203c00b4": "0x0",
+            "0x203c00b8": "0x0",
+            "0x203c00bc": "0x0",
+            "0x203c00c0": "0x0",
+            "0x203c00c4": "0x0",
+            "0x203c00c8": "0x0",
+            "0x203c00cc": "0x0"
+          }
+        },
+        "driver_state": {
+          "address": "0xc18c05f8",
+          "length": 32,
+          "access": "ram",
+          "sha256": "df55a777ccf3f0360fe63da0dd0b8ac4bb0a4ca11c8fc591edc8d6c8c4ea5125"
+        },
+        "sensor_pointers": {
+          "address": "0xc18faf48",
+          "length": 16,
+          "access": "ram",
+          "sha256": "b836aea4cec3f1209edccb078d476edf0343fb57ef2ce925b808a7763f18e4a1"
+        },
+        "imp_service": {
+          "address": "0xc180afc0",
+          "length": 96,
+          "access": "ram",
+          "sha256": "f65261e7ce5dc67485e73d2d85df7901b6f591973f89c3526f0bb93ae71dcdb0"
+        },
+        "imp_state": {
+          "address": "0xc1801ce0",
+          "length": 16,
+          "access": "ram",
+          "sha256": "76eafb6f08cc57eb37c6c82f34f75c93755046c2f44de2310b3187c03ce3421f"
+        },
+        "filter_override": {
+          "address": "0xd0396000",
+          "length": 64,
+          "access": "ram",
+          "sha256": "9989755c1cca13385014446fa64d635ceee0bec7558c4e116919aa1d06656232"
+        }
+      },
+      "seconds": 0.468
+    }
+  ],
+  "steps": [
+    {
+      "utc": "2026-11-08T11:38:57.074571+00:00",
+      "step": "identify",
+      "value": {
+        "build": "S70R",
+        "magic": "0x53373052",
+        "gate": 1,
+        "gate_setting": "0x158e",
+        "gate_predicate_has_camera_evidence": true
+      }
+    },
+    {
+      "utc": "2026-11-08T11:38:57.115257+00:00",
+      "step": "props_before",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 0,
+        "0xd0a0": 2,
+        "0xd0a4": 1024,
+        "0xd1f0": 1
+      }
+    },
+    {
+      "utc": "2026-11-08T11:38:57.123064+00:00",
+      "step": "set_D1F0",
+      "value": "0x200f"
+    },
+    {
+      "utc": "2026-11-08T11:38:57.133778+00:00",
+      "step": "set_D0A0",
+      "value": [
+        2,
+        "0x200f"
+      ]
+    },
+    {
+      "utc": "2026-11-08T11:38:59.152037+00:00",
+      "step": "D0A0",
+      "value": 2
+    },
+    {
+      "utc": "2026-11-08T11:38:59.632575+00:00",
+      "step": "preview_snapshot",
+      "value": 0.468
+    },
+    {
+      "utc": "2026-11-08T11:38:59.666598+00:00",
+      "step": "props_after",
+      "value": {
+        "0xd1a6": 1,
+        "0xd1a2": 0,
+        "0xd0a0": 2,
+        "0xd0a4": 1024,
+        "0xd1f0": 1
+      }
+    }
+  ],
+  "outcome": "done",
+  "camera": {
+    "model": "Z 50",
+    "version": "V2.60",
+    "ops": 73
+  },
+  "transactions": 62
+}

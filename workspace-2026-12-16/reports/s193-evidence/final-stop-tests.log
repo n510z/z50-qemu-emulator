@@ -1,0 +1,16 @@
+test_normal_stop_and_recovery (test_record_cleanup.CleanupTest.test_normal_stop_and_recovery) ... ok
+test_read_exception (test_record_cleanup.CleanupTest.test_read_exception) ... ok
+test_changed_disk_journal_is_preserved (test_adjacent_stop.AdjacentStopTest.test_changed_disk_journal_is_preserved) ... ok
+test_disarm_retry (test_adjacent_stop.AdjacentStopTest.test_disarm_retry) ... ok
+test_exact_order (test_adjacent_stop.AdjacentStopTest.test_exact_order) ... ok
+test_foreign_word (test_adjacent_stop.AdjacentStopTest.test_foreign_word) ... ok
+test_keep_refused_before_writes (test_adjacent_stop.AdjacentStopTest.test_keep_refused_before_writes) ... ok
+test_original_order_by_default (test_adjacent_stop.AdjacentStopTest.test_original_order_by_default) ... ok
+test_partial_revert (test_adjacent_stop.AdjacentStopTest.test_partial_revert) ... ok
+test_replay_s191_journals (test_adjacent_stop.AdjacentStopTest.test_replay_s191_journals) ... ok
+test_snapshot_failure (test_adjacent_stop.AdjacentStopTest.test_snapshot_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.286s
+
+OK

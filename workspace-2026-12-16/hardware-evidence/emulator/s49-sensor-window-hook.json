@@ -1,0 +1,317 @@
+{
+ "firmware": "7cbecc82b8760a3253e5f911fdb0f00f366b1d764cd723b001096b7a7d38042e",
+ "reference": "76feed2f046f26cb1f7045fe9387a1dfcc14136c1b350e8ccad73a06ddbc4aa2",
+ "cases": {
+  "4k": {
+   "reference": {
+    "case": "4k",
+    "call": "stalled_after_first_byte",
+    "ctx_buffer_pointer": "0xd0390040",
+    "original_buffer_after": "81 00 00 0c 21 00 00 00 00 00 02 00 00 34 01 66 0c 04 00 00 a0 00 00 00",
+    "scratch_copy": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "outcome": "completed",
+    "ch8_data_bytes": "81",
+    "guest_faults": [],
+    "provenance": {
+     "firmware": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s45\\EG1630TI.BIN",
+      "bytes": 31406358,
+      "sha256": "76feed2f046f26cb1f7045fe9387a1dfcc14136c1b350e8ccad73a06ddbc4aa2"
+     },
+     "qemu": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 9932823,
+      "sha256": "e66b0740b0b70e064b9b9ff99db995eb6d5352a519b4566403dac6bf0d6b02f3"
+     },
+     "generator": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\prepare_z50.py",
+      "bytes": 48369,
+      "sha256": "7516c79f59596b3245a555cd248196dd1cb244e13479eaab20cae0df5e252011"
+     },
+     "overlay": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 202511,
+      "sha256": "ea3427ea5d926dc3a9772def16fbf1db8f2c5dda8850dc678da03962092f770d"
+     },
+     "python": "3.12.14",
+     "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+     "build_manifest": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\z50-build.json",
+     "binary_matches_build_manifest": true,
+     "source_matches_build_manifest": true,
+     "command": [
+      "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\open-gate-s49-native-4k-ref-20261101-041845-745547\\uart.log",
+      "-bios",
+      "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s45\\EG1630TI.BIN",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:57730",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors"
+     ],
+     "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\open-gate-s49-native-4k-ref-20261101-041845-745547\\graphics",
+      "Z50_RESEARCH_SHA256": "76feed2f046f26cb1f7045fe9387a1dfcc14136c1b350e8ccad73a06ddbc4aa2",
+      "Z50_RESEARCH_LENGTH": "31406358",
+      "Z50_CAPTURE_OBSERVE": "1"
+     }
+    }
+   },
+   "hooked": {
+    "case": "4k",
+    "call": "stalled_after_first_byte",
+    "ctx_buffer_pointer": "0xd0395e00",
+    "original_buffer_after": "81 00 00 0c 21 00 00 00 00 00 02 00 00 34 01 66 0c 04 00 00 a0 00 00 00",
+    "scratch_copy": "81 00 00 0c 21 00 00 00 00 00 02 00 00 1f 00 90 0e 04 00 00 a0 00 00 00",
+    "outcome": "completed",
+    "ch8_data_bytes": "81",
+    "guest_faults": [],
+    "provenance": {
+     "firmware": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s49\\EG1630TM.BIN",
+      "bytes": 31406586,
+      "sha256": "7cbecc82b8760a3253e5f911fdb0f00f366b1d764cd723b001096b7a7d38042e"
+     },
+     "qemu": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 9932823,
+      "sha256": "e66b0740b0b70e064b9b9ff99db995eb6d5352a519b4566403dac6bf0d6b02f3"
+     },
+     "generator": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\prepare_z50.py",
+      "bytes": 48369,
+      "sha256": "7516c79f59596b3245a555cd248196dd1cb244e13479eaab20cae0df5e252011"
+     },
+     "overlay": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 202511,
+      "sha256": "ea3427ea5d926dc3a9772def16fbf1db8f2c5dda8850dc678da03962092f770d"
+     },
+     "python": "3.12.14",
+     "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+     "build_manifest": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\z50-build.json",
+     "binary_matches_build_manifest": true,
+     "source_matches_build_manifest": true,
+     "command": [
+      "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\open-gate-s49-native-4k-s49-20261101-041850-797703\\uart.log",
+      "-bios",
+      "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s49\\EG1630TM.BIN",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:57741",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors"
+     ],
+     "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\open-gate-s49-native-4k-s49-20261101-041850-797703\\graphics",
+      "Z50_RESEARCH_SHA256": "7cbecc82b8760a3253e5f911fdb0f00f366b1d764cd723b001096b7a7d38042e",
+      "Z50_RESEARCH_LENGTH": "31406586",
+      "Z50_CAPTURE_OBSERVE": "1"
+     }
+    }
+   }
+  },
+  "photo_lv": {
+   "reference": {
+    "case": "photo_lv",
+    "call": "stalled_after_first_byte",
+    "ctx_buffer_pointer": "0xd0390040",
+    "original_buffer_after": "81 00 00 1c 20 00 00 00 00 00 02 00 00 6a 00 6c 04 04 00 00 50 00 00 00",
+    "scratch_copy": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "outcome": "completed",
+    "ch8_data_bytes": "81",
+    "guest_faults": [],
+    "provenance": {
+     "firmware": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s45\\EG1630TI.BIN",
+      "bytes": 31406358,
+      "sha256": "76feed2f046f26cb1f7045fe9387a1dfcc14136c1b350e8ccad73a06ddbc4aa2"
+     },
+     "qemu": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 9932823,
+      "sha256": "e66b0740b0b70e064b9b9ff99db995eb6d5352a519b4566403dac6bf0d6b02f3"
+     },
+     "generator": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\prepare_z50.py",
+      "bytes": 48369,
+      "sha256": "7516c79f59596b3245a555cd248196dd1cb244e13479eaab20cae0df5e252011"
+     },
+     "overlay": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 202511,
+      "sha256": "ea3427ea5d926dc3a9772def16fbf1db8f2c5dda8850dc678da03962092f770d"
+     },
+     "python": "3.12.14",
+     "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+     "build_manifest": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\z50-build.json",
+     "binary_matches_build_manifest": true,
+     "source_matches_build_manifest": true,
+     "command": [
+      "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\open-gate-s49-native-photo_lv-ref-20261101-041855-774737\\uart.log",
+      "-bios",
+      "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s45\\EG1630TI.BIN",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:57744",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors"
+     ],
+     "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\open-gate-s49-native-photo_lv-ref-20261101-041855-774737\\graphics",
+      "Z50_RESEARCH_SHA256": "76feed2f046f26cb1f7045fe9387a1dfcc14136c1b350e8ccad73a06ddbc4aa2",
+      "Z50_RESEARCH_LENGTH": "31406358",
+      "Z50_CAPTURE_OBSERVE": "1"
+     }
+    }
+   },
+   "hooked": {
+    "case": "photo_lv",
+    "call": "stalled_after_first_byte",
+    "ctx_buffer_pointer": "0xd0390040",
+    "original_buffer_after": "81 00 00 1c 20 00 00 00 00 00 02 00 00 6a 00 6c 04 04 00 00 50 00 00 00",
+    "scratch_copy": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "outcome": "completed",
+    "ch8_data_bytes": "81",
+    "guest_faults": [],
+    "provenance": {
+     "firmware": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s49\\EG1630TM.BIN",
+      "bytes": 31406586,
+      "sha256": "7cbecc82b8760a3253e5f911fdb0f00f366b1d764cd723b001096b7a7d38042e"
+     },
+     "qemu": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 9932823,
+      "sha256": "e66b0740b0b70e064b9b9ff99db995eb6d5352a519b4566403dac6bf0d6b02f3"
+     },
+     "generator": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\prepare_z50.py",
+      "bytes": 48369,
+      "sha256": "7516c79f59596b3245a555cd248196dd1cb244e13479eaab20cae0df5e252011"
+     },
+     "overlay": {
+      "path": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 202511,
+      "sha256": "ea3427ea5d926dc3a9772def16fbf1db8f2c5dda8850dc678da03962092f770d"
+     },
+     "python": "3.12.14",
+     "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+     "build_manifest": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\z50-build.json",
+     "binary_matches_build_manifest": true,
+     "source_matches_build_manifest": true,
+     "command": [
+      "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\open-gate-s49-native-photo_lv-s49-20261101-041900-941100\\uart.log",
+      "-bios",
+      "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\output\\open-gate-s49\\EG1630TM.BIN",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:57748",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors"
+     ],
+     "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "%USERPROFILE%\\Desktop\\ori\\work\\nikon-z50\\emulator\\.local\\open-gate-s49-native-photo_lv-s49-20261101-041900-941100\\graphics",
+      "Z50_RESEARCH_SHA256": "7cbecc82b8760a3253e5f911fdb0f00f366b1d764cd723b001096b7a7d38042e",
+      "Z50_RESEARCH_LENGTH": "31406586",
+      "Z50_CAPTURE_OBSERVE": "1"
+     }
+    }
+   }
+  }
+ },
+ "rewrite_4k_ok": true,
+ "passthrough_photo_ok": true,
+ "wire_4k": {
+  "reference": "81",
+  "hooked": "81"
+ },
+ "faults": [],
+ "errors": [],
+ "same_call_behaviour_as_reference": true,
+ "passed": true,
+ "fixtures": "debugger-supplied ctx/buffer from S48 camera frames; no sensor model"
+}

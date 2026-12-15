@@ -1,0 +1,34 @@
+{
+ "3280": {
+  "outcome": "captured",
+  "error": null,
+  "restored": true,
+  "width": 3280,
+  "p28": 0.981,
+  "period": 28.0,
+  "right": 56,
+  "by_level": [
+   [
+    88,
+    1.08
+   ],
+   [
+    106,
+    1.39
+   ],
+   [
+    117,
+    1.49
+   ],
+   [
+    116,
+    1.55
+   ]
+  ]
+ },
+ "3328": {
+  "outcome": "error",
+  "error": "RuntimeError('StartMovieRecord: PTP 0xa004')",
+  "restored": true
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "magic": "0x314a3450",
+  "count": 6,
+  "seq": 6,
+  "slots": [
+    {
+      "seq": 0,
+      "tag": 3,
+      "name": "output_descriptor",
+      "r0": "0xc2ad9b1c",
+      "r1": "0xc3a9ccb0"
+    },
+    {
+      "seq": 1,
+      "tag": 3,
+      "name": "output_descriptor",
+      "r0": "0xc2ac7d1c",
+      "r1": "0xc3a9ccb0"
+    },
+    {
+      "seq": 2,
+      "tag": 3,
+      "name": "output_descriptor",
+      "r0": "0xc2ac7d5c",
+      "r1": "0xc3a9ccb0"
+    },
+    {
+      "seq": 3,
+      "tag": 3,
+      "name": "output_descriptor",
+      "r0": "0xc2ac7db4",
+      "r1": "0xc3a9ccb0"
+    },
+    {
+      "seq": 4,
+      "tag": 1,
+      "name": "t1_writer",
+      "r0": "0x1",
+      "r1": "0x1136cdb4"
+    },
+    {
+      "seq": 5,
+      "tag": 2,
+      "name": "imp_size",
+      "r0": "0xc1801cec",
+      "r1": "0xc3aa0030"
+    }
+  ]
+}

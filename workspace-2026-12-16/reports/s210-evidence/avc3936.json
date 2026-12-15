@@ -1,0 +1,87 @@
+{
+  "output": [
+    3936,
+    2624
+  ],
+  "driver_type": 2,
+  "step": 4080,
+  "slot": 16182272,
+  "reads": [
+    [
+      "start",
+      "0x4f0"
+    ],
+    [
+      "start",
+      "0x490"
+    ],
+    [
+      "start",
+      "0x498"
+    ],
+    [
+      "nal",
+      "0xea4"
+    ],
+    [
+      "stop",
+      "0x4ac"
+    ],
+    [
+      "stop",
+      "0x4a4"
+    ]
+  ],
+  "hits": [
+    "0x102ab4c0",
+    "0x102aac10",
+    "0x104d5356",
+    "0x10293552",
+    "0x104d5356",
+    "0x10293552",
+    "0x104d5356"
+  ],
+  "regs": {
+    "0xe00": "0x8f60",
+    "0xe04": "0xa40",
+    "0x480": "0x40000ff0",
+    "0x440": "0x3000",
+    "0x454": "0x2",
+    "0xc80": "0x9d98",
+    "0xc84": "0x4ccc",
+    "0xc88": "0x0"
+  },
+  "callbacks": [
+    [
+      7
+    ],
+    [
+      4
+    ],
+    [
+      8
+    ]
+  ],
+  "signals": [
+    "0x40"
+  ],
+  "nal": [
+    1,
+    5,
+    74565,
+    "0x8af00080"
+  ],
+  "level": 51,
+  "c80": 40344,
+  "blocks": 40344,
+  "difference": 0,
+  "exact_3_2": true,
+  "aligned": true,
+  "budget": {
+    "blocks": 40344,
+    "per_second": 1008600,
+    "exceeds_51_frame": true,
+    "exceeds_51_rate": true,
+    "exceeds_52_frame": true
+  }
+}

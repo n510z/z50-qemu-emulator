@@ -1,0 +1,772 @@
+{
+ "evidence": "user camera S108 USB run 2026-11-07 [\u041a]",
+ "scope": "numeric candidates; semantics need a write test",
+ "blocks": {
+  "before-stop-before_stop_0x20064000.bin": {
+   "_4k": [],
+   "_1080p": [],
+   "geometry_diffs": []
+  },
+  "before-stop-before_stop_0x2006a000.bin": {
+   "_4k": [
+    [
+     537306748,
+     "h16",
+     1664
+    ],
+    [
+     537307520,
+     "h16",
+     3584
+    ],
+    [
+     537307776,
+     "h16",
+     3584
+    ],
+    [
+     537308032,
+     "h16",
+     3584
+    ],
+    [
+     537308241,
+     "h16",
+     2240
+    ],
+    [
+     537308257,
+     "h16",
+     2240
+    ]
+   ],
+   "_1080p": [
+    [
+     537307520,
+     "h16",
+     3584
+    ],
+    [
+     537307776,
+     "h16",
+     3584
+    ],
+    [
+     537308032,
+     "h16",
+     3584
+    ],
+    [
+     537308241,
+     "h16",
+     2240
+    ],
+    [
+     537308257,
+     "h16",
+     2240
+    ],
+    [
+     537308284,
+     "h16",
+     4000
+    ]
+   ],
+   "geometry_diffs": [
+    [
+     "0x2006a67c",
+     "0x87020680",
+     "0x86f49080"
+    ],
+    [
+     "0x2006ac7c",
+     "0x8713d900",
+     "0x87220fa0"
+    ]
+   ]
+  },
+  "before-stop-before_stop_0x2006c000.bin": {
+   "_4k": [],
+   "_1080p": [],
+   "geometry_diffs": []
+  }
+ },
+ "pools": {
+  "4k": {
+   "0x0": {
+    "base": "0x8af00000",
+    "pool_bytes": "0x2ff37c00",
+    "slot_bytes": "0x4fb600",
+    "count": 154,
+    "in_use": 0
+   },
+   "0x1": {
+    "base": "0xbae37c00",
+    "pool_bytes": "0x1757000",
+    "slot_bytes": "0xef000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x2": {
+    "base": "0xbc58ec00",
+    "pool_bytes": "0xfa000",
+    "slot_bytes": "0xa000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x3": {
+    "base": "0xbc688c00",
+    "pool_bytes": "0x1c2000",
+    "slot_bytes": "0x12000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x4": {
+    "base": "0xbc84ac00",
+    "pool_bytes": "0x546000",
+    "slot_bytes": "0x36000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x5": {
+    "base": "0xbfd49600",
+    "pool_bytes": "0x258000",
+    "slot_bytes": "0x18000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x6": {
+    "base": "0x87a0e200",
+    "pool_bytes": "0x2a3200",
+    "slot_bytes": "0x2a3200",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x7": {
+    "base": "0xbfb43800",
+    "pool_bytes": "0x1a5e00",
+    "slot_bytes": "0x10e00",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x8": {
+    "base": "0xef56a800",
+    "pool_bytes": "0x7644000",
+    "slot_bytes": "0x276c000",
+    "count": 3,
+    "in_use": 0
+   },
+   "0x9": {
+    "base": "0xf6bae800",
+    "pool_bytes": "0x7644000",
+    "slot_bytes": "0x276c000",
+    "count": 3,
+    "in_use": 0
+   },
+   "0xc": {
+    "base": "0xcea00000",
+    "pool_bytes": "0xdd2200",
+    "slot_bytes": "0x49b600",
+    "count": 3,
+    "in_use": 3
+   },
+   "0xd": {
+    "base": "0xbcd90c00",
+    "pool_bytes": "0x4db200",
+    "slot_bytes": "0xf8a00",
+    "count": 5,
+    "in_use": 0
+   },
+   "0xe": {
+    "base": "0xcf7d2200",
+    "pool_bytes": "0x400000",
+    "slot_bytes": "0x80000",
+    "count": 8,
+    "in_use": 0
+   },
+   "0xf": {
+    "base": "0xcfbd2200",
+    "pool_bytes": "0x200000",
+    "slot_bytes": "0x80000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x10": {
+    "base": "0xd4e00000",
+    "pool_bytes": "0x107e8000",
+    "slot_bytes": "0x34c800",
+    "count": 80,
+    "in_use": 0
+   },
+   "0x11": {
+    "base": "0x82800000",
+    "pool_bytes": "0x46a0000",
+    "slot_bytes": "0x11a8000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x12": {
+    "base": "0x86ea0000",
+    "pool_bytes": "0x3c000",
+    "slot_bytes": "0xa000",
+    "count": 6,
+    "in_use": 0
+   },
+   "0x13": {
+    "base": "0x86edc000",
+    "pool_bytes": "0x6c000",
+    "slot_bytes": "0x12000",
+    "count": 6,
+    "in_use": 0
+   },
+   "0x14": {
+    "base": "0x86f48000",
+    "pool_bytes": "0x144000",
+    "slot_bytes": "0x36000",
+    "count": 6,
+    "in_use": 0
+   },
+   "0x15": {
+    "base": "0xbfb00000",
+    "pool_bytes": "0x43800",
+    "slot_bytes": "0x10e00",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x16": {
+    "base": "0x8708c000",
+    "pool_bytes": "0x195000",
+    "slot_bytes": "0x65400",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x17": {
+    "base": "0xbfce9600",
+    "pool_bytes": "0x60000",
+    "slot_bytes": "0x18000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x18": {
+    "base": "0x87221000",
+    "pool_bytes": "0x3c00",
+    "slot_bytes": "0xc00",
+    "count": 5,
+    "in_use": 0
+   },
+   "0x19": {
+    "base": "0x87224c00",
+    "pool_bytes": "0x7e9600",
+    "slot_bytes": "0x2a3200",
+    "count": 3,
+    "in_use": 0
+   },
+   "0x1a": {
+    "base": "0x88a14400",
+    "pool_bytes": "0x36000",
+    "slot_bytes": "0xd800",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x1b": {
+    "base": "0xf236ac00",
+    "pool_bytes": "0x220b000",
+    "slot_bytes": "0x1105800",
+    "count": 2,
+    "in_use": 0
+   },
+   "0x1c": {
+    "base": "0xf1c5ac00",
+    "pool_bytes": "0x710000",
+    "slot_bytes": "0x1c4000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x1d": {
+    "base": "0xede3b000",
+    "pool_bytes": "0x3e1fc00",
+    "slot_bytes": "0xc6cc00",
+    "count": 5,
+    "in_use": 0
+   },
+   "0x1e": {
+    "base": "0xcfdd2200",
+    "pool_bytes": "0x486600",
+    "slot_bytes": "0x182200",
+    "count": 3,
+    "in_use": 0
+   },
+   "0x1f": {
+    "base": "0xd0258800",
+    "pool_bytes": "0x206a00",
+    "slot_bytes": "0xace00",
+    "count": 3,
+    "in_use": 1
+   },
+   "0x20": {
+    "base": "0xf1e37000",
+    "pool_bytes": "0x3c1c00",
+    "slot_bytes": "0x1e0e00",
+    "count": 2,
+    "in_use": 0
+   },
+   "0x21": {
+    "base": "0xe38e2800",
+    "pool_bytes": "0x1ce6400",
+    "slot_bytes": "0x1ce6400",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x22": {
+    "base": "0x87cb1400",
+    "pool_bytes": "0xd46800",
+    "slot_bytes": "0x351a00",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x23": {
+    "base": "0x88a00000",
+    "pool_bytes": "0x14400",
+    "slot_bytes": "0x6c00",
+    "count": 3,
+    "in_use": 3
+   },
+   "0x24": {
+    "base": "0x88a4a400",
+    "pool_bytes": "0x1403400",
+    "slot_bytes": "0x6abc00",
+    "count": 3,
+    "in_use": 0
+   },
+   "0x25": {
+    "base": "0xd48cb400",
+    "pool_bytes": "0x500000",
+    "slot_bytes": "0x500000",
+    "count": 1,
+    "in_use": 1
+   },
+   "0x26": {
+    "base": "0xbb821000",
+    "pool_bytes": "0x500000",
+    "slot_bytes": "0x500000",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x27": {
+    "base": "0x89e4d800",
+    "pool_bytes": "0x603000",
+    "slot_bytes": "0x201000",
+    "count": 3,
+    "in_use": 2
+   },
+   "0x28": {
+    "base": "0x8a450800",
+    "pool_bytes": "0x402000",
+    "slot_bytes": "0x201000",
+    "count": 2,
+    "in_use": 1
+   },
+   "0x29": {
+    "base": "0x8a852800",
+    "pool_bytes": "0x18f000",
+    "slot_bytes": "0x39000",
+    "count": 7,
+    "in_use": 0
+   },
+   "0x2a": {
+    "base": "0x8a9e1800",
+    "pool_bytes": "0x400000",
+    "slot_bytes": "0x400000",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x2b": {
+    "base": "0x8ade1800",
+    "pool_bytes": "0xc0000",
+    "slot_bytes": "0x60000",
+    "count": 2,
+    "in_use": 0
+   },
+   "0x2c": {
+    "base": "0x80000000",
+    "pool_bytes": "0x10000",
+    "slot_bytes": "0x10000",
+    "count": 1,
+    "in_use": 1
+   },
+   "0x2d": {
+    "base": "0x8af00000",
+    "pool_bytes": "0x2e97d000",
+    "slot_bytes": "0x18d9800",
+    "count": 30,
+    "in_use": 0
+   },
+   "0x2e": {
+    "base": "0xb987d000",
+    "pool_bytes": "0x1fa4000",
+    "slot_bytes": "0xfd2000",
+    "count": 2,
+    "in_use": 2
+   },
+   "0x2f": {
+    "base": "0xd78e2800",
+    "pool_bytes": "0xc000000",
+    "slot_bytes": "0x3000000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x30": {
+    "base": "0xf4575c00",
+    "pool_bytes": "0x400000",
+    "slot_bytes": "0x400000",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x31": {
+    "base": "0xf7875c00",
+    "pool_bytes": "0x5800000",
+    "slot_bytes": "0x5800000",
+    "count": 1,
+    "in_use": 0
+   }
+  },
+  "1080p": {
+   "0x0": {
+    "base": "0x8af00000",
+    "pool_bytes": "0x2ff37c00",
+    "slot_bytes": "0x4fb600",
+    "count": 154,
+    "in_use": 0
+   },
+   "0x1": {
+    "base": "0xbae37c00",
+    "pool_bytes": "0x1757000",
+    "slot_bytes": "0xef000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x2": {
+    "base": "0xbc58ec00",
+    "pool_bytes": "0xfa000",
+    "slot_bytes": "0xa000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x3": {
+    "base": "0xbc688c00",
+    "pool_bytes": "0x1c2000",
+    "slot_bytes": "0x12000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x4": {
+    "base": "0xbc84ac00",
+    "pool_bytes": "0x546000",
+    "slot_bytes": "0x36000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x5": {
+    "base": "0xbfd49600",
+    "pool_bytes": "0x258000",
+    "slot_bytes": "0x18000",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x6": {
+    "base": "0x87a0e200",
+    "pool_bytes": "0x2a3200",
+    "slot_bytes": "0x2a3200",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x7": {
+    "base": "0xbfb43800",
+    "pool_bytes": "0x1a5e00",
+    "slot_bytes": "0x10e00",
+    "count": 25,
+    "in_use": 0
+   },
+   "0x8": {
+    "base": "0xef56a800",
+    "pool_bytes": "0x7644000",
+    "slot_bytes": "0x276c000",
+    "count": 3,
+    "in_use": 0
+   },
+   "0x9": {
+    "base": "0xf6bae800",
+    "pool_bytes": "0x7644000",
+    "slot_bytes": "0x276c000",
+    "count": 3,
+    "in_use": 0
+   },
+   "0xc": {
+    "base": "0xcea00000",
+    "pool_bytes": "0xdd2200",
+    "slot_bytes": "0x49b600",
+    "count": 3,
+    "in_use": 3
+   },
+   "0xd": {
+    "base": "0xbcd90c00",
+    "pool_bytes": "0x4db200",
+    "slot_bytes": "0xf8a00",
+    "count": 5,
+    "in_use": 0
+   },
+   "0xe": {
+    "base": "0xcf7d2200",
+    "pool_bytes": "0x400000",
+    "slot_bytes": "0x80000",
+    "count": 8,
+    "in_use": 0
+   },
+   "0xf": {
+    "base": "0xcfbd2200",
+    "pool_bytes": "0x200000",
+    "slot_bytes": "0x80000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x10": {
+    "base": "0xd4e00000",
+    "pool_bytes": "0x107e8000",
+    "slot_bytes": "0x34c800",
+    "count": 80,
+    "in_use": 0
+   },
+   "0x11": {
+    "base": "0x82800000",
+    "pool_bytes": "0x46a0000",
+    "slot_bytes": "0x11a8000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x12": {
+    "base": "0x86ea0000",
+    "pool_bytes": "0x3c000",
+    "slot_bytes": "0xa000",
+    "count": 6,
+    "in_use": 0
+   },
+   "0x13": {
+    "base": "0x86edc000",
+    "pool_bytes": "0x6c000",
+    "slot_bytes": "0x12000",
+    "count": 6,
+    "in_use": 0
+   },
+   "0x14": {
+    "base": "0x86f48000",
+    "pool_bytes": "0x144000",
+    "slot_bytes": "0x36000",
+    "count": 6,
+    "in_use": 0
+   },
+   "0x15": {
+    "base": "0xbfb00000",
+    "pool_bytes": "0x43800",
+    "slot_bytes": "0x10e00",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x16": {
+    "base": "0x8708c000",
+    "pool_bytes": "0x195000",
+    "slot_bytes": "0x65400",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x17": {
+    "base": "0xbfce9600",
+    "pool_bytes": "0x60000",
+    "slot_bytes": "0x18000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x18": {
+    "base": "0x87221000",
+    "pool_bytes": "0x3c00",
+    "slot_bytes": "0xc00",
+    "count": 5,
+    "in_use": 0
+   },
+   "0x19": {
+    "base": "0x87224c00",
+    "pool_bytes": "0x7e9600",
+    "slot_bytes": "0x2a3200",
+    "count": 3,
+    "in_use": 0
+   },
+   "0x1a": {
+    "base": "0x88a14400",
+    "pool_bytes": "0x36000",
+    "slot_bytes": "0xd800",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x1b": {
+    "base": "0xefc2c000",
+    "pool_bytes": "0x220b000",
+    "slot_bytes": "0x1105800",
+    "count": 2,
+    "in_use": 0
+   },
+   "0x1c": {
+    "base": "0xef194000",
+    "pool_bytes": "0xa98000",
+    "slot_bytes": "0x1c4000",
+    "count": 6,
+    "in_use": 0
+   },
+   "0x1d": {
+    "base": "0xede3b000",
+    "pool_bytes": "0x1359000",
+    "slot_bytes": "0x339800",
+    "count": 6,
+    "in_use": 0
+   },
+   "0x1e": {
+    "base": "0xcfdd2200",
+    "pool_bytes": "0x486600",
+    "slot_bytes": "0x182200",
+    "count": 3,
+    "in_use": 0
+   },
+   "0x1f": {
+    "base": "0xd0258800",
+    "pool_bytes": "0x206a00",
+    "slot_bytes": "0xace00",
+    "count": 3,
+    "in_use": 1
+   },
+   "0x20": {
+    "base": "0xf1e37000",
+    "pool_bytes": "0x3c1c00",
+    "slot_bytes": "0x1e0e00",
+    "count": 2,
+    "in_use": 2
+   },
+   "0x21": {
+    "base": "0xe47bf000",
+    "pool_bytes": "0xbdd800",
+    "slot_bytes": "0xbdd800",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x22": {
+    "base": "0x87cb1400",
+    "pool_bytes": "0xd46800",
+    "slot_bytes": "0x351a00",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x23": {
+    "base": "0x88a00000",
+    "pool_bytes": "0x14400",
+    "slot_bytes": "0x6c00",
+    "count": 3,
+    "in_use": 3
+   },
+   "0x24": {
+    "base": "0x88a4a400",
+    "pool_bytes": "0x1403400",
+    "slot_bytes": "0x6abc00",
+    "count": 3,
+    "in_use": 0
+   },
+   "0x25": {
+    "base": "0xd48cb400",
+    "pool_bytes": "0x500000",
+    "slot_bytes": "0x500000",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x26": {
+    "base": "0xbbcd1000",
+    "pool_bytes": "0x500000",
+    "slot_bytes": "0x500000",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x27": {
+    "base": "0x89e4d800",
+    "pool_bytes": "0x603000",
+    "slot_bytes": "0x201000",
+    "count": 3,
+    "in_use": 2
+   },
+   "0x28": {
+    "base": "0x8a450800",
+    "pool_bytes": "0x402000",
+    "slot_bytes": "0x201000",
+    "count": 2,
+    "in_use": 1
+   },
+   "0x29": {
+    "base": "0x8a852800",
+    "pool_bytes": "0x18f000",
+    "slot_bytes": "0x39000",
+    "count": 7,
+    "in_use": 0
+   },
+   "0x2a": {
+    "base": "0x8a9e1800",
+    "pool_bytes": "0x400000",
+    "slot_bytes": "0x400000",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x2b": {
+    "base": "0x8ade1800",
+    "pool_bytes": "0xc0000",
+    "slot_bytes": "0x60000",
+    "count": 2,
+    "in_use": 0
+   },
+   "0x2c": {
+    "base": "0x80000000",
+    "pool_bytes": "0x10000",
+    "slot_bytes": "0x10000",
+    "count": 1,
+    "in_use": 1
+   },
+   "0x2d": {
+    "base": "0x8af00000",
+    "pool_bytes": "0x305e8000",
+    "slot_bytes": "0x19cc000",
+    "count": 30,
+    "in_use": 0
+   },
+   "0x2e": {
+    "base": "0xbb4e8000",
+    "pool_bytes": "0x7e9000",
+    "slot_bytes": "0x3f4800",
+    "count": 2,
+    "in_use": 0
+   },
+   "0x2f": {
+    "base": "0xf21f8c00",
+    "pool_bytes": "0xc000000",
+    "slot_bytes": "0x3000000",
+    "count": 4,
+    "in_use": 0
+   },
+   "0x30": {
+    "base": "0xde5bf000",
+    "pool_bytes": "0x400000",
+    "slot_bytes": "0x400000",
+    "count": 1,
+    "in_use": 0
+   },
+   "0x31": {
+    "base": "0xde9bf000",
+    "pool_bytes": "0x5800000",
+    "slot_bytes": "0x5800000",
+    "count": 1,
+    "in_use": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "hits": [
+  {
+   "packet": "T05thread:01;watch:c24df338;",
+   "pc": "0x10172fc8",
+   "lr": "0x00000000",
+   "r": [
+    "0xc24df338",
+    "0x1131f114",
+    "0x0000000c",
+    "0xffffffff"
+   ],
+   "v1a0c": "00000000"
+  },
+  {
+   "packet": "T05thread:01;watch:c24df5f4;",
+   "pc": "0x10172fd0",
+   "lr": "0x00000001",
+   "r": [
+    "0xc24df5f4",
+    "0x1131f3d0",
+    "0x000000e8",
+    "0x00000000"
+   ],
+   "v1a0c": "00000000"
+  },
+  {
+   "packet": "T05thread:01;watch:c24dfbd8;",
+   "pc": "0x10172fd0",
+   "lr": "0x00000000",
+   "r": [
+    "0xc24dfbd8",
+    "0x1131f9b4",
+    "0x000001fc",
+    "0x00000000"
+   ],
+   "v1a0c": "00000000"
+  }
+ ],
+ "z2": [
+  "OK",
+  "OK",
+  "OK"
+ ],
+ "dump": "Z:\\proshivka\\emulator\\reports\\qemu-settings-c24df000-s156.bin"
+}

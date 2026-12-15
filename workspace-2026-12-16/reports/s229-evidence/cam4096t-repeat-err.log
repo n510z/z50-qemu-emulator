@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 533, in <module>
+    capture(a.camera, a.step, a.hold)
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 463, in capture
+    trial(folder, take, padded=True, before_probe=before)
+  File "Z:\proshivka\open+lut\s174-tools\s208_gate.py", line 86, in trial
+    run(c, lc, save, True, reserve=True, gate_probe=gate, padded=padded)
+  File "Z:\proshivka\open+lut\s174-tools\s201_capacity.py", line 337, in run
+    gate_probe(c, live)
+  File "Z:\proshivka\open+lut\s174-tools\s208_gate.py", line 66, in gate
+    save("gate", probe(c, state))
+                 ^^^^^^^^^^^^^^^
+  File "Z:\proshivka\open+lut\s174-tools\s228_wide.py", line 443, in take
+    require(res["steps"]["start"] == res["steps"]["stop"] == "0x2001", "REC/STOP")
+  File "Z:\proshivka\open+lut\s174-tools\s206_camera.py", line 15, in require
+    raise RuntimeError(why)
+RuntimeError: REC/STOP

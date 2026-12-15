@@ -1,0 +1,65 @@
+{
+  "static_contracts_passed": true,
+  "menu_rendered": false,
+  "addresses": {
+    "BASE": "0x10020000",
+    "INIT_CHECKPOINT": "0x100531bc",
+    "OPEN_MENU": "0x10208d02",
+    "MENU_OBJECT": "0xc1833138",
+    "MENU_EVENT": "0x1038449a",
+    "CURRENT_PAGE": "0x1041e094",
+    "PAGE_GETTER": "0x1041468a",
+    "UI_GET": "0x1041e0f4",
+    "UI_SET": "0x1041e100",
+    "UNICODE_TEXT": "0x104136b4",
+    "UNICODE_STYLE": "0x75",
+    "TEXT_SLOTS": "0xc201d9c8",
+    "TEXT_STYLES": "0xc1823580",
+    "QUALITY_PAGE": "0xd6",
+    "QUALITY_OBJECT": "0xc1839ba8",
+    "QUALITY_INIT": "0x104288c4",
+    "QUALITY_METADATA_ROM": "0x11d89384",
+    "QUALITY_ROWS": "0x111878d0",
+    "QUALITY_EVENTS": "0x111a8f9c",
+    "QUALITY_SET_HIGH": "0x10429cc0",
+    "QUALITY_SET_NORMAL": "0x10429cca"
+  },
+  "quality_page_metadata": [
+    "0x1008",
+    "0x11289770",
+    "0x11180668",
+    "0x111878d0",
+    "0x111a8f9c",
+    "0x20002"
+  ],
+  "rows": [
+    [
+      "0x353",
+      "0xffff",
+      "0xffff",
+      "0x1",
+      "0x1000",
+      "0xffff",
+      "0x16c6"
+    ],
+    [
+      "0x354",
+      "0xffff",
+      "0xffff",
+      "0x1",
+      "0x1000",
+      "0xffff",
+      "0x16c7"
+    ]
+  ],
+  "event_tables": [
+    "0x1118c5d4",
+    "0x1118c6c4"
+  ],
+  "input_confirm_event": "0x270: invokes native quality setter in both option tables",
+  "native_quality_values": [
+    1,
+    0
+  ],
+  "three_choice_menu_implemented": false
+}

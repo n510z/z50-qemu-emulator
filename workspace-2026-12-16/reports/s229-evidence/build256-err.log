@@ -1,0 +1,9 @@
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6656:13: warning: 'z50_drivers64_class_init' defined but not used [-Wunused-function]
+ 6656 | static void z50_drivers64_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6630:13: warning: 'z50_platform_no_heap_machine_class_init' defined but not used [-Wunused-function]
+ 6630 | static void z50_platform_no_heap_machine_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../qemu-10.2.4/hw/arm/nikon-z50-display.c:6617:13: warning: 'z50_platform_pattern_machine_class_init' defined but not used [-Wunused-function]
+ 6617 | static void z50_platform_pattern_machine_class_init(MachineClass *mc)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
