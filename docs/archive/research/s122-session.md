@@ -60,7 +60,7 @@ Consequences:
   any of the camera-proven values differs.
 
 ### Checks (all passed)
-- `emulator/test_open_gate_s122.py` 7/7 [UNI]: an exact rebuild; the diff to S119 = 10 hook bytes; the capture
+- [`emulator/test_open_gate_s122.py`](../../../workspace-2026-12-16/emulator/test_open_gate_s122.py) 7/7 [UNI]: an exact rebuild; the diff to S119 = 10 hook bytes; the capture
   path = S114-r1; the stub = S120; the native 0x104f441e..0x104f4432: 3248 → UV +0x7e9000 / the step
   3248, 3840 → +0x7e9000, 1920 → +0x1fe000, 1280 → +0xe1000; FUN_104f232a class 0 for 3248/3840;
   the ring modulo 7; squareness ±0.5 % and a clean edge; pipeline_v9 = S114-r1

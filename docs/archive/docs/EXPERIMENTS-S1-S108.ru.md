@@ -184,7 +184,7 @@ SHA-256: [AGENTS-docs-log.md](../raw/AGENTS-docs-log.ru.md). Здесь коро
 
 ## 8. Эмулятор
 
-Прогон 05.11.2026: 505 тестов прошли, `emulator/run_tests.py`.
+Прогон 05.11.2026: 505 тестов прошли, [`emulator/run_tests.py`](../../../workspace-2026-12-16/emulator/run_tests.py).
 
 | Умеет | Не умеет |
 |---|---|

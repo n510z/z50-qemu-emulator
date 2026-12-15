@@ -10,7 +10,7 @@ USB on the fly, instead of a new build for every experiment.
 ## Why it cannot simply be "written into the firmware"
 
 The EG area is read-only for the CPU (QEMU: a write → Data abort DFSR 0x81d,
-`emulator/guest_store_probe.py`). The filter and size tables live in EG. Nikon has no
+[`emulator/guest_store_probe.py`](../../../workspace-2026-12-16/emulator/guest_store_probe.py)). The filter and size tables live in EG. Nikon has no
 ready-made debug mode for the video pipeline: the service channel 0x94FD/FE/FF
 (F001…F2Bx) works with NVRAM / service items, and F02E/F030 modify NVRAM — they must
 not be used. Therefore: hooks at the consumer functions that, when a RAM substitution is

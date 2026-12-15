@@ -184,7 +184,7 @@ Conclusion: the 1080p path is unpromising. A match of the settings in the labora
 
 ## 8. Emulator
 
-Run of 2026-11-05: 505 tests passed, `emulator/run_tests.py`.
+Run of 2026-11-05: 505 tests passed, [`emulator/run_tests.py`](../../../workspace-2026-12-16/emulator/run_tests.py).
 
 | Can do | Cannot do |
 |---|---|

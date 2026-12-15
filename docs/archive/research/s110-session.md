@@ -76,13 +76,13 @@ Event-driven, per the decoded driver protocol:
   per the ISR behavior;
 ### Implementation and the first run (2026-11-05, in the evening)
 
-- `emulator/models/nikon-z50-v6-models.h`: the T10 section (fields in2016_*,
+- [`emulator/models/nikon-z50-v6-models.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-v6-models.h): the T10 section (fields in2016_*,
   z50_v6_input2016_bank/access), the init gate Z50_2016_MODEL=1 (NOT part of
   ALL_MODELS). The dispatcher is inserted FIRST into z50_unknown_read/write via
   prepare_z50.py (a pair of edit tuples with anchors at the function headers).
-- `emulator/blind_check_lab.py`: z50_v6_alloc_2016(hyp, ready_reads, inputs,
+- [`emulator/blind_check_lab.py`](../../../workspace-2026-12-16/emulator/blind_check_lab.py): z50_v6_alloc_2016(hyp, ready_reads, inputs,
   done_reads) + the access/field exports; mmio_read/write route 0x2016 first.
-- `emulator/test_2016_model.py`: 14 tests (the off control, the p/t hypotheses,
+- [`emulator/test_2016_model.py`](../../../workspace-2026-12-16/emulator/test_2016_model.py): 14 tests (the off control, the p/t hypotheses,
   ACK semantics, banks, c0a8, 0x2017). One-shot ready — after the ISR ACK the bit
   stays low (the data source is not modeled) — reflected in the tests.
 
@@ -131,7 +131,7 @@ of configuration executes). No exceptions in either. Tests: 16 new
 
 ## EM-5a. Virtual PTP/FEE session (DONE)
 
-`emulator/ptp_virtual_session.py` + `test_ptp_virtual_session.py` (6 tests),
+[`emulator/ptp_virtual_session.py`](../../../workspace-2026-12-16/emulator/ptp_virtual_session.py) + `test_ptp_virtual_session.py` (6 tests),
 report `reports/ptp-virtual-session-s110.json` (canonical, exit 0).
 
 - A session against the LIVE S70R in QEMU: wire containers (94FD, 5 parameters) via
@@ -151,7 +151,7 @@ report `reports/ptp-virtual-session-s110.json` (canonical, exit 0).
 
 ## EM-3. Virtual camera console (DONE)
 
-`emulator/camera_console.py` + `test_camera_console.py` (4 tests),
+[`emulator/camera_console.py`](../../../workspace-2026-12-16/emulator/camera_console.py) + `test_camera_console.py` (4 tests),
 report `reports/camera-console-s110.json`.
 
 - Commands: read SETTING (the native getter 0x10172412), **dial_main/dial_sub N**
@@ -163,7 +163,7 @@ report `reports/camera-console-s110.json`.
 
 ## EM-6. Pixel fidelity (DONE)
 
-`emulator/test_pixel_fidelity_s110.py` (3 tests).
+[`emulator/test_pixel_fidelity_s110.py`](../../../workspace-2026-12-16/emulator/test_pixel_fidelity_s110.py) (3 tests).
 
 1. **Constancy through the camera filters**: every Z50 T2 entry with a
    camera-verified pair (out_w,b) (7/5, 4000/492) is loaded into

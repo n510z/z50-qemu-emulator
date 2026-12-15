@@ -2,7 +2,7 @@
 
 [Русская версия](EMULATOR-SOURCES-ITOGI.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md, 2026-12-04.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md), 2026-12-04.
 
 Date: 2026-12-04. The original question: of the 247 downloaded folders (`<workspace>\mv10\sources\`),
 is there really no data that would make the emulator work end to end; if not — look at how Sony
@@ -304,4 +304,4 @@ one QEMU instance, an emulator result is not proof for the camera.
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.

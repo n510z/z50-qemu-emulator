@@ -26,14 +26,14 @@ QEMU-дерево в репозиторий не входит — его соб�
 |---|---|---|
 | [WonderLantern/z5-qemu](https://github.com/WonderLantern/z5-qemu), `z30-qemu`, `z63-qemu`, `zr-qemu` (организация WonderLantern; также z6/z7/z8/z9/zf) | EXPEED 6/7 модели; **только EXPEED 7 (zr/z9/z8) реально записывает фильм**: `nikon-z9-wave5.h` + `nikon-wave5-codec.h`, 2×30 с (4K HEVC Main10) | zr/z9/z8 — да, для архитектуры записи; остальные — по желанию |
 | [OpenIPC/qemu-bench](https://github.com/OpenIPC/qemu-bench) | настоящий энкодер в дереве: `hantro-h264.c` (53 КБ), `hantro-h264-inter.c.inc` (89 КБ), `hevc-enc.c` (74 КБ), каркас `hisi-vedu.c`; разбирает SPS/PPS гостевого драйвера и кодирует сам | только для шага 3 плана (настоящий энкодер вместо копии кадра); скачан? нет — решение ещё не принято |
-| [abaeyens/qemu-expeed](https://github.com/abaeyens/qemu-expeed) | см. выше (уже скачан в `mv10/sources`) | да — протокол кодера |
+| [abaeyens/qemu-expeed](https://github.com/abaeyens/qemu-expeed) | см. выше (уже скачан в [`mv10/sources`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md)) | да — протокол кодера |
 | Sony: `bionz-x-research/qemu-a6400`, chocotan/a7c2-qemu (fx30), `cokeenet/zve10-qemu`, ma1co/qemu + OpenMemories | приёмы, не код: «константные регистры под ожидания драйвера», «неизвестное → стоп и печать PC», шаблон `bionz_jpeg.c` | нет (зеркально полезен, но кодер не дошли) |
 | Milbeaut: `m10v_mono` (GPL-ядро K-3 III Mono), `hypoxic_gopro-HERO7`, `m10v_multimedia_server` | регистровые заголовки PRO-конвейера (`im_pro.h` 13 263 строки), список задач тракта, ручки тракта | для будущей ISP-модели «с пикселями»; базовые адреса у Z50 другие |
 
 ## Как получать
 
 1. `git clone` из GitHub (список URL выше) — в отдельную папку `sources\`
-   рабочего пространства, не внутрь `emulator/`.
+   рабочего пространства, не внутрь [`emulator/`](../workspace-2026-12-16/).
 2. QEMU 10.2.4 — архив по ссылке qemu.org, контроль SHA-256 из
    [NOTICE.md](../NOTICE.ru.md) ([setup.ru.md](setup.ru.md), §1).
 3. Проверять лицензии: модели WonderLantern и abaeyens — GPL-2.0-or-later
@@ -51,4 +51,4 @@ QEMU-дерево в репозиторий не входит — его соб�
 ## Первоисточники
 
 - workspace: `Z:\proshivka\emulator\upstream\` — локальное зеркало upstream-моделей WonderLantern (таблица «Уже скачано»).
-- workspace: `Z:\proshivka\mv10\sources\` — локальное зеркало прочих внешних источников (в т.ч. `abaeyens_qemu-expeed`).
+- workspace: [Указатель исходников (`sources`)](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md) — локальное зеркало прочих внешних источников (в т.ч. `abaeyens_qemu-expeed`).

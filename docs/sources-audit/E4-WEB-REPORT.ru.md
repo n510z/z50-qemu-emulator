@@ -2,7 +2,7 @@
 
 [English version](E4-WEB-REPORT.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\sources\, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\sources\`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md), 2026-12-04.
 
 Под-исследование E4 (WebSearch/WebFetch). Каждая ссылка в этом отчёте
 была открыта через WebFetch/WebSearch; если открыть не удалось — помечено «не открыта».
@@ -632,4 +632,4 @@ LuoStickmin, ни Canon/ML, ни Sony-проекты) до собственно�
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

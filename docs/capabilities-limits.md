@@ -69,5 +69,5 @@ tree path is in "Provenance").
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\emulator\qemu\` — the working QEMU tree with the overlay (direct edits not granted as of 2026-12-04).
-- workspace: `Z:\proshivka\emulator\emulator\` — the working stand probes (`recording_lab.py`, `downstream_contract_lab.py`, `mkscene.py`).
+- workspace: [`emulator/emulator/qemu`](../workspace-2026-12-16/emulator/qemu/) — the working QEMU tree with the overlay (direct edits not granted as of 2026-12-04).
+- workspace: [`emulator/emulator`](../workspace-2026-12-16/emulator/) — the working stand probes (`recording_lab.py`, `downstream_contract_lab.py`, `mkscene.py`).

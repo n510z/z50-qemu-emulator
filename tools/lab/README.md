@@ -88,8 +88,8 @@ as they are, nothing was added or removed). The repository license is GNU GPL v2
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\emulator\` — the originals of the
+- workspace: [`emulator/emulator`](../../workspace-2026-12-16/emulator/) — the originals of the
   laboratories, probes and tests of this folder (FILES.tsv: dates
   2026-11-05…2026-11-23).
-- workspace: `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — the original
+- workspace: [`emulator/emulator/tools/s164-exmcu`](../../workspace-2026-12-16/emulator/tools/s164-exmcu/) — the original
   of the S164–S165 co-simulation sub-folder (files of 2026-11-20).

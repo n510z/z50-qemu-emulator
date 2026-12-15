@@ -7,7 +7,7 @@
 - **MSYS2 + MinGW64** (`C:\msys64\mingw64\bin`): `gcc 16.2.0`, `ninja 1.13.2`, `glib2 2.90.2`, `pixman`, `pkgconf`, `tk 8.6.18` (`wish.exe`), `zlib`, `zstd`, `make`.
 - **Python 3.12.10** (`%USERPROFILE%\AppData\Local\Programs\Python\Python312\python.exe`): `pillow 13.0.0`, `numpy 2.5.5`, `unicorn 2.1.4`, `capstone 5.0.9`, `keystone-engine 0.9.2`, `pyelftools 0.33`.
 - **FFmpeg 9.1** (`ffmpeg`, `ffprobe`, `ffplay`).
-- Пересборка QEMU автоматизирована скриптом `emulator/rebuild_fast.py` (~50 с).
+- Пересборка QEMU автоматизирована скриптом [`emulator/rebuild_fast.py`](emulator/rebuild_fast.py) (~50 с).
 - Актуальный бинарник: `emulator/.build/build/qemu-system-arm.exe` (SHA-256 `7263d0bacc26e5b3864d494a0523c0360705f402c08dd9e5bcee9e2377d4988a`, сверяется с `z50-build.json`: `source_matches_build_manifest: true`, `binary_matches_build_manifest: true`). Бэкап S167 сохранён как `qemu-system-arm-s167-backup.exe`.
 
 ## 2. Четыре снятых блокера (почему в S167 был красный АКБ, «Err», «--m--s» и заблокированное меню)
@@ -21,11 +21,11 @@
 
 ## 3. Новые подсистемы эмулятора (все opt-in)
 
-1. **Кодер H.264 EXPEED 6 (`emulator/models/nikon-z50-h264.h`, `Z50_H264_MODEL=1`):**
+1. **Кодер H.264 EXPEED 6 ([`emulator/models/nikon-z50-h264.h`](emulator/models/nikon-z50-h264.h), `Z50_H264_MODEL=1`):**
    - База `0x24070000`, **исправлен GIC IRQ `106 → 110`** (`0x6E`).
    - Динамические SPS/PPS/IDR/P_SKIP из `0xE00`/`0xE04` с `frame_cropping_flag`, чтение `0xD08` (макроблоки), fallback банка 1 на `0x498`, защита от переполнения банка (`IDR_PCM` либо бит-точный `IDR_DC` с `Intra16x16DCLevel` CAVLC `TotalCoeff=0`), опция `Z50_H264_ALL_INTRA=1`, контроль аппаратного бюджета EXPEED 6 (`1.31M MB/s` и `width > 3840`).
    - **Проверено реальным `ffprobe -v error` (0 предупреждений/ошибок)** на трёх потоках: **1920×1080**, **3840×2160 (4K)** и **3840×2560 (Open Gate 3:2)**.
-2. **Подача движущегося видео на виртуальную матрицу (`emulator/models/nikon-z50-frame-device.h`, `emulator/video_source.py`, `Z50_FRAME_VIDEO`, `Z50_LCD_LIVE_BRIDGE=1`):**
+2. **Подача движущегося видео на виртуальную матрицу ([`emulator/models/nikon-z50-frame-device.h`](emulator/models/nikon-z50-frame-device.h), [`emulator/video_source.py`](emulator/video_source.py), `Z50_FRAME_VIDEO`, `Z50_LCD_LIVE_BRIDGE=1`):**
    - Формат `.z50vid` (32 Б заголовок `Z50V` + кадры RGGB12 LE16) из любого `.mp4`/`.mov` (через `ffmpeg`), папки PNG/JPG (Pillow) или встроенной анимированной таблицы **`synthetic`** (с явными верхними/нижними полосами зоны 3:2 Open Gate).
    - Поддержка полноэкранного **3:2 `720×480` NV16/NV12** в `z50_lcd_present_camera` и моста `Z50_LCD_LIVE_BRIDGE=1` (демозаика с учётом активного соотношения сторон `720×480` 3:2 vs `720×404` 16:9 поверх студийно-чёрного `Y <= 0x12` буфера).
 3. **Аппаратный View-LUT JDSDISP3A (`Z50_DISP_LUT_MODEL=1`, `prepare_z50.py`):**

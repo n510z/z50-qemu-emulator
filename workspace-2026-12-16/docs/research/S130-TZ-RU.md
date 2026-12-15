@@ -71,7 +71,7 @@ PDAF-рябь 6,95 строки ~0,26 % остаётся (известная, о
 `job_builder()` wiring `ctx+0x8f8`=source-rect, `ctx+0x900`=encoder-descriptor rect,
 `ctx+0x914`=aspect; dst w/h читаются как `[fp+0xa]`/`[fp+0xc]`, fp=`[ctx+0x900]`;
 aspect попадает в coefficient-функцию `0x10127c8e` через стек `[sp+0x18]`.
-Модель коэффициентов `emulator/final_scaler_model.py` [U]: при aspect=0
+Модель коэффициентов [`emulator/final_scaler_model.py`](../../emulator/final_scaler_model.py) [U]: при aspect=0
 `w2=(src_w<<16)//dst_w`, `w5=(src_h<<16)//dst_h`, `w6=dh<<16|dw`; aspect=1 при dst 3248
 переполняет origin_y (`0x7f439dd6`) → поэтому H3 обязателен.
 

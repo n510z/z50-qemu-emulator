@@ -2,7 +2,7 @@
 
 [English version](exmcu-cosim.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md, 2026-11-20.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md), 2026-11-20.
 
 Дата: 2026-11-20. Отвечает на вопрос пользователя «что у нас с STM32F407, эмулируется ли он, не из-за
 отсутствия его данных ли плохо работает эмулятор» и сводит применимое из доков 29, 30, 32.
@@ -23,7 +23,7 @@ NOR-калибровкой и парными TG (S167, см. [history.ru.md](his
 |---|---|
 | Прошивка MCU | **ЕСТЬ**: `emulator/firmware/extracted/ex1630_021000.bi` — полный образ флеша 512 К + CRC16 (версия 02.10.00) |
 | Реверс | **ЕСТЬ, подробный**: док 18 (A/B-загрузка, USART2 PD5/PD6 кадрами 256 Б, таблица команд `0x08041184` = {1,4,6,8,0xA,0xC,0x10,0x12}, машина питания PowMgCyc `0x2000F878`, 117 кнопочных контактов, пробуждающие клавиши) |
-| Исполнение образа | **ЕСТЬ [UNI]**: `mv10/tmp/exemu/` — Unicorn-прогоны `poweron 0x0802E0DC` / `poweroff 0x0802E1D0`, трассы GPIO (`gpio-trace.log`, `boot-gpio.log`), дампы SRAM 256 К, таблицы силовых пинов (`power-tables.txt`), декодер пинов (`pin-descriptors.csv`); `mv10/tmp/exemu2/ex_feed.py` + `frames/` — подача кадров cmd 01/06/0A/0C |
+| Исполнение образа | **ЕСТЬ [UNI]**: [`mv10/tmp/exemu/`](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu) — Unicorn-прогоны `poweron 0x0802E0DC` / `poweroff 0x0802E1D0`, трассы GPIO (`gpio-trace.log`, `boot-gpio.log`), дампы SRAM 256 К, таблицы силовых пинов (`power-tables.txt`), декодер пинов (`pin-descriptors.csv`); [`mv10/tmp/exemu2/ex_feed.py`](https://github.com/n510z/z50-firmware-re/blob/main/tools/research-scripts/exemu2/ex_feed.py) + `frames/` — подача кадров cmd 01/06/0A/0C |
 | **Связка с QEMU** | **НЕТ.** В `prepare_z50.py` EX MCU — не ядро, а набор рукописных гипотез-ответов: `Z50_EXMCU_SYSTEM`, `..._SYSTEM_STATUS/PUSH`, `..._BOOT_FRAMES`, `..._LENS_ACK`, `..._SERIAL_IDLE_TEST`. Настоящая прошивка MCU в эмуляторе **не исполняется** |
 | Дамп флеша MCU с НАШЕЙ камеры | **НЕТ** (в `evidence/camera/` только HWBOOT/SAPP-артефакты SoC). Образ из контейнера — заводской, но в нём **обнулены банки per-device калибровки** MAKE/MODE/INDI @0x08004000/0x08008000/0x0800C000 (док 32 §6) |
 
@@ -97,8 +97,8 @@ OFF→ON, а наша модель отдаёт один статус. Это р
 
 ## 6. Источники
 
-Доки 18, 21, 24, 25, 28, 29, 30, 32; `mv10/tmp/exemu/`, `mv10/tmp/exemu2/`;
-`emulator/emulator/prepare_z50.py`; `emulator/firmware/extracted/ex1630_021000.bi`;
+Доки 18, 21, 24, 25, 28, 29, 30, 32; [`mv10/tmp/exemu/`](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu), [`mv10/tmp/exemu2/`](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu2);
+[`emulator/emulator/prepare_z50.py`](../workspace-2026-12-16/emulator/prepare_z50.py); `emulator/firmware/extracted/ex1630_021000.bi`;
 `sources/abaeyens_qemu-expeed/`, `sources/z6-qemu-ref/nikon-z6.c`, `sources/WonderLantern_z30-qemu/`.
 
 ## 7. S164 (20.11, день): что сделано по §2 и результаты
@@ -124,7 +124,7 @@ OFF→ON, а наша модель отдаёт один статус. Это р
 
 ### 7.2 Шаг 2 — настоящий MCU: ядро исполнения [UNI]
 
-Новые файлы `emulator/emulator/tools/s164-exmcu/`: `ex_mcu.py` (ядро `CoMcu` поверх `mv10/tmp/exemu/run_ex1630.py`),
+Новые файлы [`emulator/emulator/tools/s164-exmcu/`](../workspace-2026-12-16/emulator/tools/s164-exmcu/): `ex_mcu.py` (ядро `CoMcu` поверх [`mv10/tmp/exemu/run_ex1630.py`](https://github.com/n510z/z50-firmware-re/blob/main/tools/research-scripts/exemu/run_ex1630.py)),
 `mcu_probe.py`, `co_probe.py`, `wake_probe.py`, `exdis.py` (дизассемблер с литералами).
 
 Исправлено и добавлено относительно старого стенда 17.11 (почему он «молчал»):
@@ -166,7 +166,7 @@ OFF→ON, а наша модель отдаёт один статус. Это р
 гипотетические ответы (SYSTEM/LENS/BOOT_FRAMES) при этом выключены. Сборка — в отдельный
 `qemu-system-arm-s164.exe` (`z50-link-s164.sh`), штатный exe не тронут.
 
-Проверка связки (20.11 14:33, `emulator/reports/s164-bridge-mcu.log` + `devices.log` сессии):
+Проверка связки (20.11 14:33, [`emulator/reports/s164-bridge-mcu.log`](../workspace-2026-12-16/reports/s164-bridge-mcu.log) + `devices.log` сессии):
 `Z50_EXMCU_BRIDGE_CONNECTED step_ms=10`, лок-степ держится (MCU 4000 мс = QEMU 4001 мс), **первый кадр EG —
 запрос версии (канал 1, команда 1, 24 Б, «02.60.00 Z 50») — дошёл до USART2 настоящей прошивки MCU** на 1210 мс.
 Ответа нет, потому что USART2 у MCU ещё не поднят (POWER-ON не завершён, §7.3). Скорость: ~45 с настенных на
@@ -229,9 +229,9 @@ route=2 len=16`, тип 0x13. Это первый ответ настоящей 
 ## Первоисточники
 
 - workspace: [`Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md) — этот документ (первоисточник, 2026-11-20).
-- workspace: `Z:\proshivka\mv10\tmp\exemu\`, `Z:\proshivka\mv10\tmp\exemu2\` — Unicorn-прогоны EX MCU.
-- workspace: `Z:\proshivka\emulator\emulator\prepare_z50.py`, `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — генератор оверлея и инструменты со-симуляции S164/S165.
-- workspace: `Z:\proshivka\emulator\reports\` — отчёты прогонов S164/S165 (отобранные копии: [../reports/](../reports)).
+- workspace: [exemu — скрипты](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu), [exemu2 — скрипты](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu2) — Unicorn-прогоны EX MCU.
+- workspace: [`emulator/emulator/prepare_z50.py`](../workspace-2026-12-16/emulator/prepare_z50.py), [`emulator/emulator/tools/s164-exmcu`](../workspace-2026-12-16/emulator/tools/s164-exmcu/) — генератор оверлея и инструменты со-симуляции S164/S165.
+- workspace: [`emulator/reports`](../workspace-2026-12-16/reports/) — отчёты прогонов S164/S165 (отобранные копии: [../reports/](../reports)).
 
 Номера документов в тексте (нумерация исходника):
 

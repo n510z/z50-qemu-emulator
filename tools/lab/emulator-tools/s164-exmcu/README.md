@@ -60,7 +60,7 @@ Groups:
 - Interpreter: `python -I -B -X utf8 <script>`; almost everything needs
   `unicorn`, and `crash_probe9.py` and `exdis.py` also need `capstone`.
 - **Workspace-only dependency (not included)**: `run_ex1630` — the MCU image
-  loader of the Unicorn runs in `mv10/tmp/exemu/` (not part of the
+  loader of the Unicorn runs in [`mv10/tmp/exemu/`](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu) (not part of the
   repository); without it `ex_mcu.py`, `mcu_probe.py`, `wake_probe.py` do not
   start. `run_variant.py` expects the neighbouring `z50_input.py` of
   [`tools/lab/`](../../).
@@ -89,10 +89,10 @@ are covered by it.
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — the
+- workspace: [`emulator/emulator/tools/s164-exmcu`](../../../../workspace-2026-12-16/emulator/tools/s164-exmcu/) — the
   originals of these scripts (2026-11-20).
-- workspace: `Z:\proshivka\mv10\tmp\exemu\`, `Z:\proshivka\mv10\tmp\exemu2\` —
+- workspace: [exemu scripts](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu), [exemu2 scripts](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu2) —
   the EX MCU Unicorn runs on top of which `ex_mcu.py` was built (not
   included).
-- workspace: `Z:\proshivka\emulator\reports\` — the S164/S165 run reports
+- workspace: [`emulator/reports`](../../../../workspace-2026-12-16/reports/) — the S164/S165 run reports
   (selected copies: [reports/](../../../../reports/README.md)).

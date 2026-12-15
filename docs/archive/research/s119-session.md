@@ -2,7 +2,7 @@
 
 [Русская версия](s119-session.ru.md)
 
-> Archival document. Original: Z:\proshivka\emulator\docs\research\S119-SESSION-RU.md, 2019-01-09.
+> Archival document. Original: [`Z:\proshivka\emulator\docs\research\S119-SESSION-RU.md`](../../../workspace-2026-12-16/docs/research/S119-SESSION-RU.md), 2019-01-09.
 
 Tags (the tags of the original are given in Latin form): [CAM] — recorded on the camera / via USB; [STATIC] — static analysis of the code; [UNI] — execution of the firmware code in Unicorn; [QEMU] — observation/run in QEMU.
 ## 1. The hardware diagnostics of S118 and the live proof of the cause `[CAM]`
@@ -31,11 +31,11 @@ Tags (the tags of the original are given in Latin form): [CAM] — recorded on t
 
 ## 3. The fixes of the emulator and of the contract checks
 
-1. `emulator/pipeline_v9.py`:
+1. [`emulator/pipeline_v9.py`](../../../workspace-2026-12-16/emulator/pipeline_v9.py):
    - fixed the overwrite `hazards = raster_contracts(...)` → `hazards += ...`, which was erasing `imp_coupling_hazards`;
    - the consumer contracts `0x1b` / `resizer_dma` are bound to `stage_producer` (`0x20069e7c >> 16` = the `T2` output);
    - added the hardware-proven contract `isp_bit6_lost_finalize_hang` (`mode == '4k_record'` and `stage_producer[0] != 4000` → `stall_risk`).
-2. `emulator/models/nikon-z50-v6-models.h`:
+2. [`emulator/models/nikon-z50-v6-models.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-v6-models.h):
    - `T4b` (`z50_v6_isp_b_verdict`) checks the pair `(t2_out_w, filter_b)` (`0x20069e7c >> 16`, `0x20069eec >> 16`), so the working split-stage builds (`S94`, `S108`, `S114-r1`, `S119`: `T1=3446, T2=4000, b=492`) pass with `isp_failure = 0`, while the narrow `S66..S68, S77` (`T2=3446, b=492`) still give `isp_failure = 5`;
    - the annotation `(3248, 826)` was refined against the real dump `20261108-072827-s117-4k30-hang` (`2268` rows pass the resizer, but the finalization hangs because of `T2 != 4000`).
 3. `tools/check_bake_coverage.py`: brought to the hardware-valid split-stage contract (`T2=4000, b=492, size=3840×2160, rect=3980, unit=4000, T1=3446/5600, mode_rows=width`, `--playback`).
@@ -54,5 +54,5 @@ Tags (the tags of the original are given in Latin form): [CAM] — recorded on t
 - `reports/recording-lab-s119.json`: `unknown_after_start_gate = 20`, `rejected = 0`, `emulation_error = 0`.
 - `reports/pipeline-v9-s119.json`: `S119` (`EG1630VQ.BIN`) = `no_stall_in_executed_stages`, whereas `S117` (`EG1630VO.BIN`) and `S118` (`EG1630VP.BIN`) are caught as `stall_risk` (`isp_bit6_lost_finalize_hang`).
 - `tools/check_bake_coverage.py --firmware output/open-gate-s119/EG1630VQ.BIN --width 3248 --playback`: `21/21` families baked without discrepancies.
-- `emulator/test_open_gate_s119.py` + `test_pipeline_v9.py` + `test_open_gate_v10.py`: `48/48` target tests green; the full run `reports/tests-s119.json`: `614/615` passed (`0` failures, `0` skips; the only error is the historical `output/diag-s20/EG1630SM.BIN` missing from disk, as in `reports/tests-s118.json`).
+- [`emulator/test_open_gate_s119.py`](../../../workspace-2026-12-16/emulator/test_open_gate_s119.py) + `test_pipeline_v9.py` + `test_open_gate_v10.py`: `48/48` target tests green; the full run `reports/tests-s119.json`: `614/615` passed (`0` failures, `0` skips; the only error is the historical `output/diag-s20/EG1630SM.BIN` missing from disk, as in `reports/tests-s118.json`).
 - The hardware verification status of `S119`: **waiting for the firmware and the check by the user on the camera** (button recording of 4K30/4K24/1080p, photos, the in-camera playback `P4`).

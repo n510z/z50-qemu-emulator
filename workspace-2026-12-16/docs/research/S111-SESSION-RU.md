@@ -76,7 +76,7 @@ Broadcom SDPCMD CDC driver, macaddr/boardflags/wl%d), НЕ USB-контролл�
 Ф5 фокус на сокет-мост «виртуальная камера» поверх ptp_virtual_session.
 
 ## Ф5. Виртуальная камера (СДЕЛАНО)
-- `emulator/ptp_socket_server.py`: TCP (JSON-строки) поверх живой S70R — те же
+- [`emulator/ptp_socket_server.py`](../../emulator/ptp_socket_server.py): TCP (JSON-строки) поверх живой S70R — те же
   контейнеры → dispatch_fd 0x11e13d20 → захват на SEND_RESP; ops: device_info /
   send(0x94FD) / setting / shutdown; статусы честные (completed /
   responded_then_blocked / no_response service race). Транспорт-стаб тот же
@@ -84,7 +84,7 @@ Broadcom SDPCMD CDC driver, macaddr/boardflags/wl%d), НЕ USB-контролл�
 - `tools/z50_usb/emu_camera.py`: EmuCamera (send/read/device_info, duck-typing
   DebugClient); неподдерживаемое → честный PTP 0x2005, bulk-фазы (94FF) не
   подделываются. Проводка: `z50_debug.py --emu HOST:PORT`.
-- `emulator/test_ptp_socket_server.py` (6): in-process стаб-сервер — протокол,
+- [`emulator/test_ptp_socket_server.py`](../../emulator/test_ptp_socket_server.py) (6): in-process стаб-сервер — протокол,
   маппинг FEE1→(OK, 5 слов), service-race→GENERAL_ERROR, honest-unsupported,
   u32-упаковка property, shutdown. Полный e2e (QEMU boot) — ручной прогон,
   доказательство в reports/ptp-socket-server.json.
@@ -100,7 +100,7 @@ stream-mode)/0x0569/0x0883/0x0a2b; лучший числовой кандида�
 нужны 1080p/100p/120p сетапы (только камера).
 
 ## Ф6e. П3 остаток (СДЕЛАНО, механизм доказан)
-`emulator/test_period_mechanism_s111.py`: ОДНА 12-строчная gain-ошибка (+0.4%,
+[`emulator/test_period_mechanism_s111.py`](../../emulator/test_period_mechanism_s111.py): ОДНА 12-строчная gain-ошибка (+0.4%,
 [СИНТЕТИКА]) через полифазный движок: сток 7/5 [К] → доминирующий DFT-период
 8.57; вычисленный 13/8 (design(), метод S54) → 7.38; ×2160/2236 = **8.27/7.14
 — ровно камерные значения** [К] S102/S108. Механизм «одна причина → оба

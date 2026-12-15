@@ -16,4 +16,4 @@ EG содержит код Nikon: архив личный, не публикуй
 (52 новых теста), live view продвинут за исторический блокер (см.
 [docs/research/S109-SESSION-RU.md](docs/research/S109-SESSION-RU.md)).
 Для сборки QEMU на новой машине: официальные контейнеры Nikon → `tools/inspect_firmware.py`,
-затем `emulator/build-windows.sh`; junction `.toolchain/msys64` на MSYS2 обязателен.
+затем [`emulator/build-windows.sh`](emulator/build-windows.sh); junction `.toolchain/msys64` на MSYS2 обязателен.

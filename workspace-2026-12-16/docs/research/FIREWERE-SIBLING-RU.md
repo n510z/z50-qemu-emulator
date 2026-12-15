@@ -65,7 +65,7 @@ tkernel_2 = T-License 2.x (не OSI): **архив личный, не публи
 1. Каждый адрес/факт — спот-чек по нашему стоку (выполнено для п.1–4).
 2. Их diff-реестр (2692 кейса: t1/t2_select 90+90, imp_tiles 64, stage_dims
    288, sensor_request 2160) — перегнать как НАШИ Unicorn-тесты против стока
-   (`emulator/test_sibling_contracts.py`); расхождения разбирать, не глушить.
+   ([`emulator/test_sibling_contracts.py`](../../emulator/test_sibling_contracts.py)); расхождения разбирать, не глушить.
 3. Типизированный экспорт + callgraph — скопировать в
    `reports/ghidra-typed-sibling/` и подключить к eg_atlas/eg_query.
 4. Их C-исходники, EG-RECON, tkernel_2 — референс-only.

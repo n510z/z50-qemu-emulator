@@ -10,7 +10,7 @@ Green tests of individual functions do not mean a working interface or MOV recor
 
 ## Fixed
 
-In `emulator/z50_input.py` a channel-4 frame of type 3, 40 bytes long, was added.
+In [`emulator/z50_input.py`](../../../workspace-2026-12-16/emulator/z50_input.py) a channel-4 frame of type 3, 40 bytes long, was added.
 It is sent by the stock MCU model after the first 0x13 frame. The end of the entire
 startup sequence is saved at 3000 ms of virtual time.
 The existing QEMU build already knows how to send such frames: no rebuild is needed for this
@@ -48,7 +48,7 @@ previous logs are preserved. Four console checks after the fix passed.
 
 ## Reproducible boot check
 
-The new `emulator/boot_health.py` runs the camera profile, waits for the kernel and reads
+The new [`emulator/boot_health.py`](../../../workspace-2026-12-16/emulator/boot_health.py) runs the camera profile, waits for the kernel and reads
 the boot metrics every 5 seconds. It does not call `force_power_on`, does not write
 to guest RAM, does not call internal firmware functions. Example from the project root:
 
@@ -137,4 +137,4 @@ C models, frame device). This is not a check of full camera operation.
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.

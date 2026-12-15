@@ -86,7 +86,7 @@
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\emulator\` — оригиналы лабораторий, проб и
+- workspace: [`emulator/emulator`](../../workspace-2026-12-16/emulator/) — оригиналы лабораторий, проб и
   тестов этой папки (FILES.tsv: даты 2026-11-05…2026-11-23).
-- workspace: `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — оригинал
+- workspace: [`emulator/emulator/tools/s164-exmcu`](../../workspace-2026-12-16/emulator/tools/s164-exmcu/) — оригинал
   подпапки со-симуляции S164–S165 (файлы 2026-11-20).

@@ -46,5 +46,5 @@ Build check — [docs/build.md](../docs/build.md); boot check —
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\emulator\qemu\` — the working tree where `prepare_z50.py` lays the overlay (the copy state — 2026-11-22).
-- workspace: `Z:\proshivka\emulator\emulator\prepare_z50.py` — the generator (a reference copy — [tools/](../tools/README.md)).
+- workspace: [`emulator/emulator/qemu`](../workspace-2026-12-16/emulator/qemu/) — the working tree where `prepare_z50.py` lays the overlay (the copy state — 2026-11-22).
+- workspace: [`emulator/emulator/prepare_z50.py`](../workspace-2026-12-16/emulator/prepare_z50.py) — the generator (a reference copy — [tools/](../tools/README.md)).

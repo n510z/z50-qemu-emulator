@@ -128,8 +128,8 @@ the sessions S157–S167 — the chronicle in
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\emulator\` — the working originals of the harness (`boot_health.py`, `session_z50.py`, …).
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a2-emulator\src\` — the working original of `emu_watch.py`.
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\main\emu-video\` — the `emurec.py` recorder.
-- workspace: `Z:\proshivka\emulator\emulator\rec_ui_probe.py` — the REC/menu probe (not copied into the repository).
-- workspace: `Z:\proshivka\линукс\run-qemu.ps1` — the kernel qemu-VM script (z50-linux).
+- workspace: [`emulator/emulator`](../workspace-2026-12-16/emulator/) — the working originals of the harness (`boot_health.py`, `session_z50.py`, …).
+- workspace: [`isledovania/2026-11-24-socionext-lcd/a2-emulator/src`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a2-emulator/src) — the working original of `emu_watch.py`.
+- workspace: [`isledovania/2026-11-24-socionext-lcd/main/emu-video`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/main/emu-video) — the `emurec.py` recorder.
+- workspace: [`emulator/emulator/rec_ui_probe.py`](../workspace-2026-12-16/emulator/rec_ui_probe.py) — the REC/menu probe (not copied into the repository).
+- workspace: [`линукс/run-qemu.ps1`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/run-qemu.ps1) — the kernel qemu-VM script (z50-linux).

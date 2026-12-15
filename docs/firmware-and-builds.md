@@ -36,7 +36,7 @@ kit. The most important:
 | S13 | `EG1630SD.BIN` `b3cb6829…` | **camera-verified**: three-row quality menu, all values record |
 | S14 | `EG1630SE.BIN` `44bd4e23…` | **rejected by the camera** (1080p blinks) |
 | S16-r1 | `EG1630SG.BIN` `aeb9739c…` | rejected, like S14 |
-| K1 / K1b | boot-tested open-gate modules, `isledovania/2026-12-03-round2-lut-opengate/b4q-og-qemu/out/patch/` | differ from stock by exactly the 2 bytes of rows 20/21 + CRC; GOP N=15 |
+| K1 / K1b | boot-tested open-gate modules, [`isledovania/2026-12-03-round2-lut-opengate/b4q-og-qemu/out/patch/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b4q-og-qemu/out/patch) | differ from stock by exactly the 2 bytes of rows 20/21 + CRC; GOP N=15 |
 | [WO/S156](https://github.com/n510z/z50-sd-mods/blob/main/docs/20-Z50-SD-MENU-WS-HANDOFF-RU.md) | `mv10/apps/out/usbw/EG1630WO.BIN` `39cbfe04…` | the default run firmware |
 
 Integrity control: the builders (`build_safe.py` and the family) check the
@@ -68,7 +68,7 @@ working kit.
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\` — the emulator working kit (the `firmware/`, `firmware-builds/`, `output/` directories from the table above).
+- workspace: [`emulator`](../workspace-2026-12-16/) — the emulator working kit (the `firmware/`, `firmware-builds/`, `output/` directories from the table above).
 - workspace: [`Z:\proshivka\emulator\README-RU.md`](../workspace-2026-12-16/README-RU.md) — the working rule "the archive is private, do not publish".
-- workspace: `Z:\proshivka\emulator\emulator\hardware-inputs\nor-s159\` — the NOR partitions (`.bin`, not part of the repository).
-- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — the WO/S156 test build (SHA-256 `39cbfe04…`).
+- workspace: [`emulator/emulator/hardware-inputs/nor-s159`](../workspace-2026-12-16/emulator/hardware-inputs/nor-s159/) — the NOR partitions (`.bin`, not part of the repository).
+- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` (local only) — the WO/S156 test build (SHA-256 `39cbfe04…`).

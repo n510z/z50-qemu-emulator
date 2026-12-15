@@ -57,7 +57,7 @@ PMIC по I2C с правдоподобными данными так и не н
 - Интерпретатор: `python -I -B -X utf8 <скрипт>`; почти всё требует `unicorn`,
   `crash_probe9.py` и `exdis.py` — ещё и `capstone`.
 - **Workspace-only dependency (not included)**: `run_ex1630` — загрузчик образа
-  MCU из Unicorn-прогонов `mv10/tmp/exemu/` (в репозиторий не входит); без него
+  MCU из Unicorn-прогонов [`mv10/tmp/exemu/`](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu) (в репозиторий не входит); без него
   не стартуют `ex_mcu.py`, `mcu_probe.py`, `wake_probe.py`. `run_variant.py`
   рассчитан на соседний `z50_input.py` из [`tools/lab/`](../../).
 - **Пути рабочей станции**: 20 из 46 скриптов несут жёстко прописанные пути
@@ -82,9 +82,9 @@ IT-блоками, см. `it_iso*`) — это правило сохранено
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — оригиналы
+- workspace: [`emulator/emulator/tools/s164-exmcu`](../../../../workspace-2026-12-16/emulator/tools/s164-exmcu/) — оригиналы
   этих скриптов (2026-11-20).
-- workspace: `Z:\proshivka\mv10\tmp\exemu\`, `Z:\proshivka\mv10\tmp\exemu2\` —
+- workspace: [exemu — скрипты](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu), [exemu2 — скрипты](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu2) —
   Unicorn-прогоны EX MCU, поверх которых построен `ex_mcu.py` (не входят).
-- workspace: `Z:\proshivka\emulator\reports\` — отчёты прогонов S164/S165
+- workspace: [`emulator/reports`](../../../../workspace-2026-12-16/reports/) — отчёты прогонов S164/S165
   (отобранные копии: [reports/](../../../../reports/README.ru.md)).

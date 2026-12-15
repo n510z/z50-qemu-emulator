@@ -65,5 +65,5 @@ also serve as scene inputs of the `native_pipeline_probe.py` probe
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\reports\` — the source set of run reports (426 files) these samples were curated from.
-- workspace: `Z:\proshivka\emulator\hardware-evidence\open-gate\` — the source folder of the open-gate camera results (copies: [`open-gate/`](open-gate/), images: [../images/open-gate-compare/](../images/open-gate-compare)); the full log of that series, `run-tests-20261105.log`, stayed in the working kit.
+- workspace: [`emulator/reports`](../workspace-2026-12-16/reports/) — the source set of run reports (426 files) these samples were curated from.
+- workspace: [`emulator/hardware-evidence/open-gate`](../workspace-2026-12-16/hardware-evidence/open-gate/) — the source folder of the open-gate camera results (copies: [`open-gate/`](open-gate/), images: [../images/open-gate-compare/](../images/open-gate-compare)); the full log of that series, `run-tests-20261105.log`, stayed in the working kit.

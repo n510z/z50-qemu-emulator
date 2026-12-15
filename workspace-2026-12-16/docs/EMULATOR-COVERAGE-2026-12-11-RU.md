@@ -16,10 +16,10 @@
 ### 1.1 Сборка и машина
 
 **Откуда взят код.** Плата портирована из WonderLantern/z30-qemu.
-- `emulator/prepare_z50.py` берёт из upstream `nikon-z30-display.c`, `gpu.h`, `isp.h`, `isp-pixels.h`, `z30-display-map.h`.
+- [`emulator/prepare_z50.py`](../emulator/prepare_z50.py) берёт из upstream `nikon-z30-display.c`, `gpu.h`, `isp.h`, `isp-pixels.h`, `z30-display-map.h`.
 - Скрипт переименовывает z30 → z50 и применяет около 1850 строк точечных замен.
-- Затем копирует `emulator/models/*.h` в `emulator/qemu/`.
-- Итог: `emulator/qemu/nikon-z50-display.c` (около 5200 строк) плюс заголовки моделей.
+- Затем копирует `emulator/models/*.h` в [`emulator/qemu/`](../emulator/qemu/).
+- Итог: [`emulator/qemu/nikon-z50-display.c`](../emulator/qemu/nikon-z50-display.c) (около 5200 строк) плюс заголовки моделей.
 
 **Сборка.** `rebuild_fast.py` или `build-windows.sh`, манифест `z50-build.json`.
 

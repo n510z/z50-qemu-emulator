@@ -2,7 +2,7 @@
 
 [Русская версия](firewere-sibling.ru.md)
 
-> Archival document. Original: Z:\proshivka\emulator\docs\research\FIREWERE-SIBLING-RU.md, 2026-11-08.
+> Archival document. Original: [`Z:\proshivka\emulator\docs\research\FIREWERE-SIBLING-RU.md`](../../../workspace-2026-12-16/docs/research/FIREWERE-SIBLING-RU.md), 2026-11-08.
 
 Tags (the tags of the original are given in Latin form): [CAM], [QEMU], [UNI], [STATIC] — evidence classes of the sibling firewere project; the text states they are the same as ours: K — camera, Q — QEMU, U — Unicorn, S — statics (decompiled code/image); [CAM+STATIC] — camera + statics (correlation).
 Date: 2026-11-08. Source: `%USERPROFILE%\Desktop\firewere` (the user's personal archive,
@@ -71,7 +71,7 @@ A spot check by a script against our sample — EVERYTHING matched byte-for-byte
 1. Every address/fact — a spot check against our stock (done for items 1–4).
 2. Their diff registry (2692 cases: t1/t2_select 90+90, imp_tiles 64, stage_dims
    288, sensor_request 2160) — to be converted into OUR Unicorn tests against the stock
-   (`emulator/test_sibling_contracts.py`); discrepancies are to be analyzed, not silenced.
+   ([`emulator/test_sibling_contracts.py`](../../../workspace-2026-12-16/emulator/test_sibling_contracts.py)); discrepancies are to be analyzed, not silenced.
 3. The typed export + callgraph — copy into
    `reports/ghidra-typed-sibling/` and hook up to eg_atlas/eg_query.
 4. Their C sources, EG-RECON, tkernel_2 — reference-only.

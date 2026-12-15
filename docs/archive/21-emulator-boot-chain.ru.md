@@ -46,15 +46,15 @@
 - **Python:** `%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe`.
   - `PYTHONPATH=%USERPROFILE%\Desktop\emulator\python-libs;<workspace>\emulator\emulator;<workspace>\emulator\tools`
   - `PATH` с `%USERPROFILE%\Desktop\emulator\.toolchain\msys64\mingw64\bin`.
-- **Скрипты-пробы этого этапа:** `emulator/tools/s157-boot-chain/`, список в §9. Каждая проба
-  грузит QEMU до старта ядра (`0x10035708`, около 1–4 мин) и пишет отчёт в `emulator/reports/`.
+- **Скрипты-пробы этого этапа:** [`emulator/tools/s157-boot-chain/`](../../workspace-2026-12-16/tools/s157-boot-chain/), список в §9. Каждая проба
+  грузит QEMU до старта ядра (`0x10035708`, около 1–4 мин) и пишет отчёт в [`emulator/reports/`](../../workspace-2026-12-16/reports/).
 - **Сборка QEMU после правки модели — особый случай, см. §8.**
 
 ---
 
 ## 3. Цепочка включения: где QEMU расходится с камерой
 
-Журнал камеры: `mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt`, 125 записей [CAM].
+Журнал камеры: [`mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt), 125 записей [CAM].
 Ниже звенья в порядке их обнаружения; у каждого указано, чего не хватало и что с этим сделано.
 
 | # | Звено | Что найдено | Статус |
@@ -141,14 +141,14 @@
 
 ## 4. Что встроено в эмулятор (S157)
 
-**1. `emulator/prepare_z50.py`** — модель MCU получила механизм кадров при включении.
+**1. [`emulator/prepare_z50.py`](../../workspace-2026-12-16/emulator/prepare_z50.py)** — модель MCU получила механизм кадров при включении.
 - Переменная `Z50_EXMCU_BOOT_FRAMES = "задержка_мс:канал:маршрут:hex-тело;…"`.
 - Кадры ставятся в очередь приёма по таймеру виртуального времени после ответа на версию MCU
   (функции `z50_exmcu_boot_arm` / `z50_exmcu_boot_frame`). Задержка каждого кадра — от предыдущего.
 - Каждый кадр пишется в журнал `devices.log` строкой `Z50_EXMCU_BOOT_FRAME`.
 - Без переменной поведение не меняется.
 
-**2. `emulator/z50_input.py`** — `camera_status_env()` теперь задаёт четыре кадра (данные с камеры [CAM]):
+**2. [`emulator/z50_input.py`](../../workspace-2026-12-16/emulator/z50_input.py)** — `camera_status_env()` теперь задаёт четыре кадра (данные с камеры [CAM]):
 
 | задержка | канал | тело | откуда |
 |---|---|---|---|
@@ -218,7 +218,7 @@
 
 ## 7. Что снято с камеры
 
-Папка: `mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/`. Всё снято **только чтением** по USB
+Папка: [`mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/evidence/camera/SAPP-RESUME-R13-2026-11-18). Всё снято **только чтением** по USB
 (FEE0/FEE2) на WO; в камеру ничего не записывалось.
 
 | файл | адрес / длина | что это |
@@ -290,4 +290,4 @@
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

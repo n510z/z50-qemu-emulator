@@ -95,7 +95,7 @@ $nikonPython = '%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\depend
 & $nikonPython -m unittest discover -s emulator -p 'test_*.py'
 ```
 
-QEMU после правок генератора: `emulator/prepare_z50.py`, затем `emulator/build-windows.sh`
+QEMU после правок генератора: [`emulator/prepare_z50.py`](../../../workspace-2026-12-16/emulator/prepare_z50.py), затем [`emulator/build-windows.sh`](../../../workspace-2026-12-16/emulator/build-windows.sh)
 (см. [`emulator/README-RU.md`](../../../workspace-2026-12-16/README-RU.md)). Прошивки stock (`57e834fa…`), S13 (`b3cb6829…`) не изменены;
 S14 (`44bd4e23…`) — отдельный файл.
 
@@ -394,7 +394,7 @@ H.264 с базой `0x24070000` (запись через `0x102bf612 → 0x102b
   на 17,5 % больше строк, чем у 4K (3174). Такого типа в таблицах нет. Типы 0/0xc —
   полные кадры для фото, видеочастота для них не доказана. Нужны регистры матрицы.
 
-Генератор: `emulator/readout_geometry_lab.py`, тест `emulator/test_readout_geometry_lab.py`.
+Генератор: [`emulator/readout_geometry_lab.py`](../../../workspace-2026-12-16/emulator/readout_geometry_lab.py), тест [`emulator/test_readout_geometry_lab.py`](../../../workspace-2026-12-16/emulator/test_readout_geometry_lab.py).
 
 ## Шаг 11: тракт 4K по данным ROM и бюджет 4K open gate (30.10.2026)
 
@@ -608,7 +608,7 @@ S14 проверяет, начинается ли путь к этим кома�
 `0x12960000…` и записал туда текстовый журнал, параллельно выводимый в UART `0x2c090000`.
 Без `Z50_NOR_FLASH` поведение прежнее (регрессия (документ не входит в репозиторий)).
 
-**Результат рецепта** (`emulator/lv_assist_probe.py`,
+**Результат рецепта** ([`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py),
 S13 (документ не входит в репозиторий)): 0 ошибок эмуляции; признак готовности
 захвата `APPCTL+0x2f8 = 3` — условие, которого z7-qemu ждёт перед StartLV, у Z50 достигнуто
 (в одном прогоне без шагов питания было 0 — результат зависит от порядка задач).
@@ -702,7 +702,7 @@ StartLV `0x10535f2c` возвращает 3: `StartCameraLiveView` ждёт 10 �
 `msg[0xc]&1`, `msg[0x14]=2` (или слово `+4 & 0x18` и `msg[0x14]=2`) — 1; при `msg[1]=1` и
 `msg[0x14]≠1` — 3. Отчёт z7-qemu на Z50 даёт 3 (дамп (документ не входит в репозиторий)).
 
-**Изменения рецепта** (`emulator/lv_assist_probe.py`, гипотезы помечены в коде):
+**Изменения рецепта** ([`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py), гипотезы помечены в коде):
 отчёт системы с `msg[1]=0, msg[0xc]=1, msg[0x14]=2`; уведомление `0x05040016` с аргументом
 **0** вместо 2 из Z7 (с 2 → запрос 3 и №8; с 0 → №2 и запуск захвата,
 сравнение (документ не входит в репозиторий)/1 (документ не входит в репозиторий)); модели оверлея
@@ -726,11 +726,11 @@ IRQ 65 через 100 мкс) и `Z50_TG_PERIODIC_TEST=1`.
 (у Z7 — `+0xbe014`), принимается **только 0x23** (`<9` → ошибка 0x400, иначе 0x200).
 Вызывающий на Z50 — `0x10109cf0` (рядом с `10109cd8_capture_power_start`). Со стёртым
 флешем (`0x13e80000`, банк 0x3b) версия 0xFF0 → отказ. Фикстура `ramwrite` в
-`emulator/lv_assist_probe.py` пишет байты `02 30` в RAM-копию по `ptr+0xe0014`
+[`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py) пишет байты `02 30` в RAM-копию по `ptr+0xe0014`
 (ptr = `0xcaf7ed80` в прогонах); это байтовый аналог z7-qemu `sensor-version-fixture`
 (`0470` по `+0xbe014`, ждётся 0x47). Проверка выполнена: точка `0x1012062c` с `r1=0x23`.
 
-**Диалог MCU family-1 доведён до конца** (правки модели в `emulator/prepare_z50.py`):
+**Диалог MCU family-1 доведён до конца** (правки модели в [`emulator/prepare_z50.py`](../../../workspace-2026-12-16/emulator/prepare_z50.py)):
 запрос 8 (5 байт, селектор через tbb `0x1024431c`) — ответ id 9, декодер `0x1024437e`
 кладёт отображённый байт в `0xc18da465`, событие 0xe; запрос 10 (8 байт флагов) —
 ответ id 0xb, декодер `0x1024440e`, событие 0x10; запрос 12 (1 байт, булев) —
@@ -772,7 +772,7 @@ lv-state2b (документ не входит в репозиторий)): с �
 
 ## Шаг 21: почему сервис захвата откатывается из live view (30.10.2026)
 
-**Инструменты.** В `emulator/storage_probe.py` добавлены шаги рецепта `wait:СЕК` (прошивка
+**Инструменты.** В [`emulator/storage_probe.py`](../../../workspace-2026-12-16/emulator/storage_probe.py) добавлены шаги рецепта `wait:СЕК` (прошивка
 работает свободно, точки записываются) и `dump:АДРЕС:ДЛИНА` (снимок памяти между шагами).
 `emulator/lv_assist_probe.py --honest-wait N` заменяет диагностическую запись
 `ramwrite:0xc18c0e1e:02` свободным прогоном и снимает APPCTL и `0xc18c0e1c` прямо перед StartLV.

@@ -124,8 +124,8 @@ env-входов, хронологией сэмплов (power, pending_mask, se
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\emulator\` — рабочие оригиналы обвязки (`boot_health.py`, `session_z50.py`, …).
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a2-emulator\src\` — рабочий оригинал `emu_watch.py`.
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\main\emu-video\` — рекордер `emurec.py`.
-- workspace: `Z:\proshivka\emulator\emulator\rec_ui_probe.py` — проба REC/меню (в репозиторий не копировалась).
-- workspace: `Z:\proshivka\линукс\run-qemu.ps1` — скрипт qemu-ВМ ядра (z50-linux).
+- workspace: [`emulator/emulator`](../workspace-2026-12-16/emulator/) — рабочие оригиналы обвязки (`boot_health.py`, `session_z50.py`, …).
+- workspace: [`isledovania/2026-11-24-socionext-lcd/a2-emulator/src`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a2-emulator/src) — рабочий оригинал `emu_watch.py`.
+- workspace: [`isledovania/2026-11-24-socionext-lcd/main/emu-video`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/main/emu-video) — рекордер `emurec.py`.
+- workspace: [`emulator/emulator/rec_ui_probe.py`](../workspace-2026-12-16/emulator/rec_ui_probe.py) — проба REC/меню (в репозиторий не копировалась).
+- workspace: [`линукс/run-qemu.ps1`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/run-qemu.ps1) — скрипт qemu-ВМ ядра (z50-linux).

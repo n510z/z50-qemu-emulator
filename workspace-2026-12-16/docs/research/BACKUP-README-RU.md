@@ -20,7 +20,7 @@
 | Папка | Что внутри |
 |---|---|
 | [`tools/`](../../../tools/) | всё для работы с прошивкой: распаковка ([`inspect_firmware.py`](../../tools/inspect_firmware.py), [`extract_z6.py`](../../tools/extract_z6.py), [`extract_z7.py`](../../tools/extract_z7.py)), сборщики (`build_z50.py`, `build_open_gate_s*.py`, `build_diag_s*.py`), декодеры логов камеры (`read_diag_s*.py`), анализ роликов ([`analyze_movie_frames.py`](../../tools/analyze_movie_frames.py)), Ghidra-экспорт, упаковщики (`pack_*.py`) |
-| `emulator/` | QEMU-машина Z50: генератор `prepare_z50.py`, сгенерированный `qemu/nikon-z50-*.c`, `build-windows.sh`, зонды (`boot_z50.py`, `lv_assist_probe.py`, `diag_task_probe.py`, `photo_safety_probe.py`, `s37_hook_probe.py`…), лаборатории Unicorn (`recording_lab.py`, `pipeline_consistency_lab.py`), тесты (`run_tests.py`), `README-RU.md` |
+| [`emulator/`](../../) | QEMU-машина Z50: генератор `prepare_z50.py`, сгенерированный `qemu/nikon-z50-*.c`, `build-windows.sh`, зонды (`boot_z50.py`, `lv_assist_probe.py`, `diag_task_probe.py`, `photo_safety_probe.py`, `s37_hook_probe.py`…), лаборатории Unicorn (`recording_lab.py`, `pipeline_consistency_lab.py`), тесты (`run_tests.py`), `README-RU.md` |
 | `research/` | документация и журналы исследования |
 | [`reports/`](../../../reports/) | расшифрованные логи камеры и эмулятора (JSON), кадры (JPG), сырые логи с карты (WD*/WSN*.BIN) — без роликов |
 | `output/<сборка>/` | для каждой сборки: `INSTALL-RU.md` (что изменено, как ставить и тестировать) и `.json` (манифест: SHA-256, изменённые байты) |
@@ -39,7 +39,7 @@
 SHA-256 входа и не перезаписывает файлы). Установка EG на камеру и порядок
 тестов — в `output/<сборка>/INSTALL-RU.md` (общая процедура —
 `output/install-safe/INSTALL-RU.md`). Перед выдачей любой сборки:
-`emulator/photo_safety_probe.py`.
+[`emulator/photo_safety_probe.py`](../../emulator/photo_safety_probe.py).
 
 ## Как редактировать прошивку (кратко)
 
@@ -61,8 +61,8 @@ SHA-256 входа и не перезаписывает файлы). Устан�
 
 Python 3.12+ с `capstone 5.0.9`, `unicorn 2.1.4`, `keystone 0.9.2`, `numpy`
 (в проекте были в `python-libs/`, в архив не входят — ставятся `pip`). PyAV —
-для анализа роликов. QEMU 10.2.4 собирается `emulator/build-windows.sh`
-(MSYS2 MinGW64) после `emulator/prepare_z50.py`.
+для анализа роликов. QEMU 10.2.4 собирается [`emulator/build-windows.sh`](../../emulator/build-windows.sh)
+(MSYS2 MinGW64) после [`emulator/prepare_z50.py`](../../emulator/prepare_z50.py).
 
 ## Не входит в архив
 

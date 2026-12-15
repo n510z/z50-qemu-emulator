@@ -104,6 +104,6 @@ The description of all 15 files with tags — in the table of
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\hardware-evidence\open-gate\` — the source folder of the camera-side results of the series (copies: [../reports/open-gate/](../reports/open-gate) and [../images/open-gate-compare/](../images/open-gate-compare)).
-- workspace: `Z:\proshivka\emulator\hardware-evidence\open-gate\run-tests-20261105.log` — the full log of that series (123 KB of text, not copied into the repository).
+- workspace: [`emulator/hardware-evidence/open-gate`](../workspace-2026-12-16/hardware-evidence/open-gate/) — the source folder of the camera-side results of the series (copies: [../reports/open-gate/](../reports/open-gate) and [../images/open-gate-compare/](../images/open-gate-compare)).
+- workspace: [`emulator/hardware-evidence/open-gate/run-tests-20261105.log`](../workspace-2026-12-16/hardware-evidence/open-gate/run-tests-20261105.log) — the full log of that series (123 KB of text, not copied into the repository).
 - The build context of S96–S108: the S98…S108 rows in [history.md](history.md) (the original source — the working kit's logs).

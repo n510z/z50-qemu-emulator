@@ -1,5 +1,36 @@
 # z50-qemu-emulator — QEMU-based Nikon Z50 emulator (EXPEED 6)
 
+<!-- quick-start -->
+## Сборка и запуск · Build and run
+
+| Русский | English |
+|---|---|
+| **Без прошивки.** Первый блок создаёт файл виртуальной карты FAT32 на 512 МиБ. Для полной загрузки эмулятора нужен отдельный образ карты, который создаёт скрипт запуска. | **No firmware needed.** The first block creates a 512 MiB virtual FAT32 card file. The launcher creates a separate card for a full boot. |
+| **Полная сборка.** В Git нет готовых EXE и DLL. В `workspace-2026-12-16` подготовьте `upstream/z30-qemu`, исходники QEMU 10.2.4 и libfdt по [инструкции](GUIDE.ru.md). Затем в MSYS2 MINGW64 из этой папки выполните `bash emulator/build-windows.sh`. | **Full build.** Git contains no prebuilt EXE or DLLs. Prepare `upstream/z30-qemu`, QEMU 10.2.4 sources and libfdt under `workspace-2026-12-16` using the [guide](GUIDE.md). From there run `bash emulator/build-windows.sh` in MSYS2 MINGW64. |
+| **Запуск после сборки.** Замените путь к EG на свой распакованный образ. Нужны Python 3.12, Tk, DLL из MINGW64 и место для карты 4 ГиБ. Обязательный файл NOR `nor-13e80000.bin` не опубликован. Проверка покажет, чего не хватает. | **After building.** Substitute the path to your extracted EG image. You need Python 3.12, Tk, MINGW64 runtime DLLs and space for a 4 GiB card. The required NOR file `nor-13e80000.bin` is unpublished. Run the input check first. |
+
+**PowerShell · из корня проекта / from the repository root**
+
+```powershell
+py -3.12 workspace-2026-12-16/emulator/create_sd.py --size-mib 512 card-test.img
+```
+
+**После сборки / After building**
+
+```powershell
+Set-Location workspace-2026-12-16
+py -3.12 -m pip install numpy pillow
+py -3.12 check_live_inputs.py --firmware C:\Z50\EG1630WO.BIN
+if ($LASTEXITCODE -eq 0) { .\run-live-camera.ps1 -Firmware C:\Z50\EG1630WO.BIN }
+```
+
+**RU** · [Подготовка](GUIDE.ru.md) · [Сборка](docs/build.ru.md) · [Работа с эмулятором](docs/usage.ru.md) · [Образы](docs/firmware-and-builds.ru.md)
+
+**EN** · [Setup](GUIDE.md) · [Build](docs/build.md) · [Usage](docs/usage.md) · [Images](docs/firmware-and-builds.md)
+
+[Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/README.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.md)
+<!-- /quick-start -->
+
 [Русская версия](README.ru.md)
 
 > **[Support the project](https://donatr.ee/zondst/)** · Development took nearly two months. Your support helps me continue researching the Nikon Z50, test new features on the camera and release updates.
@@ -181,9 +212,7 @@ Critical rules:
   EXPEED 6 encoder register protocol the model is checked against.
 - [OpenIPC/qemu-bench](https://github.com/OpenIPC/qemu-bench) — the reference
   real encoder (plan step 3, not downloaded).
-- [QEMU](https://www.qemu.org/) 10.2.4 — not part of the repository; it is
-  downloaded ([`tools/fetch_packages.py`](tools/fetch_packages.py)); the archive SHA-256 is in
-  [NOTICE.md](NOTICE.md).
+- Download [QEMU](https://www.qemu.org/) 10.2.4 separately. See [sources and SHA-256](docs/setup.md).
 
 ## License and rights
 
@@ -220,9 +249,9 @@ repositories and projects listed in the Credits section.
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\` — the emulator working kit, the source of this repository (November 2026).
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\` — the sources of the working screen driver and the recorder ([`emu_watch.py`](tools/emu_watch.py), [`emurec.py`](tools/emurec.py)).
-- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — the WO/S156 test build.
+- workspace: [`emulator`](workspace-2026-12-16/) — the emulator working kit, the source of this repository (November 2026).
+- workspace: [`isledovania/2026-11-24-socionext-lcd`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/README.md) — the sources of the working screen driver and the recorder ([`emu_watch.py`](tools/emu_watch.py), [`emurec.py`](tools/emurec.py)).
+- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` (local only) — the WO/S156 test build.
 - workspace: [`Z:\proshivka\линукс\run-qemu.ps1`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/run-qemu.ps1) — the kernel qemu-VM script (the z50-linux repository).
 
 ## Update 2026-12-16

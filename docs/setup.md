@@ -15,8 +15,7 @@ end of this document).
 - QEMU 10.2.4 source archive, SHA-256
   `821b545b92f165e57dddccac5077d76d4d436a226595b8813ad59306bbfd0746`
   (checked in [NOTICE.md](../NOTICE.md)).
-- Download and unpack: the [tools/fetch_packages.py](../tools/fetch_packages.py)
-  script.
+- Extract the sources manually as shown in the [guide](../GUIDE.md). [fetch_packages.py](../tools/fetch_packages.py) reads a pacman package list from `package-urls.txt`. It does not fetch QEMU sources.
 - libfdt comes from the qemu/dtc mirror at the exact wrap revision
   `b6910bec11614980a21e46fbccc35934b671bd81`, SHA-256
   `e115f987eec23a1ba25150a46ced1675de3716072d3b4905afb3a9cda0f007c7`.
@@ -72,7 +71,7 @@ end of this document).
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\` — the root of the emulator working kit.
-- workspace: `Z:\proshivka\emulator\emulator\hardware-inputs\nor-s159\` — the NOR partitions (`.bin`) for calibration.
+- workspace: [`emulator`](../workspace-2026-12-16/) — the root of the emulator working kit.
+- workspace: [`emulator/emulator/hardware-inputs/nor-s159`](../workspace-2026-12-16/emulator/hardware-inputs/nor-s159/) — the NOR partitions (`.bin`) for calibration.
 - workspace: [`Z:\proshivka\emulator\README-RU.md`](../workspace-2026-12-16/README-RU.md) — the working kit's README (the `.toolchain/msys64` junction trick).
-- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — the stock run firmware (SHA-256 `39cbfe04…`).
+- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` (local only) — the stock run firmware (SHA-256 `39cbfe04…`).

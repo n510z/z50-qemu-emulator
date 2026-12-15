@@ -2,7 +2,7 @@
 
 [Русская версия](exmcu-cosim.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md, 2026-11-20.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md), 2026-11-20.
 
 Date: 2026-11-20. It answers the user's question "where do we stand with the STM32F407, is it
 emulated, does the emulator work poorly because of its missing data" and sums up what is
@@ -24,7 +24,7 @@ see [history.md](history.md) and [S167-STATUS.md](archive/project/S167-STATUS.md
 |---|---|
 | MCU firmware | **PRESENT**: `emulator/firmware/extracted/ex1630_021000.bi` — a complete 512 K flash image + CRC16 (version 02.10.00) |
 | Reverse engineering | **PRESENT, detailed**: doc 18 (A/B boot, USART2 PD5/PD6 with 256 B frames, command table `0x08041184` = {1,4,6,8,0xA,0xC,0x10,0x12}, the PowMgCyc power machine `0x2000F878`, 117 button contacts, wake-up keys) |
-| Image execution | **PRESENT [UNI]**: `mv10/tmp/exemu/` — Unicorn runs of `poweron 0x0802E0DC` / `poweroff 0x0802E1D0`, GPIO traces (`gpio-trace.log`, `boot-gpio.log`), 256 K SRAM dumps, power-pin tables (`power-tables.txt`), the pin decoder (`pin-descriptors.csv`); `mv10/tmp/exemu2/ex_feed.py` + `frames/` — feeding of frames cmd 01/06/0A/0C |
+| Image execution | **PRESENT [UNI]**: [`mv10/tmp/exemu/`](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu) — Unicorn runs of `poweron 0x0802E0DC` / `poweroff 0x0802E1D0`, GPIO traces (`gpio-trace.log`, `boot-gpio.log`), 256 K SRAM dumps, power-pin tables (`power-tables.txt`), the pin decoder (`pin-descriptors.csv`); [`mv10/tmp/exemu2/ex_feed.py`](https://github.com/n510z/z50-firmware-re/blob/main/tools/research-scripts/exemu2/ex_feed.py) + `frames/` — feeding of frames cmd 01/06/0A/0C |
 | **Coupling with QEMU** | **NO.** In `prepare_z50.py` the EX MCU is not a core but a set of hand-written hypothesis answers: `Z50_EXMCU_SYSTEM`, `..._SYSTEM_STATUS/PUSH`, `..._BOOT_FRAMES`, `..._LENS_ACK`, `..._SERIAL_IDLE_TEST`. The real MCU firmware is **not executed** in the emulator |
 | Flash dump of the MCU from OUR camera | **NO** (`evidence/camera/` holds only SoC HWBOOT/SAPP artifacts). The image from the container is factory-made, but its per-device calibration banks MAKE/MODE/INDI @0x08004000/0x08008000/0x0800C000 are **zeroed** (doc 32 §6) |
 
@@ -109,8 +109,8 @@ doc 29 §8.
 
 ## 6. Sources
 
-Docs 18, 21, 24, 25, 28, 29, 30, 32; `mv10/tmp/exemu/`, `mv10/tmp/exemu2/`;
-`emulator/emulator/prepare_z50.py`; `emulator/firmware/extracted/ex1630_021000.bi`;
+Docs 18, 21, 24, 25, 28, 29, 30, 32; [`mv10/tmp/exemu/`](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu), [`mv10/tmp/exemu2/`](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu2);
+[`emulator/emulator/prepare_z50.py`](../workspace-2026-12-16/emulator/prepare_z50.py); `emulator/firmware/extracted/ex1630_021000.bi`;
 `sources/abaeyens_qemu-expeed/`, `sources/z6-qemu-ref/nikon-z6.c`, `sources/WonderLantern_z30-qemu/`.
 
 ## 7. S164 (20.11, day): what was done per §2 and the results
@@ -138,8 +138,8 @@ argument for step 2.
 
 ### 7.2 Step 2 — the real MCU: the execution core [UNI]
 
-New files in `emulator/emulator/tools/s164-exmcu/`: `ex_mcu.py` (the `CoMcu` core on top of
-`mv10/tmp/exemu/run_ex1630.py`), `mcu_probe.py`, `co_probe.py`, `wake_probe.py`, `exdis.py`
+New files in [`emulator/emulator/tools/s164-exmcu/`](../workspace-2026-12-16/emulator/tools/s164-exmcu/): `ex_mcu.py` (the `CoMcu` core on top of
+[`mv10/tmp/exemu/run_ex1630.py`](https://github.com/n510z/z50-firmware-re/blob/main/tools/research-scripts/exemu/run_ex1630.py)), `mcu_probe.py`, `co_probe.py`, `wake_probe.py`, `exdis.py`
 (a disassembler with literals).
 
 Fixed and added relative to the old stand of 17.11 (why it "kept silent"):
@@ -187,7 +187,7 @@ Result: the MCU RTOS is alive — 600 ticks, 74 task switches in 600 ms, ~35 ms 
 the MCU USART2, the hypothetical answers (SYSTEM/LENS/BOOT_FRAMES) are switched off. The build is
 a separate `qemu-system-arm-s164.exe` (`z50-link-s164.sh`); the regular exe is untouched.
 
-Coupling check (20.11 14:33, `emulator/reports/s164-bridge-mcu.log` + the session `devices.log`):
+Coupling check (20.11 14:33, [`emulator/reports/s164-bridge-mcu.log`](../workspace-2026-12-16/reports/s164-bridge-mcu.log) + the session `devices.log`):
 `Z50_EXMCU_BRIDGE_CONNECTED step_ms=10`, the lock-step holds (MCU 4000 ms = QEMU 4001 ms), **the
 first EG frame — a version request (channel 1, command 1, 24 B, "02.60.00 Z 50") — reached the
 USART2 of the real MCU firmware** at 1210 ms. There is no answer yet because the MCU USART2 is
@@ -261,9 +261,9 @@ Run: `tools/s164-exmcu/run_cosim.sh VIRT_SECONDS TAG` → `emulator/reports/boot
 ## Provenance
 
 - workspace: [`Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md) — this document (the original, 2026-11-20).
-- workspace: `Z:\proshivka\mv10\tmp\exemu\`, `Z:\proshivka\mv10\tmp\exemu2\` — Unicorn runs of the EX MCU.
-- workspace: `Z:\proshivka\emulator\emulator\prepare_z50.py`, `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — the overlay generator and the S164/S165 co-simulation tools.
-- workspace: `Z:\proshivka\emulator\reports\` — the S164/S165 run reports (curated copies: [../reports/](../reports)).
+- workspace: [exemu scripts](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu), [exemu2 scripts](https://github.com/n510z/z50-firmware-re/tree/main/tools/research-scripts/exemu2) — Unicorn runs of the EX MCU.
+- workspace: [`emulator/emulator/prepare_z50.py`](../workspace-2026-12-16/emulator/prepare_z50.py), [`emulator/emulator/tools/s164-exmcu`](../workspace-2026-12-16/emulator/tools/s164-exmcu/) — the overlay generator and the S164/S165 co-simulation tools.
+- workspace: [`emulator/reports`](../workspace-2026-12-16/reports/) — the S164/S165 run reports (curated copies: [../reports/](../reports)).
 
 Document numbers in the text (the source tree's numbering):
 

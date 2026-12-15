@@ -23,4 +23,4 @@
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\hardware-evidence\` — полное дерево снимков RAM камеры, из которого отобраны эти файлы.
+- workspace: [`emulator/hardware-evidence`](../workspace-2026-12-16/hardware-evidence/) — полное дерево снимков RAM камеры, из которого отобраны эти файлы.

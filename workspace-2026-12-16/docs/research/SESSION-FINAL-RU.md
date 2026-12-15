@@ -41,7 +41,7 @@ TG-ready уже добавлен в шаге 34. Полная модель QEMU 
 ## Инструменты, созданные за сессию
 
 - `emulator/lv_step22_probe.py` … `lv_step31_runner.py` — зонды и раннеры
-- `emulator/watch_write_probe.py` — watchpoint на запись (Z2)
+- [`emulator/watch_write_probe.py`](../../emulator/watch_write_probe.py) — watchpoint на запись (Z2)
 - `prepare_z50.py` — модель `Z50_CAPTURE_TRACE` (writes-only)
 - Декомпиляции: `reports/ghidra-step22*` — `ghidra-step25*`
 - Трассы: `reports/lv-step22*` … `lv-step31*`, `watch-restable.json`

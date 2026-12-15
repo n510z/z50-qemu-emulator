@@ -16,10 +16,10 @@
 | [`MANIFEST.json`](MANIFEST.json) | Список файлов с SHA-256 |
 
 Не включено (большое или чужое): исходники и сборка QEMU 10.2.4 (скачиваются,
-см. `emulator/fetch_packages.py`, `emulator/build-windows.sh`), образы SD,
+см. [`emulator/fetch_packages.py`](emulator/fetch_packages.py), [`emulator/build-windows.sh`](emulator/build-windows.sh)), образы SD,
 прошивки Nikon и наши EG-сборки, ролики. Для запуска нужен декодированный EG
 Z50 C2.60 и пути как в исходном проекте (`output/...`, `emulator/.local/...`).
 
 Правила: не выдавать модель за железо; любой ответ вместо устройства — опция с
 пометкой гипотезы; результаты — отказ / неизвестно / ошибка эмуляции; любую
-прошивку для камеры прогонять через `emulator/photo_safety_probe.py`.
+прошивку для камеры прогонять через [`emulator/photo_safety_probe.py`](emulator/photo_safety_probe.py).

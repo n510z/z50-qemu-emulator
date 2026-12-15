@@ -383,23 +383,23 @@ Restored from the session status documents
 
 ## Provenance
 
-- workspace: Z:\proshivka\emulator\AGENTS.md — main research workflow log
+- workspace: [`emulator/AGENTS.md`](../workspace-2026-12-16/AGENTS.md) — main research workflow log
   (verbatim copy: [docs/archive/raw/AGENTS-workflow-log.md](archive/raw/AGENTS-workflow-log.md), Russian translation:
   [docs/archive/raw/AGENTS-workflow-log.ru.md](archive/raw/AGENTS-workflow-log.ru.md); the pre-2026-12-06 repository copy of the
   same text stood at the repository root as [AGENTS.md](../AGENTS.md)).
-- workspace: Z:\proshivka\emulator\docs\AGENTS.md — continuation log of the
+- workspace: [`emulator/docs/AGENTS.md`](../workspace-2026-12-16/docs/AGENTS.md) — continuation log of the
   documentation tree (verbatim copy: [docs/archive/raw/AGENTS-docs-log.md](archive/raw/AGENTS-docs-log.md), Russian
   translation: [docs/archive/raw/AGENTS-docs-log.ru.md](archive/raw/AGENTS-docs-log.ru.md)).
-- workspace: Z:\proshivka\emulator\docs\NOTICE.md — attribution notice
+- workspace: [`emulator/docs/NOTICE.md`](../workspace-2026-12-16/docs/NOTICE.md) — attribution notice
   (verbatim copy: [docs/archive/raw/NOTICE-docs.md](archive/raw/NOTICE-docs.md), Russian translation:
   [docs/archive/raw/NOTICE-docs.ru.md](archive/raw/NOTICE-docs.ru.md)).
-- workspace: Z:\proshivka\emulator\S158-STATUS-RU.md, [S159-STATUS-RU.md](../workspace-2026-12-16/S159-STATUS-RU.md),
+- workspace: [`emulator/S158-STATUS-RU.md`](../workspace-2026-12-16/S158-STATUS-RU.md), [S159-STATUS-RU.md](../workspace-2026-12-16/S159-STATUS-RU.md),
   [S167-STATUS-RU.md](../workspace-2026-12-16/S167-STATUS-RU.md) — the session status documents of S158/S159/S167
   (repository copies: docs/archive/project/); the S158, S159, S160 and S167
   rows come from them.
-- workspace: Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md —
+- workspace: [`mv10/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md) —
   the MCU co-simulation summary (copy: [docs/exmcu-cosim.md](exmcu-cosim.md)); the S164/S165
   rows and the S162/S163 background come from it.
-- workspace: Z:\proshivka\emulator\reports\ — the run reports; their file time
+- workspace: [`emulator/reports`](../workspace-2026-12-16/reports/) — the run reports; their file time
   stamps give the dates of S157 (probes), S161b, S162, S163, S164, S165, S166
   and S167 (curated copies: [../reports/](../reports)).

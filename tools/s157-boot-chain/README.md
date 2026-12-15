@@ -77,5 +77,5 @@ removed). The repository license is GNU GPL v2.0 or later (the
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\emulator\` — the originals of the probes
+- workspace: [`emulator/emulator`](../../workspace-2026-12-16/emulator/) — the originals of the probes
   and patch builders of this folder (FILES.tsv: dates 2026-11-18…2026-11-20).

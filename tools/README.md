@@ -89,9 +89,9 @@ GPL-2.0-or-later, six builders — GPL-3.0-or-later; the headers are preserved).
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\emulator\` — the originals of the run drivers and the generator.
-- workspace: `Z:\proshivka\emulator\tools\` — the originals of the EG builders.
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\` — the originals of `emu_watch.py` and `emurec.py`.
-- workspace: `Z:\proshivka\mv10\apps\usb\` — the folder hard-coded into `bootlog_qemu.py` (`sys.path.insert`).
-- workspace: `Z:\proshivka\emulator\emulator\` — the originals of the laboratories, probes and tests of [lab/](lab/README.md) and [s157-boot-chain/](s157-boot-chain/README.md) (2026-11-05…2026-11-23).
-- workspace: `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — the original of the S164–S165 co-simulation sub-folder (2026-11-20).
+- workspace: [`emulator/emulator`](../workspace-2026-12-16/emulator/) — the originals of the run drivers and the generator.
+- workspace: [`emulator/tools`](../workspace-2026-12-16/tools/) — the originals of the EG builders.
+- workspace: [`isledovania/2026-11-24-socionext-lcd`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/README.md) — the originals of `emu_watch.py` and `emurec.py`.
+- workspace: [`mv10/apps/usb`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/usb) — the folder hard-coded into `bootlog_qemu.py` (`sys.path.insert`).
+- workspace: [`emulator/emulator`](../workspace-2026-12-16/emulator/) — the originals of the laboratories, probes and tests of [lab/](lab/README.md) and [s157-boot-chain/](s157-boot-chain/README.md) (2026-11-05…2026-11-23).
+- workspace: [`emulator/emulator/tools/s164-exmcu`](../workspace-2026-12-16/emulator/tools/s164-exmcu/) — the original of the S164–S165 co-simulation sub-folder (2026-11-20).

@@ -10,7 +10,7 @@
 
 | Папка | Содержимое |
 |---|---|
-| `emulator/` | Генератор QEMU-машины `prepare_z50.py`, сгенерированный `qemu/nikon-z50-*.c/h`, скрипт сборки, Python-обвязка, стенды и тесты |
+| [`emulator/`](../../../workspace-2026-12-16/) | Генератор QEMU-машины `prepare_z50.py`, сгенерированный `qemu/nikon-z50-*.c/h`, скрипт сборки, Python-обвязка, стенды и тесты |
 | `upstream/z30-qemu/` | Исходная модель Z30 (WonderLantern), из которой генерируется Z50; нужна генератору |
 | `upstream/z6-qemu/` | Модель Z6 (тот же EXPEED 6) с непрерывным LV: SDES/RAW/ISP/LCD — образец для задач Т1–Т4 |
 | [`tools/`](../../../tools/) | Сборщики экспериментальных EG, декодеры логов камеры, анализ роликов, экспорт Ghidra |
@@ -20,10 +20,10 @@
 | [`MANIFEST.json`](../../../MANIFEST.json) | Список файлов с SHA-256 |
 
 Не включено (большое или чужое): исходники и сборка QEMU 10.2.4 (скачиваются,
-см. `emulator/fetch_packages.py`, `emulator/build-windows.sh`), образы SD,
+см. [`emulator/fetch_packages.py`](../../../workspace-2026-12-16/emulator/fetch_packages.py), [`emulator/build-windows.sh`](../../../workspace-2026-12-16/emulator/build-windows.sh)), образы SD,
 прошивки Nikon и наши EG-сборки, ролики. Для запуска нужен декодированный EG
 Z50 C2.60 и пути как в исходном проекте (`output/...`, `emulator/.local/...`).
 
 Правила: не выдавать модель за железо; любой ответ вместо устройства — опция с
 пометкой гипотезы; результаты — отказ / неизвестно / ошибка эмуляции; любую
-прошивку для камеры прогонять через `emulator/photo_safety_probe.py`.
+прошивку для камеры прогонять через [`emulator/photo_safety_probe.py`](../../../workspace-2026-12-16/emulator/photo_safety_probe.py).

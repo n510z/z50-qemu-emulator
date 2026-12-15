@@ -54,7 +54,7 @@ byte queries and relation candidates: `tools/eg_query.py`.
 
 ## What was changed in the stand
 
-`emulator/downstream_contract_lab.py` executes the real functions of the selected EG
+[`emulator/downstream_contract_lab.py`](../../../workspace-2026-12-16/emulator/downstream_contract_lab.py) executes the real functions of the selected EG
 for T1/T2, buffer descriptors, reduced copies and the writing of the IMP rectangle.
 At the parameters 3968 it finds rectangle/copy errors in S87, only copy ones
 in S88 and none of these conflicts in S89. 3440 was checked only at the level of these

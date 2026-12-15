@@ -11,7 +11,7 @@ That is completion of the initial initialization, not proof of a working camera.
 
 ## Orientation sensor
 
-An experimental model was added in `emulator/models/nikon-z50-orientation.h`:
+An experimental model was added in [`emulator/models/nikon-z50-orientation.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-orientation.h):
 I2C address 0x1d, registers compatible with the MMA8452Q, virtual stationary pose
 X=+1g. The model handles ACTIVE, the sampling rate, data readiness/overwrite,
 the range and the axis read order. The controller delivers data through the RX FIFO.
@@ -40,7 +40,7 @@ as `Z50_EXMCU_LENS_UNMODELED` and receive no invented successful reply.
 Setting the variable to `0` disables the model. This is not a model of lens motion,
 autofocus or LensInfo retrieval.
 
-`emulator/test_boot_lens.py` checks the real generated C code:
+[`emulator/test_boot_lens.py`](../../../workspace-2026-12-16/emulator/test_boot_lens.py) checks the real generated C code:
 the checksum, the route, the request number, queue filling, rejection of
 unknown commands and wrong parameters. The second test executes the stock
 ARM dispatcher in Unicorn and compares the result with an independent camera snapshot.
@@ -57,7 +57,7 @@ ARM dispatcher in Unicorn and compares the result with an independent camera sna
 
 A build in this environment compiles the modified board object and relinks the
 existing QEMU build; it is not a clean rebuild of all sources.
-The board changes live in the generator `emulator/prepare_z50.py`.
+The board changes live in the generator [`emulator/prepare_z50.py`](../../../workspace-2026-12-16/emulator/prepare_z50.py).
 
 ## Checks of the refined model
 

@@ -4,7 +4,7 @@
 
 > Archival document. Original: working folder %USERPROFILE%\Desktop\emulator (no date stated in the text).
 
-The physical camera log `mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt`, records 49–53: in the APPCTL message `0x04000001` the first word is zero. Event 1 arrives from `0x1006bce5`, and the state machine moves to state 4.
+The physical camera log [`mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt), records 49–53: in the APPCTL message `0x04000001` the first word is zero. Event 1 arrives from `0x1006bce5`, and the state machine moves to state 4.
 
 In QEMU the same handler `0x1006bcbc` checks the first word of the message at `0x1006bcd2`. A zero word selects event 1, a non-zero word selects event 2. In the run of the stock EG C2.60 without the reconstructed NOR the word equals 1. The initial initialization had completed by that point, and the wait mask is zero.
 
@@ -16,7 +16,7 @@ In QEMU the same handler `0x1006bcbc` checks the first word of the message at `0
 | Second call `0x101e0172` | The same message with index 8. The table entry gives `0x01000000, 0, 0x10`. |
 | Status set and read | In both cases `0x101df7e8` writes the bit `0x10` into `0xc18bfbf8`. In `0x101e3f1c` this bit is set. |
 
-The data in `reports/power-input-sensor-setup-stock.json` includes the registers and the message inputs. `emulator/power_input_probe.py` observes the table writes and execution via GDB in QEMU. Stopping at `power_decision` happens before the event is sent and before the state changes. The transition to state 3 after the send is confirmed by the separate trace `reports/probe-s159-power.json`.
+The data in `reports/power-input-sensor-setup-stock.json` includes the registers and the message inputs. [`emulator/power_input_probe.py`](../../../workspace-2026-12-16/emulator/power_input_probe.py) observes the table writes and execution via GDB in QEMU. Stopping at `power_decision` happens before the event is sent and before the state changes. The transition to state 3 after the send is confirmed by the separate trace `reports/probe-s159-power.json`.
 
 To reproduce, from the repository root:
 

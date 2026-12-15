@@ -36,7 +36,7 @@ The experimental `Z50_IMP_COMPLETION_BRIDGE=1` is enabled separately; even with 
 
 `reports/z50.svd` contains the described registers without invented reset values or CPU type. `reports/z50-reg-writers.json` distinguishes the executed writers from the static candidates. The command `run-python.ps1 -PythonArguments @('tools/eg_query.py','reg','0x20380048')` prints the card; a peripheral match does not yet prove the writer of a particular register.
 
-`emulator/models` contains the canonical models. `prepare_z50.py` generates the QEMU overlay. First the generator tests finish, then `build-windows.sh` builds the EXE. `z50-build.json` links the hashes of the sources and the binary; a change of the sources during the build forbids issuing a successful attestation.
+[`emulator/models`](../../../workspace-2026-12-16/emulator/models/) contains the canonical models. `prepare_z50.py` generates the QEMU overlay. First the generator tests finish, then `build-windows.sh` builds the EXE. `z50-build.json` links the hashes of the sources and the binary; a change of the sources during the build forbids issuing a successful attestation.
 
 The USB snapshot contains addresses, lengths, SHA-256 and the transaction log. It is a sequential read, not an atomic slice of the camera. The mode table: 24 records of 0x50 at +0x8d0 from the first pointer `0xc18faf48`; three calibration blocks of 0x5860 are selected from the second pointer at +0xbece0/+0xc4540/+0xc9da0. Their presence does not prove the correctness of the application to all modes.
 

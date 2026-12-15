@@ -9,6 +9,8 @@ Loader: linked at its final address in the EG image; must have no .data / .bss (
   build_nka.py hello --output output/apps/HELLO.NKA
 """
 import argparse
+import os
+import shutil
 import binascii
 import struct
 import subprocess
@@ -20,17 +22,21 @@ TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
 FIREWERE = ROOT.parent/'firewere'
 GCC_BIN = FIREWERE/'.toolchain/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin'
-INCLUDE = FIREWERE/'firmware/include'
+# Public clones sit side by side. Keep the original research tree as a fallback.
+PUBLIC = ROOT.parent.parent / 'z50-firmware-reconstruction'
+FW = Path(os.environ['Z50_RECON_ROOT']) if 'Z50_RECON_ROOT' in os.environ else (
+    PUBLIC if (PUBLIC/'include/fw/app_api.h').is_file() else FIREWERE/'firmware')
+INCLUDE = FW/'include'
 NKA = TOOLS/'nka'
 CFLAGS = ['-mcpu=cortex-a7', '-mthumb', '-mfloat-abi=soft', '-Os', '-ffreestanding', '-fno-builtin', '-nostdlib',
           '-fno-pic', '-fno-common', '-ffunction-sections', '-fdata-sections', '-Wall', '-Wextra', '-Werror',
           '-Wno-unused-function', f'-I{INCLUDE}', f'-I{NKA}']
-APPS = dict(snake=([NKA/'snake_main.c', FIREWERE/'firmware/src/apps/snake/snake_core.c'], 'snake_main', 'SNAKE'),
+APPS = dict(snake=([NKA/'snake_main.c', FW/'src/apps/snake/snake_core.c'], 'snake_main', 'SNAKE'),
             hello=([NKA/'hello.c'], 'hello_main', 'HELLO'),
             sustest=([NKA/'sustest.c'], 'sustest_main', 'SUSTEST'),
             dirtest=([NKA/'dirtest.c'], 'dirtest_main', 'DIRTEST'),
             audtest=([NKA/'audtest.c'], 'audtest_main', 'AUDTEST'),
-            snakex=([NKA/'snake_x.c', FIREWERE/'firmware/src/apps/snake/snake_core.c'], 'snake_main', 'SNAKEX'),
+            snakex=([NKA/'snake_x.c', FW/'src/apps/snake/snake_core.c'], 'snake_main', 'SNAKEX'),
             nes=([NKA/'nes/nes_main.c', NKA/'nes/nes_core.c'], 'nes_main', 'NES', ['-O2']))   # speed: 60 frames/s of emulation
 MAGIC, HEADER = 0x31414b4e, '<IHHIIIIIIHH16s'
 ABSOLUTE = {2, 38}                                           # R_ARM_ABS32, R_ARM_TARGET1
@@ -60,7 +66,11 @@ LOADER_LD = '''SECTIONS {
 
 
 def tool(name):
-    path = GCC_BIN/f'arm-none-eabi-{name}.exe'
+    program = f'arm-none-eabi-{name}'
+    found = shutil.which(program)
+    if found:
+        return found
+    path = GCC_BIN/f'{program}.exe'
     if not path.exists():
         raise FileNotFoundError(path)
     return str(path)
@@ -175,6 +185,8 @@ def main():
     out = a.output.resolve()
     if out.exists():
         p.error('Refusing overwrite')
+    if not (INCLUDE/'fw/app_api.h').is_file():
+        p.error('Clone z50-firmware-reconstruction beside z50-qemu-emulator or set Z50_RECON_ROOT')
     data, info = build_app(a.app)
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open('xb') as f:

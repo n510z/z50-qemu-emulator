@@ -14,8 +14,7 @@
 - Архив исходников QEMU 10.2.4, SHA-256
   `821b545b92f165e57dddccac5077d76d4d436a226595b8813ad59306bbfd0746`
   (контроль из [NOTICE.md](../NOTICE.ru.md)).
-- Скачивание и распаковка: скрипт
-  [tools/fetch_packages.py](../tools/fetch_packages.py).
+- Распакуйте исходники вручную по [инструкции](../GUIDE.ru.md). [fetch_packages.py](../tools/fetch_packages.py) читает список пакетов pacman из `package-urls.txt`. Для загрузки исходников QEMU он не подходит.
 - libfdt берётся из зеркала qemu/dtc на точной ревизии
   `b6910bec11614980a21e46fbccc35934b671bd81`, SHA-256
   `e115f987eec23a1ba25150a46ced1675de3716072d3b4905afb3a9cda0f007c7`.
@@ -70,7 +69,7 @@
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\` — корень рабочего набора эмулятора.
-- workspace: `Z:\proshivka\emulator\emulator\hardware-inputs\nor-s159\` — NOR-разделы (`.bin`) для калибровки.
+- workspace: [`emulator`](../workspace-2026-12-16/) — корень рабочего набора эмулятора.
+- workspace: [`emulator/emulator/hardware-inputs/nor-s159`](../workspace-2026-12-16/emulator/hardware-inputs/nor-s159/) — NOR-разделы (`.bin`) для калибровки.
 - workspace: [`Z:\proshivka\emulator\README-RU.md`](../workspace-2026-12-16/README-RU.md) — README рабочего набора (приём с джанкцией `.toolchain/msys64`).
-- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — рабочая прошивка стока (SHA-256 `39cbfe04…`).
+- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` (только локально) — рабочая прошивка стока (SHA-256 `39cbfe04…`).

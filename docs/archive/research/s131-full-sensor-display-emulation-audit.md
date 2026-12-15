@@ -20,7 +20,7 @@ Recommended order: **LCD S131 → a faithful pixel laboratory → the full 4000 
 
 ## 2. What was verified in this audit
 
-The tables of contents and the topically relevant documents of `firewere/docs` and `emulator/docs` were surveyed; S120, S121 with late camera results, S125–S131, A2-LV-RUNBOOK, the reconstruction plans, and the AGENTS instructions were read in detail. The builders relevant to the question were checked, as well as the decompiled screen-rectangle functions, the resizer/IMP/H.264 models, the frame transport, LCD scanout, and the tests. This is a thematic audit, not a line-by-line verification of all 47 thousand recovered functions and all archival documents.
+The tables of contents and the topically relevant documents of [`firewere/docs`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/firewere-docs) and [`emulator/docs`](../../../workspace-2026-12-16/docs/) were surveyed; S120, S121 with late camera results, S125–S131, A2-LV-RUNBOOK, the reconstruction plans, and the AGENTS instructions were read in detail. The builders relevant to the question were checked, as well as the decompiled screen-rectangle functions, the resizer/IMP/H.264 models, the frame transport, LCD scanout, and the tests. This is a thematic audit, not a line-by-line verification of all 47 thousand recovered functions and all archival documents.
 
 Labels: **[CAM-ARCHIVE]** — a saved camera result from the project, not a new experiment; **[STATIC]** — code/bytes; **[CALC]** — calculation; **[HYP]** — a testable hypothesis; **[NEW-CHECK]** — performed in this session.
 
@@ -345,11 +345,11 @@ The already saved 24 sensor modes, the S112 calibrations, the MMIO capture, the 
 - [S130: the original terms of reference](s130-tz.md); the binary errors are analyzed in S131-RU.
 - [A2-LV: real results, refinement of the setter address](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/a2-lv-runbook.md).
 - [Decompiled code navigation](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/ai-navigation.md), [reconstruction gaps](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/gaps-and-improvement-plan.md).
-- Code: `emulator/models/nikon-z50-v6-models.h`, `emulator/models/nikon-z50-frame-device.h`, `emulator/qemu/nikon-z50-display.c`, `emulator/qemu/nikon-z50-isp-pixels.h`, `emulator/prepare_z50.py`, `emulator/final_scaler_model.py`, `tools/build_open_gate_s106.py` — relative to the root `<workspace>\emulator`.
+- Code: [`emulator/models/nikon-z50-v6-models.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-v6-models.h), [`emulator/models/nikon-z50-frame-device.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-frame-device.h), [`emulator/qemu/nikon-z50-display.c`](../../../workspace-2026-12-16/emulator/qemu/nikon-z50-display.c), [`emulator/qemu/nikon-z50-isp-pixels.h`](../../../workspace-2026-12-16/emulator/qemu/nikon-z50-isp-pixels.h), [`emulator/prepare_z50.py`](../../../workspace-2026-12-16/emulator/prepare_z50.py), [`emulator/final_scaler_model.py`](../../../workspace-2026-12-16/emulator/final_scaler_model.py), `tools/build_open_gate_s106.py` — relative to the root `<workspace>\emulator`.
 - Artifacts: `reports/s125-research/scaler-native.json`, `reports/s125-research/s125_display_asm.json`, `reports/lv-step46-producer-run7-idle.json`, `reports/s131-camera/`.
 
 **The first practical task:** recover and verify the late source ROI/scale of the LCD video plane on S131, while implementing the corresponding geometry in the emulator scanout. Keep 3216×2160 and do not touch the shared IMP input. After that, decide on a larger file based on a verified record-job, not on the assumption that all three wishes necessarily require the same rework.
 
 ## Provenance
 
-- `<workspace>` — the research working space `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research working space [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

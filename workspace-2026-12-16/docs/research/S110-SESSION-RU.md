@@ -72,13 +72,13 @@
   по поведению ISR;
 ### Реализация и первый прогон (2026-11-05, вечером)
 
-- `emulator/models/nikon-z50-v6-models.h`: секция T10 (поля in2016_*,
+- [`emulator/models/nikon-z50-v6-models.h`](../../emulator/models/nikon-z50-v6-models.h): секция T10 (поля in2016_*,
   z50_v6_input2016_bank/access), init-гейт Z50_2016_MODEL=1 (НЕ входит в
   ALL_MODELS). Диспетчер вставлен ПЕРВЫМ в z50_unknown_read/write через
   prepare_z50.py (пара edit- tupl'ов с якорями на заголовки функций).
-- `emulator/blind_check_lab.py`: z50_v6_alloc_2016(hyp, ready_reads, inputs,
+- [`emulator/blind_check_lab.py`](../../emulator/blind_check_lab.py): z50_v6_alloc_2016(hyp, ready_reads, inputs,
   done_reads) + экспорты access/field; mmio_read/write шлют 0x2016 первыми.
-- `emulator/test_2016_model.py`: 14 тестов (off-контроль, гипотезы p/t,
+- [`emulator/test_2016_model.py`](../../emulator/test_2016_model.py): 14 тестов (off-контроль, гипотезы p/t,
   ACK-семантика, банки, c0a8, 0x2017). Один-shot ready — после ISR-ACK бит
   остаётся низким (источник данных не моделируется) — отражено в тестах.
 
@@ -127,7 +127,7 @@ nikon-z50-v6-models.h nikon-z50-frame-device.h` перед ninja; ложный
 
 ## ЭМ-5a. Виртуальная PTP/FEE-сессия (ГОТОВО)
 
-`emulator/ptp_virtual_session.py` + `test_ptp_virtual_session.py` (6 тестов),
+[`emulator/ptp_virtual_session.py`](../../emulator/ptp_virtual_session.py) + `test_ptp_virtual_session.py` (6 тестов),
 отчёт `reports/ptp-virtual-session-s110.json` (canonical, exit 0).
 
 - Сессия против ЖИВОЙ S70R в QEMU: wire-контейнеры (94FD, 5 параметров) через
@@ -147,7 +147,7 @@ nikon-z50-v6-models.h nikon-z50-frame-device.h` перед ninja; ложный
 
 ## ЭМ-3. Виртуальная консоль камеры (ГОТОВО)
 
-`emulator/camera_console.py` + `test_camera_console.py` (4 теста),
+[`emulator/camera_console.py`](../../emulator/camera_console.py) + `test_camera_console.py` (4 теста),
 отчёт `reports/camera-console-s110.json`.
 
 - Команды: read SETTING (нативный геттер 0x10172412), **dial_main/dial_sub N**
@@ -159,7 +159,7 @@ nikon-z50-v6-models.h nikon-z50-frame-device.h` перед ninja; ложный
 
 ## ЭМ-6. Пиксельная верность (ГОТОВО)
 
-`emulator/test_pixel_fidelity_s110.py` (3 теста).
+[`emulator/test_pixel_fidelity_s110.py`](../../emulator/test_pixel_fidelity_s110.py) (3 теста).
 
 1. **Постоянство через камерские фильтры**: каждая Z50 T2-запись с
    камерно-верифицированной парой (out_w,b) (7/5, 4000/492) загружается в

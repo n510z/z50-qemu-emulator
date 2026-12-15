@@ -104,7 +104,7 @@ The width in the encoder: `0x24070e00` = 0x8000 | width (0x8F00 → 0x8D00).
 
 ## S59 and S60
 
-`tools/build_open_gate_s59.py --variant probe|full`, test `emulator/test_open_gate_s59.py`.
+`tools/build_open_gate_s59.py --variant probe|full`, test [`emulator/test_open_gate_s59.py`](../../../workspace-2026-12-16/emulator/test_open_gate_s59.py).
 W = 3328 (26 × 128, 208 MB), aspect 1.541 against the S54 field of view 1.532.
 S59 (EG1630TW) changes only the ISP output width and leaves the stride 3840 and the encoder.
 S60 (EG1630TX) changes the whole chain without pasp. Instructions:

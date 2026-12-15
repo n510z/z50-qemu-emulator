@@ -2,7 +2,7 @@
 
 [Русская версия](s132-implementation-status.ru.md)
 
-> Archival document. Original: Z:\proshivka\emulator\docs\research\S132-IMPLEMENTATION-STATUS-RU.md, 2026-11-11.
+> Archival document. Original: [`Z:\proshivka\emulator\docs\research\S132-IMPLEMENTATION-STATUS-RU.md`](../../../workspace-2026-12-16/docs/research/S132-IMPLEMENTATION-STATUS-RU.md), 2026-11-11.
 
 
 **Update 2026-11-11:** the intermediate course of the research is preserved

@@ -234,7 +234,7 @@ SHA EG совпал. 4K (`../reports/s30-camera-4k/report.json`),
   выделяет; где лежат реальные кадры, по-прежнему неизвестно — кандидаты в
   пулах 0x8xxxxxxx.
 
-`emulator/mmu_probe.py` (чтение адресов через gdbstub QEMU) **не отвечает**
+[`emulator/mmu_probe.py`](../../emulator/mmu_probe.py) (чтение адресов через gdbstub QEMU) **не отвечает**
 на вопрос, отображены ли адреса 0x8xxxxxxx для ЦП: читаются все адреса, а
 `0x10000000` возвращает `FF`, т.е. gdbstub здесь не использует таблицы
 страниц прошивки. Отчёт (`../reports/mmu-probe-s30.json`). Безопасность
@@ -491,7 +491,7 @@ S34-diag, кроме `0x20068504` (счётчик). RAW `0x20068508 = 0x00ba0038
 
 * Память для журнала. Запись ЦП в добавленный блок EG (`0x11e13860`) в QEMU даёт
   `Data abort` (DFSR 0x81d, задача CAPST) — образ EG только для чтения
-  (отчёт (`../reports/guest-store-probe.json`), `emulator/guest_store_probe.py`).
+  (отчёт (`../reports/guest-store-probe.json`), [`emulator/guest_store_probe.py`](../../emulator/guest_store_probe.py)).
   Запись в `0xd0395e00` (последние 4 КБ слота 2 пула 0x1f, в логах S31/S32
   никогда не менялся) проходит (отчёт (`../reports/guest-store-probe-scratch.json`)).
 * Перехват: 8 байт в `0x101159d8` → `ldr.w pc,[pc]` + адрес обработчика
@@ -518,7 +518,7 @@ y 186, 5600, 3174).
 **S37** (`output/open-gate-s37/EG1630T9.BIN`, `037afd4d…`, инструкция (`../output/open-gate-s37/INSTALL-RU.md`)):
 S35 + тот же перехват, без журнала. Если `*r1 = (56, 186, 5600, 3174)`, функция
 вызывается с копией на стеке, где y0 = 190 и строк 3728; у r2 y0 186 → 190.
-QEMU (отчёт (`../reports/open-gate-s37-native.json`), `emulator/s37_hook_probe.py`):
+QEMU (отчёт (`../reports/open-gate-s37-native.json`), [`emulator/s37_hook_probe.py`](../../emulator/s37_hook_probe.py)):
 4K — `0x00be0038`, `0x0e9015e0`, `0xbe`; 1080p — побайтно как S35. Фото-режим
 безопасен, recording_lab = S13.
 

@@ -85,9 +85,9 @@ GPL-2.0-or-later, шесть сборщиков — GPL-3.0-or-later; загол
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\emulator\` — оригиналы драйверов запуска и генератора.
-- workspace: `Z:\proshivka\emulator\tools\` — оригиналы сборщиков EG.
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\` — оригиналы `emu_watch.py` и `emurec.py`.
-- workspace: `Z:\proshivka\mv10\apps\usb\` — папка, зашитая в `bootlog_qemu.py` (`sys.path.insert`).
-- workspace: `Z:\proshivka\emulator\emulator\` — оригиналы лабораторий, проб и тестов [lab/](lab/README.ru.md) и [s157-boot-chain/](s157-boot-chain/README.ru.md) (2026-11-05…2026-11-23).
-- workspace: `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — оригинал подпапки со-симуляции S164–S165 (2026-11-20).
+- workspace: [`emulator/emulator`](../workspace-2026-12-16/emulator/) — оригиналы драйверов запуска и генератора.
+- workspace: [`emulator/tools`](../workspace-2026-12-16/tools/) — оригиналы сборщиков EG.
+- workspace: [`isledovania/2026-11-24-socionext-lcd`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/README.ru.md) — оригиналы `emu_watch.py` и `emurec.py`.
+- workspace: [`mv10/apps/usb`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/usb) — папка, зашитая в `bootlog_qemu.py` (`sys.path.insert`).
+- workspace: [`emulator/emulator`](../workspace-2026-12-16/emulator/) — оригиналы лабораторий, проб и тестов [lab/](lab/README.ru.md) и [s157-boot-chain/](s157-boot-chain/README.ru.md) (2026-11-05…2026-11-23).
+- workspace: [`emulator/emulator/tools/s164-exmcu`](../workspace-2026-12-16/emulator/tools/s164-exmcu/) — оригинал подпапки со-симуляции S164–S165 (2026-11-20).

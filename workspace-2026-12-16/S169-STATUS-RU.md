@@ -11,17 +11,17 @@
 ## 1. Изменения в эмуляторе и пересобранный QEMU
 
 - **Пересобранный QEMU:** `emulator/.build/build/qemu-system-arm.exe` (SHA-256 `9ed10b3fb1db7a92f6929e4345cd7d3a527d99780d1c47fe37a6149cdb09f040`, `z50-build.json`: `source_matches_build_manifest: true`, `binary_matches_build_manifest: true`).
-- **`emulator/models/nikon-z50-h264.h` (протокол EXPEED 6 `0x24070000`, IRQ 110):**
+- **[`emulator/models/nikon-z50-h264.h`](emulator/models/nikon-z50-h264.h) (протокол EXPEED 6 `0x24070000`, IRQ 110):**
   - Добавлен режим one-shot синхронизации `sync_only` для `0x0454 = 1/2` (поднимает только бит 7 `0x80` без сброса `frames`/`bank_off`/`ring_off`, поскольку драйвер `0x104d57c8` вызывает `0x0454 = 2` после каждого закодированного кадра).
   - Сброс `frames`/`bank`/`ring` выполняется только при настройке кольца `0x04b0` и старте сессии `0x0e00 & 0x8000`.
   - Команда `0x0c00 = 0x8000` кодирует ровно 1 кадр (`0x1000 | 0x80`, и на каждом 3-м кадре выставляет биты освобождения входного банка `0x10000`/`0x20000`).
   - Команда `0x0c00 = 0x2000` ставит `h->ending = true`, который **не затирается** последующей записью `0x0454 = 2` (`0x104d6108 → 0x104d6142`), и выдаёт `0x8000 | 0x80` (`Z50_H264_STOP`) с публикацией финального `0x04ac = bank_off` и `0x04a4 = bank_b ? 0x20 : 0`.
-- **`emulator/prepare_z50.py`:**
+- **[`emulator/prepare_z50.py`](emulator/prepare_z50.py):**
   - **Защита от просвечивания Live View в `APPMENU`:** в `z50_lcd_present_camera` добавлена проверка непрозрачности OSD (`> 60 %` пикселей с `alpha >= 0xe0` → `Z50_LCD_LIVE_BRIDGE` не подставляет видео под полноэкранное меню).
   - **Opt-in модель `Z50_COPY_FILL_MODEL=1` (`s->copy_fill_model`):** поддержка XDMAC fixed-source fill (`r[3] == 0x30f04`, `r[4] == 0x30f00`, `r[5] == 0`) из OCRAM (`0x04000000..0x0400fffc`, например `0x04008fe8`) или RAM, используемого `MOVFS_R` (`0x102c5758 → 0x102ce64c → 0x101c37a8`) для обнуления рабочего буфера контейнера `0xadf000` (~11.4 МБ). По умолчанию выключена (`False`) для сохранения стокового поведения.
-- **`emulator/record_probe.py`:** исправлен `call_on()` (прокрутка виртуального времени `session.run_for(0.15)` между раундами по 16 остановов, устраняет таймауты `Checkpoint never reached on thread 02`).
-- **`emulator/session_z50.py`, `emulator/live_camera.py`, `run-live-camera.ps1`:** проброшен opt-in флаг `copy_fill_model=False` / `--copy-fill-model`.
-- **`emulator/record_mov_demo.py`:** воспроизводимый CLI-инструмент для записи и `ffprobe`-валидации `.MOV` прошивкой (`--preset 1080p-colorbars | 4k-compact | opengate-s144`).
+- **[`emulator/record_probe.py`](emulator/record_probe.py):** исправлен `call_on()` (прокрутка виртуального времени `session.run_for(0.15)` между раундами по 16 остановов, устраняет таймауты `Checkpoint never reached on thread 02`).
+- **[`emulator/session_z50.py`](emulator/session_z50.py), [`emulator/live_camera.py`](emulator/live_camera.py), `run-live-camera.ps1`:** проброшен opt-in флаг `copy_fill_model=False` / `--copy-fill-model`.
+- **[`emulator/record_mov_demo.py`](emulator/record_mov_demo.py):** воспроизводимый CLI-инструмент для записи и `ffprobe`-валидации `.MOV` прошивкой (`--preset 1080p-colorbars | 4k-compact | opengate-s144`).
 
 ## 2. Подтверждённые артефакты (`reports/s169-evidence/`)
 
@@ -53,7 +53,7 @@ python emulator\record_mov_demo.py --preset opengate-s144 --output C:\tmp\demo_o
 
 ## 4. Пройденные регрессионные тесты (48/48 OK)
 
-Запуск в `Z:\proshivka\emulator\emulator`:
+Запуск в [`Z:\proshivka\emulator\emulator`](emulator/):
 - `test_s168_upgrades.py`: **4/4 OK** (обновлён под реальный EXPEED 6 протокол `0x454=1/2` + `0xC00=0x8000` + `0xC00=0x2000`/`0x454=2`; `ffprobe` на `1920×1080`, `3840×2160`, `3840×2560`).
 - `test_s169_upgrades.py`: **4/4 OK** (полная машина состояний EXPEED 6 H.264, release `0x10000`/`0x20000`, `0x04ac`/`0x04a4` на STOP, `ffprobe` на `3248×2160`, opt-in `Z50_COPY_FILL_MODEL`, guard непрозрачного OSD, `source_matches_build_manifest` + `binary_matches_build_manifest`, стоковый default `copy_fill_model=False`).
 - `test_z50_c_models.py` (11/11), `test_lcd_camera_layout.py` (4/4), `test_boot_battery.py` (2/2), `test_boot_lens.py` (2/2), `test_boot_health.py` (3/3), `test_boot_calibration.py` (4/4), `test_orientation_device.py` (1/1), `test_orientation_variant.py` (1/1), `test_z50_device_dispatch.py` (1/1), `test_camera_input.py` (6/6), `test_camera_console.py` (4/4), `test_frame_device.py` (1/1) — **48/48 OK, 0 падений**.

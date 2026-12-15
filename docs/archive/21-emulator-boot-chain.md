@@ -45,15 +45,15 @@ state 8, which looks like the auto power-off.
 - **Python:** `%USERPROFILE%/…`.
   - `PYTHONPATH=%USERPROFILE%\Desktop\emulator\.toolchain\msys64\mingw64\bin;<workspace>\emulator\emulator;<workspace>\emulator\tools`
   - `PATH` with `%USERPROFILE%\Desktop\emulator\python-libs`.
-- **The probe scripts of this stage:** `emulator/tools/s157-boot-chain/`, the list in §9. Each probe
-  loads QEMU up to the kernel start (`0x10035708`, about 1–4 min) and writes a report into `emulator/reports/`.
+- **The probe scripts of this stage:** [`emulator/tools/s157-boot-chain/`](../../workspace-2026-12-16/tools/s157-boot-chain/), the list in §9. Each probe
+  loads QEMU up to the kernel start (`0x10035708`, about 1–4 min) and writes a report into [`emulator/reports/`](../../workspace-2026-12-16/reports/).
 - **Building QEMU after a model change — a special case, see §8.**
 
 ---
 
 ## 3. The power-on chain: where QEMU diverges from the camera
 
-The camera log: `mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt`, 125 records [CAM].
+The camera log: [`mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/camera/SAPP-RESUME-R13-2026-11-18/s155-bootlog.txt), 125 records [CAM].
 Below, the links in the order of their discovery; for each one, what was missing and what was done about it is stated.
 
 | # | Link | What was found | Status |
@@ -140,14 +140,14 @@ the address in the image + 0xAFAF29EC).
 
 ## 4. What is built into the emulator (S157)
 
-**1. `emulator/prepare_z50.py`** — the MCU model received the mechanism of the power-on frames.
+**1. [`emulator/prepare_z50.py`](../../workspace-2026-12-16/emulator/prepare_z50.py)** — the MCU model received the mechanism of the power-on frames.
 - The variable `Z50_EXMCU_BOOT_FRAMES = "delay_ms:channel:route:hex-body;…"`.
 - The frames are put into the receive queue by a virtual-time timer after the answer to the MCU version
   (the functions `z50_exmcu_boot_arm` / `z50_exmcu_boot_frame`). The delay of each frame is counted from the previous one.
 - Every frame is written to the `devices.log` log with the line `Z50_EXMCU_BOOT_FRAME`.
 - Without the variable the behavior does not change.
 
-**2. `emulator/z50_input.py`** — `camera_status_env()` now sets four frames (data captured from the camera [CAM]):
+**2. [`emulator/z50_input.py`](../../workspace-2026-12-16/emulator/z50_input.py)** — `camera_status_env()` now sets four frames (data captured from the camera [CAM]):
 
 | delay | channel | body | source |
 |---|---|---|---|
@@ -217,7 +217,7 @@ run after the QEMU rebuild. The new behavior is enabled only by the environment 
 
 ## 7. What was captured from the camera
 
-Folder: `mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/`. Everything was captured **read-only** via USB
+Folder: [`mv10/evidence/camera/SAPP-RESUME-R13-2026-11-18/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/evidence/camera/SAPP-RESUME-R13-2026-11-18). Everything was captured **read-only** via USB
 (FEE0/FEE2) on WO; nothing was written into the camera.
 
 | file | address / length | what it is |
@@ -289,4 +289,4 @@ with route 2. A keys frame occurs only on a press.
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

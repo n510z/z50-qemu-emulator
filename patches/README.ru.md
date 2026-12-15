@@ -46,5 +46,5 @@ prepare_z50.py  →  .build/qemu-10.2.4 + оверлей  →  configure  →  n
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\emulator\qemu\` — рабочее дерево, куда `prepare_z50.py` кладёт оверлей (состояние копии — 22.11.2026).
-- workspace: `Z:\proshivka\emulator\emulator\prepare_z50.py` — генератор (справочная копия — [tools/](../tools/README.ru.md)).
+- workspace: [`emulator/emulator/qemu`](../workspace-2026-12-16/emulator/qemu/) — рабочее дерево, куда `prepare_z50.py` кладёт оверлей (состояние копии — 22.11.2026).
+- workspace: [`emulator/emulator/prepare_z50.py`](../workspace-2026-12-16/emulator/prepare_z50.py) — генератор (справочная копия — [tools/](../tools/README.ru.md)).

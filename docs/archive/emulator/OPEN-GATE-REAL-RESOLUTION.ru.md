@@ -104,7 +104,7 @@ recorder_config +0: 1 FHD / 2 4K, +1: 2 FHD60, 6 4K24, 4 4K30. Дескрипт�
 
 ## S59 и S60
 
-`tools/build_open_gate_s59.py --variant probe|full`, тест `emulator/test_open_gate_s59.py`.
+`tools/build_open_gate_s59.py --variant probe|full`, тест [`emulator/test_open_gate_s59.py`](../../../workspace-2026-12-16/emulator/test_open_gate_s59.py).
 W = 3328 (26 × 128, 208 MB), пропорции 1,541 против поля зрения S54 1,532.
 S59 (EG1630TW) меняет только ширину выхода ISP и оставляет шаг 3840 и кодер.
 S60 (EG1630TX) меняет всю цепочку без pasp. Инструкция:

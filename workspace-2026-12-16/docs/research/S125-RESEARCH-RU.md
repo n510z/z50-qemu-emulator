@@ -1,6 +1,6 @@
 # S125: аудит эмулятора и прошивки Z50 — пробелы, гипотезы, план фиксов
 
-Дата: 09.11.2026. Область: `Z:\proshivka\emulator` (актуальное дерево) + архивы
+Дата: 09.11.2026. Область: [`Z:\proshivka\emulator`](../../) (актуальное дерево) + архивы
 `%USERPROFILE%\Desktop\ori\work\nikon-z50` и `%USERPROFILE%\Desktop\emulator`.
 Классы доказательств: **[К]** камера, **[П]** работает на камере, **[U]** Unicorn на реальных
 байтах EG, **[Q]** QEMU-native, **[S]** статика, **[М]** модель, **[ГИПОТЕЗА]** не проверено.
@@ -419,7 +419,7 @@ S123 (3426) и S124 (3424) — слайдшоу и обрыв USB; у S124 ISP `
 ### 4.5 Остаток 7,13 / 8,28 строки — отдельный, уже объяснённый
 Один 12-строчный паттерн усиления матрицы (+0,4 %, PDAF-строки 285…3441 шаг 12,
 RawTherapee camconst.json PR #5851), свёрнутый шагом T2: `12·den/num·2160/2236` →
-7,14 (13/8), 7,71 (3/2), 8,27 (7/5). Доказано [U] `emulator/test_period_mechanism_s111.py`.
+7,14 (13/8), 7,71 (3/2), 8,27 (7/5). Доказано [U] [`emulator/test_period_mechanism_s111.py`](../../emulator/test_period_mechanism_s111.py).
 Стоковая 4K (S99) не показывает ни того, ни другого. Опровергнутые причины: начало окна,
 фильтр T2, RAW-блок `0x20068500`, группа `0x2006b370`. Амплитуда 0,3–0,35 % — на порядок
 ниже главной сетки; после фикса §2 это станет доминантой и им надо будет заняться отдельно.
@@ -510,7 +510,7 @@ Socionext Milbeaut M10V / SC2000 (8-е пок.), компактный MB86S27 �
 [`docs/EXPERIMENTS-S1-S108-RU.md`](../EXPERIMENTS-S1-S108-RU.md), [`docs/IMP-2000-INVESTIGATION-RU.md`](../IMP-2000-INVESTIGATION-RU.md),
 [`research/EG-ATLAS-RU.md`](EG-ATLAS-RU.md), [`research/Z50-FIRMWARE-MANUAL-RU.md`](Z50-FIRMWARE-MANUAL-RU.md),
 `research/open-gate-symbols.json`, `hardware-evidence/camera/s20…s60`.
-В новом дереве `emulator/models/` только три заголовка (`bus-wait`, `frame-device`, `v6-models`) —
+В новом дереве [`emulator/models/`](../../emulator/models/) только три заголовка (`bus-wait`, `frame-device`, `v6-models`) —
 это не потеря, а консолидация.
 
 ---

@@ -118,7 +118,7 @@ after the start by the firmware. Acceptance: a MOV on the virtual card written b
 
 1. The models and tests do not read `hardware-evidence/`, `reports/`, the camera logs as
    an expected result; the hardware tables — only explicitly marked inputs.
-2. 0 skipped tests (`emulator/run_tests.py`), a report with the SHA of EG and QEMU.
+2. 0 skipped tests ([`emulator/run_tests.py`](../../../workspace-2026-12-16/emulator/run_tests.py)), a report with the SHA of EG and QEMU.
 3. "Reproduces" = a run of QEMU/Unicorn with the execution of the firmware + a JSON report.
 4. The model does not write into the guest RAM; everything instead of the hardware — a flag `Z50_*_MODEL`,
    prints `hypothesis=1`; without the flag the behaviour is byte-identical.

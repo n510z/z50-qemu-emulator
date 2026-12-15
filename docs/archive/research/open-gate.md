@@ -82,7 +82,7 @@ $nikonPython = '%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\depend
 & $nikonPython -m unittest discover -s emulator -p 'test_*.py'
 ```
 
-QEMU after generator edits: `emulator/prepare_z50.py`, then `emulator/build-windows.sh`
+QEMU after generator edits: [`emulator/prepare_z50.py`](../../../workspace-2026-12-16/emulator/prepare_z50.py), then [`emulator/build-windows.sh`](../../../workspace-2026-12-16/emulator/build-windows.sh)
 (see [`emulator/README-RU.md`](../../../workspace-2026-12-16/README-RU.md)). The stock (`57e834fa…`) and S13 (`b3cb6829…`) firmwares
 are unchanged; S14 (`44bd4e23…`) is a separate file.
 
@@ -386,7 +386,7 @@ of the entire height 3728.
   17.5% more rows than 4K (3174). No such type exists in the tables. Types 0/0xc —
   full frames for photo, video rate is not proven for them. The sensor registers are needed.
 
-Generator: `emulator/readout_geometry_lab.py`, test `emulator/test_readout_geometry_lab.py`.
+Generator: [`emulator/readout_geometry_lab.py`](../../../workspace-2026-12-16/emulator/readout_geometry_lab.py), test [`emulator/test_readout_geometry_lab.py`](../../../workspace-2026-12-16/emulator/test_readout_geometry_lab.py).
 
 ## Step 11: the 4K path from ROM data and the 4K open gate budget (30.10.2026)
 
@@ -600,7 +600,7 @@ stop the emulation. Observation: the first wrong candidate erased three sectors
 `0x12960000…` and wrote a text log there, simultaneously output to UART `0x2c090000`.
 Without `Z50_NOR_FLASH` the behavior is the old one (regression (document not included)).
 
-**The recipe result** (`emulator/lv_assist_probe.py`,
+**The recipe result** ([`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py),
 S13 (document not included)): 0 emulation errors; the capture readiness indicator
 `APPCTL+0x2f8 = 3` — the condition z7-qemu waits for before StartLV — was reached on the Z50
 (in one run without the power steps it was 0 — the result depends on the task order).
@@ -694,7 +694,7 @@ capture). The power mode `+0x108` is computed by `0x1006bb7e` from the system re
 `msg[0xc]&1`, `msg[0x14]=2` (or the word `+4 & 0x18` and `msg[0x14]=2`) — 1; at `msg[1]=1` and
 `msg[0x14]≠1` — 3. The z7-qemu report on the Z50 gives 3 (dump (document not included)).
 
-**Recipe changes** (`emulator/lv_assist_probe.py`, the hypotheses are marked in the code):
+**Recipe changes** ([`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py), the hypotheses are marked in the code):
 the system report with `msg[1]=0, msg[0xc]=1, msg[0x14]=2`; the notification `0x05040016` with argument
 **0** instead of 2 from the Z7 (with 2 → request 3 and No.8; with 0 → No.2 and the capture startup,
 comparison (document not included)/1 (document not included)); the overlay models
@@ -718,11 +718,11 @@ the same literal `0xc18faf34`): `ptr = *(0xc18faf34+0x14)`, version = `(b[+0xe00
 (on the Z7 — `+0xbe014`), **only 0x23 is accepted** (`<9` → error 0x400, otherwise 0x200).
 The caller on the Z50 is `0x10109cf0` (next to `10109cd8_capture_power_start`). With erased
 flash (`0x13e80000`, bank 0x3b) the version is 0xFF0 → refusal. The `ramwrite` fixture in
-`emulator/lv_assist_probe.py` writes the bytes `02 30` into the RAM copy at `ptr+0xe0014`
+[`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py) writes the bytes `02 30` into the RAM copy at `ptr+0xe0014`
 (ptr = `0xcaf7ed80` in the runs); this is the byte analog of the z7-qemu `sensor-version-fixture`
 (`0470` at `+0xbe014`, 0x47 expected). The check is done: point `0x1012062c` with `r1=0x23`.
 
-**The MCU family-1 dialog completed to the end** (model edits in `emulator/prepare_z50.py`):
+**The MCU family-1 dialog completed to the end** (model edits in [`emulator/prepare_z50.py`](../../../workspace-2026-12-16/emulator/prepare_z50.py)):
 request 8 (5 bytes, selector via tbb `0x1024431c`) — response id 9, decoder `0x1024437e`
 puts the mapped byte into `0xc18da465`, event 0xe; request 10 (8 bytes of flags) —
 response id 0xb, decoder `0x1024440e`, event 0x10; request 12 (1 byte, boolean) —
@@ -764,7 +764,7 @@ capture startup chain (the FrontEnd involvement). The firmwares were not changed
 
 ## Step 21: why the capture service rolls back from live view (30.10.2026)
 
-**Tools.** `emulator/storage_probe.py` got the recipe steps `wait:SEC` (the firmware
+**Tools.** [`emulator/storage_probe.py`](../../../workspace-2026-12-16/emulator/storage_probe.py) got the recipe steps `wait:SEC` (the firmware
 runs freely, points are recorded) and `dump:ADDRESS:LENGTH` (a memory snapshot between steps).
 `emulator/lv_assist_probe.py --honest-wait N` replaces the diagnostic write
 `ramwrite:0xc18c0e1e:02` with a free run and captures APPCTL and `0xc18c0e1c` right before StartLV.

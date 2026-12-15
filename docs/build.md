@@ -52,6 +52,6 @@ The report stores the hashes of the firmware and QEMU actually used.
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\` — the root of the emulator working kit.
-- workspace: `Z:\proshivka\emulator\emulator\.build\build\qemu-system-arm.exe` — the built binary (not part of the repository).
-- workspace: `Z:\proshivka\emulator\emulator\qemu\` — the QEMU tree with the overlay applied (changes go through the generator only).
+- workspace: [`emulator`](../workspace-2026-12-16/) — the root of the emulator working kit.
+- workspace: `Z:\proshivka\emulator\emulator\.build\build\qemu-system-arm.exe` (local only) — the built binary (not part of the repository).
+- workspace: [`emulator/emulator/qemu`](../workspace-2026-12-16/emulator/qemu/) — the QEMU tree with the overlay applied (changes go through the generator only).

@@ -18,22 +18,21 @@ QEMU 10.2.4 с моделью Nikon Z50 (EXPEED 6 / Milbeaut M-10V). Испол�
 
 ## 1. Установка (Windows x64)
 
-1. Возьмите папку [../releases/emulator-windows](https://github.com/n510z/z50-open-gate/blob/main/collection/releases/emulator-windows/README-RU.md) целиком (бинарник
-   `emulator\.build\build\qemu-system-arm.exe` + 8 DLL, Python-код, `run-live-camera.ps1`).
-2. Python 3.12 x64: `py -3.12 -m pip install numpy pillow av` (`av` или `ffmpeg` в PATH нужны только для подачи своего видео).
-3. Образ прошивки — в `firmware\` или любой путь:
-   - `..\firmware\base-WO-WI-for-emulator\EG1630WO.BIN` — модифицированная база [WO/S156](https://github.com/n510z/z50-sd-mods/blob/main/docs/20-Z50-SD-MENU-WS-HANDOFF-RU.md), SHA-256 39cbfe04…;
-   - любая сборка из [../releases/firmware](https://github.com/n510z/z50-open-gate/tree/main/collection/releases/firmware) или собранная `z50fw.py build` ([../z50-sd-mods/FIRMWARE-BUILD.ru.md](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.ru.md));
-   - стоковый EG, извлечённый `z50fw.py extract`.
+**Из одного клона окно камеры не запустится.** Каталог releases/emulator-windows содержит документацию. Готового QEMU и DLL в нём нет.
+
+1. Откройте [рабочую папку](workspace-2026-12-16/). Все пути ниже отсчитываются от неё. Для сборки используйте отдельную копию исходников. [Генератор](workspace-2026-12-16/emulator/prepare_z50.py) меняет дерево QEMU.
+2. Разместите [WonderLantern/z30-qemu](https://github.com/WonderLantern/z30-qemu) в `upstream/z30-qemu`. Нужны `qemu/`, `COPYING`, `tools/rsp.py` и `tools/display_session.py`. Распакуйте QEMU 10.2.4 в `emulator/.build/qemu-10.2.4` и подготовьте libfdt. [Версии и контрольные суммы](docs/setup.ru.md).
+3. В MSYS2 MINGW64 с GCC, Python, Ninja, GLib и Tk выполните `bash emulator/build-windows.sh`. Ожидаемый результат — `emulator/.build/build/qemu-system-arm.exe`. [Подробности сборки](docs/build.ru.md).
+4. Для запуска нужен собственный распакованный EG. Замените путь `C:\Z50\EG1630WO.BIN` ниже на свой. Пакет обновления Nikon целиком не подходит. Нужен также `emulator/hardware-inputs/nor-s159/nor-13e80000.bin`, соответствующий записи `0x3b` в [манифесте](workspace-2026-12-16/emulator/hardware-inputs/nor-s159/nor-partitions.json). В публичной версии есть только манифест.
+5. В PowerShell из рабочей папки установите `py -3.12 -m pip install numpy pillow`. Проверьте входы командой `py -3.12 check_live_inputs.py --firmware C:\Z50\EG1630WO.BIN`. Если есть пропуски, остановитесь. Проверка сверяет SHA-256 NOR, но не моделирует загрузку. Для своего видео нужен PyAV или FFmpeg.
 
 ## 2. Запуск
 
 ```powershell
-cd <папка emulator-windows>
-.\run-live-camera.ps1 -Firmware ..\firmware\base-WO-WI-for-emulator\EG1630WO.BIN            # таблица Open Gate 3:2 на «сенсоре»
-.\run-live-camera.ps1 -Firmware <BIN> -VideoFile C:\Videos\sample.mp4                          # своё видео на сенсор
-.\run-live-camera.ps1 -Firmware <BIN> -LiveView                                                # Live View S179, объектив 50 мм
-.\run-live-camera.ps1 -Firmware <BIN> -FtzStream -SaveCard C:\tmp\z50-new.img                  # FTZ + запись на копию карты
+.\run-live-camera.ps1 -Firmware C:\Z50\EG1630WO.BIN            # таблица Open Gate 3:2 на «сенсоре»
+.\run-live-camera.ps1 -Firmware C:\Z50\EG1630WO.BIN -VideoFile C:\Videos\sample.mp4                          # своё видео на сенсор
+.\run-live-camera.ps1 -Firmware C:\Z50\EG1630WO.BIN -LiveView                                                # Live View S179, объектив 50 мм
+.\run-live-camera.ps1 -Firmware C:\Z50\EG1630WO.BIN -FtzStream -SaveCard C:\tmp\z50-new.img                  # FTZ + запись на копию карты
 ```
 
 Всегда указывайте `-Firmware`: путь по умолчанию в скрипте относится к рабочей папке автора.
@@ -69,7 +68,7 @@ cd <папка emulator-windows>
 
 ## 4. Карта, дополнения, MOV
 
-- Новая карта: `py -3.12 emulator\create_sd.py C:\tmp\sd.img --size-mib 4096`; содержимое — `emulator\fat_list.py`.
+- Новая карта: `py -3.12 emulator\create_sd.py C:\tmp\sd.img --size-mib 4096`; содержимое — [`emulator\fat_list.py`](workspace-2026-12-16/emulator/fat_list.py).
 - SD-дополнения (меню, LUT): скопируйте файлы из [../releases/luts-and-sd-addons/card-addons-XL](https://github.com/n510z/z50-open-gate/tree/main/collection/releases/luts-and-sd-addons/card-addons-XL) в образ карты и запустите сборку WP…XM.
 - Запись MOV сценарием (без окна): `py -3.12 emulator\record_mov_demo.py --firmware <BIN> --preset 1080p-colorbars|4k-compact|opengate-s144 --output C:\tmp\demo.MOV`.
 - Проверка MOV: `ffprobe C:\tmp\demo.MOV` — размер, число кадров, частота.

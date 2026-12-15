@@ -2,7 +2,7 @@
 
 [English version](EMULATOR-SOURCES-ITOGI.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md), 2026-12-04.
 
 Дата: 2026-12-04. Исходный вопрос: в 247 скачанных папках (`<workspace>\mv10\sources\`) неужели нет
 данных, чтобы эмулятор заработал полностью; если нет — посмотреть, как эмулируют Sony с похожим
@@ -283,4 +283,4 @@ QEMU, результат эмулятора — не доказательств�
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

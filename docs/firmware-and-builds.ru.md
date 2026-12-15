@@ -35,7 +35,7 @@ JSON-манифесты лежат рядом с каждой сборкой в 
 | S13 | `EG1630SD.BIN` `b3cb6829…` | **проверено на камере**: трёхстрочное меню качества, все значения пишут |
 | S14 | `EG1630SE.BIN` `44bd4e23…` | **отклонено камерой** (1080p мигает) |
 | S16-r1 | `EG1630SG.BIN` `aeb9739c…` | отклонено, как S14 |
-| K1 / K1b | boot-протестированные open-gate модули, `isledovania/2026-12-03-round2-lut-opengate/b4q-og-qemu/out/patch/` | отличаются от стока только 2 байтами строк 20/21 + CRC; GOP N=15 |
+| K1 / K1b | boot-протестированные open-gate модули, [`isledovania/2026-12-03-round2-lut-opengate/b4q-og-qemu/out/patch/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b4q-og-qemu/out/patch) | отличаются от стока только 2 байтами строк 20/21 + CRC; GOP N=15 |
 | [WO/S156](https://github.com/n510z/z50-sd-mods/blob/main/docs/20-Z50-SD-MENU-WS-HANDOFF-RU.md) | `mv10/apps/out/usbw/EG1630WO.BIN` `39cbfe04…` | прошивка по умолчанию для прогона |
 
 Контроль целостности: сборщики (`build_safe.py` и семейство) проверяют SHA
@@ -66,7 +66,7 @@ JSON-манифесты лежат рядом с каждой сборкой в 
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\` — рабочий набор эмулятора (каталоги `firmware/`, `firmware-builds/`, `output/` из таблицы выше).
+- workspace: [`emulator`](../workspace-2026-12-16/) — рабочий набор эмулятора (каталоги `firmware/`, `firmware-builds/`, `output/` из таблицы выше).
 - workspace: [`Z:\proshivka\emulator\README-RU.md`](../workspace-2026-12-16/README-RU.md) — рабочее правило «архив личный, не публикуйте».
-- workspace: `Z:\proshivka\emulator\emulator\hardware-inputs\nor-s159\` — NOR-разделы (`.bin`, в репозиторий не входят).
-- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — рабочая сборка WO/S156 (SHA-256 `39cbfe04…`).
+- workspace: [`emulator/emulator/hardware-inputs/nor-s159`](../workspace-2026-12-16/emulator/hardware-inputs/nor-s159/) — NOR-разделы (`.bin`, в репозиторий не входят).
+- workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` (только локально) — рабочая сборка WO/S156 (SHA-256 `39cbfe04…`).

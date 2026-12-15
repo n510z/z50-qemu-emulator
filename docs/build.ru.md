@@ -51,6 +51,6 @@ QEMU не правится руками: модель Z50 **генерирует
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\` — корень рабочего набора эмулятора.
-- workspace: `Z:\proshivka\emulator\emulator\.build\build\qemu-system-arm.exe` — собранный бинарник (в репозиторий не входит).
-- workspace: `Z:\proshivka\emulator\emulator\qemu\` — дерево QEMU с наложенным оверлеем (правки — только через генератор).
+- workspace: [`emulator`](../workspace-2026-12-16/) — корень рабочего набора эмулятора.
+- workspace: `Z:\proshivka\emulator\emulator\.build\build\qemu-system-arm.exe` (только локально) — собранный бинарник (в репозиторий не входит).
+- workspace: [`emulator/emulator/qemu`](../workspace-2026-12-16/emulator/qemu/) — дерево QEMU с наложенным оверлеем (правки — только через генератор).

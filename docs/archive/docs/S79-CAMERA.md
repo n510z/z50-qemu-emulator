@@ -222,5 +222,5 @@ For a comparison with S80 they are unusable.
 **The candidates (not verified):** the output side of the IMP — the size/number of lines or
 bytes that the output channel waits for (the banks kind 3/4/7/8, the configuration +0x300…)
 does not match the 3446 frame; or the input step 5184. The next step without the camera:
-execute the stock IMP setup (`0x100e19f2`, `emulator/imp_native_qemu_probe.py`)
+execute the stock IMP setup (`0x100e19f2`, [`emulator/imp_native_qemu_probe.py`](../../../workspace-2026-12-16/emulator/imp_native_qemu_probe.py))
 at the width 4000 and 3446 and compare all the written registers of the output channels.

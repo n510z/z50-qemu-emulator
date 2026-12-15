@@ -2,7 +2,7 @@
 
 [Русская версия](E4-WEB-REPORT.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\sources\, 2026-12-04.
+> Archival document. Original: [`Z:\proshivka\mv10\sources\`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.md), 2026-12-04.
 
 Sub-investigation E4 (WebSearch/WebFetch). Every link in this report was opened via WebFetch/WebSearch;
 if it could not be opened — marked "not opened".
@@ -636,4 +636,4 @@ EG1630 firmware (which we have started: the encoder_geometry_lab stand, 89 recor
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.

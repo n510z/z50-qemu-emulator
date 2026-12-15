@@ -65,5 +65,5 @@
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\reports\` — исходный набор отчётов прогонов (426 файлов), из которого отобраны эти образцы.
-- workspace: `Z:\proshivka\emulator\hardware-evidence\open-gate\` — исходная папка камерных результатов open-gate (копии: [`open-gate/`](open-gate/), изображения: [../images/open-gate-compare/](../images/open-gate-compare)); полный журнал той серии `run-tests-20261105.log` остался в рабочем наборе.
+- workspace: [`emulator/reports`](../workspace-2026-12-16/reports/) — исходный набор отчётов прогонов (426 файлов), из которого отобраны эти образцы.
+- workspace: [`emulator/hardware-evidence/open-gate`](../workspace-2026-12-16/hardware-evidence/open-gate/) — исходная папка камерных результатов open-gate (копии: [`open-gate/`](open-gate/), изображения: [../images/open-gate-compare/](../images/open-gate-compare)); полный журнал той серии `run-tests-20261105.log` остался в рабочем наборе.

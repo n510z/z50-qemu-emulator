@@ -36,7 +36,7 @@ the first IRQ of a recording error. The late MMIO snapshots already show a zeroe
 
 ## Relation to the emulator
 
-`emulator/sensor_capture_contracts.py` verified 14 states of the three experiments:
+[`emulator/sensor_capture_contracts.py`](../../../workspace-2026-12-16/emulator/sensor_capture_contracts.py) verified 14 states of the three experiments:
 request ID → native selector → mode candidate in the 24-record table →
 TG/RAW → address and length of the selected calibration block. Report:
 `reports/v11-sensor-contracts.json`. Request 6 corresponds to FHD, request 5 to
@@ -92,7 +92,7 @@ did not finish, the collector was stopped by its own 90-second timeout. The user
 confirmed the same hang: an active recording indicator and a motionless frame.
 The return of the settings is not confirmed, no working MOV was obtained.
 
-`emulator/irq_callback_lab.py` executes the real handlers with these
+[`emulator/irq_callback_lab.py`](../../../workspace-2026-12-16/emulator/irq_callback_lab.py) executes the real handlers with these
 group/status. IMP0 calls `0x10110144(0xc1d8811c, 0x100)`; IMP1 dual
 at the same inputs does not raise the error event itself. This refines the earlier
 generalized formulation about the two handlers. Fixture: the accumulators

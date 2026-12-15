@@ -77,5 +77,5 @@ QEMU (кадры/статус камеры как входы), не с «мод�
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\emulator\` — оригиналы проб и патч-сборщиков
+- workspace: [`emulator/emulator`](../../workspace-2026-12-16/emulator/) — оригиналы проб и патч-сборщиков
   этой папки (FILES.tsv: даты 2026-11-18…2026-11-20).

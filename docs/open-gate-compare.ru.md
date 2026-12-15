@@ -97,6 +97,6 @@ imp-3446): для каждого сняты RMS остаточной ряби и
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\hardware-evidence\open-gate\` — исходная папка камерных результатов серии (копии: [../reports/open-gate/](../reports/open-gate) и [../images/open-gate-compare/](../images/open-gate-compare)).
-- workspace: `Z:\proshivka\emulator\hardware-evidence\open-gate\run-tests-20261105.log` — полный журнал той серии (123 КБ текста, в репозиторий не скопирован).
+- workspace: [`emulator/hardware-evidence/open-gate`](../workspace-2026-12-16/hardware-evidence/open-gate/) — исходная папка камерных результатов серии (копии: [../reports/open-gate/](../reports/open-gate) и [../images/open-gate-compare/](../images/open-gate-compare)).
+- workspace: [`emulator/hardware-evidence/open-gate/run-tests-20261105.log`](../workspace-2026-12-16/hardware-evidence/open-gate/run-tests-20261105.log) — полный журнал той серии (123 КБ текста, в репозиторий не скопирован).
 - Контекст сборок S96–S108: строки S98…S108 в [history.ru.md](history.ru.md) (первоисточник — журналы рабочего набора).

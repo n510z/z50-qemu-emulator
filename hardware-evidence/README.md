@@ -23,4 +23,4 @@ result"; a failing hardware check is not refuted by a green stand test
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\hardware-evidence\` — the full tree of camera RAM snapshots these files were curated from.
+- workspace: [`emulator/hardware-evidence`](../workspace-2026-12-16/hardware-evidence/) — the full tree of camera RAM snapshots these files were curated from.

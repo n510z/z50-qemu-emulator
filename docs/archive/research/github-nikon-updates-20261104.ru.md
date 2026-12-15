@@ -2,7 +2,7 @@
 
 [English version](github-nikon-updates-20261104.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\emulator\docs\research\GITHUB-NIKON-UPDATES-20261104-RU.md, 2026-11-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\emulator\docs\research\GITHUB-NIKON-UPDATES-20261104-RU.md`](../../../workspace-2026-12-16/docs/research/GITHUB-NIKON-UPDATES-20261104-RU.md), 2026-11-03.
 
 
 ## Главное

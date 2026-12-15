@@ -67,5 +67,5 @@
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\emulator\qemu\` — рабочее дерево QEMU с оверлеем (прямые правки не разрешены на 2026-12-04).
-- workspace: `Z:\proshivka\emulator\emulator\` — рабочие пробы стенда (`recording_lab.py`, `downstream_contract_lab.py`, `mkscene.py`).
+- workspace: [`emulator/emulator/qemu`](../workspace-2026-12-16/emulator/qemu/) — рабочее дерево QEMU с оверлеем (прямые правки не разрешены на 2026-12-04).
+- workspace: [`emulator/emulator`](../workspace-2026-12-16/emulator/) — рабочие пробы стенда (`recording_lab.py`, `downstream_contract_lab.py`, `mkscene.py`).

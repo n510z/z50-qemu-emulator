@@ -2,7 +2,7 @@
 
 [English version](bt-gamepad.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\emulator\docs\research\BT-GAMEPAD-RU.md, 2026-11-13.
+> Архивный документ. Первоисточник: [`Z:\proshivka\emulator\docs\research\BT-GAMEPAD-RU.md`](../../../workspace-2026-12-16/docs/research/BT-GAMEPAD-RU.md), 2026-11-13.
 
 
 Дата: 2026-11-13. Образ: `output/apps/s145/NES.NKA`, SHA-256 `d4018d39ea20a32c69879452c9b3373d217cdf488c005ce0b40283d6e27e50e5`

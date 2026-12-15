@@ -16,7 +16,7 @@
 
 ## 2. Что проверено в этом аудите
 
-Обследованы оглавления и тематические документы `firewere/docs` и `emulator/docs`; подробно прочитаны S120, S121 с поздними результатами камеры, S125–S131, A2-LV-RUNBOOK, планы реконструкции, инструкции AGENTS. Проверены относящиеся к вопросу сборщики, декомпилят функции экранных прямоугольников, модели ресайзера/IMP/H.264, кадровый транспорт, LCD scanout и тесты. Это тематический аудит, не построчная проверка всех 47 тысяч восстановленных функций и всех архивных документов.
+Обследованы оглавления и тематические документы [`firewere/docs`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/firewere-docs) и [`emulator/docs`](../); подробно прочитаны S120, S121 с поздними результатами камеры, S125–S131, A2-LV-RUNBOOK, планы реконструкции, инструкции AGENTS. Проверены относящиеся к вопросу сборщики, декомпилят функции экранных прямоугольников, модели ресайзера/IMP/H.264, кадровый транспорт, LCD scanout и тесты. Это тематический аудит, не построчная проверка всех 47 тысяч восстановленных функций и всех архивных документов.
 
 Метки: **[К-архив]** — сохранённый результат камеры из проекта, не новый эксперимент; **[S]** — код/байты; **[М]** — расчёт; **[Г]** — проверяемая гипотеза; **[новая проверка]** — выполнено в этой сессии.
 
@@ -341,7 +341,7 @@ E1–E4 можно продвигать без завершённого полн
 - [S130: исходное ТЗ](S130-TZ-RU.md); ошибки бинарника разобраны в S131-RU.
 - A2-LV: реальные результаты, уточнение адреса setter (`../../../firewere/docs/A2-LV-RUNBOOK.md`).
 - Навигация по декомпиляту (`../../../firewere/docs/AI-NAVIGATION-RU.md`), пробелы реконструкции (`../../../firewere/docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md`).
-- Код: `emulator/models/nikon-z50-v6-models.h`, `emulator/models/nikon-z50-frame-device.h`, `emulator/qemu/nikon-z50-display.c`, `emulator/qemu/nikon-z50-isp-pixels.h`, `emulator/prepare_z50.py`, `emulator/final_scaler_model.py`, `tools/build_open_gate_s106.py` — относительно корня `Z:\proshivka\emulator`.
+- Код: [`emulator/models/nikon-z50-v6-models.h`](../../emulator/models/nikon-z50-v6-models.h), [`emulator/models/nikon-z50-frame-device.h`](../../emulator/models/nikon-z50-frame-device.h), [`emulator/qemu/nikon-z50-display.c`](../../emulator/qemu/nikon-z50-display.c), [`emulator/qemu/nikon-z50-isp-pixels.h`](../../emulator/qemu/nikon-z50-isp-pixels.h), [`emulator/prepare_z50.py`](../../emulator/prepare_z50.py), [`emulator/final_scaler_model.py`](../../emulator/final_scaler_model.py), `tools/build_open_gate_s106.py` — относительно корня [`Z:\proshivka\emulator`](../../).
 - Артефакты: `reports/s125-research/scaler-native.json`, `reports/s125-research/s125_display_asm.json`, `reports/lv-step46-producer-run7-idle.json`, `reports/s131-camera/`.
 
 **Первое практическое задание:** восстановить и проверить поздний source ROI/scale видеоплоскости LCD на S131, одновременно реализовав соответствующую геометрию в scanout эмулятора. Сохранить 3216×2160 и не трогать общий IMP-вход. После этого решение о большем файле принимать по проверенному record-job, а не по предположению, что все три пожелания обязательно требуют одной и той же переделки.

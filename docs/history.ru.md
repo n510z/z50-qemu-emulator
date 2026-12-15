@@ -384,23 +384,23 @@
 
 ## Первоисточники
 
-- workspace: Z:\proshivka\emulator\AGENTS.md — основной журнал рабочего
+- workspace: [`emulator/AGENTS.md`](../workspace-2026-12-16/AGENTS.md) — основной журнал рабочего
   процесса исследований (дословная копия: [docs/archive/raw/AGENTS-workflow-log.md](archive/raw/AGENTS-workflow-log.md),
   русский перевод: [docs/archive/raw/AGENTS-workflow-log.ru.md](archive/raw/AGENTS-workflow-log.ru.md); прежняя копия того же
   текста в репозитории до 2026-12-06 стояла в корне как [AGENTS.md](../AGENTS.md)).
-- workspace: Z:\proshivka\emulator\docs\AGENTS.md — журнал-продолжение дерева
+- workspace: [`emulator/docs/AGENTS.md`](../workspace-2026-12-16/docs/AGENTS.md) — журнал-продолжение дерева
   документации (дословная копия: [docs/archive/raw/AGENTS-docs-log.md](archive/raw/AGENTS-docs-log.md), русский перевод:
   [docs/archive/raw/AGENTS-docs-log.ru.md](archive/raw/AGENTS-docs-log.ru.md)).
-- workspace: Z:\proshivka\emulator\docs\NOTICE.md — уведомление об атрибуции
+- workspace: [`emulator/docs/NOTICE.md`](../workspace-2026-12-16/docs/NOTICE.md) — уведомление об атрибуции
   (дословная копия: [docs/archive/raw/NOTICE-docs.md](archive/raw/NOTICE-docs.md), русский перевод:
   [docs/archive/raw/NOTICE-docs.ru.md](archive/raw/NOTICE-docs.ru.md)).
-- workspace: Z:\proshivka\emulator\S158-STATUS-RU.md, [S159-STATUS-RU.md](../workspace-2026-12-16/S159-STATUS-RU.md),
+- workspace: [`emulator/S158-STATUS-RU.md`](../workspace-2026-12-16/S158-STATUS-RU.md), [S159-STATUS-RU.md](../workspace-2026-12-16/S159-STATUS-RU.md),
   [S167-STATUS-RU.md](../workspace-2026-12-16/S167-STATUS-RU.md) — статус-документы сессий S158/S159/S167 (копии в
   репозитории: docs/archive/project/); из них взяты строки S158, S159, S160
   и S167.
-- workspace: Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md —
+- workspace: [`mv10/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md) —
   сводка со-симуляции MCU (копия: [docs/exmcu-cosim.ru.md](exmcu-cosim.ru.md)); из неё взяты строки
   S164/S165 и фон S162/S163.
-- workspace: Z:\proshivka\emulator\reports\ — отчёты прогонов; штампы времени
+- workspace: [`emulator/reports`](../workspace-2026-12-16/reports/) — отчёты прогонов; штампы времени
   файлов дают даты S157 (пробы), S161b, S162, S163, S164, S165, S166, S167
   (отобранные копии: [../reports/](../reports)).

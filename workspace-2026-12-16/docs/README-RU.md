@@ -10,7 +10,7 @@ S90-r1 и инструкция (`output/open-gate-s90-r1/INSTALL-RU.md`) доб�
 вариант съёмки остаётся S57 с pasp, не настоящий файл 3:2 без растяжения.
 
 Эмулятор учитывает прямоугольник IMP и проверяет согласование четвертных/восьмых
-буферов исполнением выбранного EG (`emulator/downstream_contract_lab.py`).
+буферов исполнением выбранного EG ([`emulator/downstream_contract_lab.py`](../emulator/downstream_contract_lab.py)).
 Сквозные live view и запись всё ещё не подтверждены. Разбор нового пользовательского
 документа: [применимость ссылок](research/OPEN-GATE-DOCUMENT-20261104-RU.md).
 

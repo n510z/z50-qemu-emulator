@@ -192,7 +192,7 @@ $env:MSYSTEM='MINGW64'
 ID/CFI (64 МиБ, сектор 128 КиБ), стёртое начальное состояние и мгновенное завершение —
 гипотезы, печатаются строкой `Z50_NOR_HYPOTHESIS`; операции — `Z50_NOR_PROGRAM/ERASE`.
 Без переменной поведение прежнее. Рецепт запуска live view, перенесённый из z7-qemu:
-`emulator/lv_assist_probe.py` (подробности — [`research/OPEN-GATE-RU.md`](research/OPEN-GATE-RU.md), шаг 15).
+[`emulator/lv_assist_probe.py`](../emulator/lv_assist_probe.py) (подробности — [`research/OPEN-GATE-RU.md`](research/OPEN-GATE-RU.md), шаг 15).
 
 ## Запуск записи в полном QEMU: `record_probe.py`
 

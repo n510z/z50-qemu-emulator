@@ -2,7 +2,7 @@
 
 [English version](s119-session.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\emulator\docs\research\S119-SESSION-RU.md, 2019-01-09.
+> Архивный документ. Первоисточник: [`Z:\proshivka\emulator\docs\research\S119-SESSION-RU.md`](../../../workspace-2026-12-16/docs/research/S119-SESSION-RU.md), 2019-01-09.
 
 Обозначения (теги оригинала приведены к латинским): [CAM] — зафиксировано на камере / по USB; [STATIC] — статический разбор кода; [UNI] — исполнение кода прошивки в Unicorn; [QEMU] — наблюдение/прогон в QEMU.
 
@@ -32,11 +32,11 @@
 
 ## 3. Исправления эмулятора и контрактных проверок
 
-1. `emulator/pipeline_v9.py`:
+1. [`emulator/pipeline_v9.py`](../../../workspace-2026-12-16/emulator/pipeline_v9.py):
    - исправлена перезапись `hazards = raster_contracts(...)` → `hazards += ...`, которая стирала `imp_coupling_hazards`;
    - контракты потребителя `0x1b` / `resizer_dma` привязаны к `stage_producer` (`0x20069e7c >> 16` = выход `T2`);
    - добавлен аппаратно доказанный контракт `isp_bit6_lost_finalize_hang` (`mode == '4k_record'` и `stage_producer[0] != 4000` → `stall_risk`).
-2. `emulator/models/nikon-z50-v6-models.h`:
+2. [`emulator/models/nikon-z50-v6-models.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-v6-models.h):
    - `T4b` (`z50_v6_isp_b_verdict`) проверяет пару `(t2_out_w, filter_b)` (`0x20069e7c >> 16`, `0x20069eec >> 16`), поэтому рабочие split-stage сборки (`S94`, `S108`, `S114-r1`, `S119`: `T1=3446, T2=4000, b=492`) проходят с `isp_failure = 0`, а узкие `S66..S68, S77` (`T2=3446, b=492`) по-прежнему дают `isp_failure = 5`;
    - уточнена аннотация `(3248, 826)` по реальному дампу `20261108-072827-s117-4k30-hang` (`2268` строк проходят ресайзер, но финализация виснет из-за `T2 != 4000`).
 3. `tools/check_bake_coverage.py`: приведён к аппаратно валидному split-stage контракту (`T2=4000, b=492, size=3840×2160, rect=3980, unit=4000, T1=3446/5600, mode_rows=width`, `--playback`).
@@ -55,5 +55,5 @@
 - `reports/recording-lab-s119.json`: `unknown_after_start_gate = 20`, `rejected = 0`, `emulation_error = 0`.
 - `reports/pipeline-v9-s119.json`: `S119` (`EG1630VQ.BIN`) = `no_stall_in_executed_stages`, тогда как `S117` (`EG1630VO.BIN`) и `S118` (`EG1630VP.BIN`) отлавливаются как `stall_risk` (`isp_bit6_lost_finalize_hang`).
 - `tools/check_bake_coverage.py --firmware output/open-gate-s119/EG1630VQ.BIN --width 3248 --playback`: `21/21` семейств запечено без расхождений.
-- `emulator/test_open_gate_s119.py` + `test_pipeline_v9.py` + `test_open_gate_v10.py`: `48/48` целевых тестов зелёные; полный прогон `reports/tests-s119.json`: `614/615` пройдено (`0` падений, `0` пропусков; единственная ошибка — отсутствующий на диске исторический `output/diag-s20/EG1630SM.BIN`, как и в `reports/tests-s118.json`).
+- [`emulator/test_open_gate_s119.py`](../../../workspace-2026-12-16/emulator/test_open_gate_s119.py) + `test_pipeline_v9.py` + `test_open_gate_v10.py`: `48/48` целевых тестов зелёные; полный прогон `reports/tests-s119.json`: `614/615` пройдено (`0` падений, `0` пропусков; единственная ошибка — отсутствующий на диске исторический `output/diag-s20/EG1630SM.BIN`, как и в `reports/tests-s118.json`).
 - Статус аппаратной проверки `S119`: **ожидает прошивки и проверки пользователем на камере** (запись кнопкой 4K30/4K24/1080p, фото, внутрикамерный просмотр `П4`).
