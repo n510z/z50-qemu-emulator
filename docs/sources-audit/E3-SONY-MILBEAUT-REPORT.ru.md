@@ -41,7 +41,7 @@
 | `display/fake-gles/fake_gles.c` | реализация EGL/GLES2 заглушек (SMAPH-S/DMP) | — |
 | `rescue/`, `zve10-uart-boot/` | BootROM serial-boot: протокол кадров `len/type/value/payload/crc32`, SET_UNLOCK=0x0000, MEM_WRITE=0x0001, END=0x0123, SET_ENTRY=0xFFFF; payload в eSRAM 0xFE020000 (linker.ld); RP2040 PIO-инжектор; спасение кирпича через правку `ld.so.preload` | протокол BootROM Sony (общий для ILCE-7M4 — источник DavidBuchanan). С Z50 несовместимо (у Nikon свой boot). Для тракта не нужно |
 | `fastboot/` | двухступенчатый bare-metal payload, raw eMMC r/w | — |
-| `docs/` (430 файлов) | FIRMWARE_REPORT (распаковка UFU/AES-CBC, карта разделов eMMC `data/partition_map.tsv`), RETAIL_BOOT_CHAIN (список 43 модулей ядра: `devno dmac ldec emmc … stream stream2 usbg_sen … codec_drv liro hdmi cec`), GEN1_SYSTEM_STRUCTURE, QEMU_M2_PROGRESS (1500+ «глав» лога загрузки), анализ очередей osal, GPU-анализ (GRM/GPE) | лучшая документированная попытка запустить Sony-прошивку в QEMU; набор «граблей» |
+| [`docs/`](../) (430 файлов) | FIRMWARE_REPORT (распаковка UFU/AES-CBC, карта разделов eMMC `data/partition_map.tsv`), RETAIL_BOOT_CHAIN (список 43 модулей ядра: `devno dmac ldec emmc … stream stream2 usbg_sen … codec_drv liro hdmi cec`), GEN1_SYSTEM_STRUCTURE, QEMU_M2_PROGRESS (1500+ «глав» лога загрузки), анализ очередей osal, GPU-анализ (GRM/GPE) | лучшая документированная попытка запустить Sony-прошивку в QEMU; набор «граблей» |
 | `artifacts/cxd90045-vip-static-frame.png` | статичный кадр через VIP-модель [DOC] | подтверждает, что VIP-модель дисплея умеет показывать память гостя |
 
 - Совместимость с Z50: **адресная не совпадает** (периферия Sony в 0xf0xxxxxx–0xfe000000, у Milbeaut — 0x2xxxxxxx);

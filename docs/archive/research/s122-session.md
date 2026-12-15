@@ -4,7 +4,7 @@
 
 > Archival document. Original: Z:\proshivka\emulator\docs\research\S122-SESSION-RU.md.
 
-Sources: `docs/AGENTS.md` (up to S112), `docs/research/S112..S120-SESSION-RU.md`, `docs/TZ-S121-RU.md`,
+Sources: [`docs/AGENTS.md`](../../../workspace-2026-12-16/docs/AGENTS.md) (up to S112), `docs/research/S112..S120-SESSION-RU.md`, [`docs/TZ-S121-RU.md`](../../../workspace-2026-12-16/docs/TZ-S121-RU.md),
 the manifests and the **bytes** of the images `output/open-gate-s1xx`, the USB captures `reports/usb-captures/*`.
 Classes: [CAM] camera, [UNI] Unicorn, [QEMU] QEMU, [STATIC] statics.
 

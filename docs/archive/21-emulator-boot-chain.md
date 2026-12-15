@@ -5,7 +5,7 @@
 > Archival document. Original: Z:\proshivka\mv10\docs\21-EMULATOR-BOOT-CHAIN-RU.md.
 
 A summary of the work of 18.11.2026 (S156/S157) for the further development of the emulator. It continues
-15-EMULATOR-RU.md (document not included) §7.11 and relies on [18-EXMCU-POWER.md](https://github.com/n510z/z50-sapp/blob/main/docs/archive/18-exmcu-power.md).
+[15-EMULATOR-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/15-EMULATOR-RU.md) (document not included) §7.11 and relies on [18-EXMCU-POWER.md](https://github.com/n510z/z50-sapp/blob/main/docs/archive/18-exmcu-power.md).
 
 Confidence markings:
 - **[CAM]** — read on the real camera;

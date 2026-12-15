@@ -26,11 +26,11 @@ The working rules and the full chronology of builds S1…S79 — [AGENTS-docs-lo
 
 - [FIRMWARE-AND-EMULATOR.md](FIRMWARE-AND-EMULATOR.md) — the path diagram: sensor (ch8 SPI) → TG/RAW →
   resizer T1/T2 → IMP0/IMP1 → final ISP → H.264 → MOV; what is modelled.
-- `../research/Z50-FIRMWARE-MANUAL-RU.md` — the general firmware reference (document not included).
-- `../research/OPEN-GATE-RU.md` — the detailed open gate log up to S50 (document not included).
+- [`../research/Z50-FIRMWARE-MANUAL-RU.md`](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md) — the general firmware reference (document not included).
+- [`../research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md) — the detailed open gate log up to S50 (document not included).
 - [../emulator/OPEN-GATE-REAL-RESOLUTION.ru.md](../emulator/OPEN-GATE-REAL-RESOLUTION.md) — the places of the 3840×2160 size.
-- `../research/EG-ATLAS-RU.md`, `firmware-atlas/INDEX.md` — the EG index (SQLite) (documents not included).
-- `../research/TKERNEL-S27-RU.md`, `tkernel-library/INDEX.md` — the T-Kernel ABI (documents not included).
+- [`../research/EG-ATLAS-RU.md`](../../../workspace-2026-12-16/docs/research/EG-ATLAS-RU.md), [`firmware-atlas/INDEX.md`](../../../workspace-2026-12-16/docs/firmware-atlas/INDEX.md) — the EG index (SQLite) (documents not included).
+- [`../research/TKERNEL-S27-RU.md`](../../../workspace-2026-12-16/docs/research/TKERNEL-S27-RU.md), [`tkernel-library/INDEX.md`](../../../workspace-2026-12-16/docs/tkernel-library/INDEX.md) — the T-Kernel ABI (documents not included).
 
 ## Open gate
 
@@ -55,11 +55,11 @@ The working rules and the full chronology of builds S1…S79 — [AGENTS-docs-lo
   (`%USERPROFILE%\Desktop\emulator`), transferred on 2026-11-03.
 - [V10-INTEGRATION-REVIEW.md](V10-INTEGRATION-REVIEW.md), [VERIFICATION-LOCAL-V10.md](VERIFICATION-LOCAL-V10.md) —
   what was integrated from v10 and how it was verified.
-- [../emulator/AUDIT-V8.ru.md](../emulator/AUDIT-V8.md), `../research/EMULATOR-TZ-v10-RU.md` — the technical assignment and the audit (the second document is not included).
+- [../emulator/AUDIT-V8.ru.md](../emulator/AUDIT-V8.md), [`../research/EMULATOR-TZ-v10-RU.md`](../../../workspace-2026-12-16/docs/research/EMULATOR-TZ-v10-RU.md) — the technical assignment and the audit (the second document is not included).
 
 ## USB debugging
 
-- `../tools/z50_usb/INSTRUCTION-RU.md`, `../research/PTP-DEBUGGER-RU.md` (documents not included).
+- [`../tools/z50_usb/INSTRUCTION-RU.md`](../../../workspace-2026-12-16/tools/z50_usb/INSTRUCTION-RU.md), [`../research/PTP-DEBUGGER-RU.md`](../../../workspace-2026-12-16/docs/research/PTP-DEBUGGER-RU.md) (documents not included).
 - `../output/usb-debug-s70r/INSTALL-RU.md` — S70R, the base for rollback (document not included).
 - Scripts: `z50_firmware_identity.py` (which build is installed — always first),
   `z50_sequence_capture.py` (snapshots before/during/after recording),

@@ -24,9 +24,9 @@
 
 | Прогон | Питание | Экран |
 |---|---|---|
-| `--lens-ack` (`reports/boot-health-s160-pathfix.json`) | 1 | штатный экран видео, без «Err» |
-| `+ --calibration-nor --sd-image` (`reports/boot-health-s160-sd-nor.json`) | 1 | то же + «Err» внизу |
-| `+ --calibration-nor --paired-tg --sd-image` (`reports/boot-health-s167-nor-tg-sd.json`) | **4** | то же + «Err» |
+| `--lens-ack` ([`reports/boot-health-s160-pathfix.json`](../../../workspace-2026-12-16/reports/boot-health-s160-pathfix.json)) | 1 | штатный экран видео, без «Err» |
+| `+ --calibration-nor --sd-image` ([`reports/boot-health-s160-sd-nor.json`](../../../reports/boot-health-s160-sd-nor.json)) | 1 | то же + «Err» внизу |
+| `+ --calibration-nor --paired-tg --sd-image` ([`reports/boot-health-s167-nor-tg-sd.json`](../../../reports/boot-health-s167-nor-tg-sd.json)) | **4** | то же + «Err» |
 
 Только в третьем прогоне питание дошло до 4 (как у камеры). Значит, оба уведомления, которые возвращали машину
 состояний 2→3→1, теперь сняты: индекс 14 (версия калибровки) через NOR, индекс 8 (тайм-аут сенсора) через парные
@@ -46,8 +46,8 @@ TG. `boot_health` пройден целиком (`passed: true`, unmet пуст)
 
 | Прогон | Питание | Маска до/после | REC | Карта |
 |---|---|---|---|---|
-| `reports/rec-ui-probe-s160.json` (без NOR/TG) | 1 | 0x0 / 0x0 | не стартовала | NIKON001.DSC, DCIM, NIKON/Z_50 |
-| `reports/rec-ui-probe-s167-nor-tg.json` | **4** | **0x4000 / 0x4000** | не стартовала | то же |
+| [`reports/rec-ui-probe-s160.json`](../../../workspace-2026-12-16/reports/rec-ui-probe-s160.json) (без NOR/TG) | 1 | 0x0 / 0x0 | не стартовала | NIKON001.DSC, DCIM, NIKON/Z_50 |
+| [`reports/rec-ui-probe-s167-nor-tg.json`](../../../reports/rec-ui-probe-s167-nor-tg.json) | **4** | **0x4000 / 0x4000** | не стартовала | то же |
 
 **0x4000 совпадает с камерой:** живое чтение D0A4 на камере в режиме видео = 0x4000 (S69/S70R, [AGENTS.md](../raw/AGENTS-workflow-log.ru.md)). Бит 14
 важен только для записи по PTP и не мешает кнопке. Маска 0 в первом прогоне — артефакт питания 1, а не «разрешено».

@@ -44,13 +44,13 @@ PMIC по I2C с правдоподобными данными так и не н
 
 | Группа | Файлов | Что делает | Примеры |
 |---|---|---|---|
-| `crash_probe*.py` | 9 | потрошили падение POWER-ON в `memclr` (около 0x08020572): по-инструкционные трассы (S165) | `crash_probe.py`, `crash_probe9.py` |
-| `it_iso*.py`, `it_probe*.py`, `it_emu.py` | 11 | изоляция ошибки Unicorn 2.1.4: хук записи на условной записи внутри IT-блока портит состояние IT у следующего блока | `it_iso6.py`, `it_probe2.py` |
-| `link_*.py` | 3 | проверка линии MCU↔SoC SPI1/SPI4 + DMA2: доставка одного кадра SoC после POWER-ON и реакция MCU (S165) | `link_test.py`, `link_test_lib.py` |
-| `patch_*.py` | 3 | патчи модели MCU: семантика NVIC ISER/ICER/ICPR, останов только на разрешённом IRQ, константы SPI1/SPI4 | `patch_nvic.py`, `patch_hb.py` |
-| `fix_*.py` | 3 | разовые правки локальных копий (якоря, переводы строк, NUL-байты) | `fix_anchor.py`, `fix_nul.py` |
-| ядро и мост | 6 | `ex_mcu.py` — ядро CoMcu (SysTick, вложенные прерывания, USART2, TIM1–TIM14); `bridge.py` — сторона MCU сокет-моста `Z50_EXMCU_BRIDGE`; `run_cosim.sh` — lockstep-запуск «MCU + QEMU»; `run_variant.py` — варианты кадров OFF→ON без правки `z50_input.py`; `guard_bridge.py` / `apply_bridge_edit.py` — компиляция моста только с настоящим `qemu/sockets.h` и идемпотентная вставка блока S164 в `prepare_z50.py` | `ex_mcu.py`, `bridge.py`, `run_cosim.sh` |
-| прочие пробы и справка | 11 | `wake_probe.py` (пост PowMg 0x10 = POWER-ON), `mcu_probe.py` / `co_probe.py` (состояние MCU), `ctx_probe*.py`, `busy_probe.py`, `tb_probe.py`, `periph_probe.py`, `exdis.py` (дизасм с литералами), `blref.py` / `lits.py` | `wake_probe.py`, `mcu_probe.py`, `exdis.py` |
+| `crash_probe*.py` | 9 | потрошили падение POWER-ON в `memclr` (около 0x08020572): по-инструкционные трассы (S165) | [`crash_probe.py`](crash_probe.py), [`crash_probe9.py`](crash_probe9.py) |
+| `it_iso*.py`, `it_probe*.py`, [`it_emu.py`](it_emu.py) | 11 | изоляция ошибки Unicorn 2.1.4: хук записи на условной записи внутри IT-блока портит состояние IT у следующего блока | [`it_iso6.py`](it_iso6.py), [`it_probe2.py`](it_probe2.py) |
+| `link_*.py` | 3 | проверка линии MCU↔SoC SPI1/SPI4 + DMA2: доставка одного кадра SoC после POWER-ON и реакция MCU (S165) | [`link_test.py`](link_test.py), [`link_test_lib.py`](link_test_lib.py) |
+| `patch_*.py` | 3 | патчи модели MCU: семантика NVIC ISER/ICER/ICPR, останов только на разрешённом IRQ, константы SPI1/SPI4 | [`patch_nvic.py`](patch_nvic.py), [`patch_hb.py`](patch_hb.py) |
+| `fix_*.py` | 3 | разовые правки локальных копий (якоря, переводы строк, NUL-байты) | [`fix_anchor.py`](fix_anchor.py), [`fix_nul.py`](fix_nul.py) |
+| ядро и мост | 6 | [`ex_mcu.py`](ex_mcu.py) — ядро CoMcu (SysTick, вложенные прерывания, USART2, TIM1–TIM14); [`bridge.py`](bridge.py) — сторона MCU сокет-моста `Z50_EXMCU_BRIDGE`; [`run_cosim.sh`](run_cosim.sh) — lockstep-запуск «MCU + QEMU»; [`run_variant.py`](run_variant.py) — варианты кадров OFF→ON без правки `z50_input.py`; [`guard_bridge.py`](guard_bridge.py) / [`apply_bridge_edit.py`](apply_bridge_edit.py) — компиляция моста только с настоящим `qemu/sockets.h` и идемпотентная вставка блока S164 в `prepare_z50.py` | [`ex_mcu.py`](ex_mcu.py), [`bridge.py`](bridge.py), [`run_cosim.sh`](run_cosim.sh) |
+| прочие пробы и справка | 11 | [`wake_probe.py`](wake_probe.py) (пост PowMg 0x10 = POWER-ON), [`mcu_probe.py`](mcu_probe.py) / [`co_probe.py`](co_probe.py) (состояние MCU), `ctx_probe*.py`, [`busy_probe.py`](busy_probe.py), [`tb_probe.py`](tb_probe.py), [`periph_probe.py`](periph_probe.py), [`exdis.py`](exdis.py) (дизасм с литералами), [`blref.py`](blref.py) / [`lits.py`](lits.py) | [`wake_probe.py`](wake_probe.py), [`mcu_probe.py`](mcu_probe.py), [`exdis.py`](exdis.py) |
 
 ## Как запускать
 
@@ -59,7 +59,7 @@ PMIC по I2C с правдоподобными данными так и не н
 - **Workspace-only dependency (not included)**: `run_ex1630` — загрузчик образа
   MCU из Unicorn-прогонов `mv10/tmp/exemu/` (в репозиторий не входит); без него
   не стартуют `ex_mcu.py`, `mcu_probe.py`, `wake_probe.py`. `run_variant.py`
-  рассчитан на соседний `z50_input.py` из `tools/lab/`.
+  рассчитан на соседний `z50_input.py` из [`tools/lab/`](../../).
 - **Пути рабочей станции**: 20 из 46 скриптов несут жёстко прописанные пути
   исследовательской рабочей станции (флаг `USERPATH` в FILES.tsv) —
   отредактируйте пути вверху скрипта перед запуском.

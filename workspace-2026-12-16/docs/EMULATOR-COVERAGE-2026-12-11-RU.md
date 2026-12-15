@@ -75,7 +75,7 @@
 
 **Кнопки и диски.** Это не модель MCU. GDB пишет код клавиши в 0xc25565e8 и сообщение в 0xc18db06c, затем вызывается 0x101acc7b (family-2) на потоке 02.
 - Есть: up/down/left/right/ok/menu/fn1/fn2/i/ael/iso/expcomp/delete/rec/half/shutter, диски main/sub.
-- Нет: **PLAY** и лупы. По `firewere/docs/KEYMAP-Z50-RU.md` PLAY пришёл подтипом 0x13, а не кадром клавиш. DISP и лупа — значки на сенсорном экране.
+- Нет: **PLAY** и лупы. По [`firewere/docs/KEYMAP-Z50-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/KEYMAP-Z50-RU.md) PLAY пришёл подтипом 0x13, а не кадром клавиш. DISP и лупа — значки на сенсорном экране.
 
 **Сенсорный экран.** Событие пишется в 0xc1f94f04, затем вызывается 0x10214634.
 
@@ -89,7 +89,7 @@
 - Запись MOV 1080p / 4K / OG 3216×2160 самой прошивкой с моделью H.264. Запуск — прямым вызовом API MOVS_RM (`record_mov_demo.py`), не кнопкой.
 - PTP/FEE-сессия без USB.
 
-### 1.6 Где упирается (S171/S172, `open+lut/06-FULL-STATE-AND-HANDOFF-RU.md`)
+### 1.6 Где упирается (S171/S172, [`open+lut/06-FULL-STATE-AND-HANDOFF-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/docs/dec2026/06-FULL-STATE-AND-HANDOFF-RU.md))
 
 - `lv_lock` 0xc182c8dc = 1. Событие LV_STARTED 0x04100009 → event_flags[1] 0xc20115b0 не приходит.
 - Конвейер StartLV 0xc18dd8f8 стоит на шаге 0x12: EXMCU ch10, байты 0xa1/b1/a2/b0/a0/0x54, cmd 0x0b. На камере тот же конвейер стоит на шаге 0x13 с callback 0x100640b7.
@@ -117,7 +117,7 @@
 | 0x0426f000 | контроллер прерываний GPIO (EXTINT): EXMCU IRQ 65, карта idx 7 / IRQ 72 | Ч | Остальные входы | qemu-expeed expeed6_extint.c |
 | 0x04280000 | CRG/SYSCTL, массив гейтов (setup_access, Z50_*): 0x30–0x44, 0x64–0x88 (включая 0x84 бит 28 = GEVG), 0x1000–0x114c, 0x1238–0x124c | З | Гейты и сбросы ни на что не влияют. Нет проверки «блок без такта → зависание». Чтение 0x04280000 = 0 [ГИП] | linux3/runs/PIF00.txt (фаза C: 0x84 11ffffc3 → 11f7ffc3, 0x64/68/7c/80, 0x103c/40/4c/58); diag-08; qemu-expeed expeed6_sysctl.c (гейты от 0x74), expeed6_crg.c (0x04281000, CLKSEL ×10) |
 | 0x04281000–0x14, 0x1030–0x105c | CLKSEL и сбросы: только хранение | З | Делители H.264/SD/TG ни на что не влияют | linux3/runs/HC1300.BIN, hc14-stock-4k-report.txt (clk80) |
-| 0x04282000–0x242c | GPIO: карта бит 14, EXMCU бит 6, TFTTILT, ориентация, bus-wait | Ч | Кнопка PLAY и аппаратные линии клавиш (сейчас клавиши подаются через GDB) | firewere/docs/KEYMAP-Z50-RU.md; qemu-expeed expeed6_gpio.c (клавиши через GPIO) |
+| 0x04282000–0x242c | GPIO: карта бит 14, EXMCU бит 6, TFTTILT, ориентация, bus-wait | Ч | Кнопка PLAY и аппаратные линии клавиш (сейчас клавиши подаются через GDB) | [firewere/docs/KEYMAP-Z50-RU.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/KEYMAP-Z50-RU.md); qemu-expeed expeed6_gpio.c (клавиши через GPIO) |
 | 0x04287000 | PMU / event FIFO, транзакция 0xa1, IRQ 250 | Ч | Домены питания (PD1 = H.264 по linux) | linux3/docs/02; qemu-expeed expeed6_crg.c (EVFIFO) |
 | 0x20010000–0x17000, 0x24074000 | MXIC: синтетическое состояние, ready | З | Профили TDM и приоритеты | linux3/kernel/z50_mxic_profiles.h, tools/extract_mxic_profiles.ps1 |
 | 0x20020000–0x60000 | DDR/PLL: запись и обратное чтение | З | — | — |
@@ -142,7 +142,7 @@
 | 0x24010000 | SRAM H.264, 4 КиБ (RAM) | Ф | — | — |
 | 0x24020080 | сопроцессор (IPU mailbox): чтение 0 = «процессора нет» | З | Почтовый ящик IPU, GIC 101 | qemu-expeed expeed6_ipu.c |
 | 0x24040000–0x2405ffff | LUT дисплея (GTBL, кривые 0x5000/0x6000) | Ч | — | Z50_DISP_LUT_MODEL |
-| 0x24061000 / 0x2c041000 | IPCU (связь с ARM926 / ядром B) | — | Почтовые ящики +0x100…+0x480, прерывания +0x80…+0xbc, занятость +0x900. ARM926 в QEMU не исполняется | firewere/docs/ARM926-RU.md §8; emulator/arm926_hidh_model.py (Unicorn), test_hidh926.py; qemu-expeed expeed6_dsp.c (пир ядра B, SPI 195) |
+| 0x24061000 / 0x2c041000 | IPCU (связь с ARM926 / ядром B) | — | Почтовые ящики +0x100…+0x480, прерывания +0x80…+0xbc, занятость +0x900. ARM926 в QEMU не исполняется | [firewere/docs/ARM926-RU.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/ARM926-RU.md) §8; emulator/arm926_hidh_model.py (Unicorn), test_hidh926.py; qemu-expeed expeed6_dsp.c (пир ядра B, SPI 195) |
 | **0x24070000–0x24070fff** | H.264 (h264.h, Z50_H264_MODEL, IRQ 110): **только кодер** (IDR_PCM / IDR_DC / all-intra); без флага — Z50_H264_TRACE | Ч (кодер) / — (декодер) | Декодер: входы 0x490/0x494, 0x498/0x49c, выход NV12 0x438/0x43c, 0xc00=0x80 drain, 0xfc0 бит 7, 0xc20 бит 4 (DMA 0x4b8), 0x4f0 reset, события BUFFER0/1_EMPTY | linux3/docs/02, kernel/z50_h264_irq_v4l2.c, nka/z50_h264_diff_trace.c, runs/HC1300, hc14-stock-4k-report.txt; qemu-expeed expeed6_h264.c |
 | 0x24072000 / 0x24073000 | JPEG JP7 (SPI 73/74, FUN_1018dd9e…) | — | Кодирование и декодирование JPEG: превью, миниатюры MOV, просмотр фото | qemu-expeed expeed6_jpeg.c, jpeg_model.c (0x24072000, GIC 105) |
 | 0x2a100000 / 0x2a200000 | SDHCI (QEMU sysbus-sdhci) + busy DAT0 и патч ACMD22; карта FAT32 SDHC 4 ГиБ | Ф | exFAT/SDXC не проверены. SDIO Wi-Fi BCM43455 без карты | create_sd.py; qemu-expeed expeed6_sd.c |
@@ -153,11 +153,11 @@
 | 0x2c020000 / 0x2c030000 / 0x2c080000 | XDMAC/HDMAC и прочие драйверы: только инициализация | З | Каналы HDMAC (GIC 142–157). Аудио-интерфейс 0x2c080000 | qemu-expeed expeed6_hdmac.c, expeed6_audio.c |
 | 0x2c090000 | UART: только TX в chardev | Ч | RX. BT UART 0x2c090020 | qemu-expeed expeed6_uart.c |
 | 0x2c0a0000–0x2c0a0aff | SPI (каналы 0, 1, 6, 8, 9; IRQ 193 + 2·ch): ch9 — LCD, ch8 — сенсор, ch0/1 — EXMCU | Ч | — | — |
-| EXMCU (через SPI/SIO) | пир Z50_EXMCU_*: ch4 батарея, ch9, ch13 объектив (ack 1/2), ch10 частично (S171), статус family-1 | Ч | ch10 0xa0/0xb0/cmd 0x0b для StartLV. ch13 cmd 5. Клавиши кадрами MCU, включая PLAY 0x13 | open+lut/06; open+lut/s172-tools; qemu-expeed z6ii_exmcu.c (+0x39 standby inhibit); firewere/docs/A2-LV-RUNBOOK.md |
+| EXMCU (через SPI/SIO) | пир Z50_EXMCU_*: ch4 батарея, ch9, ch13 объектив (ack 1/2), ch10 частично (S171), статус family-1 | Ч | ch10 0xa0/0xb0/cmd 0x0b для StartLV. ch13 cmd 5. Клавиши кадрами MCU, включая PLAY 0x13 | open+lut/06; open+lut/s172-tools; qemu-expeed z6ii_exmcu.c (+0x39 standby inhibit); [firewere/docs/A2-LV-RUNBOOK.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/A2-LV-RUNBOOK.md) |
 | Сенсор | ch8 SPI 0x2c0a0800 (окно из регистра 0x0000), блоб режимов; пиксели даёт frame-device / мост | Ч | Связь режим сенсора → FE-тайминг | qemu-expeed z6ii_sensor.c, sensor_model.c |
 | Объектив | ch13 ack команд 1/2 | З | Диафрагма, фокус, VR (Z50_EXMCU_LV_VR_POLL частично) | open+lut/06 |
 | Батарея / питание | ch4 тип 3, AC 9000 мВ, 4 деления; force_power_on — диагностический обход | Ч | — | z50_input.py (`boot_frames_env`, `camera_status_env`) |
-| Кнопки | через GDB (0xc25565e8 / 0x101acc7b), тач 0xc1f94f04 | Ч | PLAY, лупа, DISP. Не через MCU | firewere/docs/KEYMAP-Z50-RU.md |
+| Кнопки | через GDB (0xc25565e8 / 0x101acc7b), тач 0xc1f94f04 | Ч | PLAY, лупа, DISP. Не через MCU | [firewere/docs/KEYMAP-Z50-RU.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/KEYMAP-Z50-RU.md) |
 | Кэш | T7 (CP15 c7), не связан с DMA | З | — | v6-models |
 | Аудио, CEVA, PCIe | — | — | Для Z50 не критично | qemu-expeed expeed6_audio.c |
 
@@ -173,7 +173,7 @@
 | **MIPU** | Ч: наблюдение LUT, применяется к мосту | Проявление (develop) буферов прошивки | mipu-lut.h; qemu-expeed mipu_model.c |
 | **H.264 и воспроизведение** | Кодер есть, декодера нет | Декодер по протоколу linux3/02. Достаточно «честного» декодера только для своих потоков IDR_PCM/IDR_DC/all-intra либо через внешний libavcodec | linux3/docs/02, kernel/z50_h264_irq_v4l2.c, HC1300 |
 | **CRG** | З | Семантика гейтов. Связь CLKSEL → частота кадров кодера и декодера | PIF00 фаза C, HC14 clk80; qemu-expeed expeed6_crg.c / sysctl.c |
-| **IPCU / ARM926** | — | Хотя бы пир «ядро B живо» (как expeed6_dsp.c). ARM926 исполнять не обязательно | firewere/docs/ARM926-RU.md; arm926_hidh_model.py |
+| **IPCU / ARM926** | — | Хотя бы пир «ядро B живо» (как expeed6_dsp.c). ARM926 исполнять не обязательно | [firewere/docs/ARM926-RU.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/ARM926-RU.md); arm926_hidh_model.py |
 | **GIC** | Ч (не тот адрес и тип) | Перенос на 0x04300000 (влияет только на точность) | linux3/docs/03 |
 | **Таймеры** | Ф | — | — |
 | **UART** | Ч (TX) | RX для консоли | — |
@@ -182,7 +182,7 @@
 | **Сенсор** | Ч | Режим сенсора → период FE-IRQ | qemu-expeed z6ii_sensor.c |
 | **Объектив** | З | ch13 cmd5, состояние VR | open+lut/06 |
 | **Батарея / питание** | Ч, достаточно | — | z50_input.py |
-| **Кнопки** | Ч (GDB) | PLAY (подтип 0x13), лупа | KEYMAP-Z50-RU.md |
+| **Кнопки** | Ч (GDB) | PLAY (подтип 0x13), лупа | [KEYMAP-Z50-RU.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/KEYMAP-Z50-RU.md) |
 
 **Главный вывод по воспроизведению.** Цепочка на камере:
 

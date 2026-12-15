@@ -48,11 +48,11 @@
 
 | Под-исследование | Задача | Метод | Результат |
 |---|---|---|---|
-| E1 | сплошной учёт 247 папок | `git ls-files` каждой папки (только индекс, без обхода диска), 30 ключевых слов по именам файлов, README 58 папок | `e1-inventory\INVENTORY-RU.md`, `inventory.csv` (247 строк) |
-| E2a | abaeyens qemu-expeed против Z50 | чтение модели (519 строк), все 219 обращений драйвера Z50 к `0x24070000` по декомпиляции, дизассемблер обработчика прерывания; хост-стенд | `e2a-expeed6\REPORT-RU.md`, `tools\bench_z50.py`, `out\bench_run.txt` |
-| E2b | семейство Nikon-QEMU (WonderLantern и клоны) | чтение кода по спискам файлов | `e2b-nikon-qemu\REPORT-RU.md` |
-| E3 | Sony и семейство Milbeaut | чтение кода, копии малых папок | `e3-sony-milbeaut\REPORT-RU.md` |
-| E4 | поиск в сети | первоисточники (raw-файлы GitHub, API qemu.org) | `e4-web\REPORT-RU.md` (624 строки) |
+| E1 | сплошной учёт 247 папок | `git ls-files` каждой папки (только индекс, без обхода диска), 30 ключевых слов по именам файлов, README 58 папок | [`e1-inventory\INVENTORY-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e1-inventory/INVENTORY-RU.md), `inventory.csv` (247 строк) |
+| E2a | abaeyens qemu-expeed против Z50 | чтение модели (519 строк), все 219 обращений драйвера Z50 к `0x24070000` по декомпиляции, дизассемблер обработчика прерывания; хост-стенд | [`e2a-expeed6\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e2a-expeed6/REPORT-RU.md), `tools\bench_z50.py`, `out\bench_run.txt` |
+| E2b | семейство Nikon-QEMU (WonderLantern и клоны) | чтение кода по спискам файлов | [`e2b-nikon-qemu\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e2b-nikon-qemu/REPORT-RU.md) |
+| E3 | Sony и семейство Milbeaut | чтение кода, копии малых папок | [`e3-sony-milbeaut\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e3-sony-milbeaut/REPORT-RU.md) |
+| E4 | поиск в сети | первоисточники (raw-файлы GitHub, API qemu.org) | [`e4-web\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e4-web/REPORT-RU.md) (624 строки) |
 | сводная проверка | сверка ключевых заявлений | чтение исходного C-файла модели, декомпиляции и дизассемблирование драйвера Z50, повторный запуск стенда E2a, проверка наличия файлов в сети | §3, §8 |
 
 ---
@@ -272,7 +272,7 @@ QEMU, результат эмулятора — не доказательств�
 - Этот отчёт: `<workspace>\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`.
 - Отчёты под-исследований: `2026-12-04-emu-sources\` — `e1-inventory\{INVENTORY-RU.md, inventory.csv, lists\}`,
   `e2a-expeed6\{REPORT-RU.md, tools\bench_z50.py, out\bench_run.txt, out\accessors_raw.json}`,
-  `e2b-nikon-qemu\REPORT-RU.md`, `e3-sony-milbeaut\REPORT-RU.md`, `e4-web\REPORT-RU.md`.
+  [`e2b-nikon-qemu\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e2b-nikon-qemu/REPORT-RU.md), [`e3-sony-milbeaut\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e3-sony-milbeaut/REPORT-RU.md), [`e4-web\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e4-web/REPORT-RU.md).
 - Модель кодера: `<workspace>\mv10\sources\abaeyens_qemu-expeed\qemu\expeed6_h264.c` (519 строк).
 - Наш hook кодера: `<workspace>\emulator\emulator\qemu\nikon-z50-v6-models.h:1371-1410`,
   IRQ — `nikon-z50-display.c:387-398`.

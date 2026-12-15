@@ -9,7 +9,7 @@ https://simeonpilgrim.com/nikon-patch/nikon-patch.html. Документы — �
 
 | Утверждение документов | Наши данные |
 |---|---|
-| На Z-серии TOPPERS RTOS | Z50 C2.60: SMP T-Kernel (svc-обёртки, tk_cre_tsk/tk_sta_tsk, `research/TKERNEL-S27-RU.md`, `tools/audit_tkernel_abi.py`) |
+| На Z-серии TOPPERS RTOS | Z50 C2.60: SMP T-Kernel (svc-обёртки, tk_cre_tsk/tk_sta_tsk, [`research/TKERNEL-S27-RU.md`](TKERNEL-S27-RU.md), [`tools/audit_tkernel_abi.py`](../../tools/audit_tkernel_abi.py)) |
 | EXPEED 6 проверяет подпись прошивки, сторонние прошивки невозможны | Десятки наших пересобранных EG (S5…S73) ставятся штатным меню и работают |
 | Cortex-M0 SD Loader 0x3FFE0400, Stubby 0x41000000, shared 0x31000000, `t dbg on` | Это GoPro GP1/GP2 и Ricoh (M10V/M20V). Для Z50 не проверено; в EG Z50 этих адресов мы не встречали |
 | Fenestra — модульная среда для всей Z-серии | Ранее проверено: Fenestra = AArch64, Z9/ZR; WL-z6 — только бинарники Z6 C3.80. Напрямую к Z50 (ARMv7 Thumb) не переносится |
@@ -22,7 +22,7 @@ https://simeonpilgrim.com/nikon-patch/nikon-patch.html. Документы — �
 Каталог названий патчей полезен как список идей: битрейт 1080p, снятие лимита времени записи,
 отключение тайм-аута LiveView, чистый HDMI/LCD, сторонние аккумуляторы, «Star Eater»/темновой
 ток, сжатие NEF. Кода и адресов для Z50 нет. Ранее разобранный simeonpilgrim/nikon-firmware-tools
-— `research/NIKON-FIRMWARE-TOOLS-REVIEW-RU.md`.
+— [`research/NIKON-FIRMWARE-TOOLS-REVIEW-RU.md`](NIKON-FIRMWARE-TOOLS-REVIEW-RU.md).
 
 ## 3. Что можно применить
 

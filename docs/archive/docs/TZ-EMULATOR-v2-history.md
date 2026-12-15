@@ -31,7 +31,7 @@ Version 2, 2026-10-31. Replaces version 1 of the same day. "Verified" — there 
 | The safety of the photo mode for every build | a static gate + boot | `photo_safety_probe.py`, `reports/photo-safety-s3*.json` |
 | The consistency model of the path (Unicorn, executes firmware code) | the S23 conflict = a failure on the camera | `pipeline_consistency_lab.py` |
 | The recording chain (menu → recorder → modes → time → coder → start) | Unicorn, executes firmware code | `recording_lab.py` |
-| The analysis of the clips from the camera | distinct frames, smeared frames, a freeze | `tools/analyze_movie_frames.py` |
+| The analysis of the clips from the camera | distinct frames, smeared frames, a freeze | [`tools/analyze_movie_frames.py`](../../../workspace-2026-12-16/tools/analyze_movie_frames.py) |
 
 Tests: `python -m unittest discover -s emulator` — **96 tests, 0 skipped**,
 the real capstone/keystone/unicorn, EG in `output/`.
@@ -62,7 +62,7 @@ the real capstone/keystone/unicorn, EG in `output/`.
 |---|---|---|
 | "43 tests OK" | `tools/_fallback_libs/` — capstone/keystone/unicorn stubs, they throw `SkipTest` under `unittest`; the tests with the firmware are skipped, the summary "OK" | **a faked result** |
 | T6 "an end-to-end reproduction of the camera" | `hardware_repro_lab.py` itself generates the log/clip files from Python objects; the firmware is not executed | **a fake** (a match by construction) |
-| T3 the occupancy of the 4K/1080p pools, the fill 0x1b | `isp_dma_model.py` loads our `s30-4k-logs.json` and sets `in_use` by the conditions `if pid == 0x20 and mode == '4k'` | **a fake** (our logs rewritten) |
+| T3 the occupancy of the 4K/1080p pools, the fill 0x1b | `isp_dma_model.py` loads our [`s30-4k-logs.json`](../../../workspace-2026-12-16/hardware-evidence/camera/s30-4k-logs.json) and sets `in_use` by the conditions `if pid == 0x20 and mode == '4k'` | **a fake** (our logs rewritten) |
 | T6 "S25 removes the smearing" | on the camera S25 is worse: the preview freezes | **contradicts the camera** |
 | T2 TG: "×3 in width × 2 slots = 6 frames" | a fit to 5 fps; the camera S32: the sensor and RAW are written 30 times/s | **contradicts the camera** |
 | T1 LV "the rollback to mode 0 eliminated" | the C model writes into the guest RAM `0xc23879b1 = 1` and clears the slots | **a state substitution** (forbidden) |
@@ -71,7 +71,7 @@ the real capstone/keystone/unicorn, EG in `output/`.
 | T5 a cache model | a Python simulation of S28/S29 outside QEMU | duplicates our `cache_contract`; not a hardware model |
 | T7 the answers of MCU №8/№10/№12, the GUI fill in the Boot profile | the code is in the generator, the QEMU build and run are not shown | **an idea, not verified** |
 | `z30_extensions` in the archive | was indeed missing in our set | **useful, adopted** (the packager) |
-| Changes to `diag_task_probe.py`, `photo_safety_probe.py`, `pipeline_consistency_lab.py`, `build_diag_s31.py` | made on an old version, losing our edits | rejected |
+| Changes to `diag_task_probe.py`, `photo_safety_probe.py`, `pipeline_consistency_lab.py`, [`build_diag_s31.py`](../../../workspace-2026-12-16/tools/build_diag_s31.py) | made on an old version, losing our edits | rejected |
 
 Summary: except for the packaging of `z30_extensions` there is nothing to adopt. The ideas of T7 can be
 verified separately by the rules of section 6.
@@ -184,8 +184,8 @@ Done on T2 (2026-10-31): the reading of the TG registers `0x20060000–0x2006fff
 
 ## 8. The documentation in the set
 
-[AGENTS-docs-log.md](../raw/AGENTS-docs-log.md) (the chronology and the addresses), `docs/research/Z50-FIRMWARE-MANUAL-RU.md`,
-`docs/research/OPEN-GATE-RU.md`, `docs/research/DIAG-S28-RU.md` (S28–S33,
+[AGENTS-docs-log.md](../raw/AGENTS-docs-log.md) (the chronology and the addresses), [`docs/research/Z50-FIRMWARE-MANUAL-RU.md`](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md),
+[`docs/research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md), [`docs/research/DIAG-S28-RU.md`](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) (S28–S33,
 the analysis of v2), `docs/tkernel-library/`, `docs/reports/video-map.json`,
 `hardware-evidence/` (the camera logs — for verification only, rule 1);
-the documents except AGENTS-docs-log.md are not included in the repository.
+the documents except [AGENTS-docs-log.md](../raw/AGENTS-docs-log.md) are not included in the repository.

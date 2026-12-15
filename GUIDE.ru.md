@@ -91,7 +91,7 @@ cd <папка emulator-windows>
 | виртуальная SD FAT32, MOV читается ПК | звук (тишина) |
 | модель View-LUT и MIPU Real-LUT | HDMI, Wi-Fi, Bluetooth |
 
-Результат эмулятора — не результат камеры. Сводка покрытия — `workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md`,
+Результат эмулятора — не результат камеры. Сводка покрытия — [`workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md`](workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md),
 ограничения и правила — [capabilities-limits.ru.md](docs/capabilities-limits.ru.md), [SAFETY.ru.md](SAFETY.ru.md).
 
 ## 7. Куда смотреть дальше

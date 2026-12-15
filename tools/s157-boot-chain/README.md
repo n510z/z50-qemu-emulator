@@ -36,11 +36,11 @@ checked mechanically). Groups:
 
 | Group | Files | What it does | Examples |
 |---|---|---|---|
-| `probe_*` | 52 | QEMU probes with breakpoints: the power-on startup window and screen, the MCU frames and status, NVRAM/settings, power events, the lens channel (command 0x38), the orientation sensor, APPCTL; `probe_s157*`…`probe_s160_*` are the session acceptance probes, many `probe_s159_*` are variations of one observation template (the historical record of a hypothesis sweep) | `probe_s157.py`, `probe_s159_lens.py`, `probe_s160_nor_load.py` |
-| `patch_*` | 3 | idempotent patch builders of the S157 additions: the EX MCU power frames (`Z50_EXMCU_BOOT_FRAMES`) and `camera_status_env()` | `patch_input_s157.py`, `patch_prepare_s157.py` |
-| `cam_*` | 3 | read-only reads of the camera RAM and NVRAM over the USB service channel FEE0/FEE2 (S70R-class debug builds): cross-checking QEMU against the camera | `cam_dump.py`, `cam_nvram.py` |
-| `z*` | 14 | static helpers over the EG image (Thumb): branches, callers, literals, constants, the property table | `zfind.py`, `zbr.py`, `zprop.py` |
-| others | 3 | `keybody.py` (the MCU channel-2 key body), `manual_build.py` (rebuilding `qemu-system-arm.exe` without meson), `qemu_read.py` (booting the camera profile + reading RAM) | `qemu_read.py` |
+| `probe_*` | 52 | QEMU probes with breakpoints: the power-on startup window and screen, the MCU frames and status, NVRAM/settings, power events, the lens channel (command 0x38), the orientation sensor, APPCTL; `probe_s157*`…`probe_s160_*` are the session acceptance probes, many `probe_s159_*` are variations of one observation template (the historical record of a hypothesis sweep) | [`probe_s157.py`](probe_s157.py), [`probe_s159_lens.py`](probe_s159_lens.py), [`probe_s160_nor_load.py`](probe_s160_nor_load.py) |
+| `patch_*` | 3 | idempotent patch builders of the S157 additions: the EX MCU power frames (`Z50_EXMCU_BOOT_FRAMES`) and `camera_status_env()` | [`patch_input_s157.py`](patch_input_s157.py), [`patch_prepare_s157.py`](patch_prepare_s157.py) |
+| `cam_*` | 3 | read-only reads of the camera RAM and NVRAM over the USB service channel FEE0/FEE2 (S70R-class debug builds): cross-checking QEMU against the camera | [`cam_dump.py`](cam_dump.py), [`cam_nvram.py`](cam_nvram.py) |
+| `z*` | 14 | static helpers over the EG image (Thumb): branches, callers, literals, constants, the property table | [`zfind.py`](zfind.py), [`zbr.py`](zbr.py), [`zprop.py`](zprop.py) |
+| others | 3 | [`keybody.py`](keybody.py) (the MCU channel-2 key body), [`manual_build.py`](manual_build.py) (rebuilding `qemu-system-arm.exe` without meson), [`qemu_read.py`](qemu_read.py) (booting the camera profile + reading RAM) | [`qemu_read.py`](qemu_read.py) |
 
 ## How to run
 

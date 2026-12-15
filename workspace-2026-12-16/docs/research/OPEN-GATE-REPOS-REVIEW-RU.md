@@ -4,7 +4,7 @@
 `aquarat/fpsup` = `ijigen/fpSup` (Sigma fp, процессор Socionext Milbeaut, open gate
 OG3K/OG4K работает), `fdkevin0/nikon-firmware-tools` (Z8 3.11, open gate не найден),
 `YCX81/z8-qemu` (open gate не реализован), `XinmiaoZhao/NikonFirmwarePatch` (уже разобран
-в `NIKON-DEV-NOTES-RU.md`). Остальные результаты поиска — базы сенсоров и мусор.
+в [`NIKON-DEV-NOTES-RU.md`](NIKON-DEV-NOTES-RU.md)). Остальные результаты поиска — базы сенсоров и мусор.
 
 ## Sigma fp (fpsup) — самое полезное
 

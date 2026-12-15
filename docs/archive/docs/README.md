@@ -14,9 +14,9 @@ of early stop and finalisation; it is not verified on the camera. The best confi
 shooting variant remains S57 with pasp, not a true 3:2 file without stretching.
 
 The emulator takes the IMP rectangle into account and checks the agreement of the quarter/eighth
-buffers by executing the selected EG (`emulator/downstream_contract_lab.py`).
+buffers by executing the selected EG ([`emulator/downstream_contract_lab.py`](../../../workspace-2026-12-16/emulator/downstream_contract_lab.py)).
 End-to-end live view and recording are still not confirmed. An analysis of the new user
-document: applicability of the links (research/OPEN-GATE-DOCUMENT-20261104-RU.md — document not included).
+document: applicability of the links ([research/OPEN-GATE-DOCUMENT-20261104-RU.md](../../../workspace-2026-12-16/docs/research/OPEN-GATE-DOCUMENT-20261104-RU.md) — document not included).
 
 ## Current: emulator v11 ported, S78/S79 on the camera, 2026-11-03
 
@@ -46,7 +46,7 @@ installed into the project, 133 tests pass ([audit](../emulator/AUDIT-V8.md)).
 The S34–S36 logs: the matrix in 4K reads the whole 3:2 frame, but the RAW capture window
 is passed from the driver settings according to the old 4K mode. S37 — EG1630T9.BIN (output/open-gate-s37/INSTALL-RU.md — document not included)
 replaces this window with the full height (verified in the emulator on the firmware code).
-Analysis (research/DIAG-S28-RU.md — document not included).
+Analysis ([research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) — document not included).
 
 ## Earlier: S35 — 4K receives the sensor settings of the full-frame mode, 2026-10-31
 
@@ -60,14 +60,14 @@ are selected by the request type. S35 — EG1630T6.BIN (output/open-gate-s35/INS
 The S33-diag log from the camera: in 4K the matrix reads 3728 lines (a full 3:2), but the
 capture kept 3174. S34 — EG1630T4.BIN (output/open-gate-s34/INSTALL-RU.md — document not included)
 changes one instruction so that the 4K capture also takes 5600×3728.
-Analysis (research/DIAG-S28-RU.md — document not included).
+Analysis ([research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) — document not included).
 
 ## Earlier: S33 records as ordinary 4K, the S33-diag check, 2026-10-31
 
 S33 recorded 4K and 1080p without errors, but the picture is standard.
 S33-diag (output/diag-s33/INSTALL-RU.md — document not included) will show how many lines the matrix really
 reads in 4K. A third-party archive of emulator v2 was analysed and not integrated
-(in detail in the analysis — research/DIAG-S28-RU.md, document not included).
+(in detail in the analysis — [research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md), document not included).
 
 ## Earlier: S32 found the bottleneck, the open gate attempt S33, 2026-10-31
 
@@ -75,7 +75,7 @@ S32: in 1080p with S24 the sensor and processing work at 30 fps, the frames are 
 1080p encoder, then the whole pipeline stalls. S33 — EG1630T2.BIN (output/open-gate-s33/INSTALL-RU.md — document not included)
 — the first open gate attempt through the working 4K pipeline: S13 + 4K reads the full height
 of the matrix (mode 21, 5600×3728). 1080p and photo are unchanged.
-Analysis (research/DIAG-S28-RU.md — document not included).
+Analysis ([research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) — document not included).
 
 ## Earlier: S31 on the camera, the logger S32, 2026-10-31
 
@@ -83,7 +83,7 @@ S31 showed: in 1080p open gate, several seconds into the recording, the whole
 capture pipeline stops (all live buffers at once), not only the encoder; 4K is alive.
 Reading the `0x8…` buffers on the camera is safe.
 S32 — EG1630T1.BIN (output/diag-s32/INSTALL-RU.md — document not included) measures every 33 ms
-the recording rate of 16 buffers. Analysis (research/DIAG-S28-RU.md — document not included).
+the recording rate of 16 buffers. Analysis ([research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) — document not included).
 
 ## Earlier: the emulator improved, the logger S31, 2026-10-31
 
@@ -91,7 +91,7 @@ An MMIO journal with PC/LR and a search of polling loops was added, along with a
 of the cache contract of the loggers and a check of photo-mode safety. The MMU map
 shows that the `0x8…` buffers are accessible to the processor.
 S31 — EG1630T0.BIN (output/diag-s31/INSTALL-RU.md — document not included) dumps the slot memory
-of all the pools, including `0x8…`. Analysis (research/DIAG-S28-RU.md — document not included).
+of all the pools, including `0x8…`. Analysis ([research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) — document not included).
 
 ## Earlier: S29 on the camera, the logger S30, 2026-10-31
 
@@ -99,14 +99,14 @@ S29 covered the preview and the whole 1080p recording: buffer 0x1b, which we pat
 S19, is not used during recording (it holds the factory filler). The frames go
 through other buffers. S30 — EG1630SZ.BIN (output/diag-s30/INSTALL-RU.md — document not included)
 dumps the whole buffer table in 4K and 1080p for comparison.
-Analysis (research/DIAG-S28-RU.md — document not included).
+Analysis ([research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) — document not included).
 
 ## Earlier: S28 on the camera, the logger S29, 2026-10-31
 
 The S28 tests in bright light and in the dark gave the same ~5 fps and a freeze,
 so it is not about the shutter speed. The logs showed that the "1080p recording" hook
 fires when the recording **stops**. S29 — EG1630SY.BIN (output/diag-s29/INSTALL-RU.md — document not included)
-starts the measurements already when entering video mode. Analysis (research/DIAG-S28-RU.md — document not included).
+starts the measurements already when entering video mode. Analysis ([research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) — document not included).
 
 ## Earlier: S27 on the camera, the logger S28, 2026-10-31
 
@@ -117,8 +117,8 @@ a smeared frame every other frame and a freeze after ~3–4 s, not "15 fps of go
 video". Both buffer slots of 0x1b are written with stride 1392. The new diagnostic
 S28 — EG1630SX.BIN (output/diag-s28/INSTALL-RU.md — document not included) writes during recording
 a time series into memory with cache cleaning, and to the card only afterwards.
-Analysis and checks (research/DIAG-S28-RU.md — document not included). The clip check:
-`tools/analyze_movie_frames.py`.
+Analysis and checks ([research/DIAG-S28-RU.md](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) — document not included). The clip check:
+[`tools/analyze_movie_frames.py`](../../../workspace-2026-12-16/tools/analyze_movie_frames.py).
 
 ## Earlier: S26 analysed, S27 tests the logger, 2026-10-31
 
@@ -130,8 +130,8 @@ the logs on a virtual FAT card through the firmware core. Two runs, a 530800-byt
 file, all 8 artificial windows matched. On the camera S27 is not verified yet;
 fixing the logger does not fix the distorted frames of S24.
 
-The current analysis, T-Kernel and the research guide (research/TKERNEL-S27-RU.md — document not included).
-The extended guide to the Z50 firmware and the emulator (research/Z50-FIRMWARE-MANUAL-RU.md — document not included)
+The current analysis, T-Kernel and the research guide ([research/TKERNEL-S27-RU.md](../../../workspace-2026-12-16/docs/research/TKERNEL-S27-RU.md) — document not included).
+The extended guide to the Z50 firmware and the emulator ([research/Z50-FIRMWARE-MANUAL-RU.md](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md) — document not included)
 combines the ABI, SMP, flags, memory/DMA/cache, SD, the video pipeline and the archive library.
 The hardware-verified base of ordinary recording is S13. The old reviews below are kept
 as history; the "not verified" marks in them do not cancel the later hardware failures.
@@ -150,7 +150,7 @@ use only the corrected **S16-r1** for research.
 
 ## Earlier review: open gate research, 2026-10-30
 
-**Summary and open gate plan — the beginning of research/OPEN-GATE-RU.md (document not included).**
+**Summary and open gate plan — the beginning of [research/OPEN-GATE-RU.md](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md) (document not included).**
 The atlas of the existing exports (reports/firmware-atlas/INDEX.md — not included in the repository) combines 160
 C/ASM exports with addresses, SHA-256 and decompiler warnings.
 
@@ -186,7 +186,7 @@ or a start check is no longer considered proof that the camera will record a cli
   machine-readable tables, addresses, units and link candidates (reports/video-map.json — not included in the repository).
 - Ghidra is installed locally. The C-like code of the stock firmware (reports/ghidra-stock/INDEX.md — not included in the repository)
   and S8 (reports/ghidra-s8/INDEX.md — not included in the repository), named fields, instructions and function links.
-  Launching the export: `tools/decompile_z50.ps1`.
+  Launching the export: [`tools/decompile_z50.ps1`](../../../workspace-2026-12-16/tools/decompile_z50.ps1).
 - QEMU accepts S0–S9 and `--firmware path`, connects a virtual FAT32 card
   in snapshot mode; virtual menu commands and an experimental RAW input are available.
 
@@ -215,9 +215,9 @@ results of the early builds are preserved below; their statuses must be read wit
 
 ## Archive of the early builds
 
-**New build v7:** the blocking of "Video Quality" in 4K fixed (menu rule 0x48), the EG1630V7.BIN file and the installation procedure (output/install-v7/INSTALL-RU.md — document not included). Build: `tools/build_video_v7.py`, check: `tools/verify_video_v7.py`.
+**New build v7:** the blocking of "Video Quality" in 4K fixed (menu rule 0x48), the EG1630V7.BIN file and the installation procedure (output/install-v7/INSTALL-RU.md — document not included). Build: [`tools/build_video_v7.py`](../../../tools/build_video_v7.py), check: [`tools/verify_video_v7.py`](../../../workspace-2026-12-16/tools/verify_video_v7.py).
 
-**Build v6:** three bitrate profiles for 4K and Full HD in the menu, the EG1630V6.BIN module file and instructions (output/install-v6/INSTALL-RU.md — document not included). Build: `tools/build_video_v6.py`, check: `tools/verify_video_v6.py`. Not tested on the camera.
+**Build v6:** three bitrate profiles for 4K and Full HD in the menu, the EG1630V6.BIN module file and instructions (output/install-v6/INSTALL-RU.md — document not included). Build: [`tools/build_video_v6.py`](../../../workspace-2026-12-16/tools/build_video_v6.py), check: [`tools/verify_video_v6.py`](../../../workspace-2026-12-16/tools/verify_video_v6.py). Not tested on the camera.
 
 **Build v5:** a video quality menu of three items (4K 60/120/180 Mbit/s) by the WonderLantern Z50 method (ha1vk) (VIDEO-V5-RU.md — document not included). Includes v4: the recording limit raised to the structural ceiling of the firmware (VIDEO-V4-RU.md — document not included). An experimental EG, not an installable package.
 

@@ -18,7 +18,7 @@ GitHub-репозиторий — публикация. Здесь — что г
 | `emulator/firmware-builds/` | **наши** патченные EG-сборки: `install-safe/` (S0–S14), `open-gate-s40…s108/`, `usb-debug-s70r/` — рядом с каждой `INSTALL-RU.md` и JSON-манифестом | **нет** — код Nikon внутри; см. sha256 ниже |
 | `emulator/output/` | ещё ~170 сборок и диагностических прогонов (`open-gate-sXX`, `diag-sXX`, `video-vX`) | **нет** |
 | `emulator/emulator/.local/` | образы карт (`sd-lab.img` и др.), сессии QEMU | **нет** (создаётся `create_sd.py` за минуту) |
-| `emulator/emulator/hardware-inputs/nor-s159/` | реконструкция NOR-разделов из RAM камеры (`.bin`) + манифест с хешами | манифест — **да** ([hardware-evidence/nor-s159/](../hardware-evidence/nor-s159/nor-partitions.json)); `.bin` — нет (данные с железа) |
+| [`emulator/emulator/hardware-inputs/nor-s159/`](../workspace-2026-12-16/emulator/hardware-inputs/nor-s159/) | реконструкция NOR-разделов из RAM камеры (`.bin`) + манифест с хешами | манифест — **да** ([hardware-evidence/nor-s159/](../hardware-evidence/nor-s159/nor-partitions.json)); `.bin` — нет (данные с железа) |
 | `emulator/backups/`, `.tmp/`, `dist/` | резервные копии, временные файлы, комплекты для исполнителя | нет (упомянуты для полноты) |
 
 ## Ключевые EG-сборки и их SHA-256
@@ -67,6 +67,6 @@ JSON-манифесты лежат рядом с каждой сборкой в 
 ## Первоисточники
 
 - workspace: `Z:\proshivka\emulator\` — рабочий набор эмулятора (каталоги `firmware/`, `firmware-builds/`, `output/` из таблицы выше).
-- workspace: `Z:\proshivka\emulator\README-RU.md` — рабочее правило «архив личный, не публикуйте».
+- workspace: [`Z:\proshivka\emulator\README-RU.md`](../workspace-2026-12-16/README-RU.md) — рабочее правило «архив личный, не публикуйте».
 - workspace: `Z:\proshivka\emulator\emulator\hardware-inputs\nor-s159\` — NOR-разделы (`.bin`, в репозиторий не входят).
 - workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — рабочая сборка WO/S156 (SHA-256 `39cbfe04…`).

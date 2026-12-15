@@ -186,9 +186,9 @@ stop:  0x107 → wait for state 1
 
 | What | Class |
 |---|---|
-| Format, ring, volume values; state sequence of the player and the microphone | [CAM] reading over USB, `reports/s141` |
-| Queue address, message layout, reply `(code, context)`, refusal per the state table | [QEMU] `reports/s142/audio-message-probe.json`: in state 1 the driver answered `0x102` and `0x105` within 1 and 3 ms, result word of `0x105` = 0 |
-| Our command order, returning the driver memory to its original state, a ring without gaps, a 440 Hz tone at the output | [UNI] driver model in `emulator/test_apps_s142.py` (the model was written from the decompiled code — this is not the camera) |
+| Format, ring, volume values; state sequence of the player and the microphone | [CAM] reading over USB, [`reports/s141`](../../../workspace-2026-12-16/reports/s141/) |
+| Queue address, message layout, reply `(code, context)`, refusal per the state table | [QEMU] [`reports/s142/audio-message-probe.json`](../../../workspace-2026-12-16/reports/s142/audio-message-probe.json): in state 1 the driver answered `0x102` and `0x105` within 1 and 3 ms, result word of `0x105` = 0 |
+| Our command order, returning the driver memory to its original state, a ring without gaps, a 440 Hz tone at the output | [UNI] driver model in [`emulator/test_apps_s142.py`](../../../workspace-2026-12-16/emulator/test_apps_s142.py) (the model was written from the decompiled code — this is not the camera) |
 | Sound from the speaker; stopping and restoring the microphone with commands outside the stock client; DMA from `malloc` memory | **[UNKNOWN] not verified on the camera** |
 
 What the first run risks: silence; no sound in video recording until the mode is changed (if the

@@ -19,22 +19,22 @@ Below is the historical log. The claim of steps 36–37 that further changes are
 | Area | Result | Where |
 |---|---|---|
 | How 4K video is arranged | sensor **5600×3174** → resize ×5/7 → 4000×2268 → crop 3976×2236 → encoder 3840×2160 | steps 10–11 |
-| Readout types | selector `0x1010160a` (4K=8, 1080p=9, photo LV=3); the geometry of all types captured by executing stock code | step 10, `emulator/readout_geometry_lab.py` |
+| Readout types | selector `0x1010160a` (4K=8, 1080p=9, photo LV=3); the geometry of all types captured by executing stock code | step 10, [`emulator/readout_geometry_lab.py`](../../../workspace-2026-12-16/emulator/readout_geometry_lab.py) |
 | Photo LV — already full-height 3:2 | type 3: 1864×1242 (1/3 on both axes) | step 10 |
 | Tables that will have to be edited | sensor output modes `0xc188ebfc`, ISP stages `0xc18fa7b0`, scale rows `0x1136e8b0`, geometry `0x1017fc28/fc94/fd1c`, encoder registers `0x24070000` | steps 10–11 |
 | EXPEED 6 block map | SIF `0x2b000000`, serial channels `0x2c0a0000+ch·0x100` (6/8 — candidates for the sensor), `0x2c080000`, TG/sequences `0x20060000…0x20065xxx`, RAW/IDMAC `0x20068000` | steps 9, 14, 19 |
 | Experimental firmware **S14** | 1080p uses readout type 3 (2 bytes on top of S13); checks whether the type controls the sensor. **Not verified on the camera** | step 13, `output/install-safe/INSTALL-RU.md` |
 | The 4K-level 3:2 budget | 3728 rows at 24/25p — no more pixels/s than 4K30 now; an H.264 5.1 encoder allows 3600×2400@25p | step 11 |
-| Z7 C3.80 firmware and the Z7→Z50 mapping | the official file (local), `tools/extract_z7.py`, `tools/find_homologs_z7.py`, `tools/map_constants_z7.py` | steps 14–15 |
-| Emulator: NOR flash model | `Z50_NOR_FLASH=1` in `emulator/prepare_z50.py` (CFI, buffered write, erase) | step 15 |
-| Emulator: live view startup | the recipe `emulator/lv_assist_probe.py`; removed one by one: the `0x3400` wait, the LV ban `0x2`, the wrong power mode; capture began to be configured (TG, RAW/IDMAC, channel 8) | steps 8, 15–19 |
+| Z7 C3.80 firmware and the Z7→Z50 mapping | the official file (local), [`tools/extract_z7.py`](../../../workspace-2026-12-16/tools/extract_z7.py), [`tools/find_homologs_z7.py`](../../../workspace-2026-12-16/tools/find_homologs_z7.py), [`tools/map_constants_z7.py`](../../../workspace-2026-12-16/tools/map_constants_z7.py) | steps 14–15 |
+| Emulator: NOR flash model | `Z50_NOR_FLASH=1` in [`emulator/prepare_z50.py`](../../../workspace-2026-12-16/emulator/prepare_z50.py) (CFI, buffered write, erase) | step 15 |
+| Emulator: live view startup | the recipe [`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py); removed one by one: the `0x3400` wait, the LV ban `0x2`, the wrong power mode; capture began to be configured (TG, RAW/IDMAC, channel 8) | steps 8, 15–19 |
 | Emulator: the sensor version and the MCU dialog | the version check `0x1012060c` (expects 0x23, fixture bytes `02 30` at `ptr+0xe0014`) passed; MCU family-1 (requests 1/8/10/12) answered in full; the MCU serial line (GPIO `0x04282014` bit 6) held at rest; the StartLV failure code shifted 0x1e → 0x1c | step 20 |
 | Emulator: the live view rollback mechanism | the instant op-4/5 response → notification `0x04150004` → shim `0x1020501d` → "mode 0"; the op-4 gate `0x101432fe` passes natively; the "CapStWD" watchdog `0xc23879b0`; the queue `0xc2387fbc`/dispatcher `0x1005fd88` | steps 22–23 |
 | Emulator: byte `0xc23879b1` — the real-path switch | the byte +1 = 1 fixture makes the PREPRO crash deterministic and steers op-0 into the real capture setup (bypassing the "instant response"); the first real-path gap is the resource buffer system (table `0xc261edbc`, pools `0xc1f1dbe4`, resource 0x29) | step 24 |
 | Emulator: the PREPRO exception eliminated, the real path reached | the resource 0x29 pool registered natively `0x100e4c88(0x1136a49c, 0x29)` (config from the fixed-pool table `0x11369b48`, region 0x8a450800/0x402000); the PREPRO buffer 0xc2b4d910 is allocated, correction tables are built; the real path stops at op-0x13×2 — waiting for the capture engines | step 25 |
 | Emulator: the op-0x13 driver decoded | dispatcher by the `[+9]` byte of the request item: type 0 → "request 3" → `0x04150003` → mode 2 (rollback); type 2 → class 2/3 → take slot 10 (`0xc23874fc+40`) → empty in the emulator → stop; the slot 10 writer is wrapper `0x10143c98` (receiver + tail op-9) | step 26 |
 | Emulator: slot 10 → the continuation starts | seeding slot 10 with the native value 0x101fcd41: driver case 2 ran (counters, semaphore, configuration loop), the continuation 0x10140f0c started as an event handler (mechanism `0x10082c50`/`0x10172e60`); further on — only RAW/MIPU/ISP/TG engine models; no software blockers remain | step 27 |
-| Capture machine map | 43 wrappers "slot N → op M", API table `0x10147b18…0x10147cae` with pools `0x10147d54–84`, chain mechanism = receivers in slots (data-driven, stage pointers in request fields); slot 10 = op-10 start (API `0x10147bf8`); blueprint in `research/slot-map-step28.md` | step 28 |
+| Capture machine map | 43 wrappers "slot N → op M", API table `0x10147b18…0x10147cae` with pools `0x10147d54–84`, chain mechanism = receivers in slots (data-driven, stage pointers in request fields); slot 10 = op-10 start (API `0x10147bf8`); blueprint in [`research/slot-map-step28.md`](slot-map-step28.md) | step 28 |
 | Trace of slot writes in the real path | exactly 2 writes per run: slot 3 (mode 1 → op-0) and slot 12; **slot 10 is never filled** — the op-10 stage does not start; the remaining gap = the stage-sequence level of the UI thread, not single functions | step 29 |
 | **The real path programs the capture** | 6799 writes into the serial engine (commands to the sensor via FIFO `0x2c0a0000`, the sensor version string "20 6.0.00 Z05" visible in the stream), TG 3454, RAW/IDMAC 1028, IRQ regions; **diff 1080p vs 4K: FIFO and registers identical** — the stream = sensor initialization, the readout window comes later (the op-9/10+ stage) | step 30 |
 | Capture register model in QEMU | `Z50_CAPTURE_TRACE=1`: writes-only tracing of the TG/RAW/IRQ blocks; holding values caused a boot regression (TG polling `0x20022300` — self-clearing status); writes-only is clean, the real path works | step 31 |
@@ -83,7 +83,7 @@ $nikonPython = '%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\depend
 ```
 
 QEMU after generator edits: `emulator/prepare_z50.py`, then `emulator/build-windows.sh`
-(see `emulator/README-RU.md`). The stock (`57e834fa…`) and S13 (`b3cb6829…`) firmwares
+(see [`emulator/README-RU.md`](../../../workspace-2026-12-16/README-RU.md)). The stock (`57e834fa…`) and S13 (`b3cb6829…`) firmwares
 are unchanged; S14 (`44bd4e23…`) is a separate file.
 
 ---
@@ -122,7 +122,7 @@ A Thumb pointer has bit 0 set; the instruction address in reports is usually eve
 | stock `firmware/extracted/z50-eg-stock.bin` | `57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1` |
 | S13 `output/install-safe/EG1630SD.BIN` | `b3cb6829f6d1b2f3236670922fffa1247a903ead44d0ce08c89856dc6cdeb894` |
 
-The hashes are computed over the files. The hardware confirmation of S13 from AGENTS.md concerns the
+The hashes are computed over the files. The hardware confirmation of S13 from [AGENTS.md](../../../AGENTS.md) concerns the
 High/Normal/Low menu and the recording of those variants, **not open gate**.
 
 ## What has been established about CAPST
@@ -1074,7 +1074,7 @@ software blockers found.
 
 ## Step 28: the slot and API map of CaptureService — the blueprint of the capture machine (31.10.2026)
 
-**The map is built** (`research/slot-map-step28.md`):
+**The map is built** ([`research/slot-map-step28.md`](slot-map-step28.md)):
 - the wrapper family `0x10143a38…0x10148da6`: "slot N (the receiver of request N) +
   a tail op M" — 43 links; slots are taken one-shot, results
   are delivered by the trampolines `0x1007590c/912` (`r0 |= 0x04150000; bx r2`);
@@ -1264,13 +1264,13 @@ Open gate does not work in the firmware. For a working open gate it is necessary
 (at minimum): the RAW/MIPU/ISP/TG engine models (the zr-qemu scheme), an IRQ delivery
 model, modeling of the stage chain. This is a multi-session project
 of QEMU C-modeling. The entire accumulated map is documented in this file
-(steps 22–36) and `research/slot-map-step28.md`.
+(steps 22–36) and [`research/slot-map-step28.md`](slot-map-step28.md).
 
 ## Correction to the step 28 map: API 0x10147bf8 → the slot 11 wrapper
 
 Disassembly of `0x10147bf8` showed: it sets the wrapper `0x10143c96`,
 which stores into **slot 11** (0xb) and sets the byte `+0x25 = 1` (the class).
-Not slot 10! The map in `research/slot-map-step28.md` needs refinement —
+Not slot 10! The map in [`research/slot-map-step28.md`](slot-map-step28.md) needs refinement —
 the API literal pool → wrapper pairs do not always correspond to the expected slots.
 An exact wrapper↔slot binding requires a dynamic trace of all
 `frontend_request_store` calls (step 29 already showed: slots 3 and 12).
@@ -1280,7 +1280,7 @@ An exact wrapper↔slot binding requires a dynamic trace of all
 Open gate does not work in the firmware. To work, modeling of the
 hardware pipeline (TG/SIF/ISP/RAW-DMA/IRQ) in QEMU C code is needed —
 a multi-week project. All findings are documented in this file
-(steps 22–37) and `research/slot-map-step28.md`.
+(steps 22–37) and [`research/slot-map-step28.md`](slot-map-step28.md).
 
 **Earlier:** find the notification of the mode change completion (the final stage near
 `0x10201300`: `0x1005f8f0`, `0x101660f4(1)`, `0x101fe362(0, 0)`; the APPCTL messages `0x2000003`

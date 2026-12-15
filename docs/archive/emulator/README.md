@@ -52,29 +52,29 @@ $nikonPython = '%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\depend
 Each run creates a new copy of the virtual card; its path and the extracted
 WK/WT are recorded in the JSON. Do not run QEMU in parallel. Without `--synthetic-pixels`
 the empty QEMU pool gives a correct metadata log, not fake frames.
-The current report and method — `../research/TKERNEL-S27-RU.md`
+The current report and method — [`../research/TKERNEL-S27-RU.md`](../../../workspace-2026-12-16/docs/research/TKERNEL-S27-RU.md)
 (document not included). The extended Z50 manual —
-`../research/Z50-FIRMWARE-MANUAL-RU.md` and the 18 related T-Kernel chapters —
+[`../research/Z50-FIRMWARE-MANUAL-RU.md`](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md) and the 18 related T-Kernel chapters —
 `../reports/tkernel-library/INDEX.md` (documents not included).
 
 ## Historical overview of the S16-r1 native checks
 
-S16-r1 and the output boundaries (`../research/OPEN-GATE-S16-RU.md`,
+S16-r1 and the output boundaries ([`../research/OPEN-GATE-S16-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-S16-RU.md),
 document not included): the new firmware
 `output/open-gate-s16-r1/EG1630SG.BIN`, SHA-256 `aeb9739c8e54e5fe7f90cfbc412ac7b9e0a5d221d336edf72193f9dd8cb9e70a`.
 `capture_packet_lab.py` executes the selector and the full packet builder of the selected
 EG, then the geometry functions. `isp_selection_lab.py` executes the separate ISP selection path
-**before** the configurator. `tools/verify_open_gate.py` checks the selected
+**before** the configurator. [`tools/verify_open_gate.py`](../../../workspace-2026-12-16/tools/verify_open_gate.py) checks the selected
 bytes, the inherited menu and the connected recording chain for three qualities.
 None of these stands delivers pixels or produces MOV/MP4.
 The QEMU model was not changed; the step sequence 34–37 remains unfinished.
 TG-ready was already implemented earlier, so the old description of it as the next
-blocker in `SESSION-FINAL-RU.md` is historical.
+blocker in [`SESSION-FINAL-RU.md`](../../../workspace-2026-12-16/docs/research/SESSION-FINAL-RU.md) is historical.
 
 ## Historical state of the full QEMU, before steps 22–37
 
 The current continuation of the open gate: step 20, the sensor version 0x23 and the MCU dialogue
-(`../research/OPEN-GATE-RU.md`, document not included).
+([`../research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md), document not included).
 The live-view recipe is `lv_assist_probe.py`: the sensor-version fixture (`02 30` at
 `ptr+0xe0014`, ptr = `*(0xc18faf48)`), the full MCU family-1 dialogue (variables
 `Z50_EXMCU_SYSTEM_R8=echo`, `Z50_EXMCU_SERIAL_IDLE_TEST=1`), the diagnostic recording
@@ -209,7 +209,7 @@ the protocol of the stock flash driver (RAM `0xc29e0000`): auto-selection, CFI, 
 ID/CFI (64 MiB, 128 KiB sector), the erased initial state and instant completion are
 hypotheses, printed with the line `Z50_NOR_HYPOTHESIS`; the operations are `Z50_NOR_PROGRAM/ERASE`.
 Without the variable the behaviour is unchanged. The live-view launch recipe carried over from z7-qemu:
-`emulator/lv_assist_probe.py` (details in `research/OPEN-GATE-RU.md`, step 15).
+[`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py) (details in [`research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md), step 15).
 
 ## Starting recording in the full QEMU: `record_probe.py`
 
@@ -348,7 +348,7 @@ operations `0x400001xx/0x400003xx`. The expression `0x113092f4` (10 tokens):
 Next step: find the evaluator of these expressions and compute the result for
 4K ★ and 4K "normal".
 
-The files from the camera (`tools/inspect_movie.py`, `reports/sample-movies.json`): all
+The files from the camera ([`tools/inspect_movie.py`](../../../workspace-2026-12-16/tools/inspect_movie.py), `reports/sample-movies.json`): all
 the clips are H.264 High; 4K — level 5.1, 1080p — 4.1/4.2; GOP 15 (30p) and 30 (60p).
 SPS/PPS do not depend on the quality: in 1080p "normal" 11.8 and ★ 40 Mbit/s give
 the same SPS. The codec receives only the bitrate from the quality.
@@ -1058,11 +1058,11 @@ python emulator/boot_health.py --firmware firmware/extracted/z50-eg-stock.bin --
 
 In the console the parameter `--calibration-nor` connects the calibration partition 0x3b. The command `power` reads the current and the previous power state. To keep the card contents after the shutter and REC presses, set `--save-card C:/images/capture.img` with a new file name. The console copies the source card before the boot and at the end prints the created or changed FAT directory entries in the field `new_or_changed_entries`.
 
-To check REC on C2.60 after `wait_lcd 220`, run `capture_status`, `trace_rec_key press`, `observe_rec 1`, `trace_rec_key release`, `observe_rec 6`. The trace covers the handling of both fronts of the button during the calls and the resumption of the tasks between them. In `reports/rec-key-worker-subscriber.json` the stock handler compared the key word `0x2000` with the previous value 0, then saw the reverse transition. Both events were delivered to the subscriber `0x10058d6d`.
+To check REC on C2.60 after `wait_lcd 220`, run `capture_status`, `trace_rec_key press`, `observe_rec 1`, `trace_rec_key release`, `observe_rec 6`. The trace covers the handling of both fronts of the button during the calls and the resumption of the tasks between them. In [`reports/rec-key-worker-subscriber.json`](../../../workspace-2026-12-16/reports/rec-key-worker-subscriber.json) the stock handler compared the key word `0x2000` with the previous value 0, then saw the reverse transition. Both events were delivered to the subscriber `0x10058d6d`.
 
-The direct diagnostic event `0x10` to the MRAP_M task in `reports/recorder-live-snapshot-event.json` reached the permission check. The result is 1, the rejection mask is 0. Next, the code at `0x10255b9c` checks the pointer from `0xc288ff60`. In this trace record the function exited with `r4=0xc288ff60` and `r1=0`. The stock entry `0x10256a0a` sets the pointer from the second argument before sending the event.
+The direct diagnostic event `0x10` to the MRAP_M task in [`reports/recorder-live-snapshot-event.json`](../../../workspace-2026-12-16/reports/recorder-live-snapshot-event.json) reached the permission check. The result is 1, the rejection mask is 0. Next, the code at `0x10255b9c` checks the pointer from `0xc288ff60`. In this trace record the function exited with `r4=0xc288ff60` and `r1=0`. The stock entry `0x10256a0a` sets the pointer from the second argument before sending the event.
 
-In `reports/recorder-routing-allocation.json` both REC fronts reached the application `0xc1824ef8`. The separate descriptor preparation call (`probe_movie start`, address `0x1013bc28`) received the address `0xc3ac96b0` from the allocator. The function did not reach the transfer of the descriptor to the recorder. For a source of type 0 it loads the pointer from `0xc18c06c8` and passes it into `0x101baa9c`. In a repeated session with a screen, a video mode and a ready card this pointer was zero (`reports/recorder-source-buffer.json`). The console prints both pointers via `capture_status` and stops the diagnostic call before dereferencing an empty source.
+In [`reports/recorder-routing-allocation.json`](../../../workspace-2026-12-16/reports/recorder-routing-allocation.json) both REC fronts reached the application `0xc1824ef8`. The separate descriptor preparation call (`probe_movie start`, address `0x1013bc28`) received the address `0xc3ac96b0` from the allocator. The function did not reach the transfer of the descriptor to the recorder. For a source of type 0 it loads the pointer from `0xc18c06c8` and passes it into `0x101baa9c`. In a repeated session with a screen, a video mode and a ready card this pointer was zero ([`reports/recorder-source-buffer.json`](../../../workspace-2026-12-16/reports/recorder-source-buffer.json)). The console prints both pointers via `capture_status` and stops the diagnostic call before dereferencing an empty source.
 
 ## Provenance
 

@@ -47,13 +47,13 @@ Groups:
 
 | Group | Files | What it does | Examples |
 |---|---|---|---|
-| `crash_probe*.py` | 9 | dissecting the POWER-ON crash in `memclr` (near 0x08020572): per-instruction traces (S165) | `crash_probe.py`, `crash_probe9.py` |
-| `it_iso*.py`, `it_probe*.py`, `it_emu.py` | 11 | isolating the Unicorn 2.1.4 bug: a write hook on a conditional store inside an IT block corrupts the IT state of the next block | `it_iso6.py`, `it_probe2.py` |
-| `link_*.py` | 3 | checking the MCU↔SoC line SPI1/SPI4 + DMA2: delivering one SoC frame after POWER-ON and watching the MCU react (S165) | `link_test.py`, `link_test_lib.py` |
-| `patch_*.py` | 3 | patches of the MCU model: NVIC ISER/ICER/ICPR semantics, stopping only for an enabled IRQ, the SPI1/SPI4 constants | `patch_nvic.py`, `patch_hb.py` |
-| `fix_*.py` | 3 | one-off fixes of local copies (anchors, newline styles, NUL bytes) | `fix_anchor.py`, `fix_nul.py` |
-| core and bridge | 6 | `ex_mcu.py` — the CoMcu core (SysTick, nested interrupts, USART2, TIM1–TIM14); `bridge.py` — the MCU side of the `Z50_EXMCU_BRIDGE` socket bridge; `run_cosim.sh` — the "MCU + QEMU" lockstep launcher; `run_variant.py` — OFF→ON frame variants without editing `z50_input.py`; `guard_bridge.py` / `apply_bridge_edit.py` — compiling the bridge only with the real `qemu/sockets.h` and the idempotent insertion of the S164 block into `prepare_z50.py` | `ex_mcu.py`, `bridge.py`, `run_cosim.sh` |
-| other probes and reference | 11 | `wake_probe.py` (the PowMg 0x10 post = POWER-ON), `mcu_probe.py` / `co_probe.py` (the MCU state), `ctx_probe*.py`, `busy_probe.py`, `tb_probe.py`, `periph_probe.py`, `exdis.py` (a disassembler with literals), `blref.py` / `lits.py` | `wake_probe.py`, `mcu_probe.py`, `exdis.py` |
+| `crash_probe*.py` | 9 | dissecting the POWER-ON crash in `memclr` (near 0x08020572): per-instruction traces (S165) | [`crash_probe.py`](crash_probe.py), [`crash_probe9.py`](crash_probe9.py) |
+| `it_iso*.py`, `it_probe*.py`, [`it_emu.py`](it_emu.py) | 11 | isolating the Unicorn 2.1.4 bug: a write hook on a conditional store inside an IT block corrupts the IT state of the next block | [`it_iso6.py`](it_iso6.py), [`it_probe2.py`](it_probe2.py) |
+| `link_*.py` | 3 | checking the MCU↔SoC line SPI1/SPI4 + DMA2: delivering one SoC frame after POWER-ON and watching the MCU react (S165) | [`link_test.py`](link_test.py), [`link_test_lib.py`](link_test_lib.py) |
+| `patch_*.py` | 3 | patches of the MCU model: NVIC ISER/ICER/ICPR semantics, stopping only for an enabled IRQ, the SPI1/SPI4 constants | [`patch_nvic.py`](patch_nvic.py), [`patch_hb.py`](patch_hb.py) |
+| `fix_*.py` | 3 | one-off fixes of local copies (anchors, newline styles, NUL bytes) | [`fix_anchor.py`](fix_anchor.py), [`fix_nul.py`](fix_nul.py) |
+| core and bridge | 6 | [`ex_mcu.py`](ex_mcu.py) — the CoMcu core (SysTick, nested interrupts, USART2, TIM1–TIM14); [`bridge.py`](bridge.py) — the MCU side of the `Z50_EXMCU_BRIDGE` socket bridge; [`run_cosim.sh`](run_cosim.sh) — the "MCU + QEMU" lockstep launcher; [`run_variant.py`](run_variant.py) — OFF→ON frame variants without editing `z50_input.py`; [`guard_bridge.py`](guard_bridge.py) / [`apply_bridge_edit.py`](apply_bridge_edit.py) — compiling the bridge only with the real `qemu/sockets.h` and the idempotent insertion of the S164 block into `prepare_z50.py` | [`ex_mcu.py`](ex_mcu.py), [`bridge.py`](bridge.py), [`run_cosim.sh`](run_cosim.sh) |
+| other probes and reference | 11 | [`wake_probe.py`](wake_probe.py) (the PowMg 0x10 post = POWER-ON), [`mcu_probe.py`](mcu_probe.py) / [`co_probe.py`](co_probe.py) (the MCU state), `ctx_probe*.py`, [`busy_probe.py`](busy_probe.py), [`tb_probe.py`](tb_probe.py), [`periph_probe.py`](periph_probe.py), [`exdis.py`](exdis.py) (a disassembler with literals), [`blref.py`](blref.py) / [`lits.py`](lits.py) | [`wake_probe.py`](wake_probe.py), [`mcu_probe.py`](mcu_probe.py), [`exdis.py`](exdis.py) |
 
 ## How to run
 
@@ -63,7 +63,7 @@ Groups:
   loader of the Unicorn runs in `mv10/tmp/exemu/` (not part of the
   repository); without it `ex_mcu.py`, `mcu_probe.py`, `wake_probe.py` do not
   start. `run_variant.py` expects the neighbouring `z50_input.py` of
-  `tools/lab/`.
+  [`tools/lab/`](../../).
 - **Workstation paths**: 20 of the 46 scripts carry hard-coded paths of the
   research workstation (the `USERPATH` flag in FILES.tsv) — edit the paths at
   the top of a script before running it.

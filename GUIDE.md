@@ -91,7 +91,7 @@ Closing the window stops QEMU. Sessions go to `C:\tmp\z50-sessions` (variable `Z
 | virtual FAT32 SD, MOV readable on a PC | audio (silence) |
 | View-LUT and MIPU Real-LUT models | HDMI, Wi-Fi, Bluetooth |
 
-An emulator result is not a camera result. Coverage summary — `workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md`,
+An emulator result is not a camera result. Coverage summary — [`workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md`](workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md),
 limits and rules — [capabilities-limits.md](docs/capabilities-limits.md), [SAFETY.md](SAFETY.md).
 
 ## 7. Further reading

@@ -74,5 +74,5 @@ end of this document).
 
 - workspace: `Z:\proshivka\emulator\` — the root of the emulator working kit.
 - workspace: `Z:\proshivka\emulator\emulator\hardware-inputs\nor-s159\` — the NOR partitions (`.bin`) for calibration.
-- workspace: `Z:\proshivka\emulator\README-RU.md` — the working kit's README (the `.toolchain/msys64` junction trick).
+- workspace: [`Z:\proshivka\emulator\README-RU.md`](../workspace-2026-12-16/README-RU.md) — the working kit's README (the `.toolchain/msys64` junction trick).
 - workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — the stock run firmware (SHA-256 `39cbfe04…`).

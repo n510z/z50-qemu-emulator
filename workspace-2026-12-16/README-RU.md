@@ -1,9 +1,9 @@
 # Z50 open gate: архив на 05.11.2026
 
-Начать с docs/EXPERIMENTS-S1-S108-RU.md (сводка опытов), затем docs/TZ-S109-RU.md (задачи). Полная хронология: docs/AGENTS.md.
+Начать с [docs/EXPERIMENTS-S1-S108-RU.md](docs/EXPERIMENTS-S1-S108-RU.md) (сводка опытов), затем [docs/TZ-S109-RU.md](docs/TZ-S109-RU.md) (задачи). Полная хронология: [docs/AGENTS.md](docs/AGENTS.md).
 
 - docs/, docs/research/: документы
-- emulator/: исходники эмулятора и тесты (QEMU собирается заново, см. docs/emulator-README-RU.md)
+- emulator/: исходники эмулятора и тесты (QEMU собирается заново, см. [docs/emulator-README-RU.md](docs/emulator-README-RU.md))
 - tools/: сборщики прошивок, USB-клиент в tools/z50_usb
 - firmware-builds/: ключевые EG, рядом манифесты и INSTALL-RU.md, контрольные суммы в MANIFEST.json
 - hardware-evidence/: результаты с камеры без видео

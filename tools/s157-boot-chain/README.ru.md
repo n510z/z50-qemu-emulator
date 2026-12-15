@@ -36,11 +36,11 @@ MCU при включении, NVRAM и настроек, NOR-калибровк
 
 | Группа | Файлов | Что делает | Примеры |
 |---|---|---|---|
-| `probe_*` | 52 | QEMU-пробы с точками останова: стартовое окно и экран питания, кадры и статус MCU, NVRAM/настройки, события питания, канал объектива (команда 0x38), датчик положения, APPCTL; `probe_s157*`…`probe_s160_*` — приёмки сессий, многие `probe_s159_*` — вариации одного шаблона наблюдения (историческая запись перебора гипотез) | `probe_s157.py`, `probe_s159_lens.py`, `probe_s160_nor_load.py` |
-| `patch_*` | 3 | идемпотентные патч-сборщики дополнений S157: кадры питания EX MCU (`Z50_EXMCU_BOOT_FRAMES`) и `camera_status_env()` | `patch_input_s157.py`, `patch_prepare_s157.py` |
-| `cam_*` | 3 | только-чтение чтение RAM и NVRAM камеры по USB-сервисному каналу FEE0/FEE2 (отладочные сборки класса S70R): сверка QEMU с камерой | `cam_dump.py`, `cam_nvram.py` |
-| `z*` | 14 | статические помощники по образу EG (Thumb): ветвления, вызовы, литералы, константы, таблица свойств | `zfind.py`, `zbr.py`, `zprop.py` |
-| прочие | 3 | `keybody.py` (тело клавиши канала 2 MCU), `manual_build.py` (пересборка `qemu-system-arm.exe` без meson), `qemu_read.py` (загрузка профиля камеры + чтение RAM) | `qemu_read.py` |
+| `probe_*` | 52 | QEMU-пробы с точками останова: стартовое окно и экран питания, кадры и статус MCU, NVRAM/настройки, события питания, канал объектива (команда 0x38), датчик положения, APPCTL; `probe_s157*`…`probe_s160_*` — приёмки сессий, многие `probe_s159_*` — вариации одного шаблона наблюдения (историческая запись перебора гипотез) | [`probe_s157.py`](probe_s157.py), [`probe_s159_lens.py`](probe_s159_lens.py), [`probe_s160_nor_load.py`](probe_s160_nor_load.py) |
+| `patch_*` | 3 | идемпотентные патч-сборщики дополнений S157: кадры питания EX MCU (`Z50_EXMCU_BOOT_FRAMES`) и `camera_status_env()` | [`patch_input_s157.py`](patch_input_s157.py), [`patch_prepare_s157.py`](patch_prepare_s157.py) |
+| `cam_*` | 3 | только-чтение чтение RAM и NVRAM камеры по USB-сервисному каналу FEE0/FEE2 (отладочные сборки класса S70R): сверка QEMU с камерой | [`cam_dump.py`](cam_dump.py), [`cam_nvram.py`](cam_nvram.py) |
+| `z*` | 14 | статические помощники по образу EG (Thumb): ветвления, вызовы, литералы, константы, таблица свойств | [`zfind.py`](zfind.py), [`zbr.py`](zbr.py), [`zprop.py`](zprop.py) |
+| прочие | 3 | [`keybody.py`](keybody.py) (тело клавиши канала 2 MCU), [`manual_build.py`](manual_build.py) (пересборка `qemu-system-arm.exe` без meson), [`qemu_read.py`](qemu_read.py) (загрузка профиля камеры + чтение RAM) | [`qemu_read.py`](qemu_read.py) |
 
 ## Как запускать
 

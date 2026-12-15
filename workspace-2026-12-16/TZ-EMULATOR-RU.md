@@ -1,7 +1,7 @@
 # ТЗ v9: эмулятор Nikon Z50 (EXPEED 6, C2.60): что не доделано и что сделать
 
-01.11.2026, вечер. Заменяет v6 (`EMULATOR-TZ-v6-RU.md`, там же разбор отклонённого v7).
-Учитывает проверку набора v8 (`emulator/AUDIT-V8-RU.md`), опыты на камере S49–S62 и
+01.11.2026, вечер. Заменяет v6 ([`EMULATOR-TZ-v6-RU.md`](docs/research/EMULATOR-TZ-v6-RU.md), там же разбор отклонённого v7).
+Учитывает проверку набора v8 ([`emulator/AUDIT-V8-RU.md`](emulator/AUDIT-V8-RU.md)), опыты на камере S49–S62 и
 серверный анализ прошивки. «Проверено» значит, что есть отчёт с исполнением прошивки
 и/или результат на камере.
 
@@ -19,18 +19,18 @@
 
 | Что | Где | Состояние |
 |---|---|---|
-| QEMU 10.2.4, 2 ядра Cortex-A15, SMP T-Kernel, свои задачи | `prepare_z50.py`, `boot_z50.py`, `diag_task_probe.py` | QEMU + камера |
-| EX MCU, SDHCI, FAT, запись файлов прошивкой | `storage_probe.py`, `fat_list.py` | файлы извлекаются из образа |
-| Карта MMU прошивки | `mmu_probe.py` | контроль E14 |
-| Наблюдатель MMIO `Z50_CAPTURE_OBSERVE=1`, происхождение запусков | `mmio_evidence.py`, `run_evidence.py` | побайтно без флага |
-| Чтение TG/RAW после записи (без флага, v8) | `tg_register_probe.py` | native writer |
-| Модель SDES (`Z50_SDES_MODEL=1`, IRQ87/IRQ92) | `prepare_z50.py` | ISR прошивки сам сбрасывает |
-| Разбор ch8 (запись в матрицу, v8) | `models/nikon-z50-v6-models.h` | протокол из S47/S48 |
-| Библиотечная модель ресайзера (фазы, коэффициенты, RAW12, v8) | там же, `test_z50_c_models.py` | **не подключена к QEMU** |
+| QEMU 10.2.4, 2 ядра Cortex-A15, SMP T-Kernel, свои задачи | [`prepare_z50.py`](emulator/prepare_z50.py), [`boot_z50.py`](emulator/boot_z50.py), [`diag_task_probe.py`](emulator/diag_task_probe.py) | QEMU + камера |
+| EX MCU, SDHCI, FAT, запись файлов прошивкой | [`storage_probe.py`](emulator/storage_probe.py), [`fat_list.py`](emulator/fat_list.py) | файлы извлекаются из образа |
+| Карта MMU прошивки | [`mmu_probe.py`](emulator/mmu_probe.py) | контроль E14 |
+| Наблюдатель MMIO `Z50_CAPTURE_OBSERVE=1`, происхождение запусков | [`mmio_evidence.py`](emulator/mmio_evidence.py), [`run_evidence.py`](emulator/run_evidence.py) | побайтно без флага |
+| Чтение TG/RAW после записи (без флага, v8) | [`tg_register_probe.py`](emulator/tg_register_probe.py) | native writer |
+| Модель SDES (`Z50_SDES_MODEL=1`, IRQ87/IRQ92) | [`prepare_z50.py`](emulator/prepare_z50.py) | ISR прошивки сам сбрасывает |
+| Разбор ch8 (запись в матрицу, v8) | [`models/nikon-z50-v6-models.h`](emulator/models/nikon-z50-v6-models.h) | протокол из S47/S48 |
+| Библиотечная модель ресайзера (фазы, коэффициенты, RAW12, v8) | там же, [`test_z50_c_models.py`](emulator/test_z50_c_models.py) | **не подключена к QEMU** |
 | Интервальная модель кэша (v8) | там же | **не подключена к CP15/DMA** |
-| Unicorn-лаборатории: тракт, запись, писатели T1/T2, таблицы | `pipeline_consistency_lab.py`, `recording_lab.py`, `test_open_gate_s59.py` | исполняют код прошивки |
-| Фото-проба перед выдачей сборки | `photo_safety_probe.py` | обязательна |
-| Тесты | `run_tests.py` | 133 + 7 (S59–S62), 0 пропусков |
+| Unicorn-лаборатории: тракт, запись, писатели T1/T2, таблицы | [`pipeline_consistency_lab.py`](emulator/pipeline_consistency_lab.py), [`recording_lab.py`](emulator/recording_lab.py), [`test_open_gate_s59.py`](emulator/test_open_gate_s59.py) | исполняют код прошивки |
+| Фото-проба перед выдачей сборки | [`photo_safety_probe.py`](emulator/photo_safety_probe.py) | обязательна |
+| Тесты | [`run_tests.py`](emulator/run_tests.py) | 133 + 7 (S59–S62), 0 пропусков |
 
 Внешние инструменты анализа (не эмулятор, но нужны для задач ниже):
 `tools/eg_atlas.py`/`eg_query.py` (SQLite-атлас EG за 6 с), полный экспорт Ghidra

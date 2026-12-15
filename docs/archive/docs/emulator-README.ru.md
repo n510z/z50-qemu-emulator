@@ -43,26 +43,26 @@ $nikonPython = '%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\depend
 Каждый прогон создаёт новую копию виртуальной карты; её путь и извлечённые
 WK/WT записаны в JSON. Не запускать QEMU параллельно. Без `--synthetic-pixels`
 пустой пул QEMU даёт корректный лог метаданных, а не поддельные кадры.
-Актуальный отчёт и методика (../research/TKERNEL-S27-RU.md — документ не входит в репозиторий).
-Расширенный мануал Z50 (../research/Z50-FIRMWARE-MANUAL-RU.md — документ не входит в репозиторий) и
+Актуальный отчёт и методика ([../research/TKERNEL-S27-RU.md](../../../workspace-2026-12-16/docs/research/TKERNEL-S27-RU.md) — документ не входит в репозиторий).
+Расширенный мануал Z50 ([../research/Z50-FIRMWARE-MANUAL-RU.md](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md) — документ не входит в репозиторий) и
 18 связанных глав T-Kernel (../reports/tkernel-library/INDEX.md — не входит в репозиторий).
 
 ## Исторический обзор нативных проверок S16-r1
 
-S16-r1 и границы вывода (../research/OPEN-GATE-S16-RU.md — документ не входит в репозиторий): новая прошивка
+S16-r1 и границы вывода ([../research/OPEN-GATE-S16-RU.md](../../../workspace-2026-12-16/docs/research/OPEN-GATE-S16-RU.md) — документ не входит в репозиторий): новая прошивка
 `output/open-gate-s16-r1/EG1630SG.BIN`, SHA-256 `aeb9739c8e54e5fe7f90cfbc412ac7b9e0a5d221d336edf72193f9dd8cb9e70a`.
 `capture_packet_lab.py` исполняет селектор и полный сборщик пакетов выбранного
 EG, затем функции геометрии. `isp_selection_lab.py` исполняет отдельный путь
-выбора ISP **до** конфигуратора. `tools/verify_open_gate.py` проверяет выбранные
+выбора ISP **до** конфигуратора. [`tools/verify_open_gate.py`](../../../workspace-2026-12-16/tools/verify_open_gate.py) проверяет выбранные
 байты, унаследованное меню и связанную цепочку записи для трёх качеств.
 Ни один из этих стендов не доставляет пиксели и не производит MOV/MP4.
 QEMU-модель не менялась; последовательность шагов 34–37 остаётся незавершённой.
 TG-ready уже реализован ранее, поэтому старое описание его как следующего
-блокера в `SESSION-FINAL-RU.md` историческое.
+блокера в [`SESSION-FINAL-RU.md`](../../../workspace-2026-12-16/docs/research/SESSION-FINAL-RU.md) историческое.
 
 ## Историческое состояние полного QEMU, до шагов 22–37
 
-Актуальное продолжение open gate: шаг 20, версия сенсора 0x23 и диалог MCU (../research/OPEN-GATE-RU.md — документ не входит в репозиторий).
+Актуальное продолжение open gate: шаг 20, версия сенсора 0x23 и диалог MCU ([../research/OPEN-GATE-RU.md](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md) — документ не входит в репозиторий).
 Live-view рецепт — `lv_assist_probe.py`: фикстура версии сенсора (`02 30` по
 `ptr+0xe0014`, ptr = `*(0xc18faf48)`), полный диалог MCU family-1 (переменные
 `Z50_EXMCU_SYSTEM_R8=echo`, `Z50_EXMCU_SERIAL_IDLE_TEST=1`), диагностическая запись
@@ -195,7 +195,7 @@ $env:MSYSTEM='MINGW64'
 ID/CFI (64 МиБ, сектор 128 КиБ), стёртое начальное состояние и мгновенное завершение —
 гипотезы, печатаются строкой `Z50_NOR_HYPOTHESIS`; операции — `Z50_NOR_PROGRAM/ERASE`.
 Без переменной поведение прежнее. Рецепт запуска live view, перенесённый из z7-qemu:
-`emulator/lv_assist_probe.py` (подробности — `research/OPEN-GATE-RU.md`, шаг 15).
+[`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py) (подробности — [`research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md), шаг 15).
 
 ## Запуск записи в полном QEMU: `record_probe.py`
 
@@ -335,7 +335,7 @@ S10 сохраняет штатный принудительный ★ и оди
 Следующий шаг: найти вычислитель этих выражений и посчитать результат для
 4K ★ и 4K «обычное».
 
-Файлы с камеры (`tools/inspect_movie.py`, `reports/sample-movies.json`): все
+Файлы с камеры ([`tools/inspect_movie.py`](../../../workspace-2026-12-16/tools/inspect_movie.py), `reports/sample-movies.json`): все
 ролики H.264 High; 4K — уровень 5.1, 1080p — 4.1/4.2; GOP 15 (30p) и 30 (60p).
 SPS/PPS не зависят от качества: в 1080p «обычное» 11,8 и ★ 40 Мбит/с дают
 один и тот же SPS. Кодек получает от качества только битрейт.

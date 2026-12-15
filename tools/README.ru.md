@@ -13,23 +13,23 @@
 
 | Скрипт | Откуда (рабочий набор) | Назначение |
 |---|---|---|
-| `boot_health.py` | `emulator/emulator/` | автономная проверка загрузки: контрольная точка `0x10035708`, сэмплы каждые N секунд, честные milestones, хеши прошивки/QEMU в отчёте |
-| `boot_z50.py` | `emulator/emulator/` | запуск QEMU с профилем камеры (IMAGES, sd_arguments, make_output); зависимости: session_z50, run_evidence, z50_addresses |
-| `session_z50.py`, `z50_input.py` | `emulator/emulator/` | обвязка сессии (окно QEMU, аудит, копия карты) и штатный ввод MCU (клавиши, power_state, lcd) |
-| `bootlog_qemu.py` | `emulator/emulator/` | разбор лога QEMU |
-| `emu_watch.py` | `isledovania/2026-11-24-socionext-lcd/a2-emulator/src/` | рабочий драйвер последней серии исследований (ноябрь–декабрь 2026): lens-ack + NOR + парный TG + карта `snapshot=on`, кадры ЖК в PPM, клавиша по расписанию, рекордер |
-| `emurec.py` | `isledovania/2026-11-24-socionext-lcd/main/emu-video/` | рекордер PPM→MP4 (`--watch gui-latest.ppm`, сегменты, `--idle`); не убивать — потеряется moov |
-| `create_sd.py` | `emulator/emulator/` | карта 512 МиБ MBR/FAT32 (существующий файл не перезаписывает) |
-| `fetch_packages.py` | `emulator/emulator/` | скачивание QEMU 10.2.4 / зависимостей с проверкой хешей |
+| [`boot_health.py`](boot_health.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | автономная проверка загрузки: контрольная точка `0x10035708`, сэмплы каждые N секунд, честные milestones, хеши прошивки/QEMU в отчёте |
+| [`boot_z50.py`](boot_z50.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | запуск QEMU с профилем камеры (IMAGES, sd_arguments, make_output); зависимости: session_z50, run_evidence, z50_addresses |
+| [`session_z50.py`](session_z50.py), [`z50_input.py`](z50_input.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | обвязка сессии (окно QEMU, аудит, копия карты) и штатный ввод MCU (клавиши, power_state, lcd) |
+| [`bootlog_qemu.py`](bootlog_qemu.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | разбор лога QEMU |
+| [`emu_watch.py`](emu_watch.py) | [`isledovania/2026-11-24-socionext-lcd/a2-emulator/src/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a2-emulator/src) | рабочий драйвер последней серии исследований (ноябрь–декабрь 2026): lens-ack + NOR + парный TG + карта `snapshot=on`, кадры ЖК в PPM, клавиша по расписанию, рекордер |
+| [`emurec.py`](emurec.py) | [`isledovania/2026-11-24-socionext-lcd/main/emu-video/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/main/emu-video) | рекордер PPM→MP4 (`--watch gui-latest.ppm`, сегменты, `--idle`); не убивать — потеряется moov |
+| [`create_sd.py`](create_sd.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | карта 512 МиБ MBR/FAT32 (существующий файл не перезаписывает) |
+| [`fetch_packages.py`](fetch_packages.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | скачивание QEMU 10.2.4 / зависимостей с проверкой хешей |
 
 ## Сборка QEMU и EG
 
 | Скрипт | Откуда (рабочий набор) | Назначение |
 |---|---|---|
-| `prepare_z50.py` | `emulator/emulator/` | **генератор модели Z50**: из upstream z30 выдаёт оверлей [patches/qemu-overlay/](../patches/qemu-overlay); все правки модели — только здесь |
-| `build-windows.sh` | `emulator/emulator/` | configure + ninja → `qemu-system-arm.exe` ([docs/build.ru.md](../docs/build.ru.md)) |
-| `build_safe.py` | `emulator/tools/` | «безопасная лестница» EG-сборок S0–S14 (только табличные данные, по шагам; проверка CRC и обратимости; камера-проверенные S5/S11/S13) |
-| `build_z50.py`, `build_video_v2.py`, `build_video_v7.py` | `emulator/tools/` | зависимости `build_safe.py`: база EG, таблицы видеорежимов, правила/гейты |
+| [`prepare_z50.py`](prepare_z50.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | **генератор модели Z50**: из upstream z30 выдаёт оверлей [patches/qemu-overlay/](../patches/qemu-overlay); все правки модели — только здесь |
+| [`build-windows.sh`](build-windows.sh) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | configure + ninja → `qemu-system-arm.exe` ([docs/build.ru.md](../docs/build.ru.md)) |
+| [`build_safe.py`](build_safe.py) | [`emulator/tools/`](../workspace-2026-12-16/tools/) | «безопасная лестница» EG-сборок S0–S14 (только табличные данные, по шагам; проверка CRC и обратимости; камера-проверенные S5/S11/S13) |
+| [`build_z50.py`](build_z50.py), [`build_video_v2.py`](build_video_v2.py), [`build_video_v7.py`](build_video_v7.py) | [`emulator/tools/`](../workspace-2026-12-16/tools/) | зависимости [`build_safe.py`](build_safe.py): база EG, таблицы видеорежимов, правила/гейты |
 
 ## Зависимости
 

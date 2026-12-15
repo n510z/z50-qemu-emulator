@@ -18,7 +18,7 @@ the working kit and how to identify it.
 | `emulator/firmware-builds/` | **our** patched EG builds: `install-safe/` (S0–S14), `open-gate-s40…s108/`, `usb-debug-s70r/` — each with an `INSTALL-RU.md` and a JSON manifest | **no** — Nikon code inside; see the sha256 list below |
 | `emulator/output/` | about 170 more builds and diagnostic runs (`open-gate-sXX`, `diag-sXX`, `video-vX`) | **no** |
 | `emulator/emulator/.local/` | card images (`sd-lab.img` and others), QEMU sessions | **no** (recreated by `create_sd.py` in a minute) |
-| `emulator/emulator/hardware-inputs/nor-s159/` | NOR partition reconstruction from camera RAM (`.bin`) + a hashed manifest | the manifest — **yes** ([hardware-evidence/nor-s159/](../hardware-evidence/nor-s159/nor-partitions.json)); the `.bin` files — no (hardware-derived data) |
+| [`emulator/emulator/hardware-inputs/nor-s159/`](../workspace-2026-12-16/emulator/hardware-inputs/nor-s159/) | NOR partition reconstruction from camera RAM (`.bin`) + a hashed manifest | the manifest — **yes** ([hardware-evidence/nor-s159/](../hardware-evidence/nor-s159/nor-partitions.json)); the `.bin` files — no (hardware-derived data) |
 | `emulator/backups/`, `.tmp/`, `dist/` | backups, temp files, executor kits | no (mentioned for completeness) |
 
 ## Key EG builds and their SHA-256
@@ -69,6 +69,6 @@ working kit.
 ## Provenance
 
 - workspace: `Z:\proshivka\emulator\` — the emulator working kit (the `firmware/`, `firmware-builds/`, `output/` directories from the table above).
-- workspace: `Z:\proshivka\emulator\README-RU.md` — the working rule "the archive is private, do not publish".
+- workspace: [`Z:\proshivka\emulator\README-RU.md`](../workspace-2026-12-16/README-RU.md) — the working rule "the archive is private, do not publish".
 - workspace: `Z:\proshivka\emulator\emulator\hardware-inputs\nor-s159\` — the NOR partitions (`.bin`, not part of the repository).
 - workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — the WO/S156 test build (SHA-256 `39cbfe04…`).

@@ -21,14 +21,14 @@
 ## 2. Как устроен Open Gate в `XinmiaoZhao/NikonFirmwarePatch` (Z8) и `fpSup` (Sigma fp) и в чём отличие Z50
 
 ### 2.1. Почему в `XinmiaoZhao/NikonFirmwarePatch` (`z8opengate`) ASIC-масштабаторы «не мешают»
-Изучение репозитория [`XinmiaoZhao/NikonFirmwarePatch`](https://github.com/XinmiaoZhao/NikonFirmwarePatch) (ветка `z8opengate`, см. также [`docs/research/OPEN-GATE-REPOS-REVIEW-RU.md`](file:///%USERPROFILE%/Desktop/emulator/docs/research/OPEN-GATE-REPOS-REVIEW-RU.md)) показывает ключевой архитектурный факт:
+Изучение репозитория [`XinmiaoZhao/NikonFirmwarePatch`](https://github.com/XinmiaoZhao/NikonFirmwarePatch) (ветка `z8opengate`, см. также [`docs/research/OPEN-GATE-REPOS-REVIEW-RU.md`](research/OPEN-GATE-REPOS-REVIEW-RU.md)) показывает ключевой архитектурный факт:
 - На **Nikon Z8** (`EXPEED 7`) патч `z8opengate` включает Open Gate (`8256×5504`, буфер `8268×5512` @ 24/25/30p) **ТОЛЬКО в режиме N-RAW (`opengate-nraw`)**, а **не** в H.265/ProRes!
 - Почему только N-RAW? Потому что N-RAW сбрасывает сырой Bayer-кадр напрямую с сенсорного фронтенда в компрессор TicoRAW в масштабе **1:1 по горизонтали (`8256 -> 8256`)**, **вообще минуя** полифазный ресайзер ISP (`T1`/`T2`), двухплиточный YUV-конвейер `IMP0`/`IMP1` и макроблочный H.264/H.265-кодер! Все ~12 перехватов в `d8_hooks.S` / `ui_hooks.S` меняют только высоту (`4688 -> 5520`, `4652 -> 5512`, `4644 -> 5504`), а прокси-поток оставляют штатным `1920×1080`.
 - На **Nikon Z50 (`EXPEED 6` / Socionext Milbeaut)** режима N-RAW нет: каждый видеокадр **обязан** пройти через аппаратную цепочку ASIC:
   $$\text{Sensor } (5600\times 3728) \xrightarrow{\text{T1 (horiz)}} \text{Bayer } W_{\text{T1}} \xrightarrow{\text{T2 (vert)}} \text{RAM } (0\text{x}82800000) \xrightarrow{\text{IMP0 / IMP1}} \text{YUV NV12} \xrightarrow{\text{H.264}} \text{.MOV}$$
 
 ### 2.2. Прямой аналог нашей проблемы на том же семействе ASIC Socionext Milbeaut — `fpSup` (Sigma fp)
-В проектах [`aquarat/fpsup`](https://github.com/aquarat/fpsup) / [`ijigen/fpSup`](https://github.com/ijigen/fpSup) на родственном чипе **Socionext Milbeaut** разработчики столкнулись **ровно с теми же двумя симптомами**, что и мы на Z50 (см. [`docs/research/NIKON-DEV-NOTES-RU.md`](file:///%USERPROFILE%/Desktop/emulator/docs/research/NIKON-DEV-NOTES-RU.md)):
+В проектах [`aquarat/fpsup`](https://github.com/aquarat/fpsup) / [`ijigen/fpSup`](https://github.com/ijigen/fpSup) на родственном чипе **Socionext Milbeaut** разработчики столкнулись **ровно с теми же двумя симптомами**, что и мы на Z50 (см. [`docs/research/NIKON-DEV-NOTES-RU.md`](research/NIKON-DEV-NOTES-RU.md)):
 1. **Правая полоса мусора / незаполненные столбцы справа** — возникала, когда продюсер (ресайзер `T1`) писал меньше столбцов (`3446`), чем ширина буфера/потребителя (`4000` / `3980`), оставляя правые столбцы буфера незаписанными.
 2. **Вертикальные полосы / сетка при несогласованном ресемплинге (`RWZM`)** — возникала, когда коэффициент горизонтального ресемплера (`0x640` vs `0x400`) не совпадал с отношением входной и выходной ширины дескриптора.
 
@@ -36,7 +36,7 @@
 
 ## 3. Точный диагноз всех 4 проблем из наших логов камеры (`[К]`)
 
-Сопоставление дампов регистров `IMP0`/`IMP1` во время записи ([`reports/usb-captures/s108-impdeep-in-recording/`](file:///%USERPROFILE%/Desktop/emulator/reports/usb-captures/s108-impdeep-in-recording/), [`reports/usb-captures/s119-live/s119_live_report.json`](file:///%USERPROFILE%/Desktop/emulator/reports/usb-captures/s119-live/s119_live_report.json)) и журналов USB-прогонов (`E:\new\reports\filter-sweep.log`, `E:\new\reports\grid-sweep.log`, `E:\new\reports\grid-encoder.log`) даёт полную механическую картину:
+Сопоставление дампов регистров `IMP0`/`IMP1` во время записи (`reports/usb-captures/s108-impdeep-in-recording/` (локальный архив, в репозитории отсутствует), [`reports/usb-captures/s119-live/s119_live_report.json`](../reports/usb-captures/s119-live/s119_live_report.json)) и журналов USB-прогонов (`E:\new\reports\filter-sweep.log`, `E:\new\reports\grid-sweep.log`, `E:\new\reports\grid-encoder.log`) даёт полную механическую картину:
 
 ### 3.1. Открытие по ролям `IMP0` (`0x20380000`) и `IMP1` (`0x203c0000`) в 4K-записи (`[К]`)
 В `s108-impdeep-in-recording` (`+0x000..+0x7ff`) видно, что два блока IMP в режиме `dual = 1` делают **разную работу**:
@@ -70,7 +70,7 @@
   1. **Внутренний алиасинг `T1` на нештатном шаге `13/8` (`0x1a000`)** при децимации Bayer-фаз (`p28 = 0.981`, на ярких тонах `by_level = 1.08..1.55` DN).
   2. **Биение повторного ресемплинга `T1 (3446) -> IMP1 (3248)`**: разница `3446 - 3248 = 198` столбцов на `3248` пикселей даёт период ровно $\frac{3248}{198} = 16.4\text{ px}$ (`13–16 px` вертикальная расчёска, замеренная в `S115`).
 - **А теперь смотрим первую строку `E:\new\reports\grid-sweep.log` (`width=4000` на прошивке `S108` с кодером `3280×2160`!):**
-  В этом прогоне ([`tools/z50_usb/z50_grid_sweep.py`](file:///%USERPROFILE%/Desktop/emulator/tools/z50_usb/z50_grid_sweep.py#L38)) на камеру с прошивкой **`S108` (выходной файл `3280×2160`)** подали **`T1 = 4000` (штатный фильтр `7/5` из `S54`)** и `T2 = 4000`:
+  В этом прогоне ([`tools/z50_usb/z50_grid_sweep.py`](../tools/z50_usb/z50_grid_sweep.py#L38)) на камеру с прошивкой **`S108` (выходной файл `3280×2160`)** подали **`T1 = 4000` (штатный фильтр `7/5` из `S54`)** и `T2 = 4000`:
   - Амплитуда `p28` **упала в 3.1 раза: с `0.981` до `0.314`** (`by_level = 0.40..0.48` DN — уровень чистого стока `S99 = 0.25`)!
   - Расчёска `13–16 px` **исчезла полностью**!
   - Правая мусорная полоса в буфере **исчезла полностью** (`right = 90.0` — живая сцена во всех `4000` столбцах вместо `56.0` мусора)!

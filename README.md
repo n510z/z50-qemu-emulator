@@ -74,7 +74,7 @@ The tags used in the documents of this repository:
 | `[EMU]` | model only: Unicorn / QEMU / test stand |
 | `[SYNTH]` | synthetic data, not from the camera |
 | `[ARCH]` | re-measured from archival data (local tag of the s126 report) |
-| `[DATA]` | data / fragments of an external repository (local tags of the sources audit, `docs/sources-audit/`) |
+| `[DATA]` | data / fragments of an external repository (local tags of the sources audit, [`docs/sources-audit/`](docs/sources-audit/)) |
 | `[CODE-MODS]` | firmware mod code in an external repository |
 | `[CODE-DOC]`, `[CODE/DOC]`, `[DOC/CODE]` | code and description of an external repository together |
 | `[CODE-LISTING]` | a code listing of an external repository |
@@ -86,7 +86,7 @@ The tags used in the documents of this repository:
 |---|---|
 | [docs/setup.md](docs/setup.md) | What you need: upstream sources, toolchain, EG firmware, card |
 | [docs/build.md](docs/build.md) | Build recipe for `qemu-system-arm.exe` (generator + ninja) |
-| [docs/usage.md](docs/usage.md) | Working run recipe: `boot_health.py`, `emu_watch.py`, card `snapshot=on` |
+| [docs/usage.md](docs/usage.md) | Working run recipe: [`boot_health.py`](tools/boot_health.py), [`emu_watch.py`](tools/emu_watch.py), card `snapshot=on` |
 | [docs/capabilities-limits.md](docs/capabilities-limits.md) | Applicability limits, the loader tripwire, the record-forbid mask |
 | [docs/sources-audit.md](docs/sources-audit.md) | External sources audit E1–E4: what to take from each fork |
 | [docs/upstream-repos.md](docs/upstream-repos.md) | Which upstream repositories exist and how to obtain them |
@@ -94,18 +94,18 @@ The tags used in the documents of this repository:
 | [docs/exmcu-cosim.md](docs/exmcu-cosim.md) | Power MCU (STM32F407) co-simulation: what exists, the plan, the QEMU↔MCU bridge, the S164/S165 outcomes |
 | [docs/open-gate-compare.md](docs/open-gate-compare.md) | Camera-side open-gate probes of 2026-11-05: grid/encoder/filter sweeps, preview comparisons (camera results, not emulator) |
 | [docs/workspace-map.md](docs/workspace-map.md) | Map of the source workspace (paths of the originals) |
-| [tools/](tools/README.md) | `boot_health.py`, `emu_watch.py`, `build_safe.py`, the `prepare_z50.py` generator and the harness |
+| [tools/](tools/README.md) | [`boot_health.py`](tools/boot_health.py), [`emu_watch.py`](tools/emu_watch.py), [`build_safe.py`](tools/build_safe.py), the [`prepare_z50.py`](tools/prepare_z50.py) generator and the harness |
 | [tools/lab/](tools/lab/README.md) | Code: laboratories, probes and acceptance tests of the series S13…S167 (290 files) + the EX MCU co-simulation S164–S165 |
 | [tools/s157-boot-chain/](tools/s157-boot-chain/README.md) | Code: probes and patch builders of the boot chain S157–S160 (75 files) |
-| [patches/qemu-overlay/](patches/README.md) | The Z50 model overlay on top of QEMU 10.2.4 (GPL-2.0+, z30-qemu heritage) |
+| [patches/qemu-overlay/](patches/qemu-overlay/) · [guide](patches/README.md) | The Z50 model overlay on top of QEMU 10.2.4 (GPL-2.0+, z30-qemu heritage) |
 | [reports/](reports/README.md) | Run reports S157–S167 (boot-health, probes, the MCU bridge) and the camera-side probes of [reports/open-gate/](reports/open-gate) as evidence samples |
-| `images/*.png` | Emulator screen frames 720×480: run S161b (2026-11-20), the error dialog and the live-view overlay (stock C2.60, 2026-12-06) — shown above, in the "Status" section |
-| [images/open-gate-compare/](docs/open-gate-compare.md) | 4 images of the open-gate series camera comparisons (embedded with captions in docs/open-gate-compare.md) |
+| [`images/*.png`](images/) | Emulator screen frames 720×480: run S161b (2026-11-20), the error dialog and the live-view overlay (stock C2.60, 2026-12-06) — shown above, in the "Status" section |
+| [images/open-gate-compare/](images/open-gate-compare/) · [guide](docs/open-gate-compare.md) | 4 images of the open-gate series camera comparisons (embedded with captions in [docs/open-gate-compare.md](docs/open-gate-compare.md)) |
 | [hardware-evidence/](hardware-evidence/README.md) | Camera RAM snapshots (battery, orientation sensor, lens replies) — model inputs |
 | [docs/sources-audit/](docs/sources-audit) | Full E1–E4 reports + the final audit (primary sources) |
 | [docs/archive/](docs/archive/README.md) | Historical project documentation (RU/EN, as-is); the raw work logs are verbatim English sources with full Russian translations |
 
-The `tools/lab/` and `tools/s157-boot-chain/` folders are historical research
+The [`tools/lab/`](tools/lab/) and [`tools/s157-boot-chain/`](tools/s157-boot-chain/) folders are historical research
 scripts (probes, laboratories, tests), the record of how each result of the
 series was obtained; they are not maintained, and the firmware images some
 scripts need are not part of the repository — details in the READMEs of the
@@ -126,7 +126,7 @@ Raw work logs: [docs/archive/raw/README.md](docs/archive/raw/README.md).
    model — [patches/qemu-overlay/](patches/README.md).
 2. `build-windows.sh` builds `qemu-system-arm.exe` from upstream QEMU 10.2.4 —
    [docs/build.md](docs/build.md).
-3. `boot_health.py` / `emu_watch.py` run the EG firmware and write a report
+3. `boot_health.py` / [`emu_watch.py`](tools/emu_watch.py) run the EG firmware and write a report
    with input hashes and an honest outcome — [docs/usage.md](docs/usage.md).
 
 Environment preparation (downloading QEMU, the toolchain, firmware, card) —
@@ -142,11 +142,11 @@ python -I -B -X utf8 tools/boot_health.py --firmware <EG1630WO.BIN> \
 ```
 
 The bundled `EG1630WO.BIN` is the modified [WO/S156](https://github.com/n510z/z50-sd-mods/blob/main/docs/20-Z50-SD-MENU-WS-HANDOFF-RU.md) build (`39cbfe04…`, 31,429,678 bytes). Stock EG C2.60 has a different SHA-256 (`57e834fa…`). Some archived reports call the WO test baseline “stock”.
-`<sd-lab.img>` — the virtual card image, created by `tools/create_sd.py`.
+`<sd-lab.img>` — the virtual card image, created by [`tools/create_sd.py`](tools/create_sd.py).
 
 Critical rules:
 
-1. **One QEMU instance at a time.** `emu_watch.py` refuses to start if QEMU is
+1. **One QEMU instance at a time.** [`emu_watch.py`](tools/emu_watch.py) refuses to start if QEMU is
    already running; parallel runs spoil timing and exhaust RAM.
 2. **Session directory on local disk** (`Z50_SESSION_DIR`): on a network
    drive frames are rewritten every 100 ms and fail with `OSError 22`.
@@ -182,7 +182,7 @@ Critical rules:
 - [OpenIPC/qemu-bench](https://github.com/OpenIPC/qemu-bench) — the reference
   real encoder (plan step 3, not downloaded).
 - [QEMU](https://www.qemu.org/) 10.2.4 — not part of the repository; it is
-  downloaded (`tools/fetch_packages.py`); the archive SHA-256 is in
+  downloaded ([`tools/fetch_packages.py`](tools/fetch_packages.py)); the archive SHA-256 is in
   [NOTICE.md](NOTICE.md).
 
 ## License and rights
@@ -198,7 +198,7 @@ repository license.
 
 - Files that carry a license header keep it. `SPDX-License-Identifier: GPL-2.0-or-later`
   is carried by 113 files: every file in [patches/qemu-overlay/](patches/README.md), 99 files
-  of `tools/lab/` and the [tools/](tools/README.md) scripts `boot_health.py`, `boot_z50.py`,
+  of [`tools/lab/`](tools/lab/) and the [tools/](tools/README.md) scripts `boot_health.py`, `boot_z50.py`,
   `prepare_z50.py`, `session_z50.py`, `z50_input.py`; the header matches the repository
   license. No headers were added or removed.
 
@@ -206,7 +206,7 @@ Files that carry another license keep it and are not relicensed:
 
 | Files | License | Origin |
 | --- | --- | --- |
-| 85 files of `tools/lab/` and six `tools/` scripts (`build_safe.py`, `build_z50.py`, `build_video_v2.py`, `build_video_v7.py`, `create_sd.py`, `bootlog_qemu.py`) | GPL-3.0-or-later | own files of this repository, headers kept |
+| 85 files of [`tools/lab/`](tools/lab/) and six [`tools/`](tools/) scripts ([`build_safe.py`](tools/build_safe.py), [`build_z50.py`](tools/build_z50.py), [`build_video_v2.py`](tools/build_video_v2.py), [`build_video_v7.py`](tools/build_video_v7.py), [`create_sd.py`](tools/create_sd.py), [`bootlog_qemu.py`](tools/bootlog_qemu.py)) | GPL-3.0-or-later | own files of this repository, headers kept |
 
 - Third-party components (upstream QEMU, MSYS2, upstream camera models) keep
   their own licenses — see [docs/upstream-repos.md](docs/upstream-repos.md),
@@ -221,9 +221,9 @@ repositories and projects listed in the Credits section.
 ## Provenance
 
 - workspace: `Z:\proshivka\emulator\` — the emulator working kit, the source of this repository (November 2026).
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\` — the sources of the working screen driver and the recorder (`emu_watch.py`, `emurec.py`).
+- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\` — the sources of the working screen driver and the recorder ([`emu_watch.py`](tools/emu_watch.py), [`emurec.py`](tools/emurec.py)).
 - workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — the WO/S156 test build.
-- workspace: `Z:\proshivka\линукс\run-qemu.ps1` — the kernel qemu-VM script (the z50-linux repository).
+- workspace: [`Z:\proshivka\линукс\run-qemu.ps1`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/run-qemu.ps1) — the kernel qemu-VM script (the z50-linux repository).
 
 ## Update 2026-12-16
 

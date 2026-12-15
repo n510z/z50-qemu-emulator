@@ -135,7 +135,7 @@ it is not a QEMU fork — the overlay patches are applied at build time).
   `nikon-he-forward.inc` + `nikon-he-runtime.cpp`). A Wave5 encoder model IS in the tree
   (`nikon-z9-wave5.h`, `nikon-wave5-codec.h`), but "Z9 VIDEO not qualified" [DOC README + CODE: the Wave5
   model is present, movie recording is enabled by options]. 1/1000 bursts in shared441 [DOC].
-- z8 (README.md "Movie mode"): "bounded native recording and saved-Movie video/audio playback now work
+- z8 ([README.md](../../README.md) "Movie mode"): "bounded native recording and saved-Movie video/audio playback now work
   through explicit functional models" [DOC]; in the code: `nikon-z8-liveview-jpeg.h`,
   `nikon-wave5-decode.h` (a decoder!), `nikon-z8-audio-tx.h`, `nikon-z8-mcu-adc.h`, framebuffer-bank
   switching (README → lab.c:4679, 15411). NEF lossless: `nikon-z8-lossless.h`. To be verified precisely

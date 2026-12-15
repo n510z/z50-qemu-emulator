@@ -1,6 +1,6 @@
 # ТЗ v6: эмулятор Nikon Z50 (EXPEED 6, C2.60) — что работает, чего нет, что сделать
 
-31.10.2026, вечер. Заменяет v2 (`EMULATOR-TZ-RU.md` — история и разбор сторонних
+31.10.2026, вечер. Заменяет v2 ([`EMULATOR-TZ-RU.md`](EMULATOR-TZ-RU.md) — история и разбор сторонних
 наборов). «Проверено» = есть отчёт в `reports/` и/или подтверждение на камере.
 
 **Цель.** Эмулятор, в котором можно править прошивку и видеть результат без
@@ -72,7 +72,7 @@
 прошивки). Окно найдено по журналу S48-diag (камера): **регистр `0x0000`
 (пакет 24 слова), данные +10 = первая строка, +12 = число строк, 16 бит,
 младший байт первым**: превью фото 106/1132, 4K 308/3174
-(`reports/s48-diag-camera/report.json`, `research/DIAG-S28-RU.md`). Значения
+(`reports/s48-diag-camera/report.json`, [`research/DIAG-S28-RU.md`](DIAG-S28-RU.md)). Значения
 `0x0887`/`0x089d`/`0x0a2b` по режимам — из того же журнала, не придумывать.
 Приёмка: при настройке 4K модель сообщает полосу 3174 строки, при превью фото —
 полный кадр с прореживанием; без доступа к роликам камеры.
@@ -137,9 +137,9 @@
 
 ## 7. Источники
 
-`docs/AGENTS.md` (хронология, адреса), `docs/research/OPEN-GATE-RU.md` (шаги
-1–38), `docs/research/DIAG-S28-RU.md` (S28–S48), `docs/research/NIKON-DEV-NOTES-RU.md`
-(Fenestra, NikonFirmwarePatch, z6), `docs/research/Z50-FIRMWARE-MANUAL-RU.md`.
+[`docs/AGENTS.md`](../AGENTS.md) (хронология, адреса), [`docs/research/OPEN-GATE-RU.md`](OPEN-GATE-RU.md) (шаги
+1–38), [`docs/research/DIAG-S28-RU.md`](DIAG-S28-RU.md) (S28–S48), [`docs/research/NIKON-DEV-NOTES-RU.md`](NIKON-DEV-NOTES-RU.md)
+(Fenestra, NikonFirmwarePatch, z6), [`docs/research/Z50-FIRMWARE-MANUAL-RU.md`](Z50-FIRMWARE-MANUAL-RU.md).
 Аналоги: WonderLantern z6-qemu (EXPEED 6, непрерывный LV), z7-qemu, z63-qemu,
 zr-qemu (x264/x265 для MOV).
 
@@ -159,7 +159,7 @@ zr-qemu (x264/x265 для MOV).
 | «Честный» LV | перед ожиданием вызывает `0x101fb0ec` (подсостояние захвата := 1) и регистрирует 9 обработчиков слотов; `live_view_verified` по одному коду возврата; не запускался | **подстановка состояния** |
 | «448-байтовый слив из z6-qemu» | в `upstream/z6-qemu` такого нет | **ложная ссылка** |
 | Кодек: 1/2-байтовые обращения к `+0x4f0` | `0x102bed06 str`, `0x102bed0c ldr` — 32-битные | **неверно** |
-| NOR-калибровка «02 30», источник `sensor-modes-s22.json` | это наша гипотеза-фикстура, источник указан ложно | гипотеза |
+| NOR-калибровка «02 30», источник [`sensor-modes-s22.json`](../../emulator/hardware-inputs/sensor-modes-s22.json) | это наша гипотеза-фикстура, источник указан ложно | гипотеза |
 | Удалены комментарии в `prepare_z50.py`, `record_probe.py`, `lv_assist_probe.py` | потеря проверенных знаний | **отклонено** |
 
 Что можно взять как идею (после проверки на нашей сборке): очередь кнопок

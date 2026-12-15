@@ -146,10 +146,10 @@ brief (a6-docs) were not found by search. [DOC]
   the system command line, **the original 640×480 menus drawn by the original AP software**, navigation
   through the original EventManager/UI flow; explicitly "没有实时取景、拍照或录像" — **no live view, shooting
   or recording**; the sensor/lens/ISP processor are not emulated. MIT, 3★, 14 commits, QEMU 11.1.2 +
-  a Bootlin ARMv7 toolchain, the firmware is not in git (docs/setup.md). [DOC]
+  a Bootlin ARMv7 toolchain, the firmware is not in git ([docs/setup.md](../setup.md)). [DOC]
 - Value for us: a fresh machine on the **CXD90045 = the Sony generation closest to our ARMv7 world**;
   someone else's way of "the original AP draws the frames, the host only exports 640×480" (we do the same —
-  gui-latest.ppm); docs/setup.md = a recipe for unpacking the ZV-E10 firmware. Having simultaneously at
+  gui-latest.ppm); [docs/setup.md](../setup.md) = a recipe for unpacking the ZV-E10 firmware. Having simultaneously at
   cokeenet (local) and chocotan (on the web) two independent ZV-E10 emulators — useful to compare.
 
 ### 2.4. nolan2628/ZVE10-Astra-Public — porting the ZV-1M2 touch menu → ZV-E10 + one's own zve10 QEMU machine
@@ -418,7 +418,7 @@ from the Z50 firmware, but the encoding engine itself can be taken ready-made fr
   from the search results, not downloaded by me — **we already have it** in a6-docs, doc. 47 §4.3).
   The analysis by gethypoxic "Socionext GP1 Research, SC2000a, M10v"
   (https://gethypoxic.com/blogs/technical/socionext-gp1-sc2000a-study — from the results; the text is already
-  saved in our `a1-github\web\hypoxic_gp1_sc2000a_study.md`); a fresh fragment of it from
+  saved in our [`a1-github\web\hypoxic_gp1_sc2000a_study.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a1-github/web/hypoxic_gp1_sc2000a_study.md)); a fresh fragment of it from
   a HERO6 teardown (opened 2026-12-04: https://gethypoxic.com/blogs/technical/gopro-hero6-teardown-preliminary):
   "GP1 is very close to a Socionext Milbeaut SC2000A EVB w/ RTOS" — an independent confirmation of the
   GP1↔EVB kinship and of the presence of a Cortex-M0 coprocessor. [DOC]
@@ -534,7 +534,7 @@ The base torvalds/linux (a GitHub mirror); all files GPL-2.0, Socionext 2018: [C
   directly: "original ISP/DSP/codec algorithms remain unimplemented". I.e. the recording goes **through the
   host codecs x264/x265 + an own GPL "forward encoder"**, not through a restored camera algorithm. The repo
   is already in our sources (both copies: `WonderLantern_z9-qemu`, `s3lemming_z9-qemu`). [CODE-DOC]
-- **zr-qemu** NOTICE.md (https://raw.githubusercontent.com/WonderLantern/zr-qemu/main/NOTICE.md,
+- **zr-qemu** [NOTICE.md](../../NOTICE.md) (https://raw.githubusercontent.com/WonderLantern/zr-qemu/main/NOTICE.md,
   opened 2026-12-04): "functional forward encoder and C API bridge" — GPL-2.0-or-later; "Public
   x265/x264 encode diagnostic data and are not Nikon/RED implementations"; the HE inverse path — from
   the public LibRaw PR826 (LGPL-2.1). NEW for us: **`docs/recording-qualification221.json`**
@@ -593,7 +593,7 @@ items below is in sources. Nothing was downloaded into sources — recommendatio
 | **1** | **OpenIPC/qemu-bench** — https://github.com/OpenIPC/qemu-bench (the master branch) | `sources\OpenIPC_qemu-bench` | **The main donor for U3 (the encoder model)**: `qemu\hw\misc\hisi-vedu.c` — a code-verified sample of "MMIO registers + a DDR register image + DMA from guest RAM + a packet ring with WP/RP + a timer/IRQ + bitstream dumps"; `hantro-h264.c` + `hantro-h264-tables.h` + `hantro-h264-inter.c.inc` — **a real H.264 CABAC/CAVLC encoder with inter-frame encoding** (GPL-2.0+), `hevc-enc.c` — H.265; plus capture pipeline models (`hisi-vi/viu/mipi-rx/scene`, `gm-vcap/cap020/isp/3dnr/scaler`, `axera-vin/ivps`, `amb-dsp`, `ak-isp`, `fh-isp/csi`) — samples for our sensor/ISP/resizer; 147 machines, boots unmodified firmware; QEMU 10.2.0. No address match with the Z50 (HiSilicon/Novatek ≠ Milbeaut) — it is an architectural donor of engine and discipline, the protocol still has to be extracted from the EG1630 | the whole repo is small (hw/include/patches + docs; ~a few MB; setup.sh pulls QEMU separately — it need not be downloaded) |
 | **2** | **ma1co/qemu** — https://github.com/ma1co/qemu (only `hw/arm/bionz.c` + `hw/{dma,misc,timer}/bionz_*` + `include/hw/...`) and **ma1co/openmemories-ci** — https://github.com/ma1co/openmemories-ci | `sources\ma1co_qemu` (sparse possible: only the bionz files), `sources\ma1co_openmemories-ci` | **The best "registers + guest-RAM + host-codec + IRQ" pattern** (`bionz_jpeg.c`: assembling a 0xa9 header from the guest q-tables, a libjpeg decode on the host, a per-channel IRQ); 5 Sony machines (CXD4108/4115/4132/**90014/90045**), a NAND "EXBL" parser; the CI repo will show which tests run the firmware; 26★/30★. Milbeaut-incompatible, but for comparison with sub-investigation E3 on Sony — the base | a QEMU 5.x fork is huge as a whole — download ONLY a sparse selection of the bionz files (tens of KB) + the CI repo (small) |
 | **3** | **chocotan/a7c2-qemu** — https://github.com/chocotan/a7c2-qemu | `sources\chocotan_a7c2-qemu` | The most recent "camera emulator" of the Sony class (active 11.2026): the virtual card contract `rm-file-device.c` ("55 aa", BPB=length/512) — a direct reference to our criterion "the firmware writes the file itself"; the AP(QEMU)↔CP(native, peer-RAM + notify-IPC) pattern; tech docs 01–12 + progress journals with honest statuses; MIT, 12★ | medium (source/patches + python; no firmware) |
-| **4** | **chocotan/zve10-qemu** — https://github.com/chocotan/zve10-qemu | `sources\chocotan_zve10-qemu` | A CXD90045 machine (the Sony generation closest to our ARMv7): 640×480 frames from the native AP, EventManager input; `docs/setup.md` — a recipe for unpacking the ZV-E10 2.03; MIT. To compare with the local `cokeenet_zve10-qemu` (another project on the same camera) | small |
+| **4** | **chocotan/zve10-qemu** — https://github.com/chocotan/zve10-qemu | `sources\chocotan_zve10-qemu` | A CXD90045 machine (the Sony generation closest to our ARMv7): 640×480 frames from the native AP, EventManager input; [`docs/setup.md`](../setup.md) — a recipe for unpacking the ZV-E10 2.03; MIT. To compare with the local `cokeenet_zve10-qemu` (another project on the same camera) | small |
 | **5** | **Ricoh OSS: K-3 III and K-3 III Monochrome** — https://www.ricoh-imaging.co.jp/japan/products/oss/k-3-3/K3mkIII_220.tar.gz and https://www.ricoh-imaging.co.jp/japan/products/oss/k-3-3-mono/K3mkIIIMC_220.tar.gz | `sources\ricoh-imaging_oss\_tarballs\` (next to the already downloaded GRIV_121/GRIII_221) | K-3 III Mono is named explicitly in the original question; it is the third/fourth independent Milbeaut SC2000A example (after GR IV and GR III): a kernel + stubby; it will extend the comparison "what the SC2000A trees have in common" (and the check that Mono has the same absence of a codec in the kernel). A path correction: K-3 III/Mono/G900SE under `/japan/products/oss/…`, GR under `/resources/…` | large (~200+ MB each) — download only 2.20, not all versions |
 | **6** | **nolan2628/ZVE10-Astra-Public** — https://github.com/nolan2628/ZVE10-Astra-Public | `sources\nolan2628_ZVE10-Astra-Public` | A 640×480 Morton Z-order RGBA4444 software rasteriser, a browser remote control, a Zig-shim toolchain (SONAME rewriting, 557 symbols) — methods for our "draw on the host + load into the guest"; 198★, GPLv3 | medium |
 | **7** | **WonderLantern/zf-qemu** — https://github.com/WonderLantern/zf-qemu | `sources\WonderLantern_zf-qemu` | A new machine (Zf C3.01, EXPEED 7) with a browser console; devices from the Z9/Z6III/ZR work — a cross-check with our z63/zr copies and an extra source of device roles | medium |

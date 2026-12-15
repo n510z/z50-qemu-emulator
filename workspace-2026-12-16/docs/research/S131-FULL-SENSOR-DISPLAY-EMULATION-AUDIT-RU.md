@@ -284,9 +284,9 @@ Host encoder нельзя считать моделью пределов Nikon: 
 | Этап | Файлы/направление | Критерий выхода |
 |---|---|---|
 | E0: воспроизводимость и ошибка T1/T2 | Python deps, QEMU binary/hash, firmware/hash, модели, входные фикстуры; `z50_v6_isp_t2_out_width` | Один manifest воспроизводит прогон; S131 не получает ложный stuck из-за чтения e70 вместо e7c |
-| E1: LCD | `prepare_z50.py`, upstream display template, `qemu/nikon-z50-display.c`, display tests | Source ROI/destination scale реально влияют на изображение, overlay независим |
-| E2: источник и память | `models/nikon-z50-frame-device.h` | Внешняя последовательность и генератор, frame ID, strides/banks; хвост сохраняется |
-| E3: T1/T2/границы | `models/nikon-z50-v6-models.h`, `test_open_gate_s131.py`, `final_scaler_model.py` | Координаты и поддержка фильтра проверяются отдельно; S128 не получает ложный hardware-clean |
+| E1: LCD | `prepare_z50.py`, upstream display template, [`qemu/nikon-z50-display.c`](../../emulator/qemu/nikon-z50-display.c), display tests | Source ROI/destination scale реально влияют на изображение, overlay независим |
+| E2: источник и память | [`models/nikon-z50-frame-device.h`](../../emulator/models/nikon-z50-frame-device.h) | Внешняя последовательность и генератор, frame ID, strides/banks; хвост сохраняется |
+| E3: T1/T2/границы | [`models/nikon-z50-v6-models.h`](../../emulator/models/nikon-z50-v6-models.h), `test_open_gate_s131.py`, `final_scaler_model.py` | Координаты и поддержка фильтра проверяются отдельно; S128 не получает ложный hardware-clean |
 | E4: IMP/пирамида/scaler | Новая пиксельная модель вместо одного completion; `pyramid_contract.py`, job route probes | В реальных буферах проявляются неверные stride и crop; восстановленный job потребляет их |
 | E5: StartLV/IRQ | `lv_step46_probe.py`, `lv_step46_runner.py`, очередь `0xc2188874`, setter `0x10193966` | Стабильный boot без abort; естественный completion; без ручной установки guest status |
 | E6: codec/muxer/SD | H.264 MMIO backend, recording lab, native SD | Закрытый guest MOV с декодируемыми кадрами, stop/restart/drain |

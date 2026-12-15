@@ -27,10 +27,10 @@
 
 | Файл | Что подтверждает |
 |---|---|
-| `reports/s169-evidence/01-liveview-stock.png` | Штатный Live View (`M`, `MF`, `1080p60`, `[🎥 17m16s]`, `AC`, движущееся 3:2 видео) |
-| `reports/s169-evidence/02-menu-playback-clean.png` | Реальное `PLAYBACK MENU` (`0xc1833138`) с **нулевым** просвечиванием Live View |
-| `reports/s169-evidence/03-menu-photo-shooting-clean.png` | Реальное `PHOTO SHOOTING MENU` после навигации `LEFT → DOWN` (`Storage folder NZ_50`, `File naming DSC`, `DX`, `NORM`, `14-bit`) |
-| `reports/s169-evidence/04-mov-1080p-colorbars-frame0.png` | Первый кадр, декодированный `ffmpeg` из реального `DSC_0001_1080p_colorbars.MOV` — чёткие 8 SMPTE-полос + маркерные шашки |
+| [`reports/s169-evidence/01-liveview-stock.png`](reports/s169-evidence/01-liveview-stock.png) | Штатный Live View (`M`, `MF`, `1080p60`, `[🎥 17m16s]`, `AC`, движущееся 3:2 видео) |
+| [`reports/s169-evidence/02-menu-playback-clean.png`](reports/s169-evidence/02-menu-playback-clean.png) | Реальное `PLAYBACK MENU` (`0xc1833138`) с **нулевым** просвечиванием Live View |
+| [`reports/s169-evidence/03-menu-photo-shooting-clean.png`](reports/s169-evidence/03-menu-photo-shooting-clean.png) | Реальное `PHOTO SHOOTING MENU` после навигации `LEFT → DOWN` (`Storage folder NZ_50`, `File naming DSC`, `DX`, `NORM`, `14-bit`) |
+| [`reports/s169-evidence/04-mov-1080p-colorbars-frame0.png`](reports/s169-evidence/04-mov-1080p-colorbars-frame0.png) | Первый кадр, декодированный `ffmpeg` из реального `DSC_0001_1080p_colorbars.MOV` — чёткие 8 SMPTE-полос + маркерные шашки |
 | `reports/s169-evidence/DSC_0001_1080p_colorbars.MOV` | **3 182 803 Б**, `1920×1080`, `29.97p`, `High@L4.0`, `IDR_PCM`, `qt  niko`, `ffprobe -v error`: 0 ошибок |
 | `reports/s169-evidence/DSC_0001_4k_stock_firmware.MOV` | **98 110 Б**, `3840×2160` (4K), `29.97p`, `High@L5.1`, 30 кадров, `qt  niko`, `ffprobe -v error`: 0 ошибок |
 | `reports/s169-evidence/DSC_0001_opengate_s144_3216x2160.MOV` | **87 580 Б**, **`3216×2160` (3:2 Open Gate S144)**, `29.97p`, `High@L5.1`, 30 кадров, `qt  niko`, `ffprobe -v error`: 0 ошибок |
@@ -62,4 +62,4 @@ python emulator\record_mov_demo.py --preset opengate-s144 --output C:\tmp\demo_o
 
 1. **Автономный старт записи по физической кнопке `REC` из `APPLV`:** нажатие `REC` доставляется в `APPLV` (`0xc1824ef8`), но пока уходит в ветку фото-режима (`0x10337d88` / `f2`), так как `capture_frame_code` (`0xc18c05fb`) остаётся `2` (`photo_lv_full_decimated`), а не видео-LV (`[6..23, 33..38]`). Для автономной записи по кнопке `REC` нужно перевести физический переключатель Photo/Movie в `KEY_STORE` и провести `StartLV` → `0x1013bfcd(op=1)` (`movie_prepare_state 0xc18c0609 = 1`).
 2. **4K `IDR_PCM` > 8 МБ в одном GOP:** одиночный несжатый 4K `IDR_PCM` кадр занимает `12.5 МБ`, что превышает размер одного 8-МБ потокового слота `MOVFS_R` (`kind=4 = 11 × 8 МБ`). Поэтому 1080p `IDR_PCM` (`3.15 МБ < 8 МБ`) пишется целиком без сжатия, а 4K и Open Gate 3216×2160 пишутся в режиме `Z50_H264_COMPACT=1` (`IDR_DC`, ~27–32 КБ/кадр). При желании получить 4K-кадры с цветным рисунком внутри `< 8 МБ` достаточно добавить в `nikon-z50-h264.h` реальное DC-кодирование (`Intra16x16` DC-коэффициенты из средних яркостей 16×16 блоков входного YUV) — это займёт ~60 КБ/кадр вместо 12.5 МБ!
-3. **Подробный журнал фактов и опровергнутых гипотез:** `Z:\proshivka\open+lut\05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`.
+3. **Подробный журнал фактов и опровергнутых гипотез:** [`Z:\proshivka\open+lut\05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/docs/dec2026/05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md).

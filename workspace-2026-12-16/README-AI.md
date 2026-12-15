@@ -1,19 +1,19 @@
 # Набор: эмулятор Nikon Z50 + документация (для ИИ и разработчика)
 
-Начинать с **`TZ-EMULATOR-RU.md`**: что работает, что нет, задачи и критерии
-приёмки. Затем `docs/AGENTS.md` (правила проекта и хронология сборок) и
-`docs/research/Z50-FIRMWARE-MANUAL-RU.md`.
+Начинать с **[`TZ-EMULATOR-RU.md`](TZ-EMULATOR-RU.md)**: что работает, что нет, задачи и критерии
+приёмки. Затем [`docs/AGENTS.md`](docs/AGENTS.md) (правила проекта и хронология сборок) и
+[`docs/research/Z50-FIRMWARE-MANUAL-RU.md`](docs/research/Z50-FIRMWARE-MANUAL-RU.md).
 
 | Папка | Содержимое |
 |---|---|
-| `emulator/` | Генератор QEMU-машины `prepare_z50.py`, сгенерированный `qemu/nikon-z50-*.c/h`, скрипт сборки, Python-обвязка, стенды и тесты |
+| [`emulator/`](emulator/) | Генератор QEMU-машины [`prepare_z50.py`](emulator/prepare_z50.py), сгенерированный `qemu/nikon-z50-*.c/h`, скрипт сборки, Python-обвязка, стенды и тесты |
 | `upstream/z30-qemu/` | Исходная модель Z30 (WonderLantern), из которой генерируется Z50; нужна генератору |
 | `upstream/z6-qemu/` | Модель Z6 (тот же EXPEED 6) с непрерывным LV: SDES/RAW/ISP/LCD — образец для задач Т1–Т4 |
-| `tools/` | Сборщики экспериментальных EG, декодеры логов камеры, анализ роликов, экспорт Ghidra |
-| `docs/` | Вся документация по камере, прошивке, T-Kernel, open gate; карта видеотракта |
-| `hardware-evidence/camera/` | Расшифрованные логи и анализ роликов с настоящей камеры |
-| `hardware-evidence/emulator/` | Отчёты последних проверок в эмуляторе |
-| `MANIFEST.json` | Список файлов с SHA-256 |
+| [`tools/`](tools/) | Сборщики экспериментальных EG, декодеры логов камеры, анализ роликов, экспорт Ghidra |
+| [`docs/`](docs/) | Вся документация по камере, прошивке, T-Kernel, open gate; карта видеотракта |
+| [`hardware-evidence/camera/`](hardware-evidence/camera/) | Расшифрованные логи и анализ роликов с настоящей камеры |
+| [`hardware-evidence/emulator/`](hardware-evidence/emulator/) | Отчёты последних проверок в эмуляторе |
+| [`MANIFEST.json`](MANIFEST.json) | Список файлов с SHA-256 |
 
 Не включено (большое или чужое): исходники и сборка QEMU 10.2.4 (скачиваются,
 см. `emulator/fetch_packages.py`, `emulator/build-windows.sh`), образы SD,

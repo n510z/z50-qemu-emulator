@@ -1,6 +1,6 @@
 # S229. Состояние Z50 после DSC_0049
 
-15 декабря 2026. Полная передача с картой исходников, логов и результатов (`../open+lut/17-Z50-AUDIT-STOCK-4176-40P-S227-RU.md`) · Исследование S229 (`../open+lut/19-Z50-S229-OPEN-GATE-RU.md`) · [Проверка шести MOV](reports/s227-evidence/handoff-mov-check.json).
+15 декабря 2026. Полная передача с картой исходников, логов и результатов ([`../open+lut/17-Z50-AUDIT-STOCK-4176-40P-S227-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/docs/dec2026/17-Z50-AUDIT-STOCK-4176-40P-S227-RU.md)) · Исследование S229 ([`../open+lut/19-Z50-S229-OPEN-GATE-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/docs/dec2026/19-Z50-S229-OPEN-GATE-RU.md)) · [Проверка шести MOV](reports/s227-evidence/handoff-mov-check.json).
 
 На камере Guard 3840×2560 25p записан дважды. 4096×2304 25p и 4096×2560 25p также дали читаемые оригиналы. У второго 4096×2560 уже перед STOP было rec=2. Команда вернула 0xa004, файл декодируется полностью. 4224×2816 повреждён в начале потока. Для 4176×2784 25p и UHD 40p аппаратного подтверждения нет.
 

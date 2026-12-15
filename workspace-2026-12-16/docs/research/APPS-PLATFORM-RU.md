@@ -7,7 +7,7 @@
 Дополнение 2026-11-13: владелец сообщил 2026-11-12, что «Змейка без камеры» и эмулятор NES на камере
 работают (без подробностей о скорости и о нажатиях, накопившихся за время игры). Пометки «на камере
 не проверено» ниже относятся к состоянию до этого сообщения. Сводка «что работает, что нет» —
-`firewere/docs/TKERNEL2-MANUAL-RU.md` §17; правила SMP и уроки из курсов TRON — там же, §16 и §18.
+[`firewere/docs/TKERNEL2-MANUAL-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §17; правила SMP и уроки из курсов TRON — там же, §16 и §18.
 
 Дополнение 2026-11-13 (S142): в эмуляторе NES появились список игр с карты, настройки, звук
 (раздел 7), в `z50.h` — список файлов папки и запись файла, новые заголовки `z50_text.h` (текст на
@@ -77,14 +77,14 @@
 | Что | Как | Класс |
 |---|---|---|
 | Все кнопки | `z50_keys(api)` → маска `Z50_*` | стрелки, OK, MENU [К]; остальные [S] |
-| Время | `z50_ms()` — миллисекунды от включения (`tk_get_otm 0x10036174`) | [Q] `reports/s140/api-probe.json`: за ожидание 400 мс часы ушли на 401 |
+| Время | `z50_ms()` — миллисекунды от включения (`tk_get_otm 0x10036174`) | [Q] [`reports/s140/api-probe.json`](../../reports/s140/api-probe.json): за ожидание 400 мс часы ушли на 401 |
 | Чтение файла | `z50_open_read`, `z50_read` (в память из `malloc`, по 16 КБ) | вызов `0x102e37b8` [Q], им же загрузчик читает приложение [К] |
 | Экран | `z50_osd`, `z50_osd_flush`, `z50_yuv_pair`, `z50_osd_save/restore` | формат [К] по «Змейке» |
-| Остановка интерфейса камеры | `ui_suspend`, `ui_resume` (`exclusive.h`) | вызовы ядра [Q]; на камере работает [К] (S140) |
-| Запись файла целиком | `z50_save(api, путь, данные, длина)` (режим открытия 0x301) | вызовы [К] S20; из приложения [Q] `reports/s142/audio-message-probe.json` |
-| Список файлов папки | `z50_list(папка, функция)` — вызов `0x102e38ba(папка, 0x27, функция)` | [Q] `reports/s142/dir-probe.json` |
-| Текст на экране | `z50_text.h`: `text_line`, свой шрифт 5×7, клетка 24×32, 30×15 знаков | [U] |
-| Звук | `z50_audio.h`: `audio_start`, `audio_feed`, `audio_volume`, `audio_stop` | путь сообщений [Q]; звук на камере [?] |
+| Остановка интерфейса камеры | `ui_suspend`, `ui_resume` ([`exclusive.h`](../../tools/nka/exclusive.h)) | вызовы ядра [Q]; на камере работает [К] (S140) |
+| Запись файла целиком | `z50_save(api, путь, данные, длина)` (режим открытия 0x301) | вызовы [К] S20; из приложения [Q] [`reports/s142/audio-message-probe.json`](../../reports/s142/audio-message-probe.json) |
+| Список файлов папки | `z50_list(папка, функция)` — вызов `0x102e38ba(папка, 0x27, функция)` | [Q] [`reports/s142/dir-probe.json`](../../reports/s142/dir-probe.json) |
+| Текст на экране | [`z50_text.h`](../../tools/nka/z50_text.h): `text_line`, свой шрифт 5×7, клетка 24×32, 30×15 знаков | [U] |
+| Звук | [`z50_audio.h`](../../tools/nka/z50_audio.h): `audio_start`, `audio_feed`, `audio_volume`, `audio_stop` | путь сообщений [Q]; звук на камере [?] |
 
 **Список файлов.** Функция получает каждую запись папки (0x220 байт): `+0` имя `NAME.EXT` с нулём в
 конце, `+0x20e` атрибуты (0x10 — папка), `+0x218` размер; возвращает 0, чтобы продолжить. Вызов
@@ -214,14 +214,14 @@ Play в кадр кнопок не попадает (приходит как с�
   выключенных каналах, счётчик длительности, прерывание счётчика кадров. `--wav папка` — послушать.
 - **Приложение целиком** в Unicorn (`emulator/test_apps_s142.py`, 9 тестов): надписи экранов
   читаются обратно через шрифт; список отсортирован, папки и чужие файлы отсеяны; настройки
-  пишутся только при изменении; игра, пауза, выход; звук — см. `AUDIO-STACK-RU.md` §7.
+  пишутся только при изменении; игра, пауза, выход; звук — см. [`AUDIO-STACK-RU.md`](AUDIO-STACK-RU.md) §7.
 - **Нагрузка**: 3,73 млн команд ARM на кадр без звука, 4,10 млн со звуком (+10 %,
   `emulator/nes_cost_probe_s142.py`). S140 с той же нагрузкой без звука на камере работает.
 
 Чего нет:
 
 - Игры с длинными именами видны под короткими (`SUPERM~1.NES`). Русских надписей нет.
-- **Геймпад** (USB или Bluetooth) не сделан, см. `AUDIO-STACK-RU.md` §8.
+- **Геймпад** (USB или Bluetooth) не сделан, см. [`AUDIO-STACK-RU.md`](AUDIO-STACK-RU.md) §8.
 - На камере не проверены: звук, список файлов, чтение файла игры при остановленном интерфейсе,
   запись двух файлов, кнопки +/- и корзина.
 - Настоящая игра по-прежнему не запускалась мной (файла нет): её можно прогнать на ПК,
@@ -258,16 +258,16 @@ Play в кадр кнопок не попадает (приходит как с�
 
 | Файл | Что |
 |---|---|
-| `tools/nka/z50.h`, `exclusive.h` | помощники приложений |
-| `tools/nka/snake_x.c` | «Змейка без камеры» → `output/apps/s140/SNAKE-X.NKA` (sha `659d65c1…`) |
+| [`tools/nka/z50.h`](../../tools/nka/z50.h), [`exclusive.h`](../../tools/nka/exclusive.h) | помощники приложений |
+| [`tools/nka/snake_x.c`](../../tools/nka/snake_x.c) | «Змейка без камеры» → `output/apps/s140/SNAKE-X.NKA` (sha `659d65c1…`) |
 | `tools/nka/nes/*` | ядро NES, приложение, эталон 6502, тестовый картридж, тесты → `NES.NKA` (sha `82a7c208…`) |
-| `tools/nka/sustest.c`, `output/diag-s140-api/` | проба ядра для QEMU (не для камеры) |
-| `tools/z50_keycodec.py` | карта кнопок из штатного разборщика |
-| `tools/nka/z50_text.h`, `z50_audio.h` | текст на экране, звук (S142) |
+| [`tools/nka/sustest.c`](../../tools/nka/sustest.c), `output/diag-s140-api/` | проба ядра для QEMU (не для камеры) |
+| [`tools/z50_keycodec.py`](../../tools/z50_keycodec.py) | карта кнопок из штатного разборщика |
+| [`tools/nka/z50_text.h`](../../tools/nka/z50_text.h), [`z50_audio.h`](../../tools/nka/z50_audio.h) | текст на экране, звук (S142) |
 | `output/apps/s142/NES.NKA` | NES со списком игр, настройками и звуком (sha `9de06106…`), на камере не проверен |
-| `tools/nka/dirtest.c`, `audtest.c`, `tools/build_diag_s142_dir.py`, `output/diag-s142-dir`, `-aud` | пробы для QEMU (не для камеры) |
-| `emulator/test_apps_s142.py`, `emulator/nes_cost_probe_s142.py`, `tools/nka/nes/test_nes_sound.py` | тесты S142 |
-| `reports/s142/dir-probe.json`, `reports/s142/audio-message-probe.json` | отчёты QEMU S142 |
+| [`tools/nka/dirtest.c`](../../tools/nka/dirtest.c), [`audtest.c`](../../tools/nka/audtest.c), [`tools/build_diag_s142_dir.py`](../../tools/build_diag_s142_dir.py), `output/diag-s142-dir`, `-aud` | пробы для QEMU (не для камеры) |
+| [`emulator/test_apps_s142.py`](../../emulator/test_apps_s142.py), [`emulator/nes_cost_probe_s142.py`](../../emulator/nes_cost_probe_s142.py), [`tools/nka/nes/test_nes_sound.py`](../../tools/nka/nes/test_nes_sound.py) | тесты S142 |
+| [`reports/s142/dir-probe.json`](../../reports/s142/dir-probe.json), [`reports/s142/audio-message-probe.json`](../../reports/s142/audio-message-probe.json) | отчёты QEMU S142 |
 | `output/apps/s140/nka-src-s140.zip` | исходники приложений в состоянии S140 |
-| `emulator/test_apps_s140.py`, `emulator/nes_cost_probe.py`, `emulator/slow_host.py`, `emulator/tm_exit_probe.py` | тесты и пробы |
-| `reports/s139/sus-probe-r2.json`, `reports/s140/api-probe.json`, `reports/s140/keymap-codec.json` | отчёты |
+| [`emulator/test_apps_s140.py`](../../emulator/test_apps_s140.py), [`emulator/nes_cost_probe.py`](../../emulator/nes_cost_probe.py), [`emulator/slow_host.py`](../../emulator/slow_host.py), [`emulator/tm_exit_probe.py`](../../emulator/tm_exit_probe.py) | тесты и пробы |
+| [`reports/s139/sus-probe-r2.json`](../../reports/s139/sus-probe-r2.json), [`reports/s140/api-probe.json`](../../reports/s140/api-probe.json), [`reports/s140/keymap-codec.json`](../../reports/s140/keymap-codec.json) | отчёты |

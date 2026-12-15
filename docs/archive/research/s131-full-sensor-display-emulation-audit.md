@@ -33,7 +33,7 @@ The documents differ in age. For example, the README still names S107/S108 as cu
 
 ## 3. What S131 actually delivers
 
-According to S131-RU.md (document not included), §8:
+According to [S131-RU.md](../../../workspace-2026-12-16/docs/research/S131-RU.md) (document not included), §8:
 
 | Parameter | Confirmation and limit of the output |
 |---|---|
@@ -288,9 +288,9 @@ Acceptance of the full mode: the file is extracted from the virtual FAT, decoded
 | Stage | Files/direction | Exit criterion |
 |---|---|---|
 | E0: reproducibility and the T1/T2 error | Python deps, QEMU binary/hash, firmware/hash, models, input fixtures; `z50_v6_isp_t2_out_width` | One manifest reproduces the run; S131 no longer gets a false stuck because e70 is read instead of e7c |
-| E1: LCD | `prepare_z50.py`, upstream display template, `qemu/nikon-z50-display.c`, display tests | Source ROI/destination scale really affect the image, the overlay is independent |
-| E2: source and memory | `models/nikon-z50-frame-device.h` | External sequence and generator, frame ID, strides/banks; the tail is preserved |
-| E3: T1/T2/boundaries | `models/nikon-z50-v6-models.h`, `test_open_gate_s131.py`, `final_scaler_model.py` | Coordinates and filter support are checked separately; S128 does not get a false hardware-clean |
+| E1: LCD | `prepare_z50.py`, upstream display template, [`qemu/nikon-z50-display.c`](../../../workspace-2026-12-16/emulator/qemu/nikon-z50-display.c), display tests | Source ROI/destination scale really affect the image, the overlay is independent |
+| E2: source and memory | [`models/nikon-z50-frame-device.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-frame-device.h) | External sequence and generator, frame ID, strides/banks; the tail is preserved |
+| E3: T1/T2/boundaries | [`models/nikon-z50-v6-models.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-v6-models.h), `test_open_gate_s131.py`, `final_scaler_model.py` | Coordinates and filter support are checked separately; S128 does not get a false hardware-clean |
 | E4: IMP/pyramid/scaler | A new pixel model instead of a single completion; `pyramid_contract.py`, job route probes | Wrong strides and crops show up in the real buffers; the recovered job consumes them |
 | E5: StartLV/IRQ | `lv_step46_probe.py`, `lv_step46_runner.py`, the queue `0xc2188874`, setter `0x10193966` | Stable boot without abort; natural completion; without manually setting the guest status |
 | E6: codec/muxer/SD | H.264 MMIO backend, recording lab, native SD | A closed guest MOV with decodable frames, stop/restart/drain |

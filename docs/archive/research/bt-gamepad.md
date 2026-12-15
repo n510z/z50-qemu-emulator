@@ -73,8 +73,8 @@ stack log of 128 entries.
 ## 5. Checks
 | Check | Result |
 |---|---|
-| `emulator/test_hidh926.py` (stock ARM926 + HIDH926 in Unicorn, the real L2CAP_RegisterPsm) | 6/6: commands and reply, the order of the stack calls, the address, the channels up to READY, the reports, the log through the substituted BL |
-| `emulator/test_apps_s145.py` (NES on the Cortex-A7 + the ARM926 from the memory written by the application) | 5/5: a saved gamepad → connection → training → play (the sprite moved) → pause SELECT+START; search/selection/pairing question; refusal with a running ARM926 (nothing written); an old NCF1 |
+| [`emulator/test_hidh926.py`](../../../workspace-2026-12-16/emulator/test_hidh926.py) (stock ARM926 + HIDH926 in Unicorn, the real L2CAP_RegisterPsm) | 6/6: commands and reply, the order of the stack calls, the address, the channels up to READY, the reports, the log through the substituted BL |
+| [`emulator/test_apps_s145.py`](../../../workspace-2026-12-16/emulator/test_apps_s145.py) (NES on the Cortex-A7 + the ARM926 from the memory written by the application) | 5/5: a saved gamepad → connection → training → play (the sprite moved) → pause SELECT+START; search/selection/pairing question; refusal with a running ARM926 (nothing written); an old NCF1 |
 | `test_apps_s142.py` (now on the saved S142), `test_apps_s140.py` | 9/9, 4/4 |
 Not verified: the radio, pairing, the real CMGR/L2CAP, the format of the Pro 2 reports, whether
 the free PSM slot is enough

@@ -214,7 +214,7 @@ MCU is the bottleneck). The run was stopped by hand after 4 s — EG simply wait
 
 ### 8.1 Three model bugs, not firmware bugs
 
-| Symptom | Cause | Fix (`tools/s164-exmcu/ex_mcu.py`) |
+| Symptom | Cause | Fix ([`tools/s164-exmcu/ex_mcu.py`](../workspace-2026-12-16/emulator/tools/s164-exmcu/ex_mcu.py)) |
 |---|---|---|
 | POWER-ON waits on a timer with `Instance=0` | the "PMIC check" `0x0802E3E8`, which S164 substituted (`--skip-pmic`), actually **initialises TIM10** (`0x40014800`, PSC 0x31, ARR 0xFFFF, OC, IRQ26) for the power-on delays | the substitution removed; the function passes on its own and returns 1 |
 | The "power OK" pin poll `0x0802E05C` (50 measurements in a row every 10 ticks) never reaches 50 | the model's timer CNT jumped once per 1 ms | CNT grows by 1 on every read inside the ms (not beyond the ms step) |
@@ -260,7 +260,7 @@ Run: `tools/s164-exmcu/run_cosim.sh VIRT_SECONDS TAG` → `emulator/reports/boot
 
 ## Provenance
 
-- workspace: `Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md` — this document (the original, 2026-11-20).
+- workspace: [`Z:\proshivka\mv10\docs\33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/33-EXMCU-COSIM-I-SVODKA-29-30-32-RU.md) — this document (the original, 2026-11-20).
 - workspace: `Z:\proshivka\mv10\tmp\exemu\`, `Z:\proshivka\mv10\tmp\exemu2\` — Unicorn runs of the EX MCU.
 - workspace: `Z:\proshivka\emulator\emulator\prepare_z50.py`, `Z:\proshivka\emulator\emulator\tools\s164-exmcu\` — the overlay generator and the S164/S165 co-simulation tools.
 - workspace: `Z:\proshivka\emulator\reports\` — the S164/S165 run reports (curated copies: [../reports/](../reports)).
@@ -269,12 +269,12 @@ Document numbers in the text (the source tree's numbering):
 
 | Number | Source file | In the collection |
 |---|---|---|
-| doc 18 | `Z:\proshivka\mv10\docs\18-EXMCU-POWER-RU.md` | document not included |
-| doc 21 | `Z:\proshivka\mv10\docs\21-EMULATOR-BOOT-CHAIN-RU.md` | document not included |
-| doc 24 | `Z:\proshivka\mv10\docs\24-GITHUB-EMULATOR-OPENGATE-S161-RU.md` | document not included |
-| doc 25 | `Z:\proshivka\mv10\docs\25-OPEN-GATE-TALL-CLEAN-RU.md` | document not included |
-| doc 28 | `Z:\proshivka\mv10\docs\28-ITOG-20-11-I-VOPROSY-RU.md` | document not included |
-| doc 29 | `Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md` | [pdaf-row-limit-dossier (Russian)](https://github.com/n510z/z50-open-gate/blob/main/docs/pdaf-row-limit-dossier.md) |
-| doc 30 | `Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md` | [patents-expeed-dossier (Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/research/patents-expeed-dossier.md) |
-| doc 32 | `Z:\proshivka\mv10\docs\32-SAPP-FW-SIGNING-SERVICE-RU.md` | [fw-signing-service (Russian)](https://github.com/n510z/z50-sapp/blob/main/docs/fw-signing-service.md) |
+| doc 18 | [`Z:\proshivka\mv10\docs\18-EXMCU-POWER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/18-EXMCU-POWER-RU.md) | document not included |
+| doc 21 | [`Z:\proshivka\mv10\docs\21-EMULATOR-BOOT-CHAIN-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/21-EMULATOR-BOOT-CHAIN-RU.md) | document not included |
+| doc 24 | [`Z:\proshivka\mv10\docs\24-GITHUB-EMULATOR-OPENGATE-S161-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/24-GITHUB-EMULATOR-OPENGATE-S161-RU.md) | document not included |
+| doc 25 | [`Z:\proshivka\mv10\docs\25-OPEN-GATE-TALL-CLEAN-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/25-OPEN-GATE-TALL-CLEAN-RU.md) | document not included |
+| doc 28 | [`Z:\proshivka\mv10\docs\28-ITOG-20-11-I-VOPROSY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/28-ITOG-20-11-I-VOPROSY-RU.md) | document not included |
+| doc 29 | [`Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/29-PDAF-ROW-LIMIT-DOSSIER-RU.md) | [pdaf-row-limit-dossier (Russian)](https://github.com/n510z/z50-open-gate/blob/main/docs/pdaf-row-limit-dossier.md) |
+| doc 30 | [`Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/30-PATENTS-EXPEED-DOSSIER-RU.md) | [patents-expeed-dossier (Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/research/patents-expeed-dossier.md) |
+| doc 32 | [`Z:\proshivka\mv10\docs\32-SAPP-FW-SIGNING-SERVICE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md) | [fw-signing-service (Russian)](https://github.com/n510z/z50-sapp/blob/main/docs/fw-signing-service.md) |
 

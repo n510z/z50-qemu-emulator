@@ -14,23 +14,23 @@ folder — to show exactly the scripts that produced the
 
 | Script | Origin (working kit) | Purpose |
 |---|---|---|
-| `boot_health.py` | `emulator/emulator/` | the autonomous boot check: checkpoint `0x10035708`, samples every N seconds, honest milestones, firmware/QEMU hashes in the report |
-| `boot_z50.py` | `emulator/emulator/` | launching QEMU with the camera profile (IMAGES, sd_arguments, make_output); dependencies: session_z50, run_evidence, z50_addresses |
-| `session_z50.py`, `z50_input.py` | `emulator/emulator/` | the session harness (the QEMU window, audit, the card copy) and the native MCU input (keys, power_state, lcd) |
-| `bootlog_qemu.py` | `emulator/emulator/` | QEMU log parsing |
-| `emu_watch.py` | `isledovania/2026-11-24-socionext-lcd/a2-emulator/src/` | the working driver of the latest research series (November–December 2026): lens-ack + NOR + paired TG + card `snapshot=on`, LCD frames to PPM, a scheduled key press, the recorder |
-| `emurec.py` | `isledovania/2026-11-24-socionext-lcd/main/emu-video/` | the PPM→MP4 recorder (`--watch gui-latest.ppm`, segments, `--idle`); do not kill it — the moov atom is lost |
-| `create_sd.py` | `emulator/emulator/` | a 512 MiB MBR/FAT32 card (does not overwrite an existing file) |
-| `fetch_packages.py` | `emulator/emulator/` | downloading QEMU 10.2.4 / dependencies with hash checks |
+| [`boot_health.py`](boot_health.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | the autonomous boot check: checkpoint `0x10035708`, samples every N seconds, honest milestones, firmware/QEMU hashes in the report |
+| [`boot_z50.py`](boot_z50.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | launching QEMU with the camera profile (IMAGES, sd_arguments, make_output); dependencies: session_z50, run_evidence, z50_addresses |
+| [`session_z50.py`](session_z50.py), [`z50_input.py`](z50_input.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | the session harness (the QEMU window, audit, the card copy) and the native MCU input (keys, power_state, lcd) |
+| [`bootlog_qemu.py`](bootlog_qemu.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | QEMU log parsing |
+| [`emu_watch.py`](emu_watch.py) | [`isledovania/2026-11-24-socionext-lcd/a2-emulator/src/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a2-emulator/src) | the working driver of the latest research series (November–December 2026): lens-ack + NOR + paired TG + card `snapshot=on`, LCD frames to PPM, a scheduled key press, the recorder |
+| [`emurec.py`](emurec.py) | [`isledovania/2026-11-24-socionext-lcd/main/emu-video/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/main/emu-video) | the PPM→MP4 recorder (`--watch gui-latest.ppm`, segments, `--idle`); do not kill it — the moov atom is lost |
+| [`create_sd.py`](create_sd.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | a 512 MiB MBR/FAT32 card (does not overwrite an existing file) |
+| [`fetch_packages.py`](fetch_packages.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | downloading QEMU 10.2.4 / dependencies with hash checks |
 
 ## Building QEMU and EG
 
 | Script | Origin (working kit) | Purpose |
 |---|---|---|
-| `prepare_z50.py` | `emulator/emulator/` | **the Z50 model generator**: emits the [patches/qemu-overlay/](../patches/qemu-overlay) overlay from the upstream z30; all model changes go here only |
-| `build-windows.sh` | `emulator/emulator/` | configure + ninja → `qemu-system-arm.exe` ([docs/build.md](../docs/build.md)) |
-| `build_safe.py` | `emulator/tools/` | the "safe ladder" of EG builds S0–S14 (table data only, step by step; CRC and reversibility checks; camera-verified S5/S11/S13) |
-| `build_z50.py`, `build_video_v2.py`, `build_video_v7.py` | `emulator/tools/` | dependencies of `build_safe.py`: the EG base, video mode tables, rules/gates |
+| [`prepare_z50.py`](prepare_z50.py) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | **the Z50 model generator**: emits the [patches/qemu-overlay/](../patches/qemu-overlay) overlay from the upstream z30; all model changes go here only |
+| [`build-windows.sh`](build-windows.sh) | [`emulator/emulator/`](../workspace-2026-12-16/emulator/) | configure + ninja → `qemu-system-arm.exe` ([docs/build.md](../docs/build.md)) |
+| [`build_safe.py`](build_safe.py) | [`emulator/tools/`](../workspace-2026-12-16/tools/) | the "safe ladder" of EG builds S0–S14 (table data only, step by step; CRC and reversibility checks; camera-verified S5/S11/S13) |
+| [`build_z50.py`](build_z50.py), [`build_video_v2.py`](build_video_v2.py), [`build_video_v7.py`](build_video_v7.py) | [`emulator/tools/`](../workspace-2026-12-16/tools/) | dependencies of [`build_safe.py`](build_safe.py): the EG base, video mode tables, rules/gates |
 
 ## Dependencies
 

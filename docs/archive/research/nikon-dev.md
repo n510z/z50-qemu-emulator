@@ -61,7 +61,7 @@ so its claims are not counted as independent confirmation.
 * The SLVS-EC numbers (2304 Mbit/s, 6.53 µs per row), "SLog near 0x10052f49",
   `opengate-nraw` as an analog for EXPEED 6 — without verification on the Z50.
 * A web interface of the emulator with working LV for the Z50 — not so: our LV in QEMU
-  does not start (StartLV 0x1e), see `research/OPEN-GATE-RU.md` step 38.
+  does not start (StartLV 0x1e), see [`research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md) step 38.
 
 ## Detailed reading (31.10.2026, after S42)
 

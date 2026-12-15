@@ -73,7 +73,7 @@ OSD в стиле живого вида без диалога, но област
 | `[EMU]` | только модель: Unicorn / QEMU / стенд |
 | `[SYNTH]` | синтетические данные, не с камеры |
 | `[ARCH]` | повторно измерено по архивным данным (локальный тег отчёта s126) |
-| `[DATA]` | данные/фрагменты внешнего репозитория (локальные теги аудита источников, `docs/sources-audit/`) |
+| `[DATA]` | данные/фрагменты внешнего репозитория (локальные теги аудита источников, [`docs/sources-audit/`](docs/sources-audit/)) |
 | `[CODE-MODS]` | код модов прошивки во внешнем репозитории |
 | `[CODE-DOC]`, `[CODE/DOC]`, `[DOC/CODE]` | код и описание внешнего репозитория вместе |
 | `[CODE-LISTING]` | листинг кода внешнего репозитория |
@@ -85,7 +85,7 @@ OSD в стиле живого вида без диалога, но област
 |---|---|
 | [docs/setup.ru.md](docs/setup.ru.md) | Что нужно: upstream-исходники, тулчейн, прошивка EG, карта |
 | [docs/build.ru.md](docs/build.ru.md) | Рецепт сборки `qemu-system-arm.exe` (генератор + ninja) |
-| [docs/usage.ru.md](docs/usage.ru.md) | Рабочий рецепт запуска: `boot_health.py`, `emu_watch.py`, карта `snapshot=on` |
+| [docs/usage.ru.md](docs/usage.ru.md) | Рабочий рецепт запуска: [`boot_health.py`](tools/boot_health.py), [`emu_watch.py`](tools/emu_watch.py), карта `snapshot=on` |
 | [docs/capabilities-limits.ru.md](docs/capabilities-limits.ru.md) | Границы применимости, ловушка загрузчика, маска запрета записи |
 | [docs/sources-audit.ru.md](docs/sources-audit.ru.md) | Аудит внешних источников E1–E4: что взять из каждого форка |
 | [docs/upstream-repos.ru.md](docs/upstream-repos.ru.md) | Какие upstream-репозитории существуют и как их получить |
@@ -93,18 +93,18 @@ OSD в стиле живого вида без диалога, но област
 | [docs/exmcu-cosim.ru.md](docs/exmcu-cosim.ru.md) | Со-симуляция power MCU (STM32F407): что есть, план, мост QEMU↔MCU, итоги S164/S165 |
 | [docs/open-gate-compare.ru.md](docs/open-gate-compare.ru.md) | Камерные пробы open-gate 2026-11-05: переборы сетки/энкодера/фильтров, сравнения превью (результаты камеры, не эмулятора) |
 | [docs/workspace-map.ru.md](docs/workspace-map.ru.md) | Карта исходного рабочего пространства (пути оригиналов) |
-| [tools/](tools/README.ru.md) | `boot_health.py`, `emu_watch.py`, `build_safe.py`, генератор `prepare_z50.py` и обвязка |
+| [tools/](tools/README.ru.md) | [`boot_health.py`](tools/boot_health.py), [`emu_watch.py`](tools/emu_watch.py), [`build_safe.py`](tools/build_safe.py), генератор [`prepare_z50.py`](tools/prepare_z50.py) и обвязка |
 | [tools/lab/](tools/lab/README.ru.md) | Код: лаборатории, пробы и приёмочные тесты серии S13…S167 (290 файлов) + со-симуляция EX MCU S164–S165 |
 | [tools/s157-boot-chain/](tools/s157-boot-chain/README.ru.md) | Код: пробы и патч-сборщики цепочки загрузки S157–S160 (75 файлов) |
-| [patches/qemu-overlay/](patches/README.ru.md) | Оверлей модели Z50 поверх QEMU 10.2.4 (GPL-2.0+, наследие z30-qemu) |
+| [patches/qemu-overlay/](patches/qemu-overlay/) · [описание](patches/README.ru.md) | Оверлей модели Z50 поверх QEMU 10.2.4 (GPL-2.0+, наследие z30-qemu) |
 | [reports/](reports/README.ru.md) | Отчёты прогонов S157–S167 (boot-health, пробы, мост MCU) и камерные пробы [reports/open-gate/](reports/open-gate) как образцы доказательств |
-| `images/*.png` | Снимки экрана эмулятора 720×480: прогон S161b (2026-11-20), диалог ошибки и оверлей живого вида (сток C2.60, 2026-12-06) — показаны выше, в разделе «Состояние» |
-| [images/open-gate-compare/](docs/open-gate-compare.ru.md) | 4 изображения камерных сравнений серии open-gate (встроены с подписями в docs/open-gate-compare.ru.md) |
+| [`images/*.png`](images/) | Снимки экрана эмулятора 720×480: прогон S161b (2026-11-20), диалог ошибки и оверлей живого вида (сток C2.60, 2026-12-06) — показаны выше, в разделе «Состояние» |
+| [images/open-gate-compare/](images/open-gate-compare/) · [описание](docs/open-gate-compare.ru.md) | 4 изображения камерных сравнений серии open-gate (встроены с подписями в [docs/open-gate-compare.ru.md](docs/open-gate-compare.ru.md)) |
 | [hardware-evidence/](hardware-evidence/README.ru.md) | Снимки RAM камеры (батарея, датчик положения, ответы объектива) — входы моделей |
 | [docs/sources-audit/](docs/sources-audit) | Полные отчёты E1–E4 + итоговый аудит (первоисточники) |
 | [docs/archive/](docs/archive/README.ru.md) | Историческая документация проекта (RU/EN, как есть); необработанные журналы работы — дословные английские источники с полными русскими переводами |
 
-Папки `tools/lab/` и `tools/s157-boot-chain/` — исторические исследовательские
+Папки [`tools/lab/`](tools/lab/) и [`tools/s157-boot-chain/`](tools/s157-boot-chain/) — исторические исследовательские
 скрипты (пробы, лаборатории, тесты), записи того, как получен каждый результат
 серии; они не сопровождаются, а образы прошивок, которые части скриптов нужны,
 в репозиторий не входят — детали в README самих папок.
@@ -124,7 +124,7 @@ OSD в стиле живого вида без диалога, но област
    [patches/qemu-overlay/](patches/README.ru.md).
 2. `build-windows.sh` собирает `qemu-system-arm.exe` из upstream QEMU 10.2.4 —
    [docs/build.ru.md](docs/build.ru.md).
-3. `boot_health.py` / `emu_watch.py` запускают прошивку EG и пишут отчёт с
+3. `boot_health.py` / [`emu_watch.py`](tools/emu_watch.py) запускают прошивку EG и пишут отчёт с
    хешами входов и честным исходом — [docs/usage.ru.md](docs/usage.ru.md).
 
 Подготовка окружения (скачивание QEMU, тулчейн, прошивка, карта) —
@@ -140,11 +140,11 @@ python -I -B -X utf8 tools/boot_health.py --firmware <EG1630WO.BIN> \
 ```
 
 `EG1630WO.BIN` из комплекта эмулятора — модифицированная сборка [WO/S156](https://github.com/n510z/z50-sd-mods/blob/main/docs/20-Z50-SD-MENU-WS-HANDOFF-RU.md) (`39cbfe04…`, 31 429 678 байт). У исходного EG C2.60 другой SHA-256 (`57e834fa…`). В архиве слово «сток» для WO означает базу теста.
-`<sd-lab.img>` — образ виртуальной карты, создаётся `tools/create_sd.py`.
+`<sd-lab.img>` — образ виртуальной карты, создаётся [`tools/create_sd.py`](tools/create_sd.py).
 
 Критичные правила:
 
-1. **Один экземпляр QEMU за раз.** `emu_watch.py` сам отказывает, если QEMU уже
+1. **Один экземпляр QEMU за раз.** [`emu_watch.py`](tools/emu_watch.py) сам отказывает, если QEMU уже
    запущен; параллельные прогоны портят тайминг и исчерпывают RAM.
 2. **Каталог сессии — на локальном диске** (`Z50_SESSION_DIR`): на сетевом
    диске кадры перезаписываются каждые 100 мс и падают с `OSError 22`.
@@ -180,7 +180,7 @@ python -I -B -X utf8 tools/boot_health.py --firmware <EG1630WO.BIN> \
 - [OpenIPC/qemu-bench](https://github.com/OpenIPC/qemu-bench) — референс
   настоящего энкодера (план, шаг 3, не скачан).
 - [QEMU](https://www.qemu.org/) 10.2.4 — в репозиторий не входит, скачивается
-  (`tools/fetch_packages.py`), SHA-256 архива в [NOTICE.md](NOTICE.md).
+  ([`tools/fetch_packages.py`](tools/fetch_packages.py)), SHA-256 архива в [NOTICE.md](NOTICE.md).
 
 ## Лицензия и права
 
@@ -195,7 +195,7 @@ python -I -B -X utf8 tools/boot_health.py --firmware <EG1630WO.BIN> \
 
 - Файлы, у которых есть заголовок лицензии, сохраняют его. `SPDX-License-Identifier:
   GPL-2.0-or-later` несут 113 файлов: все файлы [patches/qemu-overlay/](patches/README.ru.md),
-  99 файлов `tools/lab/` и скрипты [tools/](tools/README.ru.md) `boot_health.py`, `boot_z50.py`,
+  99 файлов [`tools/lab/`](tools/lab/) и скрипты [tools/](tools/README.ru.md) `boot_health.py`, `boot_z50.py`,
   `prepare_z50.py`, `session_z50.py`, `z50_input.py`; заголовок совпадает с лицензией
   репозитория. Заголовки не добавлялись и не удалялись.
 
@@ -203,7 +203,7 @@ python -I -B -X utf8 tools/boot_health.py --firmware <EG1630WO.BIN> \
 
 | Файлы | Лицензия | Происхождение |
 | --- | --- | --- |
-| 85 файлов `tools/lab/` и шесть скриптов `tools/` (`build_safe.py`, `build_z50.py`, `build_video_v2.py`, `build_video_v7.py`, `create_sd.py`, `bootlog_qemu.py`) | GPL-3.0-or-later | собственные файлы этого репозитория, заголовки сохранены |
+| 85 файлов [`tools/lab/`](tools/lab/) и шесть скриптов [`tools/`](tools/) ([`build_safe.py`](tools/build_safe.py), [`build_z50.py`](tools/build_z50.py), [`build_video_v2.py`](tools/build_video_v2.py), [`build_video_v7.py`](tools/build_video_v7.py), [`create_sd.py`](tools/create_sd.py), [`bootlog_qemu.py`](tools/bootlog_qemu.py)) | GPL-3.0-or-later | собственные файлы этого репозитория, заголовки сохранены |
 
 - Сторонние компоненты (upstream QEMU, MSYS2, upstream-модели камер) сохраняют
   свои лицензии — см. [docs/upstream-repos.ru.md](docs/upstream-repos.ru.md),
@@ -218,9 +218,9 @@ python -I -B -X utf8 tools/boot_health.py --firmware <EG1630WO.BIN> \
 ## Первоисточники
 
 - workspace: `Z:\proshivka\emulator\` — рабочий набор эмулятора, источник этого репозитория (ноябрь 2026).
-- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\` — исходники рабочего драйвера экрана и рекордера (`emu_watch.py`, `emurec.py`).
+- workspace: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\` — исходники рабочего драйвера экрана и рекордера ([`emu_watch.py`](tools/emu_watch.py), [`emurec.py`](tools/emurec.py)).
 - workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — рабочая сборка WO/S156.
-- workspace: `Z:\proshivka\линукс\run-qemu.ps1` — скрипт qemu-ВМ ядра (репозиторий z50-linux).
+- workspace: [`Z:\proshivka\линукс\run-qemu.ps1`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/run-qemu.ps1) — скрипт qemu-ВМ ядра (репозиторий z50-linux).
 
 ## Обновление 16.12.2026
 

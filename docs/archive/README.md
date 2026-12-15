@@ -3,9 +3,9 @@
 [Русская версия](README.ru.md)
 
 The archive holds the historical primary sources of the Nikon Z50 firmware and
-emulator research. The documents in `project/`, `emulator/` and `docs/` are
+emulator research. The documents in [`project/`](project/), [`emulator/`](emulator/) and [`docs/`](docs/) are
 bilingual: the Russian version is the text of the primary source, the English
-version is its full translation. The raw work logs in `raw/` are the other way
+version is its full translation. The raw work logs in [`raw/`](raw/) are the other way
 round: verbatim English sources with full Russian translations. Paths inside the archival documents refer
 to the workspace and may be incomplete outside it. The current conclusions,
 consolidated in one place, are in the [project history](../history.md);

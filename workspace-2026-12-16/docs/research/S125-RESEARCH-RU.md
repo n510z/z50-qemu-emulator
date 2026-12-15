@@ -127,7 +127,7 @@ level1: 1504/208 = 7,230769231 = 94/13  → ×8 → 57,846154 буфера → 5
 | источник | период, строк | амплитуда |
 |---|---|---|
 | **предсказание** | **27,940003** | — |
-| [К] `DSC_0138-grid.json`, 2 ROI + 8 полос, 10 фитов | среднее **27,940702**, разброс 27,9386–27,9440 | 1,31–1,96 % |
+| [К] [`DSC_0138-grid.json`](../../reports/s125-research/clip-analysis/DSC_0138-grid.json), 2 ROI + 8 полос, 10 фитов | среднее **27,940702**, разброс 27,9386–27,9440 | 1,31–1,96 % |
 | [К] новый точный фит `DSC_0138.MOV` (сегодня), 3 ROI | 27,944 / 27,950 / 27,944 → **27,946** | 1,31 / 1,80 / 1,93 % |
 | [К] новый точный фит `DSC_0137.MOV` (T1 **3440**, сегодня), 3 ROI | 27,906 / 27,962 / 27,952 → **27,940** | 0,91 / 1,31 / 1,40 % |
 
@@ -155,7 +155,7 @@ level1: 1504/208 = 7,230769231 = 94/13  → ×8 → 57,846154 буфера → 5
 ### 2.3 Где именно ошибка в коде
 
 **Первопричина — клиент живых параметров.**
-[`emulator/tools/z50_usb/z50_params.py:87`](file:///\\vmware-host\Shared Folders\proshivka\emulator\tools\z50_usb\z50_params.py#L87):
+[`emulator/tools/z50_usb/z50_params.py:87`](../../tools/z50_usb/z50_params.py#L87):
 
 ```python
 w = width or struct.unpack_from('<H', t1, 0x170)[0]      # :55  w = выход T1
@@ -173,7 +173,7 @@ quarter=w//4 | (w//8) << 16,   # stock 1000/500 at resizer width 4000   # :87  �
 `--width 3446 --t2-width 4000 --buf-width 4000` даёт 861/430 против реальных 1000/500.
 
 **Распространение в запечённые сборки.**
-[`emulator/tools/build_open_gate_s122.py:57`](file:///\\vmware-host\Shared Folders\proshivka\emulator\tools\build_open_gate_s122.py#L57):
+[`emulator/tools/build_open_gate_s122.py:57`](../../tools/build_open_gate_s122.py#L57):
 `QUARTERS = ((0x113690e8, 861), (0x11369160, 430))`, докстрока «quarters 861/430 (= T1/4, T1/8)».
 Строки 73–75 **требуют** чтобы таблицы были именно 861/430. Та же формула в S94, S97, S108,
 S114-r1, S119. Проверено чтением реального ROM S122:
@@ -184,13 +184,13 @@ S114-r1, S119. Проверено чтением реального ROM S122:
 ```
 
 **Тест приёмки закрепляет баг как эталон.**
-[`emulator/emulator/test_open_gate_s94.py:48`](file:///\\vmware-host\Shared Folders\proshivka\emulator\emulator\test_open_gate_s94.py#L48):
+[`emulator/emulator/test_open_gate_s94.py:48`](../../emulator/test_open_gate_s94.py#L48):
 `self.assertEqual(quarter(self.image,2,2), 861)` и строка 49 `quarter(self.src,2,2) == 1000`.
 То есть «S94 меняет 1000 → 861» — это **ожидаемое проходящее поведение**. Пирамида приёмки
 прошла, потому что тест asserting неверный инвариант.
 
 **Хук S89 сам себя отключил в этой линейке.**
-[`emulator/tools/build_open_gate_s89.py:27`](file:///\\vmware-host\Shared Folders\proshivka\emulator\tools\build_open_gate_s89.py#L27):
+[`emulator/tools/build_open_gate_s89.py:27`](../../tools/build_open_gate_s89.py#L27):
 `movw r3,#1000; cmp r2,r3; bne stock`. Подмена срабатывает только если табличная ширина
 ровно 1000. S122 запекает 861 → `bne stock` всегда → `hit_quarter=0`. Это видно во **всех**
 архивных прогонах с обнулёнными полями, включая `t1w3440` с `flags=129` (0x81, FLAG_QUARTER
@@ -203,7 +203,7 @@ S89**. Докстрока обещает «width 500 by its high halfword», к�
 
 ### 2.4 Почему это не заметили раньше
 
-- Стандартный measuring-инструмент [`tools/z50_usb/grid_anatomy.py`](file:///\\vmware-host\Shared Folders\proshivka\emulator\tools\z50_usb\grid_anatomy.py)
+- Стандартный measuring-инструмент [`tools/z50_usb/grid_anatomy.py`](../../tools/z50_usb/grid_anatomy.py)
   сканирует период `np.arange(20, 40.01, 0.1)` — **шаг 0,1 строки**. Он физически не различает
   27,940 и 27,946 и не может подтвердить совпадение до 0,0007. Все прогоны поэтому читаются
   как «p28_period: 27.9» / «28.0».
@@ -214,7 +214,7 @@ S89**. Докстрока обещает «width 500 by its high halfword», к�
 
 ### 2.5 Решающая проверка, выполненная сегодня (без камеры)
 
-Единственный записанный контрпример — аддендум в `S122-CAMERA-RU.md`:
+Единственный записанный контрпример — аддендум в [`S122-CAMERA-RU.md`](S122-CAMERA-RU.md):
 «T1 3440 (T2 4000, четверти 860): принят, файл закрыт, сетка 0,875 при том же периоде 27,9».
 Если бы 860 действительно действовало, предсказание было бы **27,2415**, и гипотеза пала бы.
 
@@ -289,13 +289,13 @@ sha `e46d90ff…`) уже содержит рабочие хуки пирами�
 ## 3. Пробелы эмулятора
 
 ### 3.1 Нет модели финального скейлера — стадии, задающей геометрию кодека
-[`emulator/emulator/models/nikon-z50-v6-models.h`](file:///\\vmware-host\Shared Folders\proshivka\emulator\emulator\models\nikon-z50-v6-models.h)
+[`emulator/emulator/models/nikon-z50-v6-models.h`](../../emulator/models/nikon-z50-v6-models.h)
 (97 221 Б): поиск `scaler|10127c8e|1012a2d6|c18b6630|final_scale|post_imp|3976|2236` даёт
 **ровно одно** попадание (строка 1709, посторонний комментарий). Стадия, которая решает,
 какой растр уйдёт в кодер, не моделируется вообще. `downstream_contract_lab.py:66` честно
 перечисляет `'final scaler'` в `unexecuted`.
 
-При этом скалярный пробник [`tools/s125_scaler_probe.py`](file:///\\vmware-host\Shared Folders\proshivka\emulator\tools\s125_scaler_probe.py)
+При этом скалярный пробник [`tools/s125_scaler_probe.py`](../../tools/s125_scaler_probe.py)
 уже доказал нативно, что это **программируемый ресемплер**, а не обрезка:
 dst 3840 → hstep 1,0354156 (=3976/3840); dst 3248 → hstep **1,2241364** (=3976/3248),
 extent [3248,2160]. То есть модель можно построить по уже снятым 8 словам коэффициентов.
@@ -336,7 +336,7 @@ extent [3248,2160]. То есть модель можно построить п�
 для модели не существует.
 
 ### 3.5 grid_beat_lab моделирует не тот артефакт
-[`emulator/emulator/grid_beat_lab.py`](file:///\\vmware-host\Shared Folders\proshivka\emulator\emulator\grid_beat_lab.py)
+[`emulator/emulator/grid_beat_lab.py`](../../emulator/grid_beat_lab.py)
 (3902 Б) считает только `coded_period = 12*den/num * 2160/2236` → 7,14 / 7,71 / 8,27
 (PDAF-остаток). Доминантные **27,94 строки** он не моделирует вовсе; функция
 `horizontal_28_present(t1_out_width)` возвращает True при 3446 и называет период 28
@@ -456,7 +456,7 @@ T2 = 4000, 13/8, b=492             (закон бита 6 соблюдён)
 **Риск:** «Путь А» (S120 + глобальная подмена размера через `0x101e6118/6122`) уже дважды
 ронял USB сразу после старта записи [К]. Поэтому подменять надо **не глобальный аксессор**,
 а конкретный дескриптор в вызовах `0x101271f8` / `0x10122ec0` (вход кодера), оставив остальным
-потребителям сток 3840. Этот вариант помечен в `S122-CAMERA-RU.md` как непроверенный.
+потребителям сток 3840. Этот вариант помечен в [`S122-CAMERA-RU.md`](S122-CAMERA-RU.md) как непроверенный.
 
 Приоритет ниже, чем у §2: фикс пирамиды не трогает геометрию вообще и потому безопаснее.
 
@@ -465,7 +465,7 @@ T2 = 4000, 13/8, b=492             (закон бита 6 соблюдён)
 ## 6. Внешние источники: что применимо
 
 Основной внешний разбор уже сделан и лежит в старом дереве —
-[`research/OPEN-GATE-REPOS-REVIEW-RU.md`](file:///%USERPROFILE%/Desktop/ori/work/nikon-z50/research/OPEN-GATE-REPOS-REVIEW-RU.md)
+[`research/OPEN-GATE-REPOS-REVIEW-RU.md`](OPEN-GATE-REPOS-REVIEW-RU.md)
 (01.11.2026). Прямой fetch GitHub в этой сессии дал мало (README без деталей), поисковик
 по конкретным техническим запросам возвращает мусор. Ниже — выжимка с оценкой применимости.
 
@@ -506,9 +506,9 @@ Socionext Milbeaut M10V / SC2000 (8-е пок.), компактный MB86S27 �
 ### 6.5 Старые деревья: ничего не потеряно
 Оба архива полны. `upstream/z6-qemu/qemu/` **побайтово идентичен** в обоих деревьях
 (`nikon-z6.c` 177509 Б, `nikon-functional-isp.h`, `nikon-gpu.h`, `nikon-isp-pixels.h` и т.д.).
-Уникальная ценность архивов: `research/OPEN-GATE-REPOS-REVIEW-RU.md`,
-`docs/EXPERIMENTS-S1-S108-RU.md`, `docs/IMP-2000-INVESTIGATION-RU.md`,
-`research/EG-ATLAS-RU.md`, `research/Z50-FIRMWARE-MANUAL-RU.md`,
+Уникальная ценность архивов: [`research/OPEN-GATE-REPOS-REVIEW-RU.md`](OPEN-GATE-REPOS-REVIEW-RU.md),
+[`docs/EXPERIMENTS-S1-S108-RU.md`](../EXPERIMENTS-S1-S108-RU.md), [`docs/IMP-2000-INVESTIGATION-RU.md`](../IMP-2000-INVESTIGATION-RU.md),
+[`research/EG-ATLAS-RU.md`](EG-ATLAS-RU.md), [`research/Z50-FIRMWARE-MANUAL-RU.md`](Z50-FIRMWARE-MANUAL-RU.md),
 `research/open-gate-symbols.json`, `hardware-evidence/camera/s20…s60`.
 В новом дереве `emulator/models/` только три заголовка (`bus-wait`, `frame-device`, `v6-models`) —
 это не потеря, а консолидация.
@@ -547,9 +547,9 @@ saved builds не перезаписывать; повторная распак�
 
 | файл | что |
 |---|---|
-| `reports/s125-research/pipeline-consistency-s122-native.json` | [U] прогон существующего лаба на реальном S122 sha `0965c8fb…`; `4k_record conflict: quarter [861,567] != ISP [3976,2236]/4` |
-| `reports/s125-research/contract-s122-native2.json` | [U] `downstream_contract_lab` на том же образе: `quarter=[861,567,3888]`, `eighth=[430,284,1296]`, hazards **только** `resizer_imp_raster_mismatch` — пирамида прошла |
-| `reports/s125-research/grid-precise-fit-3440-vs-3446.json` | [К-архив] точные фиты `DSC_0137` (T1 3440) и `DSC_0138` (T1 3446): 27,940 / 27,946 против предсказания 27,940003 |
+| [`reports/s125-research/pipeline-consistency-s122-native.json`](../../reports/s125-research/pipeline-consistency-s122-native.json) | [U] прогон существующего лаба на реальном S122 sha `0965c8fb…`; `4k_record conflict: quarter [861,567] != ISP [3976,2236]/4` |
+| [`reports/s125-research/contract-s122-native2.json`](../../reports/s125-research/contract-s122-native2.json) | [U] `downstream_contract_lab` на том же образе: `quarter=[861,567,3888]`, `eighth=[430,284,1296]`, hazards **только** `resizer_imp_raster_mismatch` — пирамида прошла |
+| [`reports/s125-research/grid-precise-fit-3440-vs-3446.json`](../../reports/s125-research/grid-precise-fit-3440-vs-3446.json) | [К-архив] точные фиты `DSC_0137` (T1 3440) и `DSC_0138` (T1 3446): 27,940 / 27,946 против предсказания 27,940003 |
 | `docs/research/S125-RESEARCH-RU.md` | этот отчёт |
 
 Первая попытка `downstream_contract_lab` упала в `emulation_error` (не найден `gcc`);

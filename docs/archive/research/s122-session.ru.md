@@ -5,7 +5,7 @@
 > Архивный документ. Первоисточник: Z:\proshivka\emulator\docs\research\S122-SESSION-RU.md.
 
 
-Источники: `docs/AGENTS.md` (до S112), `docs/research/S112..S120-SESSION-RU.md`, `docs/TZ-S121-RU.md`,
+Источники: [`docs/AGENTS.md`](../../../workspace-2026-12-16/docs/AGENTS.md) (до S112), `docs/research/S112..S120-SESSION-RU.md`, [`docs/TZ-S121-RU.md`](../../../workspace-2026-12-16/docs/TZ-S121-RU.md),
 манифесты и **байты** образов `output/open-gate-s1xx`, USB-захваты `reports/usb-captures/*`.
 Классы: [CAM] камера, [UNI] Unicorn, [QEMU] QEMU, [STATIC] статика.
 

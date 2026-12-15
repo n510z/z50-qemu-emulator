@@ -56,4 +56,4 @@
   полоса — только на экране во время записи).
 - Нужна чистая картинка — **S120** + на ПК `tools/desqueeze_open_gate.py` (3308×2160).
 
-Подробности: `docs/research/S122-SESSION-RU.md`, `S122-CAMERA-RU.md`, `GRID-ANALYSIS-RU.md`.
+Подробности: [`docs/research/S122-SESSION-RU.md`](S122-SESSION-RU.md), [`S122-CAMERA-RU.md`](S122-CAMERA-RU.md), [`GRID-ANALYSIS-RU.md`](GRID-ANALYSIS-RU.md).

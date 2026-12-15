@@ -1,6 +1,6 @@
 # Сессия S122 (08.11.2026): разбор S121-линейки и сборка S122
 
-Источники: `docs/AGENTS.md` (до S112), `docs/research/S112..S120-SESSION-RU.md`, `docs/TZ-S121-RU.md`,
+Источники: [`docs/AGENTS.md`](../AGENTS.md) (до S112), `docs/research/S112..S120-SESSION-RU.md`, [`docs/TZ-S121-RU.md`](../TZ-S121-RU.md),
 манифесты и **байты** образов `output/open-gate-s1xx`, USB-захваты `reports/usb-captures/*`.
 Классы: [К] камера, [U] Unicorn, [Q] QEMU, [S] статика.
 

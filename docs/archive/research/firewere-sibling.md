@@ -81,7 +81,7 @@ A spot check by a script against our sample — EVERYTHING matched byte-for-byte
 On this tree a SECOND session is working at the same time: its A2 front lives right
 here with us (emulator/lv_step46_probe.py + lv_step46_runner.py, the reports
 reports/lv-step46-producer-run1..5, live QEMU runs; their runbook —
-firewere/docs/A2-LV-RUNBOOK.md: the completions setter = **0x10193966** with
+[firewere/docs/A2-LV-RUNBOOK.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/A2-LV-RUNBOOK.md): the completions setter = **0x10193966** with
 a switch on msg[0], case 0xa → flag 5, the killer {op=0,err=5} in 0xc1f99ca4,
 the APPCTL dispatcher 0x1005c8a8). Rules: do NOT edit the lv_step46 files, do NOT kill
 other people's qemu-system-arm (before linking QEMU check the owner via

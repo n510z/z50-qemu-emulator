@@ -74,7 +74,7 @@ The path to the installed Python is specified in that script.
 | T6: H.264/MOV | Not implemented; the model does not produce a fictitious codec completion or a MOV file |
 | T7: screen/MCU buttons | Not implemented as a single user scenario |
 | T8: cache | There is an interval check of the DMA; no connection of CPU stores/CP15 or separate cache/RAM contents |
-| T9: hardware data | The existing S22/S48 from `emulator/hardware-inputs` were used; there is no per-line calibration dump in the set |
+| T9: hardware data | The existing S22/S48 from [`emulator/hardware-inputs`](../../../workspace-2026-12-16/emulator/hardware-inputs/) were used; there is no per-line calibration dump in the set |
 
 In QEMU S54 transfers 5600×3728 → 4000×2268 with varying frames; S42
 stops at 10 lines, S55 does not finish the output DMA. For S62 a separate
@@ -99,7 +99,7 @@ The reports state the firmware, the EXE, the sources, all the substituted inputs
 of a check of the autonomous LV/MOV. The old and unsuccessful intermediate reports are preserved;
 they do not replace the final checks.
 
-The canonical models: `emulator/models/nikon-z50-v6-models.h` and
+The canonical models: [`emulator/models/nikon-z50-v6-models.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-v6-models.h) and
 `nikon-z50-frame-device.h`. `prepare_z50.py` generates the QEMU overlays; the generated
 files do not need manual editing. The build is done by `build-windows.sh`.
 The tests that invoke the generator should be finished **before** the build; the verification

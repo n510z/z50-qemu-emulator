@@ -34,7 +34,7 @@ WPD грузится, устройства перечисляются, парс�
 
 tools/z50_usb/z50_probe.py — CLI только для чтения и штатных действий: `info`, `events`,
 `liveview` (кадр JPEG), `movie start/stop` (с `--execute`), `service-list`. Не входит в
-сервисный режим, не пишет память. Инструкция: tools/z50_usb/INSTRUCTION-RU.md.
+сервисный режим, не пишет память. Инструкция: [tools/z50_usb/INSTRUCTION-RU.md](../../tools/z50_usb/INSTRUCTION-RU.md).
 
 Z50 по её списку операций уже поддерживает `0x90C7` GetEvent, `0x9201/0x9203/0x9202` LV,
 `0x920A/0x920B` запись видео, события `0xC105` MovieRecordInterrupted / `0xC108` Complete.

@@ -4,10 +4,10 @@
 
 > Архивный документ. Первоисточник: корень проекта эмулятора (README), 05.11.2026.
 
-Начать с docs/EXPERIMENTS-S1-S108-RU.md (сводка опытов), затем docs/TZ-S109-RU.md (задачи). Полная хронология: [docs/AGENTS.md](../raw/AGENTS-workflow-log.ru.md).
+Начать с [docs/EXPERIMENTS-S1-S108-RU.md](../../../workspace-2026-12-16/docs/EXPERIMENTS-S1-S108-RU.md) (сводка опытов), затем [docs/TZ-S109-RU.md](../../../workspace-2026-12-16/docs/TZ-S109-RU.md) (задачи). Полная хронология: [docs/AGENTS.md](../raw/AGENTS-workflow-log.ru.md).
 
 - docs/, docs/research/: документы
-- emulator/: исходники эмулятора и тесты (QEMU собирается заново, см. docs/emulator-README-RU.md)
+- emulator/: исходники эмулятора и тесты (QEMU собирается заново, см. [docs/emulator-README-RU.md](../../../workspace-2026-12-16/docs/emulator-README-RU.md))
 - tools/: сборщики прошивок, USB-клиент в tools/z50_usb
 - firmware-builds/: ключевые EG, рядом манифесты и INSTALL-RU.md, контрольные суммы в MANIFEST.json
 - hardware-evidence/: результаты с камеры без видео
@@ -18,6 +18,6 @@ EG содержит код Nikon: архив личный, не публикуй
 
 Сессия S109 (05.11.2026, без камеры): Э1–Э10 из TZ-S109 выполнены в эмуляторе
 (52 новых теста), live view продвинут за исторический блокер (см.
-docs/research/S109-SESSION-RU.md (документ не входит в репозиторий)).
-Для сборки QEMU на новой машине: официальные контейнеры Nikon → `tools/inspect_firmware.py`,
-затем `emulator/build-windows.sh`; junction `.toolchain/msys64` на MSYS2 обязателен.
+[docs/research/S109-SESSION-RU.md](../../../workspace-2026-12-16/docs/research/S109-SESSION-RU.md) (документ не входит в репозиторий)).
+Для сборки QEMU на новой машине: официальные контейнеры Nikon → [`tools/inspect_firmware.py`](../../../workspace-2026-12-16/tools/inspect_firmware.py),
+затем [`emulator/build-windows.sh`](../../../workspace-2026-12-16/emulator/build-windows.sh); junction `.toolchain/msys64` на MSYS2 обязателен.

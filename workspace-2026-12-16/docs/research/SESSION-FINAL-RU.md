@@ -45,7 +45,7 @@ TG-ready уже добавлен в шаге 34. Полная модель QEMU 
 - `prepare_z50.py` — модель `Z50_CAPTURE_TRACE` (writes-only)
 - Декомпиляции: `reports/ghidra-step22*` — `ghidra-step25*`
 - Трассы: `reports/lv-step22*` … `lv-step31*`, `watch-restable.json`
-- Blueprint: `research/slot-map-step28.md`
+- Blueprint: [`research/slot-map-step28.md`](slot-map-step28.md)
 
 ## Независимое подтверждение: S14 на камере
 

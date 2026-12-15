@@ -47,4 +47,4 @@ into a low frequency of ~28 rows; with Nikon 7/5 horizontally the moiré moves h
 - T1 a=12 and the block swap: not accepted even with the correct procedure.
 - T1 with softened weights (v6): accepted, the grid unchanged (1.00).
 - T1 3440 (T2 4000, quarters 860): accepted, the file closed, the grid 0.875 at the same period 27.9.
-- Summary: `docs/research/S122-SUMMARY-RU.md`
+- Summary: [`docs/research/S122-SUMMARY-RU.md`](../../../workspace-2026-12-16/docs/research/S122-SUMMARY-RU.md)

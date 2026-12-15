@@ -14,7 +14,7 @@ S90-r1 проверена на уровне нативных границ фун
 
 ## Исторический аудит v8, 01.11.2026
 
-Установлена проверенная сборка с резервной копией. Результаты и незавершённые Т1–Т7 (`AUDIT-V8-RU.md`), реальное разрешение open gate (`OPEN-GATE-REAL-RESOLUTION-RU.md`), семь изученных репозиториев (`REPOSITORY-NOTES-RU.md`). Диагностика: `output/diag-s58-r1/EG1630TV.BIN`.
+Установлена проверенная сборка с резервной копией. Результаты и незавершённые Т1–Т7 ([`AUDIT-V8-RU.md`](../emulator/AUDIT-V8-RU.md)), реальное разрешение open gate ([`OPEN-GATE-REAL-RESOLUTION-RU.md`](../emulator/OPEN-GATE-REAL-RESOLUTION-RU.md)), семь изученных репозиториев ([`REPOSITORY-NOTES-RU.md`](../emulator/REPOSITORY-NOTES-RU.md)). Диагностика: `output/diag-s58-r1/EG1630TV.BIN`.
 
 # Отладка видео Nikon Z50 C2.60
 
@@ -40,13 +40,13 @@ $nikonPython = '%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\depend
 Каждый прогон создаёт новую копию виртуальной карты; её путь и извлечённые
 WK/WT записаны в JSON. Не запускать QEMU параллельно. Без `--synthetic-pixels`
 пустой пул QEMU даёт корректный лог метаданных, а не поддельные кадры.
-Актуальный отчёт и методика (`../research/TKERNEL-S27-RU.md`).
-Расширенный мануал Z50 (`../research/Z50-FIRMWARE-MANUAL-RU.md`) и
+Актуальный отчёт и методика ([`../research/TKERNEL-S27-RU.md`](research/TKERNEL-S27-RU.md)).
+Расширенный мануал Z50 ([`../research/Z50-FIRMWARE-MANUAL-RU.md`](research/Z50-FIRMWARE-MANUAL-RU.md)) и
 18 связанных глав T-Kernel (`../reports/tkernel-library/INDEX.md`).
 
 ## Исторический обзор нативных проверок S16-r1
 
-S16-r1 и границы вывода (`../research/OPEN-GATE-S16-RU.md`): новая прошивка
+S16-r1 и границы вывода ([`../research/OPEN-GATE-S16-RU.md`](research/OPEN-GATE-S16-RU.md)): новая прошивка
 `output/open-gate-s16-r1/EG1630SG.BIN`, SHA-256 `aeb9739c8e54e5fe7f90cfbc412ac7b9e0a5d221d336edf72193f9dd8cb9e70a`.
 `capture_packet_lab.py` исполняет селектор и полный сборщик пакетов выбранного
 EG, затем функции геометрии. `isp_selection_lab.py` исполняет отдельный путь
@@ -55,11 +55,11 @@ EG, затем функции геометрии. `isp_selection_lab.py` исп�
 Ни один из этих стендов не доставляет пиксели и не производит MOV/MP4.
 QEMU-модель не менялась; последовательность шагов 34–37 остаётся незавершённой.
 TG-ready уже реализован ранее, поэтому старое описание его как следующего
-блокера в `SESSION-FINAL-RU.md` историческое.
+блокера в [`SESSION-FINAL-RU.md`](research/SESSION-FINAL-RU.md) историческое.
 
 ## Историческое состояние полного QEMU, до шагов 22–37
 
-Актуальное продолжение open gate: шаг 20, версия сенсора 0x23 и диалог MCU (`../research/OPEN-GATE-RU.md`).
+Актуальное продолжение open gate: шаг 20, версия сенсора 0x23 и диалог MCU ([`../research/OPEN-GATE-RU.md`](research/OPEN-GATE-RU.md)).
 Live-view рецепт — `lv_assist_probe.py`: фикстура версии сенсора (`02 30` по
 `ptr+0xe0014`, ptr = `*(0xc18faf48)`), полный диалог MCU family-1 (переменные
 `Z50_EXMCU_SYSTEM_R8=echo`, `Z50_EXMCU_SERIAL_IDLE_TEST=1`), диагностическая запись
@@ -192,7 +192,7 @@ $env:MSYSTEM='MINGW64'
 ID/CFI (64 МиБ, сектор 128 КиБ), стёртое начальное состояние и мгновенное завершение —
 гипотезы, печатаются строкой `Z50_NOR_HYPOTHESIS`; операции — `Z50_NOR_PROGRAM/ERASE`.
 Без переменной поведение прежнее. Рецепт запуска live view, перенесённый из z7-qemu:
-`emulator/lv_assist_probe.py` (подробности — `research/OPEN-GATE-RU.md`, шаг 15).
+`emulator/lv_assist_probe.py` (подробности — [`research/OPEN-GATE-RU.md`](research/OPEN-GATE-RU.md), шаг 15).
 
 ## Запуск записи в полном QEMU: `record_probe.py`
 

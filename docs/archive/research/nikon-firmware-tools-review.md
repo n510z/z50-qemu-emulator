@@ -28,7 +28,7 @@ Read through the browser: the README, the full file list (GitHub API, 1311 paths
    (writing words only into the video, only the capture/resizer/IMP registers and RAM): tune T1/T2,
    the resizer buffer and the IMP1 tiles on the live camera, not with a firmware for every attempt.
 2. **The ITRON inspector -> T-Kernel in our QEMU:** a list of tasks/semaphores/flags from the kernel tables
-   (we already have the svc wrapper addresses and tk_* — `research/TKERNEL-S27-RU.md`).
+   (we already have the svc wrapper addresses and tk_* — [`research/TKERNEL-S27-RU.md`](../../../workspace-2026-12-16/docs/research/TKERNEL-S27-RU.md)).
 3. The patch template "offset + expected bytes + new bytes" we already have (`build_z50.Edit`).
 
 ## What is not there

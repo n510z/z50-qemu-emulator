@@ -27,7 +27,7 @@ was drawn from the first `0x400` bytes of the block.
 | Failures | on page 3 the API limit triggered; the page was downloaded again and verified by hash |
 | Commits | atom feeds: 48 repositories requested, 45 received, 3 names returned HTTP 404 (`gh` and `git` are not on the machine) |
 | Code | 21 repositories downloaded as zip archives into a scratchpad, the search ran inside the archives without unpacking; no third-party code was executed |
-| Verification on the Z50 | `tools/eg_query.py`, the Ghidra export, the build bytes and `z50-eg-stock.bin`; the camera was not used |
+| Verification on the Z50 | [`tools/eg_query.py`](../../../workspace-2026-12-16/tools/eg_query.py), the Ghidra export, the build bytes and `z50-eg-stock.bin`; the camera was not used |
 
 z7ii-qemu, z62-qemu, z5mod and wonder-lantern-z30 were read in detail. `Fly-beep-256/z62_qemu`,
 `z63-qemu`, `z9-qemu` and `z8-qemu` were only glanced through by search. `JKWTCN/z72-qemu` (active on 03.11, it
@@ -99,7 +99,7 @@ output stayed 3980×2240.
 
 - **What the project has already seen:** `pipeline_consistency_lab.py` on S67 reports the conflict
   `frame buffer 0x1b [3980, 2240] (stride 3984) outside ISP row 5 [3446, 2236]..[3446, 2268]`,
-  and `docs/EMULATOR-V11-README-RU.md` mentions the same for S62. This was not connected
+  and [`docs/EMULATOR-V11-README-RU.md`](../../../workspace-2026-12-16/docs/EMULATOR-V11-README-RU.md) mentions the same for S62. This was not connected
   with the IMP registers or with `0x2000`.
 - **Why the problem is not visible on S84:** on S84 the lab writes `consistent`, because
   it checks the static tables, and the live parameters do not get into them.

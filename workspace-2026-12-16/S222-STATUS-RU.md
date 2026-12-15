@@ -1,6 +1,6 @@
 # S222. Повторный REC и возврат кадров на Nikon Z50
 
-14 декабря 2026 · WI C2.60 USBW 148 · План аппаратных испытаний (`../open+lut/14-Z50-ROADMAP-RU.md`)
+14 декабря 2026 · WI C2.60 USBW 148 · План аппаратных испытаний ([`../open+lut/14-Z50-ROADMAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/project-state-2026-12-16/14-Z50-ROADMAP-RU.md))
 
 ## Физическая камера
 

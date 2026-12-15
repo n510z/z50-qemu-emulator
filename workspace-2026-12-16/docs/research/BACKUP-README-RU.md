@@ -5,24 +5,24 @@
 
 ## С чего начать
 
-1. **`AGENTS.md`** — правила проекта и хронология всех сборок S1…S48 с адресами,
+1. **[`AGENTS.md`](../../../AGENTS.md)** — правила проекта и хронология всех сборок S1…S48 с адресами,
    SHA-256 и результатами на камере (самый плотный источник).
 2. **`README-RU.md`** — обзор, итоги по битрейту/качеству, воспроизведение.
-3. **`research/Z50-FIRMWARE-MANUAL-RU.md`** — подробное руководство по прошивке.
-4. **`research/OPEN-GATE-RU.md`** (шаги 1–38) и **`research/DIAG-S28-RU.md`**
+3. **[`research/Z50-FIRMWARE-MANUAL-RU.md`](Z50-FIRMWARE-MANUAL-RU.md)** — подробное руководство по прошивке.
+4. **[`research/OPEN-GATE-RU.md`](OPEN-GATE-RU.md)** (шаги 1–38) и **[`research/DIAG-S28-RU.md`](DIAG-S28-RU.md)**
    (S28–S48) — журнал исследования open gate.
-5. **`research/EMULATOR-TZ-v6-RU.md`** — ТЗ эмулятора: что работает, чего нет.
-6. **`research/NIKON-DEV-NOTES-RU.md`** — Fenestra, WonderLantern, NikonFirmwarePatch,
+5. **[`research/EMULATOR-TZ-v6-RU.md`](EMULATOR-TZ-v6-RU.md)** — ТЗ эмулятора: что работает, чего нет.
+6. **[`research/NIKON-DEV-NOTES-RU.md`](NIKON-DEV-NOTES-RU.md)** — Fenestra, WonderLantern, NikonFirmwarePatch,
    Z6, идеи (загрузчик модулей с карты, трассировка ядра, патчи на C).
 
 ## Структура
 
 | Папка | Что внутри |
 |---|---|
-| `tools/` | всё для работы с прошивкой: распаковка (`inspect_firmware.py`, `extract_z6.py`, `extract_z7.py`), сборщики (`build_z50.py`, `build_open_gate_s*.py`, `build_diag_s*.py`), декодеры логов камеры (`read_diag_s*.py`), анализ роликов (`analyze_movie_frames.py`), Ghidra-экспорт, упаковщики (`pack_*.py`) |
+| [`tools/`](../../../tools/) | всё для работы с прошивкой: распаковка ([`inspect_firmware.py`](../../tools/inspect_firmware.py), [`extract_z6.py`](../../tools/extract_z6.py), [`extract_z7.py`](../../tools/extract_z7.py)), сборщики (`build_z50.py`, `build_open_gate_s*.py`, `build_diag_s*.py`), декодеры логов камеры (`read_diag_s*.py`), анализ роликов ([`analyze_movie_frames.py`](../../tools/analyze_movie_frames.py)), Ghidra-экспорт, упаковщики (`pack_*.py`) |
 | `emulator/` | QEMU-машина Z50: генератор `prepare_z50.py`, сгенерированный `qemu/nikon-z50-*.c`, `build-windows.sh`, зонды (`boot_z50.py`, `lv_assist_probe.py`, `diag_task_probe.py`, `photo_safety_probe.py`, `s37_hook_probe.py`…), лаборатории Unicorn (`recording_lab.py`, `pipeline_consistency_lab.py`), тесты (`run_tests.py`), `README-RU.md` |
 | `research/` | документация и журналы исследования |
-| `reports/` | расшифрованные логи камеры и эмулятора (JSON), кадры (JPG), сырые логи с карты (WD*/WSN*.BIN) — без роликов |
+| [`reports/`](../../../reports/) | расшифрованные логи камеры и эмулятора (JSON), кадры (JPG), сырые логи с карты (WD*/WSN*.BIN) — без роликов |
 | `output/<сборка>/` | для каждой сборки: `INSTALL-RU.md` (что изменено, как ставить и тестировать) и `.json` (манифест: SHA-256, изменённые байты) |
 | `upstream/` | исходники сторонних проектов, от которых зависит работа (z30-qemu — основа эмулятора, z6/z7/z9/zr-qemu, nikon-fw-key-tool, wonder-lantern-z30) |
 

@@ -1,6 +1,6 @@
 # S224. Запись 4176×2176 и 4176×1984 в QEMU
 
-14 декабря 2026 · План (`../open+lut/14-Z50-ROADMAP-RU.md`) · [Предыдущий опыт](S223-STATUS-RU.md)
+14 декабря 2026 · План ([`../open+lut/14-Z50-ROADMAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/project-state-2026-12-16/14-Z50-ROADMAP-RU.md)) · [Предыдущий опыт](S223-STATUS-RU.md)
 
 ## Результаты двух полных прогонов
 

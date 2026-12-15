@@ -19,10 +19,10 @@ run on the stand.
 ## 1. Repository architecture
 
 A QEMU emulator of the Nikon Z6II (two EXPEED 6, firmware 1.70). Per the README [DOC:
-README.md:17-20, 42-64]: live view, menus, playback, still shots (silent shutter), video
+[README.md](../../README.md):17-20, 42-64]: live view, menus, playback, still shots (silent shutter), video
 recording "partial, a file with empty frames". The QEMU base is 9.1.0 [CODE:
 qemu/apply_and_build.sh:3]; our emulator is 10.2.4
-[DOC: <workspace>\emulator\README-AI.md:18, AGENTS.md:1087]. Build: the model files are copied
+[DOC: <workspace>\emulator\README-AI.md:18, [AGENTS.md](../../AGENTS.md):1087]. Build: the model files are copied
 into `hw/arm/` of a clean QEMU tree + 13 patches (GIC/icount/nvme/…) [CODE: apply_and_build.sh:34-58].
 
 The `z6ii` machine [CODE: qemu/z6ii.c]:
@@ -132,7 +132,7 @@ Every frame = an access unit: **AUD (0x09F0) + [on IDR: SPS + PPS] + a slice** [
 - The IDR slice: all MBs are of the I_PCM type (mb_type 25), the samples are copied from the
   planes line by line [CODE: 213-232]. One IDR ≈ 8160×384 ≈ 3.13 MiB.
 - The P slice: one mb_skip_run for the whole frame — an "empty" frame [CODE: 208-211]. Hence the
-  "file with empty frames" in the README [DOC: README.md:56].
+  "file with empty frames" in the README [DOC: [README.md](../../README.md):56].
 - Writing: the AU buffer is written into the bank `0x470` (or `0x490`)/`0x474` with the tail
   carried over into the other bank (double buffering), then for every NAL — an 8-byte record
   into the ring `0x4B0`/`0x4B4`: `{addr32; len[23:0]; byte7 = type<<3 | (len>>24)&7}`, the rings

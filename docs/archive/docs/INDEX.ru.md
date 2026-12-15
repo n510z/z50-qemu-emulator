@@ -26,11 +26,11 @@
 
 - [FIRMWARE-AND-EMULATOR.ru.md](FIRMWARE-AND-EMULATOR.ru.md) — схема тракта: матрица (ch8 SPI) → TG/RAW →
   ресайзер T1/T2 → IMP0/IMP1 → финальный ISP → H.264 → MOV; что смоделировано.
-- `../research/Z50-FIRMWARE-MANUAL-RU.md` — общий справочник по прошивке (документ не входит в репозиторий).
-- `../research/OPEN-GATE-RU.md` — подробный журнал open gate до S50 (документ не входит в репозиторий).
+- [`../research/Z50-FIRMWARE-MANUAL-RU.md`](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md) — общий справочник по прошивке (документ не входит в репозиторий).
+- [`../research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md) — подробный журнал open gate до S50 (документ не входит в репозиторий).
 - [../emulator/OPEN-GATE-REAL-RESOLUTION.ru.md](../emulator/OPEN-GATE-REAL-RESOLUTION.ru.md) — места размера 3840×2160.
-- `../research/EG-ATLAS-RU.md`, `firmware-atlas/INDEX.md` — индекс EG (SQLite) (документы не входят в репозиторий).
-- `../research/TKERNEL-S27-RU.md`, `tkernel-library/INDEX.md` — T-Kernel ABI (документы не входят в репозиторий).
+- [`../research/EG-ATLAS-RU.md`](../../../workspace-2026-12-16/docs/research/EG-ATLAS-RU.md), [`firmware-atlas/INDEX.md`](../../../workspace-2026-12-16/docs/firmware-atlas/INDEX.md) — индекс EG (SQLite) (документы не входят в репозиторий).
+- [`../research/TKERNEL-S27-RU.md`](../../../workspace-2026-12-16/docs/research/TKERNEL-S27-RU.md), [`tkernel-library/INDEX.md`](../../../workspace-2026-12-16/docs/tkernel-library/INDEX.md) — T-Kernel ABI (документы не входят в репозиторий).
 
 ## Open gate
 
@@ -55,11 +55,11 @@
   (`%USERPROFILE%\Desktop\emulator`), перенесённого 03.11.2026.
 - [V10-INTEGRATION-REVIEW.ru.md](V10-INTEGRATION-REVIEW.ru.md), [VERIFICATION-LOCAL-V10.ru.md](VERIFICATION-LOCAL-V10.ru.md) —
   что объединено из v10 и как проверено.
-- [../emulator/AUDIT-V8.ru.md](../emulator/AUDIT-V8.ru.md), `../research/EMULATOR-TZ-v10-RU.md` — ТЗ и аудит (второй документ не входит в репозиторий).
+- [../emulator/AUDIT-V8.ru.md](../emulator/AUDIT-V8.ru.md), [`../research/EMULATOR-TZ-v10-RU.md`](../../../workspace-2026-12-16/docs/research/EMULATOR-TZ-v10-RU.md) — ТЗ и аудит (второй документ не входит в репозиторий).
 
 ## USB-отладка
 
-- `../tools/z50_usb/INSTRUCTION-RU.md`, `../research/PTP-DEBUGGER-RU.md` (документы не входят в репозиторий).
+- [`../tools/z50_usb/INSTRUCTION-RU.md`](../../../workspace-2026-12-16/tools/z50_usb/INSTRUCTION-RU.md), [`../research/PTP-DEBUGGER-RU.md`](../../../workspace-2026-12-16/docs/research/PTP-DEBUGGER-RU.md) (документы не входят в репозиторий).
 - `../output/usb-debug-s70r/INSTALL-RU.md` — S70R, база для отката (документ не входит в репозиторий).
 - Скрипты: `z50_firmware_identity.py` (какая сборка стоит — всегда первым),
   `z50_sequence_capture.py` (снимки до/во время/после записи),

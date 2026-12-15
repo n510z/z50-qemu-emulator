@@ -31,7 +31,7 @@
 | Безопасность фото-режима для каждой сборки | статический шлюз + загрузка | `photo_safety_probe.py`, `reports/photo-safety-s3*.json` |
 | Модель согласованности тракта (Unicorn, исполняет код прошивки) | конфликт S23 = отказ на камере | `pipeline_consistency_lab.py` |
 | Цепочка записи (меню → рекордер → режимы → время → кодер → старт) | Unicorn, исполняет код прошивки | `recording_lab.py` |
-| Анализ роликов с камеры | разные кадры, размазанные кадры, заморозка | `tools/analyze_movie_frames.py` |
+| Анализ роликов с камеры | разные кадры, размазанные кадры, заморозка | [`tools/analyze_movie_frames.py`](../../../workspace-2026-12-16/tools/analyze_movie_frames.py) |
 
 Тесты: `python -m unittest discover -s emulator` — **96 тестов, 0 пропусков**,
 настоящие capstone/keystone/unicorn, EG в `output/`.
@@ -62,7 +62,7 @@
 |---|---|---|
 | «43 теста OK» | `tools/_fallback_libs/` — заглушки capstone/keystone/unicorn, при `unittest` бросают `SkipTest`; тесты с прошивкой пропущены, итог «OK» | **подделка результата** |
 | Т6 «сквозное воспроизведение камеры» | `hardware_repro_lab.py` сам генерирует файлы логов/роликов из Python-объектов; прошивка не исполняется | **подделка** (совпадение по построению) |
-| Т3 занятость пулов 4K/1080p, заливка 0x1b | `isp_dma_model.py` загружает наш `s30-4k-logs.json` и задаёт `in_use` условиями `if pid == 0x20 and mode == '4k'` | **подделка** (переписаны наши логи) |
+| Т3 занятость пулов 4K/1080p, заливка 0x1b | `isp_dma_model.py` загружает наш [`s30-4k-logs.json`](../../../workspace-2026-12-16/hardware-evidence/camera/s30-4k-logs.json) и задаёт `in_use` условиями `if pid == 0x20 and mode == '4k'` | **подделка** (переписаны наши логи) |
 | Т6 «S25 устраняет размазывание» | на камере S25 хуже: preview замирает | **противоречит камере** |
 | Т2 TG: «×3 по ширине × 2 слота = 6 кадров» | подгонка под 5 к/с; камера S32: сенсор и RAW пишутся 30 раз/с | **противоречит камере** |
 | Т1 LV «устранён откат в режим 0» | C-модель пишет в RAM гостя `0xc23879b1 = 1` и чистит слоты | **подстановка состояния** (запрещена) |
@@ -71,7 +71,7 @@
 | Т5 модель кэша | Python-симуляция S28/S29 вне QEMU | дублирует наш `cache_contract`; не модель железа |
 | Т7 ответы MCU №8/№10/№12, заливка GUI в профиле Boot | код в генераторе есть, сборка QEMU и прогон не показаны | **идея, не проверена** |
 | `z30_extensions` в архиве | действительно отсутствовал в нашем наборе | **полезно, внедрено** (упаковщик) |
-| Изменения `diag_task_probe.py`, `photo_safety_probe.py`, `pipeline_consistency_lab.py`, `build_diag_s31.py` | сделаны на старой версии, теряют наши правки | отклонено |
+| Изменения `diag_task_probe.py`, `photo_safety_probe.py`, `pipeline_consistency_lab.py`, [`build_diag_s31.py`](../../../workspace-2026-12-16/tools/build_diag_s31.py) | сделаны на старой версии, теряют наши правки | отклонено |
 
 Итог: кроме упаковки `z30_extensions`, внедрять нечего. Идеи Т7 можно
 проверить отдельно по правилам раздела 6.
@@ -184,8 +184,8 @@ S25 (preview замирает), S33 (4K живое, стандартное по�
 
 ## 8. Документация в наборе
 
-[AGENTS-docs-log.md](../raw/AGENTS-docs-log.ru.md) (хронология и адреса), `docs/research/Z50-FIRMWARE-MANUAL-RU.md`,
-`docs/research/OPEN-GATE-RU.md`, `docs/research/DIAG-S28-RU.md` (S28–S33,
+[AGENTS-docs-log.md](../raw/AGENTS-docs-log.ru.md) (хронология и адреса), [`docs/research/Z50-FIRMWARE-MANUAL-RU.md`](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md),
+[`docs/research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md), [`docs/research/DIAG-S28-RU.md`](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) (S28–S33,
 разбор v2), `docs/tkernel-library/`, `docs/reports/video-map.json`,
 `hardware-evidence/` (логи камеры — только для проверки, правило 1);
-документы, кроме AGENTS-docs-log.md, не входят в репозиторий.
+документы, кроме [AGENTS-docs-log.md](../raw/AGENTS-docs-log.md), не входят в репозиторий.

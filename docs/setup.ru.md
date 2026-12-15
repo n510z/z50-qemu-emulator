@@ -72,5 +72,5 @@
 
 - workspace: `Z:\proshivka\emulator\` — корень рабочего набора эмулятора.
 - workspace: `Z:\proshivka\emulator\emulator\hardware-inputs\nor-s159\` — NOR-разделы (`.bin`) для калибровки.
-- workspace: `Z:\proshivka\emulator\README-RU.md` — README рабочего набора (приём с джанкцией `.toolchain/msys64`).
+- workspace: [`Z:\proshivka\emulator\README-RU.md`](../workspace-2026-12-16/README-RU.md) — README рабочего набора (приём с джанкцией `.toolchain/msys64`).
 - workspace: `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN` — рабочая прошивка стока (SHA-256 `39cbfe04…`).

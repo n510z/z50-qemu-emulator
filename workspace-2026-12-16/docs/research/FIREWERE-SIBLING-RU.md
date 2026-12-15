@@ -75,7 +75,7 @@ tkernel_2 = T-License 2.x (не OSI): **архив личный, не публи
 На этом дереве ОДНОВРЕМЕННО работает вторая сессия: её A2-фронт живёт прямо
 у нас (emulator/lv_step46_probe.py + lv_step46_runner.py, отчёты
 reports/lv-step46-producer-run1..5, живые QEMU-прогоны; их ранбук —
-firewere/docs/A2-LV-RUNBOOK.md: сеттер completions = **0x10193966** со
+[firewere/docs/A2-LV-RUNBOOK.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/A2-LV-RUNBOOK.md): сеттер completions = **0x10193966** со
 switch по msg[0], случай 0xa → флаг 5, киллер {op=0,err=5} в 0xc1f99ca4,
 APPCTL-диспетчер 0x1005c8a8). Правила: НЕ править lv_step46-файлы, НЕ убивать
 чужие qemu-system-arm (перед линковкой QEMU проверять владельца через

@@ -1,6 +1,6 @@
 # S213. Z50, проверка настроек H.264, очередей и тактов
 
-13 декабря 2026. В работе использована WI C2.60 USBW 148, SHA-256 `11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180`. Целевые 4176×2784 25/29,97p и UHD 40p пока не подтверждены оригинальными MOV с камеры. Сравнивать с [S208](S208-STATUS-RU.md), [S210](S210-STATUS-RU.md), [S211](S211-STATUS-RU.md), [S212](S212-STATUS-RU.md) и аудитом 13 (`../open+lut/13-Z50-OVERCLOCK-GAPS-REPORT-RU.md`).
+13 декабря 2026. В работе использована WI C2.60 USBW 148, SHA-256 `11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180`. Целевые 4176×2784 25/29,97p и UHD 40p пока не подтверждены оригинальными MOV с камеры. Сравнивать с [S208](S208-STATUS-RU.md), [S210](S210-STATUS-RU.md), [S211](S211-STATUS-RU.md), [S212](S212-STATUS-RU.md) и аудитом 13 ([`../open+lut/13-Z50-OVERCLOCK-GAPS-REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/docs/dec2026/13-Z50-OVERCLOCK-GAPS-REPORT-RU.md)).
 
 ## Контроль на физической Z50
 

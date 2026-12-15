@@ -2,7 +2,7 @@
 
 18 глав, полученных по ссылкам оглавления TRON через Web Archive 31.10.2026.
 Это T-Kernel 2.0; ABI SMP T-Kernel 1.00.01 Nikon проверяется отдельно.
-Практическое руководство (`../../research/Z50-FIRMWARE-MANUAL-RU.md`).
+Практическое руководство ([`../../research/Z50-FIRMWARE-MANUAL-RU.md`](../research/Z50-FIRMWARE-MANUAL-RU.md)).
 
 | Тема | Локальный текст | Архив первоисточника |
 |---|---|---|

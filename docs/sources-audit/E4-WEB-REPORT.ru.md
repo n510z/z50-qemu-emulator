@@ -145,10 +145,10 @@ ISP-платформу с инструментами тюнинга, но пуб
   командная строка системы, **оригинальные меню 640×480, рисуемые оригинальным AP-софтом**, навигация
   через оригинальный EventManager/UI-поток; явно «没有实时取景、拍照或录像» — **нет live view, съёмки
   и записи**; сенсор/объектив/ISP-процессор не эмулируются. MIT, 3★, 14 коммитов, QEMU 11.1.2 +
-  Bootlin ARMv7 тулчейн, прошивка не в git (docs/setup.md). [DOC]
+  Bootlin ARMv7 тулчейн, прошивка не в git ([docs/setup.md](../setup.md)). [DOC]
 - Ценность для нас: свежая машина на **CXD90045 = ближайшее поколение Sony к нашему ARMv7-миру**, чужой
   способ «кадры пишет оригинальный AP, хост только экспортирует 640×480» (у нас так же — gui-latest.ppm);
-  docs/setup.md = рецепт распаковки прошивки ZV-E10. Наличие одновременно у cokeenet (локально) и
+  [docs/setup.md](../setup.md) = рецепт распаковки прошивки ZV-E10. Наличие одновременно у cokeenet (локально) и
   chocotan (в сети) двух независимых ZV-E10-эмуляторов — полезно сравнить.
 
 ### 2.4. nolan2628/ZVE10-Astra-Public — перенос touch-меню ZV-1M2 → ZV-E10 + своя QEMU-машина zve10
@@ -416,7 +416,7 @@ Z50, но сам движок кодирования можно взять го�
   из поисковой выдачи, сам не скачивал — **у нас уже есть** в a6-docs, док. 47 §4.3).
   Разбор gethypoxic «Socionext GP1 Research, SC2000a, M10v»
   (https://gethypoxic.com/blogs/technical/socionext-gp1-sc2000a-study — из выдачи; текст уже
-  сохранён у нас в `a1-github\web\hypoxic_gp1_sc2000a_study.md`); свежий его фрагмент из
+  сохранён у нас в [`a1-github\web\hypoxic_gp1_sc2000a_study.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a1-github/web/hypoxic_gp1_sc2000a_study.md)); свежий его фрагмент из
   teardown HERO6 (откр. 2026-12-04: https://gethypoxic.com/blogs/technical/gopro-hero6-teardown-preliminary):
   «GP1 is very close to a Socionext Milbeaut SC2000A EVB w/ RTOS» — независимое подтверждение
   родства GP1↔EVB и наличия Cortex-M0-сопроцессора. [DOC]
@@ -531,7 +531,7 @@ Z50, но сам движок кодирования можно взять го�
   написано: «original ISP/DSP/codec algorithms remain unimplemented». Т.е. запись идёт **через
   хост-кодеки x264/x265 + собственный GPL-«forward encoder»**, не через восстановленный алгоритм
   камеры. Репо уже у нас (обе копии: `WonderLantern_z9-qemu`, `s3lemming_z9-qemu`). [CODE-DOC]
-- **zr-qemu** NOTICE.md (https://raw.githubusercontent.com/WonderLantern/zr-qemu/main/NOTICE.md,
+- **zr-qemu** [NOTICE.md](../../NOTICE.md) (https://raw.githubusercontent.com/WonderLantern/zr-qemu/main/NOTICE.md,
   откр. 2026-12-04): «functional forward encoder and C API bridge» — GPL-2.0-or-later; «Public
   x265/x264 encode diagnostic data and are not Nikon/RED implementations»; inverse-путь HE — из
   публичного LibRaw PR826 (LGPL-2.1). NEW для нас: **`docs/recording-qualification221.json`**
@@ -589,7 +589,7 @@ LuoStickmin, ни Canon/ML, ни Sony-проекты) до собственно�
 | **1** | **OpenIPC/qemu-bench** — https://github.com/OpenIPC/qemu-bench (ветка master) | `sources\OpenIPC_qemu-bench` | **Главный донор для У3 (модель кодера)**: `qemu\hw\misc\hisi-vedu.c` — проверенный по коду образец «MMIO-регистры + DDR-образ регистров + DMA из RAM гостя + кольцо пакетов с WP/RP + таймер/IRQ + дампы битстрима»; `hantro-h264.c` + `hantro-h264-tables.h` + `hantro-h264-inter.c.inc` — **настоящий H.264 CABAC/CAVLC-энкодер с межкадровым кодированием** (GPL-2.0+), `hevc-enc.c` — H.265; плюс модели тракта захвата (`hisi-vi/viu/mipi-rx/scene`, `gm-vcap/cap020/isp/3dnr/scaler`, `axera-vin/ivps`, `amb-dsp`, `ak-isp`, `fh-isp/csi`) — образцы для нашего сенсора/ISP/ресайзера; 147 машин, boots unmodified firmware; QEMU 10.2.0. Совпадения адресов с Z50 нет (HiSilicon/Novatek ≠ Milbeaut) — это архитектурный донор движка и дисциплины, протокол всё равно снимать с EG1630 | весь репо мал (hw/include/patches + docs; ~несколько МБ; setup.sh тянет QEMU отдельно — его можно не качать) |
 | **2** | **ma1co/qemu** — https://github.com/ma1co/qemu (только `hw/arm/bionz.c` + `hw/{dma,misc,timer}/bionz_*` + `include/hw/...`) и **ma1co/openmemories-ci** — https://github.com/ma1co/openmemories-ci | `sources\ma1co_qemu` (можно sparse: только bionz-файлы), `sources\ma1co_openmemories-ci` | **Лучший шаблон «регистры + гость-RAM + хост-кодек + IRQ»** (`bionz_jpeg.c`: сборка заголовка 0xa9 из гостевых q-таблиц, libjpeg-декод на хосте, IRQ per-channel); 5 машин Sony (CXD4108/4115/4132/**90014/90045**), парсер NAND "EXBL"; CI-репо покажет, какие тесты гоняют прошивку; 26★/30★. Milbeaut-несовместимо, но для сопоставления с под-исследованием E3 по Sony — база | fork QEMU 5.x огромен целиком — качать ТОЛЬКО sparse-выборку bionz-файлов (десятки КБ) + CI-репо (мал) |
 | **3** | **chocotan/a7c2-qemu** — https://github.com/chocotan/a7c2-qemu | `sources\chocotan_a7c2-qemu` | Самый свежий «эмулятор камеры» класс Sony (активен 11.2026): контракт виртуальной карты `rm-file-device.c` («55 aa», BPB=длина/512) — прямой референс нашего критерия «прошивка пишет файл сама»; паттерн AP(QEMU)↔CP(нативно, peer-RAM + notify-IPC); tech-доки 01–12 + progress-журналы с честными статусами; MIT, 12★ | средний (source/patches + python; без прошивок) |
-| **4** | **chocotan/zve10-qemu** — https://github.com/chocotan/zve10-qemu | `sources\chocotan_zve10-qemu` | Машина CXD90045 (ближайшее поколение Sony к нашему ARMv7): 640×480 кадры от родного AP, EventManager-ввод; `docs/setup.md` — рецепт распаковки ZV-E10 2.03; MIT. Сравнить с локальным `cokeenet_zve10-qemu` (другой проект на ту же камеру) | малый |
+| **4** | **chocotan/zve10-qemu** — https://github.com/chocotan/zve10-qemu | `sources\chocotan_zve10-qemu` | Машина CXD90045 (ближайшее поколение Sony к нашему ARMv7): 640×480 кадры от родного AP, EventManager-ввод; [`docs/setup.md`](../setup.md) — рецепт распаковки ZV-E10 2.03; MIT. Сравнить с локальным `cokeenet_zve10-qemu` (другой проект на ту же камеру) | малый |
 | **5** | **Ricoh OSS: K-3 III и K-3 III Monochrome** — https://www.ricoh-imaging.co.jp/japan/products/oss/k-3-3/K3mkIII_220.tar.gz и https://www.ricoh-imaging.co.jp/japan/products/oss/k-3-3-mono/K3mkIIIMC_220.tar.gz | `sources\ricoh-imaging_oss\_tarballs\` (рядом с уже скачанными GRIV_121/GRIII_221) | В исходном вопросе прямо назван K-3 III Mono; это третий/четвёртый независимый Milbeaut SC2000A-пример (после GR IV и GR III): ядро + stubby; пополнит сверку «что общего в SC2000A-деревьях» (и проверку, что у Mono в ядре то же отсутствие кодека). Поправка путей: K-3 III/Mono/G900SE под `/japan/products/oss/…`, GR — под `/resources/…` | большие (~200+ МБ каждый) — качать только 2.20, не все версии |
 | **6** | **nolan2628/ZVE10-Astra-Public** — https://github.com/nolan2628/ZVE10-Astra-Public | `sources\nolan2628_ZVE10-Astra-Public` | Софт-растеризатор 640×480 Morton Z-order RGBA4444, браузерный пульт, Zig-shim toolchain (SONAME-переписывание, 557 символов) — методы для нашего «рисуем на хосте + грузим в гостя»; 198★, GPLv3 | средний |
 | **7** | **WonderLantern/zf-qemu** — https://github.com/WonderLantern/zf-qemu | `sources\WonderLantern_zf-qemu` | Новая машина (Zf C3.01, EXPEED 7) с браузерной консолью; устройства из Z9/Z6III/ZR-наработок — сверка с нашими z63/zr-копиями и дополнительный источник ролей устройств | средний |

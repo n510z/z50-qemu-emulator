@@ -454,7 +454,7 @@ blob2 = калибровка чёрного уровня по колонкам, 
 - **Атлас**: tools/eg_atlas.py → SQLite (функции/вызовы/литералы/adr/imm/
   строки/модули); tools/eg_query.py func|callers|callees|xref|const|str|path|dis|reg.
 - **Гидра**: полный экспорт 47052 функций (reports/ghidra-full/export;
-  как получить — research/GHIDRA-SERVER-RU.md). Скрипты сервера:
+  как получить — [research/GHIDRA-SERVER-RU.md](GHIDRA-SERVER-RU.md)). Скрипты сервера:
   mmio_flow, diffexec (Unicorn-дифы регистров по сидам), work_match.
 - **Unicorn**: блочные тесты нативных функций (test_open_gate_*.py).
 - **QEMU**: оверлей генерируется emulator/prepare_z50.py (править генератор,
@@ -625,13 +625,13 @@ IMP-лог S77.
 
 ## 16. Приложение Б: указатель документов
 
-- AGENTS.md (корень) — правила и запреты; docs/AGENTS.md — полный журнал сессий
+- [AGENTS.md](../../../AGENTS.md) (корень) — правила и запреты; [docs/AGENTS.md](../AGENTS.md) — полный журнал сессий
   S0–S111 (поздние аппаратные результаты).
-- research/Z50-FIRMWARE-MANUAL-RU.md — руководство эпохи S27 (ранние правила).
+- [research/Z50-FIRMWARE-MANUAL-RU.md](Z50-FIRMWARE-MANUAL-RU.md) — руководство эпохи S27 (ранние правила).
 - docs/research/: S109/S110/S111-SESSION-RU.md (эмуляционные сессии),
-  OPEN-GATE-RU.md, OPEN-GATE-DOCUMENT-20261104-RU.md (состояние open gate П1–П8),
-  PTP-DEBUGGER-RU.md / USB-DEBUG-PLAN-RU.md / USB-S70R-CAMERA-RU.md,
-  TKERNEL-RU.md / TKERNEL-S27-RU.md, EG-ATLAS-RU.md, GHIDRA-SERVER-RU.md,
+  [OPEN-GATE-RU.md](OPEN-GATE-RU.md), [OPEN-GATE-DOCUMENT-20261104-RU.md](OPEN-GATE-DOCUMENT-20261104-RU.md) (состояние open gate П1–П8),
+  [PTP-DEBUGGER-RU.md](PTP-DEBUGGER-RU.md) / [USB-DEBUG-PLAN-RU.md](USB-DEBUG-PLAN-RU.md) / [USB-S70R-CAMERA-RU.md](USB-S70R-CAMERA-RU.md),
+  [TKERNEL-RU.md](TKERNEL-RU.md) / [TKERNEL-S27-RU.md](TKERNEL-S27-RU.md), [EG-ATLAS-RU.md](EG-ATLAS-RU.md), [GHIDRA-SERVER-RU.md](GHIDRA-SERVER-RU.md),
   EMULATOR-TZ-v6/v9/v10-RU.md, NIKON-DEV-NOTES-RU.md, HW-ARCH-DOC-REVIEW-RU.md.
 - reports/: video-map.json, z50.svd, z50-reg-writers.json, t1-records.json,
   resizer-records.json, eg-atlas/, ghidra-full/export/, server-research/,

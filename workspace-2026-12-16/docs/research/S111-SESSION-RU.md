@@ -168,6 +168,6 @@ WSN20-s111-run3.bin`; декод `read_diag_s48.py` → `s48-sensor-setup-frames
 неснятым, но по таблице S22 это другой сенсорный режим (другая «полоса»), т.е.
 картина «частота фиксирована на полосу» не меняется.
 
-Побочный продукт: `docs/research/Z50-RECONSTRUCTION-BLUEPRINT-RU.md` — полная
+Побочный продукт: [`docs/research/Z50-RECONSTRUCTION-BLUEPRINT-RU.md`](Z50-RECONSTRUCTION-BLUEPRINT-RU.md) — полная
 суммаризация устройства прошивки и ОС как инструкция реконструкции (просьба
-пользователя), см. запись в docs/AGENTS.md.
+пользователя), см. запись в [docs/AGENTS.md](../AGENTS.md).

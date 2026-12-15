@@ -4,7 +4,7 @@
 
 > Archival document. Original: emulator project root (TZ v9), 2026-11-01.
 
-2026-11-01, evening. Replaces v6 (`EMULATOR-TZ-v6-RU.md`, which also contains the analysis of the rejected v7).
+2026-11-01, evening. Replaces v6 ([`EMULATOR-TZ-v6-RU.md`](../../../workspace-2026-12-16/docs/research/EMULATOR-TZ-v6-RU.md), which also contains the analysis of the rejected v7).
 Takes into account the audit of kit v8 ([`emulator/AUDIT-V8-RU.md`](../emulator/AUDIT-V8.md)), the camera experiments S49–S62 and
 the server-side firmware analysis. "Verified" means there is a report with firmware execution
 and/or a result on the camera.
@@ -29,7 +29,7 @@ can only be verified on the camera: several cycles of "flash → shoot → pull 
 | MMIO observer `Z50_CAPTURE_OBSERVE=1`, origin of the writes | `mmio_evidence.py`, `run_evidence.py` | byte-exact without the flag |
 | TG/RAW read after recording (no flag, v8) | `tg_register_probe.py` | native writer |
 | SDES model (`Z50_SDES_MODEL=1`, IRQ87/IRQ92) | `prepare_z50.py` | the firmware ISR resets itself |
-| ch8 parsing (writes to the sensor, v8) | `models/nikon-z50-v6-models.h` | protocol from S47/S48 |
+| ch8 parsing (writes to the sensor, v8) | [`models/nikon-z50-v6-models.h`](../../../workspace-2026-12-16/emulator/models/nikon-z50-v6-models.h) | protocol from S47/S48 |
 | Library model of the resizer (phases, coefficients, RAW12, v8) | same file, `test_z50_c_models.py` | **not connected to QEMU** |
 | Interval model of the cache (v8) | same file | **not connected to CP15/DMA** |
 | Unicorn laboratories: pipeline, recording, writers T1/T2, tables | `pipeline_consistency_lab.py`, `recording_lab.py`, `test_open_gate_s59.py` | execute firmware code |

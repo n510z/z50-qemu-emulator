@@ -76,7 +76,7 @@ the registers, determine the number of lines from the window registers (values �
 commands). The window was found from the S48-diag log (camera): **register `0x0000`
 (a packet of 24 words), data +10 = the first line, +12 = the number of lines, 16 bit,
 low byte first**: photo preview 106/1132, 4K 308/3174
-(`reports/s48-diag-camera/report.json`, `research/DIAG-S28-RU.md` (document not included)). The values
+(`reports/s48-diag-camera/report.json`, [`research/DIAG-S28-RU.md`](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) (document not included)). The values
 `0x0887`/`0x089d`/`0x0a2b` per mode — from the same log, do not invent them.
 Acceptance: at the 4K setup the model reports the band of 3174 lines, at the photo preview —
 the full frame with decimation; without access to the camera clips.
@@ -141,9 +141,9 @@ after the start by the firmware. Acceptance: a MOV on the virtual card written b
 
 ## 7. Sources
 
-[AGENTS-docs-log.md](../raw/AGENTS-docs-log.md) (the chronology, the addresses), `docs/research/OPEN-GATE-RU.md` (steps
-1–38), `docs/research/DIAG-S28-RU.md` (S28–S48), `docs/research/NIKON-DEV-NOTES-RU.md`
-(Fenestra, NikonFirmwarePatch, z6), `docs/research/Z50-FIRMWARE-MANUAL-RU.md`
+[AGENTS-docs-log.md](../raw/AGENTS-docs-log.md) (the chronology, the addresses), [`docs/research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md) (steps
+1–38), [`docs/research/DIAG-S28-RU.md`](../../../workspace-2026-12-16/docs/research/DIAG-S28-RU.md) (S28–S48), [`docs/research/NIKON-DEV-NOTES-RU.md`](../../../workspace-2026-12-16/docs/research/NIKON-DEV-NOTES-RU.md)
+(Fenestra, NikonFirmwarePatch, z6), [`docs/research/Z50-FIRMWARE-MANUAL-RU.md`](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md)
 (the research documents are not included in the repository).
 Analogues: WonderLantern z6-qemu (EXPEED 6, continuous LV), z7-qemu, z63-qemu,
 zr-qemu (x264/x265 for MOV).
@@ -164,7 +164,7 @@ restored byte for byte, the S13 regression: 1003 records, 0 exceptions).
 | The "honest" LV | before the wait it calls `0x101fb0ec` (the capture substate := 1) and registers 9 slot handlers; `live_view_verified` by a single return code; was never run | **a state substitution** |
 | "The 448-byte drain from z6-qemu" | there is no such thing in `upstream/z6-qemu` | **a false reference** |
 | The codec: 1/2-byte accesses to `+0x4f0` | `0x102bed06 str`, `0x102bed0c ldr` — 32-bit | **wrong** |
-| The NOR calibration "02 30", the source `sensor-modes-s22.json` | this is our hypothesis fixture, the source is stated falsely | hypothesis |
+| The NOR calibration "02 30", the source [`sensor-modes-s22.json`](../../../workspace-2026-12-16/emulator/hardware-inputs/sensor-modes-s22.json) | this is our hypothesis fixture, the source is stated falsely | hypothesis |
 | Comments deleted in `prepare_z50.py`, `record_probe.py`, `lv_assist_probe.py` | a loss of verified knowledge | **rejected** |
 
 What can be taken as an idea (after a check on our build): the ExMCU button

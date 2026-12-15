@@ -54,11 +54,11 @@ another 20–40 hours by my estimate [HYP], if a real encoder is needed instead 
 
 | Sub-investigation | Task | Method | Result |
 |---|---|---|---|
-| E1 | complete account of 247 folders | `git ls-files` of every folder (index only, no disk walk), 30 keywords over file names, READMEs of 58 folders | `e1-inventory\INVENTORY-RU.md`, `inventory.csv` (247 rows) |
-| E2a | abaeyens qemu-expeed against the Z50 | reading the model (519 lines), all 219 accesses of the Z50 driver to `0x24070000` from the decompilation, a disassembler of the interrupt handler; host stand | `e2a-expeed6\REPORT-RU.md`, `tools\bench_z50.py`, `out\bench_run.txt` |
-| E2b | the Nikon-QEMU family (WonderLantern and clones) | reading code from file listings | `e2b-nikon-qemu\REPORT-RU.md` |
-| E3 | Sony and the Milbeaut family | reading code, copies of small folders | `e3-sony-milbeaut\REPORT-RU.md` |
-| E4 | web search | primary sources (raw GitHub files, the qemu.org API) | `e4-web\REPORT-RU.md` (624 lines) |
+| E1 | complete account of 247 folders | `git ls-files` of every folder (index only, no disk walk), 30 keywords over file names, READMEs of 58 folders | [`e1-inventory\INVENTORY-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e1-inventory/INVENTORY-RU.md), `inventory.csv` (247 rows) |
+| E2a | abaeyens qemu-expeed against the Z50 | reading the model (519 lines), all 219 accesses of the Z50 driver to `0x24070000` from the decompilation, a disassembler of the interrupt handler; host stand | [`e2a-expeed6\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e2a-expeed6/REPORT-RU.md), `tools\bench_z50.py`, `out\bench_run.txt` |
+| E2b | the Nikon-QEMU family (WonderLantern and clones) | reading code from file listings | [`e2b-nikon-qemu\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e2b-nikon-qemu/REPORT-RU.md) |
+| E3 | Sony and the Milbeaut family | reading code, copies of small folders | [`e3-sony-milbeaut\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e3-sony-milbeaut/REPORT-RU.md) |
+| E4 | web search | primary sources (raw GitHub files, the qemu.org API) | [`e4-web\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e4-web/REPORT-RU.md) (624 lines) |
 | consolidated check | cross-checking key claims | reading the original C file of the model, the decompilation and disassembly of the Z50 driver, re-running the E2a stand, checking file availability on the web | §3, §8 |
 
 ---
@@ -293,7 +293,7 @@ one QEMU instance, an emulator result is not proof for the camera.
 - This report: `<workspace>\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`.
 - Sub-investigation reports: `2026-12-04-emu-sources\` — `e1-inventory\{INVENTORY-RU.md, inventory.csv, lists\}`,
   `e2a-expeed6\{REPORT-RU.md, tools\bench_z50.py, out\bench_run.txt, out\accessors_raw.json}`,
-  `e2b-nikon-qemu\REPORT-RU.md`, `e3-sony-milbeaut\REPORT-RU.md`, `e4-web\REPORT-RU.md`.
+  [`e2b-nikon-qemu\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e2b-nikon-qemu/REPORT-RU.md), [`e3-sony-milbeaut\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e3-sony-milbeaut/REPORT-RU.md), [`e4-web\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/e4-web/REPORT-RU.md).
 - Encoder model: `<workspace>\mv10\sources\abaeyens_qemu-expeed\qemu\expeed6_h264.c` (519 lines).
 - Our encoder hook: `<workspace>\emulator\emulator\qemu\nikon-z50-v6-models.h:1371-1410`,
   IRQ — `nikon-z50-display.c:387-398`.

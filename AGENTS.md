@@ -3,8 +3,8 @@
 [Русская версия](AGENTS.ru.md)
 
 Instruction file for AI assistants; it is bilingual like the rest of the
-documentation: `AGENTS.ru.md` (Russian) and `AGENTS.md` (English). Human-readable
-entry points are README.md (EN) and README.ru.md (RU).
+documentation: [`AGENTS.ru.md`](AGENTS.ru.md) (Russian) and `AGENTS.md` (English). Human-readable
+entry points are [README.md](README.md) (EN) and [README.ru.md](README.ru.md) (RU).
 
 This repository holds the documentation, builders, patches and evidence of the
 Nikon Z50 firmware research (emulator + patched-firmware experiments) — not
@@ -51,7 +51,7 @@ the firmware itself. Read the rules below before touching anything.
   build; keep originals and saved builds intact.
 - Do not write to the EG image region at run time and do not break the
   proven hardware laws (resizer phases ≤ 5, T1 cycle S ≥ 12, IMP rectangle
-  `W_rect = W_in − 20`, sensor window start ≡ 2 mod 12) — see SAFETY.md.
+  `W_rect = W_in − 20`, sensor window start ≡ 2 mod 12) — see [SAFETY.md](SAFETY.md).
 
 ## 5. Documentation rules
 

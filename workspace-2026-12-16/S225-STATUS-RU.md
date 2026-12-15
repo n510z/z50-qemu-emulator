@@ -1,6 +1,6 @@
 # S225. Повторный старт 4176 и возврат буферов
 
-15 декабря 2026 · Nikon Z50 WI C2.60 USBW 148 · План испытаний (`../open+lut/14-Z50-ROADMAP-RU.md`) · Передача работы по обеим целям (`../open+lut/15-Z50-HANDOFF-4176-40P-RU.md`)
+15 декабря 2026 · Nikon Z50 WI C2.60 USBW 148 · План испытаний ([`../open+lut/14-Z50-ROADMAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/project-state-2026-12-16/14-Z50-ROADMAP-RU.md)) · Передача работы по обеим целям ([`../open+lut/15-Z50-HANDOFF-4176-40P-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/docs/dec2026/15-Z50-HANDOFF-4176-40P-RU.md))
 
 ## Где проходит граница проверки
 

@@ -14,5 +14,5 @@ The new build and verification adapters are marked GPL-3.0-or-later. Original
 Nikon images, extracted modules and derived firmware outputs are local inputs
 and research artifacts, not part of an independently licensed source release.
 
-The result has no physical-camera qualification. See README-RU.md for scope,
+The result has no physical-camera qualification. See [README-RU.md](README-RU.md) for scope,
 source identities, executed checks and remaining work.

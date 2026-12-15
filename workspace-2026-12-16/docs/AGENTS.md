@@ -1,6 +1,6 @@
 # Nikon Z50 research workflow
 
-Read the current section of README-RU.md and emulator/README-RU.md before
+Read the current section of [README-RU.md](README-RU.md) and [emulator/README-RU.md](../README-RU.md) before
 changing video firmware. Earlier VIDEO-V* and installation notes are historical.
 
 Use the actual selected EG bytes and record SHA-256. Firmware containers and
@@ -12,7 +12,7 @@ predicate, encoder parameters, and downstream services. Menu HIGH=1 whereas
 native HIGH=0. Do not infer compatibility from a matching bitrate or one literal.
 
 Run emulator/recording_lab.py and relevant tests with the Python executable
-documented in README-RU.md. Report rejected, unknown and emulation-error outcomes
+documented in [README-RU.md](README-RU.md). Report rejected, unknown and emulation-error outcomes
 separately. A native reader returning expected bytes, passing a start predicate,
 booting QEMU, or displaying remaining time is not proof that video records.
 Never turn an unmodeled peripheral/service into an unreported success stub.
@@ -890,13 +890,13 @@ prop pids 1001 opcode,1002 params,1003 resp,1004 resp-params,1006 context,1007 t
 to read/write,1009/1011 bytes read/written,1012 data,1013 optimal; COMMON {F0422A9C-...} 1001 cat,1002 id,
 1003 hresult. STEP 1 BUILT (host-side, read-only, no flash): tools/z50_usb/z50_ptp.py (WPD transport, own
 impl per two MIT refs Ekrynox + NikonUnlock) + z50_probe.py (list/info/events/liveview/movie/service-list)
-+ INSTRUCTION-RU.md; research/PTP-DEBUGGER-RU.md, PTP-GITHUB-REVIEW-RU.md. Verified on this PC: WPD loads,
++ [INSTRUCTION-RU.md](../tools/z50_usb/INSTRUCTION-RU.md); [research/PTP-DEBUGGER-RU.md](research/PTP-DEBUGGER-RU.md), [PTP-GITHUB-REVIEW-RU.md](research/PTP-GITHUB-REVIEW-RU.md). Verified on this PC: WPD loads,
 devices enumerate (card reader only, no camera), DeviceInfo parser round-trips; NOT run against Z50 yet.
 Step 2 (memory-debug sub-command, video-gated, QEMU-verified) not built.
 Emulator TZ v9 = research/EMULATOR-TZ-v9-RU.md (copy dist/TZ-EMULATOR-v9-RU.md); kit
 dist/z50-emulator-kit-20261101-v9.zip (2.49 MB, 517 files, sha 274407110c01…). pack_emulator_kit.py
 redacts the rented server address in .md/.ps1/.sh/.py only (never data files) and skips emulator/backups.
-USB STEP 1 ON CAMERA 2026-11-02 (Z50 PID 0x0444, V2.60, WPD, research/PTP-DEBUGGER-RU.md): camera
+USB STEP 1 ON CAMERA 2026-11-02 (Z50 PID 0x0444, V2.60, WPD, [research/PTP-DEBUGGER-RU.md](research/PTP-DEBUGGER-RU.md)): camera
 must be POWERED ON. Switched off but on USB it answers the MTP-only DeviceInfo (vendor ext 0xFFFFFFFF
 microsoft.com/DeviceServices, 11 ops, EG list 0x11df7210) and StartLV -> 0x200F. Powered on: 73 ops
 (90C0-90CF, 9201-920F, 9400-9464); liveview frame 640x360 JPEG (384 B header) OK
@@ -907,7 +907,7 @@ S57 USB RECORD WORKS 2026-11-02: power cycle resets D1F0 to 0 (verified). A004 c
 D0A4 0x4000 (bit 14 not in ApplicationMode); after D1F0=1 D0A4=0 -> 920A 0x2001, LV frames during
 record, 920B, events 4002 + C108. tools/z50_usb/z50_record_test.py --app-mode. DSC_0008.MOV header read
 via GetPartialObject 0x101B: 3840x2160, 120 frames 24000/1001, pasp 56:65 (camera was in 4K24, D0A0=2).
-SERVICE-CHANNEL DISPATCH MAPPED 2026-11-02 (research/PTP-DEBUGGER-RU.md): group record 2 of the boot
+SERVICE-CHANNEL DISPATCH MAPPED 2026-11-02 ([research/PTP-DEBUGGER-RU.md](research/PTP-DEBUGGER-RU.md)): group record 2 of the boot
 registrar 0x102f8904 (selector 0x102f8a18) = op table 0x11387fe0; sub-command code at request+0xc,
 looked up by 0x10347d70 -> 0x10328538 over 0x1138a154. 0x94FF -> 0x10347c1c (session check 0x10347bbc,
 precondition DAT_c18eb3d8, begin handler +0x10 via 0x10328568); 0x94FE adds data handler +0x14. Send
@@ -1076,12 +1076,12 @@ Cleanup 2026-11-02: deleted 422 emulator/.local run folders not referenced by an
 script (407 MB, list reports/cleanup-20261102-deleted-local-runs.txt) and 19 __pycache__; kept SD base
 images sd-4g.img/sd-lab.img, .build, .toolchain, firmware, output builds, reports, Ghidra.
 Backup dist/z50-project-backup-20261102.zip (250.9 MB, 225662 files incl. Ghidra exports; key EG:
-S13/S24/S45/S48-diag/S57/S70R/S77). TZ v10: research/EMULATOR-TZ-v10-RU.md (copy dist/).
+S13/S24/S45/S48-diag/S57/S70R/S77). TZ v10: [research/EMULATOR-TZ-v10-RU.md](research/EMULATOR-TZ-v10-RU.md) (copy dist/).
 V11 PORT 2026-11-03: emulator %USERPROFILE%\Desktop\emulator (v10 + v11 camera work) ported here; 261 tests
 pass there, QEMU rebuilt here from ported sources (fff22050…). Backup of replaced files emulator/backups/
 before-v11-port-*.zip, file list reports/v11-port-*.json. NOT ported (project versions kept): its
 ghidra_server.ps1/pack_emulator_kit.py (server address redacted), pack_project_backup.py, docs/AGENTS.md
-(older copy), docs/research (duplicates of research/). New docs hub: docs/INDEX-RU.md.
+(older copy), docs/research (duplicates of research/). New docs hub: [docs/INDEX-RU.md](INDEX-RU.md).
 IDENTITY CORRECTION: debugger magic 'S70R' is the PROTOCOL, inherited by S71-S79; it does not identify the
 build. Always run tools/z50_usb/z50_firmware_identity.py (40 ROM windows) before state-changing commands.
 The 2026-11-03 morning "S70R" reads were really on S77. tools/z50_usb/z50_sequence_capture.py refuses to
@@ -1602,7 +1602,7 @@ learned invariants ("firmware laws"), reconstruction roadmap (binary base +
 deterministic patch layer), and a consolidated address appendix. All entries
 carry their evidence class; nothing copied from external archives.
 
-S112 EMULATOR SESSION 2026-11-07 (no camera; docs/research/S112-SESSION-RU.md;
+S112 EMULATOR SESSION 2026-11-07 (no camera; [docs/research/S112-SESSION-RU.md](research/S112-SESSION-RU.md);
 plan approved: line A emulation StartLV->frames->MOV + line B camera P0/captures):
 A1 STARTLV WAIT MAP DECODED (docs/reports/a1-101f-wait-map-s112.json):
 StartCameraLiveView 0x101f7052 -> action-3 FUN_101f7134 needs FUN_101f81c2()==2

@@ -43,26 +43,26 @@ $nikonPython = '%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\depend
 Every run creates a new copy of the virtual card; its path and the extracted
 WK/WT are recorded in JSON. Do not run QEMU instances in parallel. Without `--synthetic-pixels`
 an empty QEMU pool gives a correct metadata log, not fake frames.
-The current report and method (../research/TKERNEL-S27-RU.md — document not included).
-The extended Z50 manual (../research/Z50-FIRMWARE-MANUAL-RU.md — document not included) and
+The current report and method ([../research/TKERNEL-S27-RU.md](../../../workspace-2026-12-16/docs/research/TKERNEL-S27-RU.md) — document not included).
+The extended Z50 manual ([../research/Z50-FIRMWARE-MANUAL-RU.md](../../../workspace-2026-12-16/docs/research/Z50-FIRMWARE-MANUAL-RU.md) — document not included) and
 18 related T-Kernel chapters (../reports/tkernel-library/INDEX.md — not included in the repository).
 
 ## A historical review of the native S16-r1 checks
 
-S16-r1 and the output boundaries (../research/OPEN-GATE-S16-RU.md — document not included): the new firmware
+S16-r1 and the output boundaries ([../research/OPEN-GATE-S16-RU.md](../../../workspace-2026-12-16/docs/research/OPEN-GATE-S16-RU.md) — document not included): the new firmware
 `output/open-gate-s16-r1/EG1630SG.BIN`, SHA-256 `aeb9739c8e54e5fe7f90cfbc412ac7b9e0a5d221d336edf72193f9dd8cb9e70a`.
 `capture_packet_lab.py` executes the selector and the full packet assembler of the selected
 EG, then the geometry functions. `isp_selection_lab.py` executes the separate ISP selection path
-**before** the configurator. `tools/verify_open_gate.py` checks the selected
+**before** the configurator. [`tools/verify_open_gate.py`](../../../workspace-2026-12-16/tools/verify_open_gate.py) checks the selected
 bytes, the inherited menu and the connected recording chain for the three qualities.
 None of these benches delivers pixels or produces MOV/MP4.
 The QEMU model was not changed; the sequence of steps 34–37 remains unfinished.
 TG-ready was implemented earlier, so the old description of it as the next
-blocker in `SESSION-FINAL-RU.md` is historical.
+blocker in [`SESSION-FINAL-RU.md`](../../../workspace-2026-12-16/docs/research/SESSION-FINAL-RU.md) is historical.
 
 ## The historical state of the full QEMU, before steps 22–37
 
-The current continuation of open gate: step 20, the sensor version 0x23 and the MCU dialogue (../research/OPEN-GATE-RU.md — document not included).
+The current continuation of open gate: step 20, the sensor version 0x23 and the MCU dialogue ([../research/OPEN-GATE-RU.md](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md) — document not included).
 The live-view recipe is `lv_assist_probe.py`: a sensor-version fixture (`02 30` at
 `ptr+0xe0014`, ptr = `*(0xc18faf48)`), the full MCU family-1 dialogue (the variables
 `Z50_EXMCU_SYSTEM_R8=echo`, `Z50_EXMCU_SERIAL_IDLE_TEST=1`), a diagnostic recording
@@ -195,7 +195,7 @@ the protocol of the stock flash driver (RAM `0xc29e0000`): auto-selection, CFI, 
 The ID/CFI (64 MiB, a 128 KiB sector), the erased initial state and the instant completion are
 hypotheses, printed by the line `Z50_NOR_HYPOTHESIS`; the operations are `Z50_NOR_PROGRAM/ERASE`.
 Without the variable the behaviour is the former one. The live-view launch recipe transferred from z7-qemu:
-`emulator/lv_assist_probe.py` (details — `research/OPEN-GATE-RU.md`, step 15).
+[`emulator/lv_assist_probe.py`](../../../workspace-2026-12-16/emulator/lv_assist_probe.py) (details — [`research/OPEN-GATE-RU.md`](../../../workspace-2026-12-16/docs/research/OPEN-GATE-RU.md), step 15).
 
 ## Running a recording in the full QEMU: `record_probe.py`
 
@@ -335,7 +335,7 @@ the operations `0x400001xx/0x400003xx`. The expression `0x113092f4` (10 tokens):
 The next step: find the evaluator of these expressions and compute the result for
 4K ★ and 4K "normal".
 
-The files from the camera (`tools/inspect_movie.py`, `reports/sample-movies.json`): all the
+The files from the camera ([`tools/inspect_movie.py`](../../../workspace-2026-12-16/tools/inspect_movie.py), `reports/sample-movies.json`): all the
 clips are H.264 High; 4K — level 5.1, 1080p — 4.1/4.2; GOP 15 (30p) and 30 (60p).
 SPS/PPS do not depend on the quality: in 1080p "normal" 11.8 and ★ 40 Mbit/s give
 the same SPS. The codec receives from the quality only the bitrate.

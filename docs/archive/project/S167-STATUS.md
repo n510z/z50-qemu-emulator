@@ -24,9 +24,9 @@ clear notification 8 — the sensor setup timeout). Pixel timing is not establis
 
 | Run | Power | Screen |
 |---|---|---|
-| `--lens-ack` (`reports/boot-health-s160-pathfix.json`) | 1 | stock video screen, no "Err" |
-| `+ --calibration-nor --sd-image` (`reports/boot-health-s160-sd-nor.json`) | 1 | same + "Err" at the bottom |
-| `+ --calibration-nor --paired-tg --sd-image` (`reports/boot-health-s167-nor-tg-sd.json`) | **4** | same + "Err" |
+| `--lens-ack` ([`reports/boot-health-s160-pathfix.json`](../../../workspace-2026-12-16/reports/boot-health-s160-pathfix.json)) | 1 | stock video screen, no "Err" |
+| `+ --calibration-nor --sd-image` ([`reports/boot-health-s160-sd-nor.json`](../../../reports/boot-health-s160-sd-nor.json)) | 1 | same + "Err" at the bottom |
+| `+ --calibration-nor --paired-tg --sd-image` ([`reports/boot-health-s167-nor-tg-sd.json`](../../../reports/boot-health-s167-nor-tg-sd.json)) | **4** | same + "Err" |
 
 Only in the third run did power reach 4 (as on the camera). So both notifications that returned the state machine
 2→3→1 are now cleared: index 14 (calibration version) via NOR, index 8 (sensor timeout) via the paired
@@ -46,8 +46,8 @@ press REC the stock MCU way (`z50_input.live_key`), another frame and mask, list
 
 | Run | Power | Mask before/after | REC | Card |
 |---|---|---|---|---|
-| `reports/rec-ui-probe-s160.json` (no NOR/TG) | 1 | 0x0 / 0x0 | not started | NIKON001.DSC, DCIM, NIKON/Z_50 |
-| `reports/rec-ui-probe-s167-nor-tg.json` | **4** | **0x4000 / 0x4000** | not started | same |
+| [`reports/rec-ui-probe-s160.json`](../../../workspace-2026-12-16/reports/rec-ui-probe-s160.json) (no NOR/TG) | 1 | 0x0 / 0x0 | not started | NIKON001.DSC, DCIM, NIKON/Z_50 |
+| [`reports/rec-ui-probe-s167-nor-tg.json`](../../../reports/rec-ui-probe-s167-nor-tg.json) | **4** | **0x4000 / 0x4000** | not started | same |
 
 **0x4000 matches the camera:** a live D0A4 read on the camera in video mode = 0x4000 (S69/S70R, [AGENTS.md](../raw/AGENTS-workflow-log.md)). Bit 14
 matters only for PTP-based recording and does not block the button. The mask 0 in the first run is an artifact of power 1, not "allowed".

@@ -70,7 +70,7 @@ Python запускается через `run-python.ps1`; библиотеки 
 | Т6: H.264/MOV | Не реализован; модель не выдаёт фиктивное завершение кодека или файл MOV |
 | Т7: экран/MCU-кнопки | Не реализованы как единый пользовательский сценарий |
 | Т8: кэш | Есть интервальная проверка DMA; нет подключения CPU stores/CP15 и отдельного содержимого cache/RAM |
-| Т9: аппаратные данные | Использованы существующие S22/S48 из `emulator/hardware-inputs`; дампа поколоночной калибровки в наборе нет |
+| Т9: аппаратные данные | Использованы существующие S22/S48 из [`emulator/hardware-inputs`](../emulator/hardware-inputs/); дампа поколоночной калибровки в наборе нет |
 
 В QEMU S54 передаёт 5600×3728 → 4000×2268 с различными кадрами; S42
 останавливается на 10 строках, S55 не завершает выходной DMA. Для S62 отдельный
@@ -114,21 +114,21 @@ S43-diag пока даёт ошибку исполнения диагности�
 Актуальная сводка проверок: `reports/v10-validation.json`. Основной набор:
 `reports/v10-tests-final.json`. Исторические v9-отчёты описывают прошлый EXE.
 
-- Архитектура прошивки и модели (`docs/FIRMWARE-AND-EMULATOR-RU.md`)
-- Что объединено и исправлено (`docs/V10-INTEGRATION-REVIEW-RU.md`)
-- Результаты локальной проверки (`docs/VERIFICATION-LOCAL-V10-RU.md`)
-- Open gate: состояние и проверяемые следующие этапы (`docs/OPEN-GATE-ROADMAP-RU.md`)
-- Проверка двух Word-документов (`docs/DOCX-REVIEW-RU.md`)
+- Архитектура прошивки и модели ([`docs/FIRMWARE-AND-EMULATOR-RU.md`](FIRMWARE-AND-EMULATOR-RU.md))
+- Что объединено и исправлено ([`docs/V10-INTEGRATION-REVIEW-RU.md`](V10-INTEGRATION-REVIEW-RU.md))
+- Результаты локальной проверки ([`docs/VERIFICATION-LOCAL-V10-RU.md`](VERIFICATION-LOCAL-V10-RU.md))
+- Open gate: состояние и проверяемые следующие этапы ([`docs/OPEN-GATE-ROADMAP-RU.md`](OPEN-GATE-ROADMAP-RU.md))
+- Проверка двух Word-документов ([`docs/DOCX-REVIEW-RU.md`](DOCX-REVIEW-RU.md))
 
 На камере прочитаны протокол S70R, регистры и все три блока калибровки.
 Позднее ROM-идентификация отличила установленную S77 от S70R: метка протокола
 общая. Прошивка в этом сеансе не устанавливалась. IMP-конфигурация реализована, обработка пикселей IMP
 и H.264 остаются неполными; успешная сквозная запись MOV в QEMU не заявляется.
 
-Новое: измерения камеры, проверенный контрольный MOV и связь с native selectors (`docs/V11-CAMERA-AND-S78-RU.md`).
+Новое: измерения камеры, проверенный контрольный MOV и связь с native selectors ([`docs/V11-CAMERA-AND-S78-RU.md`](V11-CAMERA-AND-S78-RU.md)).
 S78 — файл диагностики и инструкция (`output/open-gate-s78/INSTALL-RU.md`).
 S78 сохраняет журнал для двойного IMP; зависание open gate пока не исправлено.
 
-Продолжение: разбор 0x2000 (`docs/IMP-2000-INVESTIGATION-RU.md`) и
+Продолжение: разбор 0x2000 ([`docs/IMP-2000-INVESTIGATION-RU.md`](IMP-2000-INVESTIGATION-RU.md)) и
 S79 — снимок IMP до активации (`output/open-gate-s79/INSTALL-RU.md`).
 S79 прошла 56 локальных тестов и проверку загрузки; аппаратный опыт ещё нужен.

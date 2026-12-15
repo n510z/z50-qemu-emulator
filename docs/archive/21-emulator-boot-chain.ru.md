@@ -6,7 +6,7 @@
 
 
 Конспект работы 18.11.2026 (S156/S157) для дальнейшей разработки эмулятора. Продолжает
-15-EMULATOR-RU.md (документ не входит в репозиторий) §7.11 и опирается на [18-EXMCU-POWER-RU.md](https://github.com/n510z/z50-sapp/blob/main/docs/archive/18-exmcu-power.ru.md).
+[15-EMULATOR-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/15-EMULATOR-RU.md) (документ не входит в репозиторий) §7.11 и опирается на [18-EXMCU-POWER-RU.md](https://github.com/n510z/z50-sapp/blob/main/docs/archive/18-exmcu-power.ru.md).
 
 Метки достоверности:
 - **[CAM]** — прочитано на настоящей камере;
