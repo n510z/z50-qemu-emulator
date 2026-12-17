@@ -1,37 +1,37 @@
 # z50-qemu-emulator — QEMU-based Nikon Z50 emulator (EXPEED 6)
 
+[Русская версия](README.ru.md)
+
 <!-- quick-start -->
-## Сборка и запуск · Build and run
+**RU**  Здесь собрана модель Nikon Z50 для QEMU. На ПК можно заново сгенерировать исходники устройств и проверить, как модель обрабатывает кадры, масштабирование и передачу данных.
+
+**EN**  This QEMU project models the Nikon Z50. You can regenerate the device sources on a PC and test frame handling, scaling and data transfers.
+
+## Проверка на ПК · Check on your PC
 
 | Русский | English |
 |---|---|
-| **Без прошивки.** Первый блок создаёт файл виртуальной карты FAT32 на 512 МиБ. Для полной загрузки эмулятора нужен отдельный образ карты, который создаёт скрипт запуска. | **No firmware needed.** The first block creates a 512 MiB virtual FAT32 card file. The launcher creates a separate card for a full boot. |
-| **Полная сборка.** В Git нет готовых EXE и DLL. В `workspace-2026-12-16` подготовьте `upstream/z30-qemu`, исходники QEMU 10.2.4 и libfdt по [инструкции](GUIDE.ru.md). Затем в MSYS2 MINGW64 из этой папки выполните `bash emulator/build-windows.sh`. | **Full build.** Git contains no prebuilt EXE or DLLs. Prepare `upstream/z30-qemu`, QEMU 10.2.4 sources and libfdt under `workspace-2026-12-16` using the [guide](GUIDE.md). From there run `bash emulator/build-windows.sh` in MSYS2 MINGW64. |
-| **Запуск после сборки.** Замените путь к EG на свой распакованный образ. Нужны Python 3.12, Tk, DLL из MINGW64 и место для карты 4 ГиБ. Обязательный файл NOR `nor-13e80000.bin` не опубликован. Проверка покажет, чего не хватает. | **After building.** Substitute the path to your extracted EG image. You need Python 3.12, Tk, MINGW64 runtime DLLs and space for a 4 GiB card. The required NOR file `nor-13e80000.bin` is unpublished. Run the input check first. |
+| Python 3.12 и GCC для ПК в PATH. В Windows подойдёт MSYS2 MinGW64. Скрипт скачает пять исходных файлов и лицензию [Z30](https://github.com/WonderLantern/z30-qemu/tree/e365ac4ed21359c6f9fa4203efd41549cc0c0925) и проверит их SHA-256. | Use Python 3.12 and host GCC on PATH. On Windows use MSYS2 MinGW64. The script downloads five pinned [Z30](https://github.com/WonderLantern/z30-qemu/tree/e365ac4ed21359c6f9fa4203efd41549cc0c0925) sources and their license, then verifies SHA-256. |
+| [UNI] `OVERLAY-PASS 20 files` и `Z50-MODELS-PASS`. Проверяются 13 тестов. Ещё один требует исторических EG и явно пропускается. | [UNI] Expect `OVERLAY-PASS 20 files` and `Z50-MODELS-PASS`. The suite runs 13 tests and explicitly skips one requiring historical EG images. |
 
-**PowerShell · из корня проекта / from the repository root**
-
-```powershell
-py -3.12 workspace-2026-12-16/emulator/create_sd.py --size-mib 512 card-test.img
-```
-
-**После сборки / After building**
+**Code → Download ZIP** · Распакуйте проект и откройте PowerShell в папке с [reproduce.py](reproduce.py). / Extract the project and open PowerShell in the folder containing [reproduce.py](reproduce.py).
 
 ```powershell
-Set-Location workspace-2026-12-16
-py -3.12 -m pip install numpy pillow
-py -3.12 check_live_inputs.py --firmware C:\Z50\EG1630WO.BIN
-if ($LASTEXITCODE -eq 0) { .\run-live-camera.ps1 -Firmware C:\Z50\EG1630WO.BIN }
+py -3.12 -m pip install unicorn==2.1.4
+py -3.12 -B reproduce.py
 ```
+
+**RU**  **Полная загрузка.** Для окна камеры нужны отдельно собранный QEMU, исходники Z30, свой EG и калибровка `nor-13e80000.bin`. [Проверка входных файлов](workspace-2026-12-16/check_live_inputs.py) и [инструкция](GUIDE.ru.md).
+
+**EN**  **Full boot.** The camera window requires a QEMU build, Z30 sources, your own EG and `nor-13e80000.bin` calibration data. See [input check](workspace-2026-12-16/check_live_inputs.py) and [instructions](GUIDE.md).
 
 **RU** · [Подготовка](GUIDE.ru.md) · [Сборка](docs/build.ru.md) · [Работа с эмулятором](docs/usage.ru.md) · [Образы](docs/firmware-and-builds.ru.md)
 
 **EN** · [Setup](GUIDE.md) · [Build](docs/build.md) · [Usage](docs/usage.md) · [Images](docs/firmware-and-builds.md)
 
 [Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/README.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.md)
-<!-- /quick-start -->
 
-[Русская версия](README.ru.md)
+<!-- /quick-start -->
 
 > **[Support the project](https://donatr.ee/zondst/)** · Development took nearly two months. Your support helps me continue researching the Nikon Z50, test new features on the camera and release updates.
 
@@ -163,17 +163,9 @@ Raw work logs: [docs/archive/raw/README.md](docs/archive/raw/README.md).
 Environment preparation (downloading QEMU, the toolchain, firmware, card) —
 [docs/setup.md](docs/setup.md).
 
-## Quick start (after building, see docs/)
+## Booting firmware in QEMU
 
-```powershell
-# boot check (autonomous, ~2 minutes)
-python -I -B -X utf8 tools/boot_health.py --firmware <EG1630WO.BIN> \
-    --seconds 90 --lens-ack --calibration-nor --paired-tg --sd-image <sd-lab.img>
-# exit code 1 with outcome=boot_incomplete is a correct result of the November model, not a stand failure
-```
-
-The bundled `EG1630WO.BIN` is the modified [WO/S156](https://github.com/n510z/z50-sd-mods/blob/main/docs/20-Z50-SD-MENU-WS-HANDOFF-RU.md) build (`39cbfe04…`, 31,429,678 bytes). Stock EG C2.60 has a different SHA-256 (`57e834fa…`). Some archived reports call the WO test baseline “stock”.
-`<sd-lab.img>` — the virtual card image, created by [`tools/create_sd.py`](tools/create_sd.py).
+[Build and launch instructions](GUIDE.md). WO/S156 is a modified EG. The public copy excludes WO and the NOR calibration partition. The November logs refer to an earlier model.
 
 Critical rules:
 

@@ -17,6 +17,7 @@ build, boot, MMIO regression and live-view reports are separate evidence.
 from pathlib import Path
 import struct
 import ctypes
+import os
 from unittest.mock import patch
 import subprocess
 from host_gcc import gcc_command
@@ -60,6 +61,9 @@ typedef struct { uint8_t *data; guint len; } GByteArray;
 typedef struct { char *data; guint len; } GArray;
 typedef struct { char *str; gsize len; } GString;
 typedef struct GHashTable GHashTable;
+#ifndef TRUE
+#define TRUE 1
+#endif
 #define G_CHECKSUM_SHA256 0
 #define G_GNUC_UNUSED __attribute__((unused))
 #define g_autofree
@@ -350,6 +354,8 @@ class Z50CModelsTest(unittest.TestCase):
         finally:
             self.lib.z50_v6_free(m)
 
+    @unittest.skipIf(os.environ.get("Z50_HOST_MODELS_ONLY") == "1",
+                     "External EG images S13-S45 required. Excluded from the host-only suite.")
     def test_native_stages_do_not_claim_recording(self):
         lab = BlindCheckLab()
         for name in ('S13', 'S24', 'S33', 'S34', 'S35', 'S37', 'S40', 'S42', 'S44', 'S45'):
